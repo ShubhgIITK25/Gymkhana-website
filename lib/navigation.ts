@@ -14,8 +14,8 @@ export const navigation = [
     ["Initiatives", "/initiatives"], ["Student Guide", "/guide"], ["Gallery", "/gallery"],
   ] },
   { label: "Hall of Fame", links: [
-    ["Awards & Honours", "/hall-of-fame"], ["Inter-IIT Achievements", "/hall-of-fame"],
-    ["General Championship", "/hall-of-fame"],
+    ["Awards & Honours", "/hall-of-fame/awards"], ["Inter-IIT Achievements", "/hall-of-fame/inter-iit"],
+    ["General Championship", "/hall-of-fame/general-championship"],
   ] },
   { label: "Support & Contact", links: [
     ["Grievances & Feedback", "/grievances"], ["Student Resources", "/guide"],

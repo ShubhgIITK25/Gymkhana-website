@@ -4,10 +4,20 @@ import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { announcements, navigation } from "@/lib/navigation";
 
-export function Navigation() {
+export function Navigation({ alwaysVisible = false }: { alwaysVisible?: boolean }) {
   const [visible, setVisible] = useState(false);
   const [openMenu, setOpenMenu] = useState<string | null>(null);
+  const [dark, setDark] = useState(() => {
+    if (typeof window === "undefined") return false;
+    const savedTheme = window.localStorage.getItem("gymkhana-theme");
+    return savedTheme ? savedTheme === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
+  });
   const nav = useRef<HTMLElement>(null);
+
+  useEffect(() => {
+    document.documentElement.classList.toggle("dark-theme", dark);
+    window.localStorage.setItem("gymkhana-theme", dark ? "dark" : "light");
+  }, [dark]);
 
   useEffect(() => {
     const onScroll = () => {
@@ -36,7 +46,7 @@ export function Navigation() {
   }, []);
 
   return (
-    <nav ref={nav} aria-label="Main navigation" className={`site-nav${visible ? " show" : ""}`}>
+    <nav ref={nav} aria-label="Main navigation" className={`site-nav${visible || alwaysVisible ? " show" : ""}`}>
       <Link className="mark" href="/">IITK</Link>
       <Link className="nav-home" href="/" aria-current="page" onPointerEnter={() => setOpenMenu(null)}>Home</Link>
       {navigation.map((group) => {
@@ -82,6 +92,9 @@ export function Navigation() {
           </div>
         );
       })}
+      <button className="theme-toggle" type="button" onClick={() => setDark((current) => !current)} aria-label={dark ? "Switch to light theme" : "Switch to dark theme"} aria-pressed={dark}>
+        <span aria-hidden="true">{dark ? "☀" : "☾"}</span><span className="theme-toggle-label">{dark ? "Light" : "Dark"}</span>
+      </button>
     </nav>
   );
 }
@@ -90,11 +103,18 @@ export function NewsStrip() {
   const [index, setIndex] = useState(0);
   const [dismissed, setDismissed] = useState(false);
   const item = announcements[index];
+  useEffect(() => {
+    if (dismissed) return;
+    const timer = window.setInterval(() => {
+      setIndex((current) => (current + 1) % announcements.length);
+    }, 3000);
+    return () => window.clearInterval(timer);
+  }, [dismissed]);
   return (
     <div id="news" style={{ scrollMarginTop: 105 }}>
       {!dismissed && <div className="news">
         <span className="tag">Latest news</span>
-        <p aria-live="polite" aria-atomic="true"><b>{item.date}</b><Link href={item.href}>{item.text}</Link></p>
+        <p key={index} className="news-copy" aria-live="polite" aria-atomic="true"><b>{item.date}</b><Link href={item.href}>{item.text}</Link></p>
         <button type="button" aria-label="Previous news" onClick={() => setIndex((index + announcements.length - 1) % announcements.length)}>←</button>
         <button type="button" aria-label="Next news" onClick={() => setIndex((index + 1) % announcements.length)}>→</button>
         <button type="button" className="dismiss" aria-label="Dismiss announcements" onClick={() => setDismissed(true)}>×</button>
