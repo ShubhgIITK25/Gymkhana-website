@@ -1,6 +1,6 @@
-import type { CSSProperties } from "react";
 import Link from "next/link";
 import { Navigation, NewsStrip } from "@/components/home-interactions";
+import { CouncilCards } from "@/components/council-cards";
 
 export default function Home() {
  return (<>
@@ -18,12 +18,7 @@ export default function Home() {
 <main id="content" className="home-content"><section id="message"><div><span className="tag">From the president</span><h2>President’s<br />message</h2></div>
 <blockquote>“My first step into campus life was walking into a club meeting where I knew nobody. I hope you’ll give yourself that chance, too.”<p>Bring a question to an open meeting, try a sport, or tell us what would make life in your hall better. The Gymkhana is where we work on those ideas together.</p><cite>President, Students’ Gymkhana</cite><br /><Link className="section-link" href="/presidents-office">Read full message →</Link></blockquote></section>
 <section id="councils"><span className="tag">Student bodies</span><h2>Explore our councils</h2><Link className="section-link" href="/councils">View all councils →</Link>
-<div className="council-grid">
-<details id="science" style={{ "--tone": "#226073" } as CSSProperties}><summary><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" strokeWidth="2"><ellipse cx="24" cy="24" rx="22" ry="9" transform="rotate(45 24 24)"/><ellipse cx="24" cy="24" rx="22" ry="9" transform="rotate(-45 24 24)"/><circle cx="24" cy="24" r="3"/></svg><h3>Science &amp; Technology</h3></summary><p>Build robots, write code and find teammates for technical projects.</p><Link className="council-link" href="/snt">Explore council →</Link></details>
-<details id="culture" style={{ "--tone": "#a04428" } as CSSProperties}><summary><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" strokeWidth="2"><path d="M16 34V11L40 5V28M16 18L40 12"/><ellipse cx="10" cy="35" rx="6" ry="5"/><ellipse cx="34" cy="29" rx="6" ry="5"/></svg><h3>Media &amp; Culture</h3></summary><p>Find a stage for music, dance and theatre or tell campus stories through film and photography.</p><Link className="council-link" href="/mnc">Explore council →</Link></details>
-<details id="sports" style={{ "--tone": "#346753" } as CSSProperties}><summary><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" strokeWidth="2"><circle cx="24" cy="24" r="21"/><path d="M3 24H45M24 3V45M10 9Q25 24 10 39M38 9Q23 24 38 39"/></svg><h3>Games &amp; Sports</h3></summary><p>Try a new sport, join practice sessions and represent your hall in competitions.</p><Link className="council-link" href="/gns">Explore council →</Link></details>
-<details id="anc" style={{ "--tone": "#815d25" } as CSSProperties}><summary><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" strokeWidth="2"><path d="M2 17L24 6 46 17 24 28ZM10 21V34Q24 44 38 34V21M45 18V36"/></svg><h3>Academics &amp; Career</h3></summary><p>Explore peer mentoring, research opportunities and career guidance.</p><Link className="council-link" href="/anc">Explore council →</Link></details>
-</div></section>
+<CouncilCards /></section>
 <section id="events"><span className="tag">Campus calendar</span><h2>What’s on</h2>
 <details><summary><b>12 JAN · 6 PM</b>Club orientation evening<small>Students’ Activity Centre</small></summary><p>Meet club teams, watch demonstrations and sign up for an introductory session.</p></details>
 <details><summary><b>16 JAN · 5 PM</b>Open house with the Gymkhana<small>Senate Hall</small></summary><p>Bring your questions about campus facilities, hall life and student initiatives.</p></details>

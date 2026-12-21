@@ -11,15 +11,15 @@ export const navigation = [
   ] },
   { label: "Campus Life", links: [
     ["Events", "/events"], ["Fests & Flagships", "/fests"],
-    ["Initiatives", "/initiatives"], ["Hall of Fame", "/hall-of-fame"],
-    ["Student Guide", "/guide"], ["Gallery", "/gallery"],
+    ["Initiatives", "/initiatives"], ["Student Guide", "/guide"], ["Gallery", "/gallery"],
   ] },
-  { label: "Support", links: [
+  { label: "Hall of Fame", links: [
+    ["Awards & Honours", "/hall-of-fame"], ["Inter-IIT Achievements", "/hall-of-fame"],
+    ["General Championship", "/hall-of-fame"],
+  ] },
+  { label: "Support & Contact", links: [
     ["Grievances & Feedback", "/grievances"], ["Student Resources", "/guide"],
-    ["Counselling Service ↗", "https://www.iitk.ac.in/counsel/"],
-  ] },
-  { label: "Contact", links: [
-    ["Contact & Helplines", "/contact"],
+    ["Counselling Service ↗", "https://www.iitk.ac.in/counsel/"], ["Contact & Helplines", "/contact"],
     ["IIT Kanpur ↗", "https://www.iitk.ac.in/"],
   ] },
 ] as const;

@@ -6,27 +6,22 @@ import { announcements, navigation } from "@/lib/navigation";
 
 export function Navigation() {
   const [visible, setVisible] = useState(false);
+  const [openMenu, setOpenMenu] = useState<string | null>(null);
   const nav = useRef<HTMLElement>(null);
 
   useEffect(() => {
-    const closeMenus = (except?: HTMLDetailsElement | null) => {
-      nav.current?.querySelectorAll("details").forEach((menu) => {
-        if (menu !== except) menu.open = false;
-      });
-    };
     const onScroll = () => {
       setVisible(window.scrollY > 28);
-      if (window.scrollY <= 28) closeMenus();
+      if (window.scrollY <= 28) setOpenMenu(null);
     };
     const onClick = (event: MouseEvent) => {
       const target = event.target as Element;
-      closeMenus(target.closest("nav summary")?.parentElement as HTMLDetailsElement | null);
+      if (!nav.current?.contains(target) || target.closest("a")) setOpenMenu(null);
     };
     const onKeyDown = (event: KeyboardEvent) => {
       if (event.key === "Escape") {
-        const openMenu = nav.current?.querySelector("details[open]");
-        openMenu?.querySelector("summary")?.focus();
-        closeMenus();
+        nav.current?.querySelector<HTMLButtonElement>('[aria-expanded="true"]')?.focus();
+        setOpenMenu(null);
       }
     };
     onScroll();
@@ -41,17 +36,52 @@ export function Navigation() {
   }, []);
 
   return (
-    <nav ref={nav} aria-label="Main navigation" className={visible ? "show" : ""}>
+    <nav ref={nav} aria-label="Main navigation" className={`site-nav${visible ? " show" : ""}`}>
       <Link className="mark" href="/">IITK</Link>
-      <Link href="/" aria-current="page">Home</Link>
-      {navigation.map((group) => (
-        <details key={group.label}>
-          <summary>{group.label}</summary>
-          <div>{group.links.map(([label, href]) => (
-            <Link href={href} key={label}>{label}</Link>
-          ))}</div>
-        </details>
-      ))}
+      <Link className="nav-home" href="/" aria-current="page" onPointerEnter={() => setOpenMenu(null)}>Home</Link>
+      {navigation.map((group) => {
+        const expanded = openMenu === group.label;
+        const menuId = `nav-${group.label.toLowerCase().replaceAll(" ", "-")}`;
+        return (
+          <div
+            className="nav-group"
+            key={group.label}
+            onPointerEnter={(event) => {
+              if (event.pointerType === "mouse") setOpenMenu(group.label);
+            }}
+            onPointerLeave={(event) => {
+              if (event.pointerType === "mouse" && !event.currentTarget.contains(document.activeElement)) {
+                setOpenMenu(null);
+              }
+            }}
+            onBlur={(event) => {
+              if (!event.currentTarget.contains(event.relatedTarget)) setOpenMenu(null);
+            }}
+          >
+            <button
+              type="button"
+              className="nav-trigger"
+              aria-expanded={expanded}
+              aria-controls={menuId}
+              onClick={() => setOpenMenu(expanded ? null : group.label)}
+              onKeyDown={(event) => {
+                if (event.key === "ArrowDown") {
+                  event.preventDefault();
+                  setOpenMenu(group.label);
+                  requestAnimationFrame(() => document.getElementById(menuId)?.querySelector("a")?.focus());
+                }
+              }}
+            >
+              {group.label}<span className="nav-chevron" aria-hidden="true" />
+            </button>
+            <div id={menuId} className={`nav-dropdown${expanded ? " is-open" : ""}`} inert={!expanded}>
+              {group.links.map(([label, href]) => (
+                <Link href={href} key={label}>{label}</Link>
+              ))}
+            </div>
+          </div>
+        );
+      })}
     </nav>
   );
 }
