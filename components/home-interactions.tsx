@@ -7,12 +7,17 @@ import { announcements, navigation } from "@/lib/navigation";
 export function Navigation({ alwaysVisible = false }: { alwaysVisible?: boolean }) {
   const [visible, setVisible] = useState(false);
   const [openMenu, setOpenMenu] = useState<string | null>(null);
-  const [dark, setDark] = useState(() => {
-    if (typeof window === "undefined") return false;
-    const savedTheme = window.localStorage.getItem("gymkhana-theme");
-    return savedTheme ? savedTheme === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
-  });
+  const [dark, setDark] = useState(false);
   const nav = useRef<HTMLElement>(null);
+
+  useEffect(() => {
+    const frame = window.requestAnimationFrame(() => {
+      const savedTheme = window.localStorage.getItem("gymkhana-theme");
+      const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+      setDark(savedTheme ? savedTheme === "dark" : prefersDark);
+    });
+    return () => window.cancelAnimationFrame(frame);
+  }, []);
 
   useEffect(() => {
     document.documentElement.classList.toggle("dark-theme", dark);
