@@ -214,3 +214,8 @@
 .hm .hm-open { --t: clamp(2.4rem, min(6.2vw, 12.5svh), 6.75rem); }
 .hm .hm-title { align-self: start; font-size: var(--t); }
 @media (min-width: 901px) { .hm .hm-title { font-size: var(--t); } .hm .hm-stats { margin-top: calc(var(--t) * .04); } }
+
+/* Photo slider before "Start here" */
+.hm .hm-feature { padding-bottom: 0; }
+.hm .hm-slider-host { background: transparent; font-family: var(--text); --edge: 0px; }
+.hm .hm-slider-host .gslider { margin-bottom: 0; }

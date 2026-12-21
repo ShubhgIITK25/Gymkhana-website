@@ -1,0 +1,37 @@
+{
+ "_help": "Photos for the slider at the top of the home page. Change image, title, category, credit and alt. Add up to 8. Set \"imageFit\": \"contain\" for logos. The gallery page has its own list in gallery/content.json.",
+ "items": [
+  {
+   "id": "library",
+   "title": "The library by the pool",
+   "category": "Campus",
+   "credit": "IIT Kanpur",
+   "image": "/content/images/campus/kelkar-library.jpg",
+   "alt": "The P. K. Kelkar Library, a brick building with square towers, a footbridge and a pool"
+  },
+  {
+   "id": "halls",
+   "title": "A home on campus",
+   "category": "Campus",
+   "credit": "IIT Kanpur · Campus life",
+   "image": "/content/images/gallery/halls.jpg",
+   "alt": "A hall of residence at IIT Kanpur, built in red brick with green balconies"
+  },
+  {
+   "id": "sports",
+   "title": "Room to move",
+   "category": "Sports",
+   "credit": "IIT Kanpur · Campus life",
+   "image": "/content/images/gallery/sports.jpg",
+   "alt": "Players in a muddy football match on a campus ground"
+  },
+  {
+   "id": "prayas",
+   "title": "Learning, together",
+   "category": "Community",
+   "credit": "IIT Kanpur · DoRA / Prayas",
+   "image": "/content/images/gallery/prayas.png",
+   "alt": "Prayas Annual Day celebration"
+  }
+ ]
+}

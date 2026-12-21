@@ -3,6 +3,8 @@ import Image from "next/image";
 import { Avatar } from "@/components/avatar";
 import { Navigation } from "@/components/home-interactions";
 import { HomeOpening } from "@/components/home-opening";
+import { GallerySlider, type SliderPhoto } from "@/components/gallery-slider";
+import slider from "@/content/home/slider.json";
 import { HomeSlideshow } from "@/components/home-slideshow";
 import { SiteFooter } from "@/components/site-footer";
 import { BookIcon, ChatIcon, ExternalIcon, MailIcon, UsersIcon } from "@/components/icons";
@@ -52,6 +54,8 @@ export default function Home() {
 </Link></li>)}</ol>
 <Link className="hm-more" href="/events">All events and sources</Link>
 </section>
+
+<section className="hm-sec hm-feature" aria-label="Photographs of campus"><div className="campus-page hm-slider-host"><GallerySlider items={slider.items as SliderPhoto[]} label="Campus photographs" /></div></section>
 
 <section className="hm-sec hm-bodies" aria-labelledby="hm-bodies-h">
 <div className="hm-bodies-head"><h2 id="hm-bodies-h">Four councils run student activities</h2><p>Pick the one that matches what you like to do, then ask about its clubs and teams.</p></div>
