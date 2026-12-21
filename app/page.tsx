@@ -3,14 +3,14 @@ import Image from "next/image";
 import { Avatar } from "@/components/avatar";
 import { Navigation } from "@/components/home-interactions";
 import { HomeOpening } from "@/components/home-opening";
-import { HomeSlideshow } from "@/components/home-slideshow";
+import { GallerySlider, type SliderPhoto } from "@/components/gallery-slider";
+import slider from "@/content/home/slider.json";
 import { SiteFooter } from "@/components/site-footer";
 import { BookIcon, ChatIcon, ExternalIcon, MailIcon, UsersIcon } from "@/components/icons";
 import homeContent from "@/content/home/content.json";
 import governance from "@/content/governance/content.json";
 import { bodies } from "@/lib/bodies";
 import councils from "@/content/councils/content.json";
-import events from "@/content/events/content.json";
 import fests from "@/content/fests/content.json";
 import initiatives from "@/content/initiatives/content.json";
 import guide from "@/content/guide/content.json";
@@ -29,8 +29,7 @@ const everyday = [
   { href: "https://students.iitk.ac.in/", title: "Student portal", text: "Academic services", Icon: UsersIcon },
 ];
 
-const programme = events.items.slice(0, 4);
-const verified = new Date(events.verifiedOn).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+
 
 export default function Home() {
   return (<div className="hm">
@@ -45,12 +44,18 @@ export default function Home() {
 <ul>{startHere.map(item => <li key={item.href}><Link href={item.href}><b>{item.title}</b><span>{item.text}</span></Link></li>)}</ul>
 </section>
 
-<section className="hm-sec hm-programme" aria-labelledby="hm-programme-h">
-<div className="hm-programme-head"><h2 id="hm-programme-h">On campus</h2><p>Dates are copied from each organiser’s site and last checked on {verified}. Where a date is missing, ask the organiser.</p></div>
-<ol>{programme.map(item => <li key={item.id}><Link href="/events">
-<span className="hm-when">{item.date}</span><b className="hm-what">{item.title}</b><span className="hm-meta">{item.status} · {item.category}</span>
-</Link></li>)}</ol>
-<Link className="hm-more" href="/events">All events and sources</Link>
+<section className="hm-sec hm-programme hm-fests" aria-labelledby="hm-fests-h">
+<div className="hm-fests-head"><h2 id="hm-fests-h">Three festivals each year</h2><p>{fests.description}</p></div>
+<ul>{fests.items.map(fest => <li key={fest.id}>
+<div className="hm-mark"><Image src={fest.image} alt={fest.imageAlt} width={500} height={350} sizes="(max-width: 900px) 80vw, 28vw" /></div>
+<h3>{fest.title}</h3><p className="hm-fest-date">{fest.date}</p><p>{fest.description}</p>
+<a href={fest.href} rel="noopener noreferrer">{fest.linkLabel}<ExternalIcon className="hm-ext" /></a>
+</li>)}</ul>
+</section>
+
+<section className="hm-sec hm-gallery" aria-labelledby="hm-gallery-h">
+<div className="hm-gallery-head"><h2 id="hm-gallery-h">Life at IITK</h2><p>Official photographs of festivals, halls and playing fields.</p></div>
+<div className="campus-page hm-slider-host"><GallerySlider items={slider.items as SliderPhoto[]} label="Life at IITK photographs" /></div>
 </section>
 
 <section className="hm-sec hm-bodies" aria-labelledby="hm-bodies-h">
@@ -60,14 +65,6 @@ export default function Home() {
 </Link></li>)}</ul>
 </section>
 
-<section className="hm-sec hm-fests" aria-labelledby="hm-fests-h">
-<div className="hm-fests-head"><h2 id="hm-fests-h">Three festivals each year</h2><p>{fests.description}</p></div>
-<ul>{fests.items.map(fest => <li key={fest.id}>
-<div className="hm-mark"><Image src={fest.image} alt={fest.imageAlt} width={500} height={350} sizes="(max-width: 900px) 80vw, 28vw" /></div>
-<h3>{fest.title}</h3><p className="hm-fest-date">{fest.date}</p><p>{fest.description}</p>
-<a href={fest.href} rel="noopener noreferrer">{fest.linkLabel}<ExternalIcon className="hm-ext" /></a>
-</li>)}</ul>
-</section>
 
 <section className="hm-sec hm-president" aria-labelledby="hm-president-h">
 <Avatar id={homeContent.presidentId} name={homeContent.presidentName} shape="portrait" />
@@ -92,9 +89,7 @@ export default function Home() {
 <Link className="hm-more" href="/initiatives">All initiatives and sources</Link>
 </section>
 
-<section className="hm-sec hm-gallery" aria-labelledby="hm-gallery-h">
-<div className="hm-gallery-head"><h2 id="hm-gallery-h">Life at IITK</h2><p>Official photographs of festivals, halls and playing fields.</p></div>
-<HomeSlideshow />
+<section className="hm-sec hm-links" aria-label="Everyday links">
 <div className="hm-everyday"><h3>Everyday links</h3><ul>{everyday.map(({ href, title, text, Icon }) => <li key={href}><a href={href} rel="noopener noreferrer"><Icon /><span><b>{title}</b>{text}</span><ExternalIcon className="hm-ext" /></a></li>)}</ul></div>
 </section>
 </main>

@@ -58,7 +58,7 @@ export function AboutPage() {
       <div className="info-lead"><h2>How it is organised</h2></div>
       <div className="bodies-detail-copy">
         <p>A President heads the student body, supported by General Secretaries. Four councils carry out its work with {cells.length} independent cells, and the Students’ Senate is its legislative and advisory body.</p>
-        <p>The councils are <Link href="/snt">Science &amp; Technology</Link>, <Link href="/anc">Academics &amp; Career</Link>, <Link href="/mnc">Media &amp; Cultural</Link> and <Link href="/gns">Games &amp; Sports</Link>. They look after {bodies.clubs.length} clubs, societies, hobby groups and teams that we could confirm.</p>
+        <p>The councils are <Link href="/snt">Science &amp; Technology</Link>, <Link href="/anc">Academics &amp; Career</Link>, <Link href="/mnc">Media &amp; Cultural</Link> and <Link href="/gns">Games &amp; Sports</Link>. They look after {bodies.clubs.length} clubs, societies, teams and wings that we could confirm.</p>
         <p>The Gymkhana also stages three festivals: {gov.about.festivals.map((fest, index) => <span key={fest.name}>{index > 0 && (index === gov.about.festivals.length - 1 ? " and " : ", ")}<Ext href={fest.href}>{fest.name}</Ext></span>)}.</p>
         
       </div>

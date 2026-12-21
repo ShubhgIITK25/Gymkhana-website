@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useId, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import { ClubCarousel } from "./club-carousel";
-import { ExternalIcon, SearchIcon } from "@/components/icons";
+import { SearchIcon } from "@/components/icons";
 import { clubs, councils, typeLabels, typePlurals, clubPath } from "@/lib/bodies";
 
 const typeKeys = Object.keys(typeLabels);
@@ -42,17 +42,22 @@ export function ClubsDirectory({ lockCouncil }: { lockCouncil?: string }) {
     </div>
     {science ? (
       visible.length > 0 && <ClubCarousel key={visible.map(club => club.id).join(",")} items={visible} />
-    ) : <ul className="bodies-grid">{visible.map(club => {
-      const owner = councils.find(c => c.slug === club.council)!;
-      return <li key={club.id} style={{ "--tone": owner.tone } as React.CSSProperties}>
+    ) : (lockCouncil ? [councils.find(c => c.slug === lockCouncil)!] : councils).map(owner => {
+      const group = visible.filter(club => club.council === owner.slug);
+      if (group.length === 0) return null;
+      return <section key={owner.slug} className="bodies-group" style={{ "--tone": owner.tone } as React.CSSProperties} aria-labelledby={`group-${owner.slug}`}>
+        {!lockCouncil && <div className="bodies-group-head"><h2 id={`group-${owner.slug}`}><Link href={`/${owner.slug}`}>{owner.name}</Link></h2><span>{group.length} {group.length === 1 ? "group" : "groups"}</span></div>}
+        <ul className="bodies-grid">{group.map(club => {
+          return <li key={club.id} style={{ "--tone": owner.tone } as React.CSSProperties}>
         <Link href={clubPath(club)} className="bodies-card">
-          <span className="bodies-card-meta"><span>{typeLabels[club.type]}</span><span>{owner.short}</span></span>
+          <span className="bodies-card-meta"><span>{typeLabels[club.type]}</span>{!lockCouncil && <span>{owner.short}</span>}</span>
           <b>{club.name}</b><span className="bodies-card-text">{club.description}</span>
           {club.placement === "inferred" && <small>Council placement inferred</small>}
         </Link>
-      </li>;
-    })}</ul>}
+      </li>
+        })}</ul>
+      </section>;
+    })}
     {visible.length === 0 && <div className="campus-empty"><h3>No matches</h3><p>{lockCouncil && pool.length === 0 ? "No clubs are listed for this council yet." : "Try another word or type."}</p>{filtered && <button type="button" onClick={reset}>Clear filters</button>}</div>}
-    <p className="bodies-note"><ExternalIcon /> Each club page links to the institute’s own page for it.</p>
   </div>;
 }

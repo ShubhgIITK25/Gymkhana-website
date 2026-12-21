@@ -6,8 +6,11 @@ import { clubPath, type Club } from "@/lib/bodies";
 
 const initials: Record<string, string> = {
   "robotics-club": "RC", "electronics-club": "EC", "astronomy-club": "AC",
-  "business-club": "BC", "gliders-club": "GC", "aero-modelling-club": "AM",
-  sae: "SAE", brain: "BR",
+  "aeromodelling-club": "AM", financeclub: "FA", pclub: "PC", "speedcubing-club": "SC",
+  "brain-and-cognitive-society": "BCS", descon: "DS", "game-development-society": "GDS",
+  "iitk-consulting-group": "ICG", "science-coffee-house": "SCH", "aerial-robotics": "AR",
+  auv: "AUV", era: "ERA", humanoid: "TH", motorsports: "IM", "team-vision": "TV",
+  "outreach-and-connect-wing": "OCW", web: "W",
 };
 
 const number = (n: number) => String(n).padStart(2, "0");
