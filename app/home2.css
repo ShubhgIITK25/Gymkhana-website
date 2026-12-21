@@ -1,6 +1,6 @@
-/* Home page. Fonts: Anybody and Familjen Grotesk, SIL Open Font License (public/fonts/OFL-familjen-anybody.txt). */
-@font-face { font-family: "Familjen Grotesk"; src: url(/fonts/familjen-grotesk.woff2) format("woff2"); font-weight: 400 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Anybody"; src: url(/fonts/anybody.woff2) format("woff2"); font-weight: 100 900; font-stretch: 50% 150%; font-style: normal; font-display: swap; }
+/* Home page. Fonts: Anybody and Familjen Grotesk, SIL Open Font License (app/fonts/OFL-familjen-anybody.txt). */
+@font-face { font-family: "Familjen Grotesk"; src: url(./fonts/familjen-grotesk.woff2) format("woff2"); font-weight: 400 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Anybody"; src: url(./fonts/anybody.woff2) format("woff2"); font-weight: 100 900; font-stretch: 50% 150%; font-style: normal; font-display: swap; }
 
 .hm {
   --paper: #f8f0e5; --ink: #1d1611; --soft: #5a4c40; --peach: #e99b69; --brick: #672f00; --night: #1b130d; --night-ink: #f3e3d1; --tint: #efd6bf;
@@ -227,3 +227,14 @@
 .hm .hm-programme.hm-fests .hm-fest-date { color: var(--peach); }
 .hm .hm-programme.hm-fests li a { color: var(--night-ink); }
 .hm .hm-programme.hm-fests a:focus-visible { outline-color: var(--peach); }
+
+/* Less vertical space on the home page, and a shorter festivals block */
+.hm .hm-sec { padding-block: clamp(2.5rem, 5.5vw, 5.25rem); }
+.hm .hm-programme-head, .hm .hm-bodies-head, .hm .hm-fests-head, .hm .hm-give-head, .hm .hm-gallery-head { margin-bottom: clamp(1.25rem, 3vw, 2.5rem); }
+.hm .hm-bodies { padding-bottom: 0; }
+.hm .hm-fests .hm-mark { aspect-ratio: 10 / 7; margin-bottom: .9rem; }
+.hm .hm-fests ul { gap: clamp(1rem, 2.4vw, 2.5rem); }
+.hm .hm-fests li:nth-child(n) { margin-top: 0; }
+.hm .hm-programme.hm-fests { padding-block: clamp(2rem, 4vw, 3.5rem); }
+.hm .hm-fests li a { margin-top: .6rem; }
+.hm .hm-first-head { top: 5rem; }

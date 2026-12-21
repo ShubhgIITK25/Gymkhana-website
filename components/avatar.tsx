@@ -3,7 +3,7 @@ import { personImage } from "@/lib/people";
 
 /** A person's photo, or a neutral avatar until the photo is added to public/content/images/people/<id>.jpg. */
 export function Avatar({ id, name, image, shape = "square", sizes = "(max-width: 900px) 40vw, 14rem" }: {
-  id: string; name: string; image?: string | null; shape?: "square" | "portrait" | "round"; sizes?: string;
+  id: string; name: string; image?: string | null; shape?: "square" | "portrait" | "round" | "card"; sizes?: string;
 }) {
   const src = personImage(id, image);
   return <span className="avatar" data-shape={shape} data-placeholder={src ? undefined : ""}>

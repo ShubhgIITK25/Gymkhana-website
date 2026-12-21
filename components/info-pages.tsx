@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Avatar } from "@/components/avatar";
+import { PersonGrid } from "@/components/person-card";
 import { BodiesShell } from "@/components/bodies-shell";
 import { CampusSectionTitle } from "@/components/campus-shell";
 import { ExternalIcon } from "@/components/icons";
@@ -33,9 +34,7 @@ function LinkCards({ items }: { items: readonly { title: string; text: string; h
   return <ul className="bodies-cells">{items.map(item => <li key={item.title}><Smart href={item.href}><b>{item.title}</b><span>{item.text}</span>{item.label && <em>{item.label}</em>}</Smart></li>)}</ul>;
 }
 function People({ people }: { people: readonly { id?: string; name: string; role: string }[] }) {
-  return <ul className="info-people">{people.map(person => <li key={person.role + person.name}>
-    {person.id && <Avatar id={person.id} name={person.name} shape="round" sizes="64px" />}
-    <span className="info-person"><b>{person.name}</b><span>{person.role}</span></span></li>)}</ul>;
+  return <PersonGrid people={people} />;
 }
 
 export function GovernanceHub() {
@@ -146,7 +145,7 @@ export function AdministrationPage() {
   const a = gov.administration;
   return <BodiesShell title="Faculty advisors and administration" description="The Dean of Student Affairs office looks after student life, halls and the Gymkhana’s paperwork." tabs={govTabs} current="/administration" crumbs={govCrumbs("Administration")} stats={[{ value: a.people.length, label: "Contacts listed" }]}>
     <CampusSectionTitle eyebrow="" title="Student affairs office" />
-    <ul className="info-contacts">{a.people.map(person => <li key={person.role + person.name}><Avatar id={person.id} name={person.name} shape="round" sizes="64px" /><b>{person.role}</b><span className="info-name">{person.name}</span><a href={`mailto:${person.email}`}>{person.email}</a><a href={tel(person.phone)}>{person.phone}</a></li>)}</ul>
+    <PersonGrid people={a.people} />
     <p className="bodies-source">The DoSA page lists these officeholders without a date. Confirm before you rely on a name.</p>
     <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Academic affairs office" /><People people={a.doaa.people} /><p className="bodies-source">{a.doaa.note} <Ext href={a.doaa.source}>DOAA, IIT Kanpur</Ext></p></div>
     <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Call the right desk" /><ul className="info-rows">{a.queries.map(row => <li key={row.topic}><span>{row.topic}</span><b>{row.phone}</b></li>)}</ul></div>
