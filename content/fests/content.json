@@ -1,0 +1,15 @@
+{
+  "title": "Three festivals. Countless stories.",
+  "description": "Culture, technology and sport take centre stage at IIT Kanpur’s student festivals. Find your kind of celebration.",
+  "verifiedOn": "2026-12-21",
+  "items": [
+    { "id": "antaragni", "title": "Antaragni", "category": "Culture", "status": "Annual festival", "description": "Music, dance, theatre and literary expression come together at IIT Kanpur’s cultural festival. Explore the official edition for performances, competitions and festival memories.", "image": "/content/gallery/images/antaragni.jpg", "imageFit": "contain", "imageAlt": "Antaragni, pictured on IIT Kanpur’s official Gymkhana website", "date": "2026 edition: 29 October – 1 November (past)", "href": "https://antaragni.in/", "linkLabel": "Discover Antaragni", "source": "https://antaragni.in/", "sourceLabel": "Antaragni organizers" },
+    { "id": "techkriti", "title": "Techkriti", "category": "Technology", "status": "Annual festival", "description": "A meeting place for technical ideas and entrepreneurship: competitions, hackathons, workshops and conversations with people building what comes next.", "image": "/content/gallery/images/techkriti.jpg", "imageFit": "contain", "imageAlt": "Techkriti, pictured on IIT Kanpur’s official Gymkhana website", "date": "2027 edition announced; consult organizer for dates", "href": "https://techkriti.org/", "linkLabel": "Discover Techkriti", "source": "https://techkriti.org/", "sourceLabel": "Techkriti organizers" },
+    { "id": "udghosh", "title": "Udghosh", "category": "Sports", "status": "Annual festival", "description": "IIT Kanpur’s inter-college sports festival celebrates sporting competition and team spirit. For the next edition, follow official festival announcements.", "image": "/content/gallery/images/udghosh.jpg", "imageFit": "contain", "imageAlt": "Udghosh, pictured on IIT Kanpur’s official Gymkhana website", "date": "Next edition dates not verified", "href": "https://iitk.ac.in/students-gymkhana", "linkLabel": "View the institute’s festival guide", "source": "https://spo.iitk.ac.in/about", "sourceLabel": "IITK Students’ Placement Office" }
+  ],
+  "tips": [
+    { "title": "Find your event", "text": "Start with the official programme. Pick something you want to watch, enter, build or help organize." },
+    { "title": "Check the details", "text": "Read the organizer’s eligibility, registration and access requirements for the current edition." },
+    { "title": "Make it a team effort", "text": "Share the programme with friends and check each event’s rules before forming a team." }
+  ]
+}

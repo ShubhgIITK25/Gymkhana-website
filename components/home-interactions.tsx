@@ -1,27 +1,34 @@
 "use client";
 
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { announcements, navigation } from "@/lib/navigation";
 
 export function Navigation({ alwaysVisible = false }: { alwaysVisible?: boolean }) {
   const [visible, setVisible] = useState(false);
   const [openMenu, setOpenMenu] = useState<string | null>(null);
-  const [dark, setDark] = useState(false);
+  const [dark, setDark] = useState<boolean | null>(null);
+  const pathname = usePathname();
   const nav = useRef<HTMLElement>(null);
 
   useEffect(() => {
     const frame = window.requestAnimationFrame(() => {
-      const savedTheme = window.localStorage.getItem("gymkhana-theme");
       const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
-      setDark(savedTheme ? savedTheme === "dark" : prefersDark);
+      try {
+        const savedTheme = window.localStorage.getItem("gymkhana-theme");
+        setDark(savedTheme === "dark" ? true : savedTheme === "light" ? false : prefersDark);
+      } catch {
+        setDark(prefersDark);
+      }
     });
     return () => window.cancelAnimationFrame(frame);
   }, []);
 
   useEffect(() => {
+    if (dark === null) return;
     document.documentElement.classList.toggle("dark-theme", dark);
-    window.localStorage.setItem("gymkhana-theme", dark ? "dark" : "light");
+    try { window.localStorage.setItem("gymkhana-theme", dark ? "dark" : "light"); } catch { /* Theme remains usable when storage is unavailable. */ }
   }, [dark]);
 
   useEffect(() => {
@@ -53,7 +60,7 @@ export function Navigation({ alwaysVisible = false }: { alwaysVisible?: boolean 
   return (
     <nav ref={nav} aria-label="Main navigation" className={`site-nav${visible || alwaysVisible ? " show" : ""}`}>
       <Link className="mark" href="/">IITK</Link>
-      <Link className="nav-home" href="/" aria-current="page" onPointerEnter={() => setOpenMenu(null)}>Home</Link>
+      <Link className="nav-home" href="/" aria-current={pathname === "/" ? "page" : undefined} onPointerEnter={() => setOpenMenu(null)}>Home</Link>
       {navigation.map((group) => {
         const expanded = openMenu === group.label;
         const menuId = `nav-${group.label.toLowerCase().replaceAll(" ", "-")}`;
@@ -91,13 +98,13 @@ export function Navigation({ alwaysVisible = false }: { alwaysVisible?: boolean 
             </button>
             <div id={menuId} className={`nav-dropdown${expanded ? " is-open" : ""}`} inert={!expanded}>
               {group.links.map(([label, href]) => (
-                <Link href={href} key={label}>{label}</Link>
+                <Link href={href} key={label} aria-current={pathname === href ? "page" : undefined}>{label}</Link>
               ))}
             </div>
           </div>
         );
       })}
-      <button className="theme-toggle" type="button" onClick={() => setDark((current) => !current)} aria-label={dark ? "Switch to light theme" : "Switch to dark theme"} aria-pressed={dark}>
+      <button className="theme-toggle" type="button" disabled={dark === null} onClick={() => setDark((current) => !current)} aria-label={dark ? "Switch to light theme" : "Switch to dark theme"} aria-pressed={dark === true}>
         <span aria-hidden="true">{dark ? "☀" : "☾"}</span><span className="theme-toggle-label">{dark ? "Light" : "Dark"}</span>
       </button>
     </nav>

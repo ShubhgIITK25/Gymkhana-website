@@ -1,5 +1,8 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import "./fonts.css";
+import "./campus-life.css";
+import "./home.css";
 
 export const metadata: Metadata = {
   title: { default: "Students’ Gymkhana · IIT Kanpur", template: "%s · Students’ Gymkhana" },

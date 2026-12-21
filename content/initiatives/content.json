@@ -1,0 +1,12 @@
+{
+  "title": "Small contributions. Shared impact.",
+  "description": "Meet the student-led and institute-supported programmes connecting campus with the wider community.",
+  "verifiedOn": "2026-12-21",
+  "notice": "A directory of documented programmes, not a tracker of Gymkhana promises. Each initiative links to its own team or institutional source.",
+  "items": [
+    { "id": "prayas", "title": "Prayas", "category": "Education", "status": "Student-led", "description": "Prayas volunteers offer free education and learning support to children in and around IIT Kanpur. The initiative is part of the Presidential Council of the Students’ Gymkhana.", "image": "/content/gallery/images/prayas.png", "imageAlt": "Prayas Annual Day, published by IITK DoRA", "href": "https://www.iitk.ac.in/dora/prayas", "linkLabel": "Explore Prayas", "source": "https://www.iitk.ac.in/dora/prayas", "sourceLabel": "IITK DoRA" },
+    { "id": "shiksha-sopan", "title": "Shiksha Sopan", "category": "Education", "status": "Community NGO", "description": "An education initiative associated with IIT Kanpur that combines learning, values and self-reliance. Its work includes science education and hands-on learning for children from underserved communities.", "href": "https://iitk.ac.in/dora/new_initiatives/shikshaSopan.php", "linkLabel": "Learn about Shiksha Sopan", "source": "https://iitk.ac.in/dora/new_initiatives/shikshaSopan.php", "sourceLabel": "IITK DoRA" },
+    { "id": "nss", "title": "National Service Scheme", "category": "Community", "status": "Institute programme", "description": "NSS IIT Kanpur documents student involvement in community service, science outreach and awareness activities. Browse the activity archive to understand the programme’s work.", "href": "https://www.iitk.ac.in/nss/", "linkLabel": "Visit NSS IIT Kanpur", "source": "https://www.iitk.ac.in/nss/events.html", "sourceLabel": "NSS IIT Kanpur" },
+    { "id": "wellbeing", "title": "Student wellbeing", "category": "Wellbeing", "status": "Institute service", "description": "The Center for Mental Health and Wellbeing provides student support, counselling resources and information for new students. Use its official pages to explore services and appointments.", "href": "https://iitk.ac.in/cmhw/", "linkLabel": "Find student support", "source": "https://iitk.ac.in/cmhw/", "sourceLabel": "IITK CMHW" }
+  ]
+}

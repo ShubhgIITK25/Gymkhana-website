@@ -1,5 +1,13 @@
 {
-  "title": "Campus gallery",
-  "description": "Photo and video albums for Gymkhana events, councils, and campus life.",
-  "images": ["/content/images/kelkar-library.jpg"]
+  "title": "A little more life in every frame.",
+  "description": "A selection of campus and festival photographs from IIT Kanpur’s official pages. Explore a photograph, then visit its original collection.",
+  "verifiedOn": "2026-12-21",
+  "items": [
+    { "id": "antaragni", "title": "The cultural stage", "category": "Festivals", "image": "/content/gallery/images/antaragni.jpg", "imageFit": "contain", "alt": "Antaragni festival photograph published by IIT Kanpur", "caption": "Antaragni, featured in the institute’s Students’ Gymkhana overview. This image is not assigned to a specific festival year.", "source": "https://iitk.ac.in/students-gymkhana", "credit": "IIT Kanpur · Students’ Gymkhana", "album": "https://antaragni.in/", "albumLabel": "Explore Antaragni" },
+    { "id": "techkriti", "title": "Ideas meet campus", "category": "Festivals", "image": "/content/gallery/images/techkriti.jpg", "imageFit": "contain", "alt": "Techkriti festival photograph published by IIT Kanpur", "caption": "Techkriti, pictured in the institute’s overview of its major student festivals.", "source": "https://iitk.ac.in/students-gymkhana", "credit": "IIT Kanpur · Students’ Gymkhana", "album": "https://techkriti.org/", "albumLabel": "Explore Techkriti" },
+    { "id": "udghosh", "title": "Playing for the team", "category": "Sports", "image": "/content/gallery/images/udghosh.jpg", "imageFit": "contain", "alt": "Udghosh sports festival photograph published by IIT Kanpur", "caption": "Udghosh, one of the institute’s major student festivals.", "source": "https://iitk.ac.in/students-gymkhana", "credit": "IIT Kanpur · Students’ Gymkhana", "album": "https://iitk.ac.in/students-gymkhana", "albumLabel": "View the official collection" },
+    { "id": "halls", "title": "A home on campus", "category": "Campus", "image": "/content/gallery/images/halls.jpg", "alt": "Halls of residence photograph from IIT Kanpur’s campus-life page", "caption": "Residential life, photographed for the institute’s campus-life guide.", "source": "https://iitk.ac.in/student-campus-life", "credit": "IIT Kanpur · Campus life", "album": "https://www.iitk.ac.in/hall8/gallery.html", "albumLabel": "Explore Hall VIII’s albums" },
+    { "id": "sports", "title": "Room to move", "category": "Sports", "image": "/content/gallery/images/sports.jpg", "alt": "Sports and recreation facilities pictured by IIT Kanpur", "caption": "A view of campus sports and recreation from IIT Kanpur’s official guide.", "source": "https://iitk.ac.in/student-campus-life", "credit": "IIT Kanpur · Campus life", "album": "https://iitk.ac.in/student-campus-life", "albumLabel": "Explore campus life" },
+    { "id": "prayas", "title": "Learning, together", "category": "Community", "image": "/content/gallery/images/prayas.png", "alt": "Prayas Annual Day celebration from the IITK DoRA website", "caption": "An Annual Day celebration shared by Prayas through the institute’s alumni and resources office.", "source": "https://www.iitk.ac.in/dora/prayas", "credit": "IIT Kanpur · DoRA / Prayas", "album": "https://www.iitk.ac.in/dora/prayas", "albumLabel": "See more from Prayas" }
+  ]
 }

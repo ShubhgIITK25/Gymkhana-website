@@ -1,3 +1,5 @@
+import events from "@/content/events/content.json";
+
 export const navigation = [
   { label: "Governance", links: [
     ["About Gymkhana", "/about"], ["Students’ Senate", "/senate"],
@@ -19,14 +21,13 @@ export const navigation = [
   ] },
   { label: "Support & Contact", links: [
     ["Grievances & Feedback", "/grievances"], ["Student Resources", "/guide"],
-    ["Counselling Service ↗", "https://www.iitk.ac.in/counsel/"], ["Contact & Helplines", "/contact"],
+    ["Counselling Service ↗", "https://www.iitk.ac.in/counsel/"], ["Contact & Helplines", "/contact"], ["Web Team", "/webteam"],
     ["IIT Kanpur ↗", "https://www.iitk.ac.in/"],
   ] },
 ] as const;
 
-// Editorial examples supplied in the reference HTML; replace with confirmed notices.
-export const announcements = [
-  { date: "12 JAN", text: "Club orientation evening at the Students’ Activity Centre", href: "/events" },
-  { date: "16 JAN", text: "Open meeting on campus facilities and hall life", href: "/events" },
-  { date: "20 JAN", text: "Inter-hall sports registrations open", href: "/events" },
-];
+export const announcements = events.items.slice(0, 3).map(item => ({
+  date: item.status.toUpperCase(),
+  text: `${item.title} · ${item.date}`,
+  href: "/events",
+}));

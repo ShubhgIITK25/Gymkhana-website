@@ -1,6 +1,8 @@
 # Routes
 
-The home page reproduces `IITK-Gymkhana-Studio.html`. All other pages contain only an H1.
+The home page is based on `IITK-Gymkhana-Studio.html`. The council overview and all five Campus Life pages are implemented. Other routes remain H1 placeholders.
+
+Campus Life includes searchable events at `/events`, festival profiles at `/fests`, documented programmes at `/initiatives`, resources and an arrival checklist at `/guide`, and a filterable photo gallery at `/gallery`. Each page has the shared navbar, footer, responsive layout and dark-theme support. The home page adds a quick-access row, an at-a-glance band (counts derived from the content JSON), a Campus Life section and event cards; Campus Life pages share `components/campus-shell.tsx`, and typography uses the bundled DM Sans and Instrument Serif (`app/fonts.css`). Content and research references live in `content/`; see `content/README.md`.
 
 - `/governance` — Governance
 - `/about` — About Gymkhana
@@ -39,6 +41,6 @@ The home page reproduces `IITK-Gymkhana-Studio.html`. All other pages contain on
 
 Both council child URL formats are retained because the PDF specifies both. Known examples use their full names; other slugs are converted to readable titles.
 
-Homepage announcements, events, and the president’s quote are sample editorial content from the HTML reference, not live data. The embedded photograph and fonts are extracted into `public/`; font licenses are in `public/fonts/LICENSE.txt`.
+Homepage announcements and event previews share the researched event JSON; this is curated content rather than a live feed. The president’s quote remains sample editorial content from the HTML reference. The embedded photograph and fonts are extracted into `public/`; font licenses are in `public/fonts/LICENSE.txt`.
 
 The PDF’s legacy `/councils/:council` links and named `/clubs/:slug` examples redirect with HTTP 302 while the routes are being tested.

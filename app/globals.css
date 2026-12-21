@@ -30,7 +30,18 @@ nav .mark{font:32px Georgia,'Times New Roman',serif;letter-spacing:-1px;box-shad
 h2{font-size:clamp(56px,6.3vw,106px);line-height:.98}
 blockquote{font-size:clamp(32px,3vw,52px);line-height:1.15}
 blockquote p,cite{font-family:Arial,Helvetica,sans-serif}
-#message{border-bottom:1px solid #15393433}
+#message{display:block;padding-top:clamp(28px,3vw,48px);border-bottom:1px solid #15393433}
+.president-card { display: grid; grid-template-columns: minmax(160px, 0.35fr) minmax(0, 1.65fr); gap: clamp(24px, 4vw, 60px); align-items: center; width: 100%; margin: 0; padding: 20px clamp(18px, 3vw, 40px); border: 1px solid #15393424; border-radius: 0; background: #fffdf6; box-shadow: 0 12px 30px #102f2c10; }
+.president-portrait { overflow: hidden; min-height: 180px; height: 180px; border-radius: 14px; background: #d9e3dc; }
+.president-portrait img { display: block; width: 100%; height: 100%; min-height: 180px; object-fit: cover; }
+.president-copy { display: grid; grid-template-columns: minmax(180px, 0.7fr) minmax(0, 1.3fr); align-items: center; column-gap: clamp(20px, 3vw, 44px); padding: 12px 0; }
+.president-copy .tag { grid-column: 1 / -1; margin-bottom: 8px; }
+.president-copy h2 { font-size: clamp(38px, 4vw, 64px); }
+.president-copy blockquote { font-size: clamp(22px, 2vw, 32px); line-height: 1.2; }
+.president-copy blockquote p { margin: 10px 0; }
+.president-copy .section-link { margin-top: 12px; }
+.dark-theme .president-card { background: #1c302d; border-color: #ffffff24; box-shadow: 0 16px 40px #0005; }
+.dark-theme .president-portrait { background: #263d38; }
 #councils{background:#e9ede4}
 .council-grid{align-items:flex-start}
 .council-grid details{background:var(--tone);color:white;border:0;border-radius:16px;transition:transform .25s;min-height:260px}
@@ -49,7 +60,8 @@ h3{font-size:clamp(32px,3vw,52px);line-height:1.04}
 #events details p{margin:12px 0 0 calc(15% + 10px)}
 .shortcuts{display:flex;gap:12px;flex-wrap:wrap;margin-top:45px}.shortcuts a{padding:10px 18px;border:1px solid;border-radius:30px;font-weight:600}.shortcuts a:hover{background:var(--ink);color:white;text-decoration:none}
 @media(max-width:1000px){nav .mark{display:none}nav{display:grid;grid-template-columns:repeat(3,1fr);gap:0;padding:5px 8px;text-align:center}nav>a,nav summary{padding:10px 0}nav details div{left:0;text-align:left}nav details:nth-child(3n+1) div{right:0;left:auto}nav details:nth-child(3n) div{right:auto;left:50%;transform:translateX(-50%)}nav details:nth-child(3n+2) div{left:0;transform:none;right:auto}nav details:nth-child(3n+1) div{transform:none}.council-grid{align-items:stretch}}
-@media(max-width:700px){h1{font-size:23vw;line-height:.96}h1 em{display:block;font-size:31vw}header{background-position:center,center,55% center}.brand{font-size:26px}nav{font-size:13px}#events summary{grid-template-columns:1fr 30px;font-size:30px}#events b,#events small{grid-column:1}#events summary:after{grid-column:2;grid-row:1/4}#events details p{margin-left:0}.news p{font-size:15px}.council-grid details{min-height:0}.council-grid svg{margin-bottom:24px}header .row{gap:8px}.pin{margin:0}.down{width:33px;height:33px}}
+@media(max-width:700px){h1{font-size:23vw;line-height:.96}h1 em{display:block;font-size:31vw}header{background-position:center,center,55% center}.brand{font-size:26px}nav{font-size:13px}#events summary{grid-template-columns:1fr 30px;font-size:30px}#events b,#events small{grid-column:1}#events summary:after{grid-column:2;grid-row:1/4}#events details p{margin-left:0}.news p{font-size:15px}.council-grid details{min-height:0}.council-grid svg{margin-bottom:24px}header .row{gap:8px}.pin{margin:0}.down{width:33px;height:33px}.president-card{grid-template-columns:120px minmax(0,1fr);gap:18px}.president-portrait,.president-portrait img{min-height:120px;height:120px}.president-copy{grid-template-columns:1fr;row-gap:8px}.president-copy .tag{grid-column:auto;margin-bottom:0}.president-copy h2{font-size:clamp(34px,8vw,48px)}.president-copy blockquote{font-size:22px}.president-copy blockquote p{font-size:14px;line-height:1.5}.president-copy .section-link{margin-top:8px}}
+@media(max-width:450px){.president-card{grid-template-columns:1fr}.president-portrait{height:110px;min-height:110px}.president-portrait img{min-height:110px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 
 :root{--photo:url(/images/kelkar-library.jpg)}
@@ -62,10 +74,6 @@ body { min-width: 320px; }
 .home-content { display: block; margin: 0; }
 .council-grid .council-link { display: inline-block; margin-top: 20px; font-size: 14px; font-weight: 600; }
 .section-link { display: inline-block; margin-top: 24px; font-size: 15px; font-weight: 600; }
-.quick-actions { display: flex; flex-wrap: wrap; gap: 12px; padding: 26px var(--edge); border-bottom: 1px solid #15393433; }
-.quick-actions a { border: 1px solid #15393444; border-radius: 30px; padding: 10px 18px; font-size: 14px; }
-.quick-actions a:first-child { background: var(--ink); color: white; }
-.quick-actions a:hover { background: var(--gold); color: var(--ink); text-decoration: none; }
 .news .dismiss { border: 0; font-size: 24px; }
 .news-copy { animation: news-slide-in 420ms ease both; }
 @keyframes news-slide-in { from { opacity: 0; transform: translateX(18px); } to { opacity: 1; transform: translateX(0); } }
@@ -179,6 +187,7 @@ nav details div { max-height: 70vh; overflow-y: auto; }
 .council-card-back a { align-self: flex-start; margin-top: 14px; border: 1px solid #fff8; border-radius: 24px; padding: 10px 17px; color: white; font: 600 14px Arial,Helvetica,sans-serif; transition: background 180ms ease, color 180ms ease; }
 .council-card-back a:hover { background: var(--gold); color: var(--ink); text-decoration: none; }
 @media (max-width: 700px) { .council-grid { grid-template-columns: 1fr; } .council-card, .council-card-inner { min-height: 380px; } .council-card-front img { height: 235px; } }
+@media (max-width: 800px) { .president-card { grid-template-columns: 1fr; padding: 12px var(--edge); } .president-portrait, .president-portrait img { min-height: 180px; height: 180px; } .president-copy { padding: 8px 0 12px; } }
 @media (max-width: 1000px) {
   .site-nav { gap: 0; }
   .site-nav .nav-home, .nav-trigger { width: 100%; padding: 12px 8px; }
@@ -193,8 +202,6 @@ nav details div { max-height: 70vh; overflow-y: auto; }
 .dark-theme .site-nav .nav-home, .dark-theme .nav-trigger, .dark-theme .theme-toggle { color: var(--ink); }
 .dark-theme .nav-dropdown { background: #1c302d; border-color: #ffffff18; box-shadow: 0 14px 30px #0008; }
 .dark-theme .nav-dropdown a:hover, .dark-theme .nav-dropdown a:focus-visible { background: #ffffff12; color: var(--gold); }
-.dark-theme .quick-actions { border-color: #ffffff20; }
-.dark-theme .quick-actions a { border-color: #ffffff35; }
 .dark-theme #message { border-color: #ffffff20; }
 .dark-theme #councils { background: #1b2b28; }
 .dark-theme #events details { border-color: #ffffff20; }
