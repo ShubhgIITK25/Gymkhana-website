@@ -1,0 +1,18 @@
+{
+  "_help": "Website and logo details for each club, society, team, wing and cell, keyed by its slug. The logo is a picture named <slug>.png in public/content/images/logos/ and appears on its own once the file is there. 'website' is the group's own site; 'github' is its GitHub page. Only add addresses you have opened and checked. Logos belong to the groups that made them.",
+  "groups": {
+    "pclub": { "website": "https://pclub.in", "github": "https://github.com/pclubiitk", "logoFrom": "pclub.in" },
+    "brain-and-cognitive-society": { "website": "https://bcs-iitk.com", "github": "https://github.com/bcs-iitk", "logoFrom": "GitHub organisation avatar" },
+    "auv": { "website": "https://auviitk.com", "github": "https://github.com/auv-iitk", "logoFrom": "GitHub organisation avatar" },
+    "aerial-robotics": { "website": "https://www.ariitk.in/", "github": "https://github.com/AerialRobotics-IITK", "logoFrom": "GitHub organisation avatar" },
+    "team-vision": { "website": "https://igvc-iitk.github.io", "github": "https://github.com/IGVC-IITK", "logoFrom": "GitHub organisation avatar (IGVC-IITK)" },
+    "era": { "website": "https://era.sntiitk.com", "github": "https://github.com/ERA-IITK", "logoFrom": "GitHub organisation avatar" },
+    "humanoid": { "website": "https://humanoid.sntiitk.com", "github": "https://github.com/humanoid-iitk", "logoFrom": "GitHub organisation avatar" },
+    "motorsports": { "website": "https://iitkms.sntiitk.com", "github": "https://github.com/iitkms", "logoFrom": "GitHub organisation avatar" },
+    "game-development-society": { "github": "https://github.com/gamedev-iitk", "logoFrom": "GitHub organisation avatar" },
+    "financeclub": { "website": "https://fac.sntiitk.com" },
+    "ecell": { "website": "https://www.ecelliitk.org/", "github": "https://github.com/ecell-iitk", "logoFrom": "GitHub organisation avatar" },
+    "vox-populi": { "website": "https://voxiitk.com", "logoFrom": "voxiitk.com site icon" },
+    "cwc": { "website": "https://www.iitk.ac.in/cwc/", "logoFrom": "iitk.ac.in/cwc" }
+  }
+}

@@ -131,3 +131,7 @@
 .bodies-mast-council .bodies-crumbs a:hover { color: #fff; }
 .bodies-crumbs :focus-visible { outline: 2px solid var(--c-accent); outline-offset: 2px; }
 .bodies-mast-council .bodies-crumbs :focus-visible { outline-color: #fff; }
+
+/* Council pages open with a few rolling cards, then the full lookup list. */
+.bodies-carousel { margin: .5rem 0 clamp(2rem, 4vw, 3rem); }
+.bodies-subhead { margin: 0 0 .85rem; color: var(--c-muted); font-size: .82rem; font-weight: 650; letter-spacing: .09em; text-transform: uppercase; }

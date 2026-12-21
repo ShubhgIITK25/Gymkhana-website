@@ -20,3 +20,13 @@ students.iitk.ac.in (councils, cells, MnC, GnS, Appendix D), sntiitk.com, anciit
 - The project brief’s example clubs (Programming Club, AUV, Design & Construction, Finance Club) — no source found.
 - Academics & Career has no clubs listed.
 - E-Cell, PPO and Election Commission have no verified website.
+
+## Logos and own websites (added 21 December 2026)
+
+Found for 13 groups; the rest have none yet because their pages could not be read from here (students.iitk.ac.in, anciitk.in and sntiitk.com did not load) or the institute pages carry only the institute's template images.
+
+- Websites opened and checked: pclub.in, bcs-iitk.com, auviitk.com, ariitk.in, igvc-iitk.github.io (Team Vision), ecelliitk.org, voxiitk.com, iitk.ac.in/cwc.
+- Websites not opened directly, taken from a GitHub organisation's profile or a search result: era.sntiitk.com, humanoid.sntiitk.com, iitkms.sntiitk.com, fac.sntiitk.com.
+- gamedev-iitk.github.io redirects to gamedevii.tk, which did not respond, so only its GitHub organisation is linked.
+- humanoid-iitk.github.io returned "Site not found", so it is not used.
+- Logos: pclub.in (Programming Club), voxiitk.com site icon (Vox Populi), iitk.ac.in/cwc (CWC), and the GitHub organisation avatars for the rest.

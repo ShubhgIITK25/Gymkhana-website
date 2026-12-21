@@ -3,11 +3,15 @@
 import Link from "next/link";
 import { useId, useState } from "react";
 import { useSearchParams } from "next/navigation";
+import { ClubCarousel } from "@/components/club-carousel";
 import { clubs, councils, typeLabels, typePlurals, clubBlurb, clubPath } from "@/lib/bodies";
+import { directoryFor } from "@/lib/council-directories";
 
 const typeKeys = Object.keys(typeLabels);
+/** How many cards the carousel shows before the full list takes over. */
+const featuredCount = 6;
 
-export function ClubsDirectory({ lockCouncil }: { lockCouncil?: string }) {
+export function ClubsDirectory({ lockCouncil, logos = {} }: { lockCouncil?: string; logos?: Record<string, string> }) {
   const params = useSearchParams();
   const initialType = params.get("type");
   const initialCouncil = params.get("council");
@@ -22,20 +26,28 @@ export function ClubsDirectory({ lockCouncil }: { lockCouncil?: string }) {
   const filtered = type !== "all" || needle !== "" || (!lockCouncil && council !== "all");
   const countType = (key: string) => pool.filter(club => (key === "all" || club.type === key) && (council === "all" || club.council === council)).length;
   const owners = lockCouncil ? councils.filter(owner => owner.slug === lockCouncil) : councils;
+  // A council page opens with a few rolling cards for browsing; the full list stays below for lookup.
+  const carousel = Boolean(lockCouncil && directoryFor(lockCouncil));
+  const featured = carousel ? visible.slice(0, featuredCount) : [];
+  const singleType = Boolean(lockCouncil) && pool.length > 0 && pool.every(club => club.type === pool[0].type);
 
-  return <div className="campus-list bodies-directory">
+  return <div className="campus-list bodies-directory" data-carousel={carousel || undefined} data-toned={(carousel && directoryFor(lockCouncil)?.toned) || undefined}>
     <div className="campus-toolbar">
       <div className="campus-search"><label htmlFor={id}>Search clubs and teams</label>
-        <div className="campus-input"><input id={id} type="search" value={query} onChange={event => setQuery(event.target.value)} placeholder="Try robotics, music or chess" style={{ paddingLeft: 16 }} /></div></div>
+        <div className="campus-input"><input id={id} type="search" value={query} onChange={event => setQuery(event.target.value)} placeholder={directoryFor(lockCouncil)?.placeholder ?? "Try robotics, music or chess"} style={{ paddingLeft: 16 }} /></div></div>
       {!lockCouncil && <div className="campus-select"><label htmlFor={`${id}-c`}>Council</label>
         <select id={`${id}-c`} value={council} onChange={event => setCouncil(event.target.value)}><option value="all">All councils</option>{councils.map(c => <option key={c.slug} value={c.slug}>{c.short}</option>)}</select></div>}
     </div>
     <div className="campus-filter-row">
-      <div className="campus-filters" role="group" aria-label="Filter by type">
+      {!singleType && <div className="campus-filters" role="group" aria-label="Filter by type">
         {["all", ...typeKeys].map(key => <button type="button" key={key} aria-pressed={type === key} onClick={() => setType(key)}>{key === "all" ? "All" : typePlurals[key]}<small>{countType(key)}</small></button>)}
-      </div>
+      </div>}
       <p className="campus-result-count" role="status">{visible.length} {visible.length === 1 ? "group" : "groups"}{filtered && <> · <button type="button" onClick={reset}>Clear filters</button></>}</p>
     </div>
+    {carousel && featured.length > 0 && <section className="bodies-carousel" aria-label="Featured groups">
+      <ClubCarousel key={featured.map(club => club.id).join(",")} items={featured} council={lockCouncil!} logos={logos} />
+    </section>}
+    {carousel && visible.length > 0 && <h3 className="bodies-subhead">All {visible.length === 1 ? "group" : `${visible.length} groups`}</h3>}
     {owners.map(owner => {
       const group = visible.filter(club => club.council === owner.slug).sort((a, b) => a.name.localeCompare(b.name));
       if (group.length === 0) return null;
