@@ -1,4 +1,5 @@
 import type { NextConfig } from "next";
+import bodies from "./content/bodies/content.json";
 
 const nextConfig: NextConfig = {
   async redirects() {
@@ -8,9 +9,9 @@ const nextConfig: NextConfig = {
         destination: `/${council}`,
         statusCode: 302,
       })),
-      ...Object.entries({ pclub: "snt", auv: "snt", descon: "snt", financeclub: "snt", football: "gns" }).map(([slug, council]) => ({
-        source: `/clubs/${slug}`,
-        destination: `/${council}/clubs/${slug}`,
+      ...bodies.clubs.map((club) => ({
+        source: `/clubs/${club.slug}`,
+        destination: `/${club.council}/clubs/${club.slug}`,
         statusCode: 302,
       })),
     ];

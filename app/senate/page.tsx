@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
+import { SenatePage } from "@/components/info-pages";
 
 export const metadata: Metadata = { title: "Students’ Senate" };
 
 export default function Page() {
-  return <h1 className="placeholder-title">Students’ Senate</h1>;
+  return <SenatePage  />;
 }

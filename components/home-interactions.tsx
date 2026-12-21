@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { announcements, navigation } from "@/lib/navigation";
@@ -59,7 +60,7 @@ export function Navigation({ alwaysVisible = false }: { alwaysVisible?: boolean 
 
   return (
     <nav ref={nav} aria-label="Main navigation" className={`site-nav${visible || alwaysVisible ? " show" : ""}`}>
-      <Link className="mark" href="/">IITK</Link>
+      <Link className="mark" href="/" aria-label="IIT Kanpur, Students’ Gymkhana home"><Image src="/images/iitk-seal.png" alt="" width={162} height={162} priority /></Link>
       <Link className="nav-home" href="/" aria-current={pathname === "/" ? "page" : undefined} onPointerEnter={() => setOpenMenu(null)}>Home</Link>
       {navigation.map((group) => {
         const expanded = openMenu === group.label;

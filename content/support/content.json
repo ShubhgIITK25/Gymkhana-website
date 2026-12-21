@@ -1,0 +1,141 @@
+{
+ "verifiedOn": "2026-12-21",
+ "emergency": [
+  {
+   "name": "Health Centre emergency (indoor)",
+   "detail": "Available 24 hours a day.",
+   "numbers": [
+    "0512-259-7222"
+   ],
+   "source": "https://iitk.ac.in/cmhw/pages/emergency"
+  },
+  {
+   "name": "Security control room",
+   "detail": "The institute is under security cover 24 hours a day.",
+   "numbers": [
+    "0512-259-7999",
+    "0512-259-7994"
+   ],
+   "note": "One institute page lists the control room as 0512-679-7999. If the first number fails, try the other.",
+   "source": "https://www.iitk.ac.in/emergency-services"
+  },
+  {
+   "name": "Fire station",
+   "detail": "",
+   "numbers": [
+    "0512-221-8999"
+   ],
+   "source": "https://iitk.ac.in/cmhw/pages/emergency"
+  },
+  {
+   "name": "Police chowki, IITK",
+   "detail": "",
+   "numbers": [
+    "0512-259-7309"
+   ],
+   "source": "https://iitk.ac.in/cmhw/pages/emergency"
+  }
+ ],
+ "support": [
+  {
+   "name": "Health Centre reception (outpatient)",
+   "detail": "",
+   "numbers": [
+    "0512-259-7777",
+    "0512-259-7666"
+   ],
+   "source": "https://iitk.ac.in/cmhw/pages/emergency"
+  },
+  {
+   "name": "Center for Mental Health and Wellbeing (CMHW)",
+   "detail": "Monday to Friday, 10:00 AM to 9:00 PM. In an emergency, go to the Health Centre: an on-call counsellor is made available there.",
+   "numbers": [
+    "+91-512-679-7784"
+   ],
+   "email": "counselor@iitk.ac.in",
+   "note": "One institute page lists the address as counsel@iitk.ac.in. UG and PG queries: ug_cmhw@iitk.ac.in and pg_cmhw@iitk.ac.in.",
+   "source": "https://iitk.ac.in/cmhw/"
+  },
+  {
+   "name": "Dean of Student Affairs office",
+   "detail": "For student-affairs matters.",
+   "numbers": [
+    "0512-679-7203"
+   ],
+   "email": "dosa@iitk.ac.in",
+   "note": "Another institute page gives 0512-259-6312.",
+   "source": "https://www.iitk.ac.in/dosa/"
+  },
+  {
+   "name": "Liaison Cell for SC/ST/OBC/PWD/EWS",
+   "detail": "Complaints of caste discrimination can be filed on the institute’s online form.",
+   "numbers": [
+    "0512-259-6223"
+   ],
+   "email": "liaison_cell@iitk.ac.in",
+   "source": "https://www.iitk.ac.in/complains-of-caste-discrimination"
+  },
+  {
+   "name": "Security officer",
+   "detail": "",
+   "numbers": [
+    "0512-259-7444"
+   ],
+   "source": "https://iitk.ac.in/security/contact-us"
+  },
+  {
+   "name": "Institute enquiries",
+   "detail": "",
+   "numbers": [
+    "0512-259-0151"
+   ],
+   "source": "https://www.iitk.ac.in/"
+  }
+ ],
+ "pending": [
+  {
+   "name": "Anti-ragging",
+   "text": "The institute publishes its Anti-Ragging Committee and squad as a PDF. We could not read it, so no helpline number is shown here.",
+   "href": "https://iitk.ac.in/dosa/data/Anti-ragging-squad-2025-21-07-25.pdf",
+   "label": "Anti-Ragging Committee and squad (PDF)"
+  },
+  {
+   "name": "Internal Complaints Committee (Gender Cell)",
+   "text": "We could not read contact details from the institute’s page.",
+   "href": "https://www.iitk.ac.in/wc/internal-complaints-committee/",
+   "label": "Internal Complaints Committee page"
+  }
+ ],
+ "routes": [
+  {
+   "title": "Student affairs, hostels and fees",
+   "text": "Write to the Dean of Student Affairs office, or call the DoSA desk for your topic.",
+   "href": "/administration",
+   "label": "DoSA contacts"
+  },
+  {
+   "title": "Counselling and wellbeing",
+   "text": "Contact CMHW, or go to the Health Centre in an emergency.",
+   "href": "/contact",
+   "label": "Support contacts"
+  },
+  {
+   "title": "Caste discrimination",
+   "text": "File a complaint with the Liaison Cell on the institute’s online form.",
+   "href": "https://www.iitk.ac.in/complains-of-caste-discrimination",
+   "label": "Online complaint form"
+  },
+  {
+   "title": "Unresolved or serious complaints",
+   "text": "The DoSA page lists a Students’ Ombudsperson and an Appeals Committee.",
+   "href": "https://www.iitk.ac.in/dosa/data/Students-Ombudsperson.pdf",
+   "label": "Students’ Ombudsperson (PDF)"
+  },
+  {
+   "title": "Government public grievance",
+   "text": "The institute’s home page links to the national portal.",
+   "href": "https://pgportal.gov.in/",
+   "label": "Public Grievance portal"
+  }
+ ]
+}

@@ -3,6 +3,8 @@ import "./globals.css";
 import "./fonts.css";
 import "./campus-life.css";
 import "./home.css";
+import "./home2.css";
+import "./campus2.css";
 
 export const metadata: Metadata = {
   title: { default: "Students’ Gymkhana · IIT Kanpur", template: "%s · Students’ Gymkhana" },

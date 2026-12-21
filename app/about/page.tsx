@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
+import { AboutPage } from "@/components/info-pages";
 
 export const metadata: Metadata = { title: "About Gymkhana" };
 
 export default function Page() {
-  return <h1 className="placeholder-title">About Gymkhana</h1>;
+  return <AboutPage  />;
 }

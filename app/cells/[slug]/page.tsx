@@ -1,10 +1,11 @@
-import { entityTitle } from "@/lib/entities";
+import { CellPage } from "@/components/bodies-pages";
+import { cells } from "@/lib/bodies";
 
 export function generateStaticParams() {
-  return [{ slug: "ecell" }];
+  return cells.map(cell => ({ slug: cell.slug }));
 }
 
 export default async function Page({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
-  return <h1 className="placeholder-title">{entityTitle(slug)}</h1>;
+  return <CellPage slug={slug} />;
 }

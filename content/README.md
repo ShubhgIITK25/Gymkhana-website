@@ -28,3 +28,13 @@ Reviewed on 21 December 2026. Each item also exposes its source on the page.
 - [New-student information](https://iitk.ac.in/counsel/cmhw/pages/info-new-students.php), [DoAA](https://www.iitk.ac.in/doaa/), [Computer Centre](https://www.iitk.ac.in/cc/), [Health Centre](https://iitk.ac.in/hc/) and [CMHW](https://iitk.ac.in/cmhw/): student resource links.
 
 Photographs retain IIT Kanpur/office credits; attribution is not a claim of an open image licence. Replace them with approved institutional assets if required by the eventual publisher. Gallery links go to original collections rather than hosting full albums.
+
+## Bodies
+
+- `bodies/content.json`: the four councils, six cells (with wings) and 38 clubs, societies, hobby groups and teams. Each club has `placement` (`listed` or `inferred`), its official page and its source. Club pages are served at `/[council]/clubs/[slug]` and `/[council]/[slug]`; `/clubs/[slug]` redirects.
+- `bodies/RESEARCH.md`: sources reached, sources that could not be reached, and what was left out on purpose.
+
+## Governance and support
+
+- `governance/content.json`: about text, office bearers (as listed by the institute, undated), the 2003–04 archive, Senate, constitution documents, DoSA contacts, Institute Blues awardees and the Inter-IIT results we could confirm.
+- `support/content.json`: emergency and support contacts copied from institute pages, with notes where pages disagree. Re-check numbers before publishing.

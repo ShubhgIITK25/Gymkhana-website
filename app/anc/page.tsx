@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
+import { CouncilPage } from "@/components/bodies-pages";
 
 export const metadata: Metadata = { title: "Academics & Career Council" };
 
 export default function Page() {
-  return <h1 className="placeholder-title">Academics &amp; Career Council</h1>;
+  return <CouncilPage slug="anc" />;
 }

@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
+import { CellsIndex } from "@/components/bodies-pages";
 
 export const metadata: Metadata = { title: "Independent Cells" };
 
 export default function Page() {
-  return <h1 className="placeholder-title">Independent Cells</h1>;
+  return <CellsIndex />;
 }

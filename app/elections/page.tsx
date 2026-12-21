@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
+import { ElectionsPage } from "@/components/info-pages";
 
 export const metadata: Metadata = { title: "Elections" };
 
 export default function Page() {
-  return <h1 className="placeholder-title">Elections</h1>;
+  return <ElectionsPage  />;
 }

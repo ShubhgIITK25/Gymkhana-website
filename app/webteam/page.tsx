@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
+import { WebTeamPage } from "@/components/info-pages";
 
 export const metadata: Metadata = { title: "Web Team" };
 
-export default function WebTeamPage() {
-  return <h1 className="placeholder-title">Web Team</h1>;
+export default function Page() {
+  return <WebTeamPage  />;
 }

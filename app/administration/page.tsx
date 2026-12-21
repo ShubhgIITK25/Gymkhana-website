@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
+import { AdministrationPage } from "@/components/info-pages";
 
 export const metadata: Metadata = { title: "Faculty Advisors & Administration" };
 
 export default function Page() {
-  return <h1 className="placeholder-title">Faculty Advisors &amp; Administration</h1>;
+  return <AdministrationPage  />;
 }

@@ -1,10 +1,12 @@
-import { entityTitle } from "@/lib/entities";
+import { ClubPage } from "@/components/bodies-pages";
+import { clubsOf } from "@/lib/bodies";
 
 export function generateStaticParams() {
-  return [{ slug: "music" }];
+  const list = clubsOf("mnc");
+  return list.length ? list.map(club => ({ slug: club.slug })) : [{ slug: "none" }];
 }
 
 export default async function Page({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
-  return <h1 className="placeholder-title">{entityTitle(slug)}</h1>;
+  return <ClubPage council="mnc" slug={slug} />;
 }

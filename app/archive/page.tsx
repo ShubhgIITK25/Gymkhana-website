@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
+import { ArchivePage } from "@/components/info-pages";
 
 export const metadata: Metadata = { title: "Past Office Bearers Archive" };
 
 export default function Page() {
-  return <h1 className="placeholder-title">Past Office Bearers Archive</h1>;
+  return <ArchivePage  />;
 }
