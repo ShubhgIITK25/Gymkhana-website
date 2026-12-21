@@ -4,6 +4,7 @@
   --c-accent: #672f00; --c-accent-ink: #fff8ee; --c-deep: #1b130d; --c-deep-ink: #f3e3d1; --radius: 6px;
   --c-shadow: 0 1px 2px #3a1a0a14, 0 12px 28px -14px #3a1a0a30;
   --display: "Anybody", system-ui, sans-serif; --text: "Familjen Grotesk", system-ui, sans-serif;
+  --campus-peach: #e99b69;
   --edge: clamp(1.25rem, 5.2vw, 6rem);
   font-family: var(--text); font-size: clamp(1rem, .95rem + .25vw, 1.15rem);
 }
@@ -23,7 +24,7 @@
 .campus-hero {
   --c-text: #1a1a1a; --c-muted: #3d2a1b; --c-accent: #672f00; --c-accent-ink: #fff8ee; --c-line: #1a1a1a55;
   min-height: 0; align-items: center; gap: clamp(1.5rem, 4vw, 5rem); padding: clamp(2rem, 4vw, 4rem) var(--edge);
-  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); background: #e99b69; color: #1a1a1a;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); background: var(--campus-peach); color: #1a1a1a;
 }
 .campus-hero-copy { padding: 0; }
 .campus-breadcrumb { color: #3d2a1b; margin-bottom: clamp(1.5rem, 3vw, 2.5rem); font-size: .95rem; }
@@ -261,12 +262,12 @@ nav.campus-tabs { position: relative; }
   align-items: center;
   justify-content: space-between;
   padding: 1.65rem;
-  border: 1px solid #859c83;
-  border-radius: 1.25rem;
-  background: linear-gradient(135deg,#214b41,#102d28);
-  color: #eee3bc;
+  border: 1px solid var(--c-line);
+  border-radius: calc(var(--radius) * 2);
+  background: var(--c-surface);
+  color: var(--c-text);
   backface-visibility: hidden;
-  box-shadow: 0 8px 18px #0002;
+  box-shadow: var(--c-shadow);
   text-align: center;
 }
 .club-face::before {
@@ -274,20 +275,21 @@ nav.campus-tabs { position: relative; }
   position: absolute;
   inset: .48rem;
   border: 1px solid currentColor;
-  opacity: .36;
-  border-radius: .82rem;
+  opacity: .24;
+  border-radius: var(--radius);
   pointer-events: none;
 }
 [data-distance="0"] .club-front {
-  background: linear-gradient(145deg,#fffdf2,#eee1bd);
-  color: #143d35;
-  border-color: #c9b685;
+  background: var(--campus-peach);
+  color: #1a1a1a;
+  border-color: #672f0044;
+  --c-accent: #672f00;
 }
 .club-front:hover { text-decoration: none; }
 .club-index, .club-hint, .club-controls span {
-  font: 600 .82rem/1.3 ui-monospace, monospace;
-  letter-spacing: .1em;
-  text-transform: uppercase;
+  font: 600 1rem/1.3 var(--text);
+  font-variant-numeric: tabular-nums;
+  color: var(--c-accent);
 }
 .club-index { display: flex; width: 100%; justify-content: space-between; }
 .club-seal {
@@ -298,9 +300,11 @@ nav.campus-tabs { position: relative; }
   aspect-ratio: 1;
   border: 4px double currentColor;
   border-radius: 50%;
-  font: italic 2.95rem/1 Georgia, serif;
-  letter-spacing: -.09em;
-  padding-right: .12em;
+  font: 610 3.2rem/1 var(--display);
+  font-stretch: 78%;
+  letter-spacing: -.025em;
+  color: var(--c-accent);
+  padding-top: .08em;
 }
 .club-seal::before {
   content: "";
@@ -310,13 +314,14 @@ nav.campus-tabs { position: relative; }
   mask: radial-gradient(closest-side, transparent 86%, #000 87% 98%, transparent 99%);
 }
 .club-face strong {
-  font: 500 clamp(1.45rem, 4cqw, 2rem)/1.08 Georgia, serif;
-  letter-spacing: -.04em;
+  font: 610 clamp(1.55rem, 4.5cqw, 2.15rem)/1.06 var(--display);
+  font-stretch: 78%;
+  letter-spacing: -.005em;
   text-wrap: balance;
   overflow-wrap: anywhere;
 }
-.club-hint { display: flex; gap: .65rem; align-items: center; }
-.club-hint span { font: 1.5rem/1 sans-serif; }
+.club-hint { display: flex; gap: .4rem; align-items: center; font-size: .9rem; font-weight: 500; }
+.club-hint span { font: 1.12rem/1 sans-serif; }
 .club-back {
   transform: rotateY(180deg);
   gap: .6rem;
@@ -325,10 +330,12 @@ nav.campus-tabs { position: relative; }
   overflow-y: auto;
 }
 .club-back button { align-self: start; font-size: .9rem; }
-.club-back a { color: #15392f; background: #f5e7bf; padding: .65rem 1.25rem; border-radius: 2rem; font-weight: 600; }
+/* Extend the native flip button across the back, keeping the link above it. */
+.club-back button::after { content: ""; position: absolute; inset: 0; z-index: 1; }
+.club-back a { position: relative; z-index: 2; color: var(--c-accent-ink); background: var(--c-accent); padding: .65rem 1.25rem; border-radius: .5em; font-weight: 600; }
 .club-controls { display: flex; justify-content: center; align-items: center; gap: 1.5rem; margin: .75rem 0 1.5rem; }
 .club-controls button {
-  border-radius: 50%;
+  border-radius: .5rem;
   border: 1px solid var(--c-line);
   width: 3rem;
   height: 3rem;
@@ -336,7 +343,13 @@ nav.campus-tabs { position: relative; }
   color: var(--c-text);
   background: var(--c-surface);
 }
-.club-controls button:hover { background: var(--c-text); color: var(--c-surface); text-decoration: none; }
+.club-controls button:hover { background: var(--c-accent); color: var(--c-accent-ink); text-decoration: none; }
+@container (min-width: 32.01rem) and (max-width: 55rem) {
+  .club-slot[data-distance="1"] .club-front {
+    padding-inline: max(1.65rem, calc(50% - 11cqw));
+  }
+  .club-slot[data-distance="1"] strong { font-size: 1.4rem; }
+}
 @container (max-width: 32rem) {
   .club-slot { transform: translateX(calc(var(--position) * 82%)) translateZ(calc(var(--depth) * -12rem)) rotateY(calc(var(--position) * -42deg)); }
   .club-face { padding: 1.4rem 1.1rem; }
