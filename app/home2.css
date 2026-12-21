@@ -209,3 +209,8 @@
   .hm .hm-print { max-block-size: min(46svh, 28vw); }
   .hm .hm-stats dd { font-size: clamp(1.75rem, min(3.8vw, 6.5svh), 3.75rem); }
 }
+
+/* Numbers line up with the top of the title letters, not above them */
+.hm .hm-open { --t: clamp(2.4rem, min(6.2vw, 12.5svh), 6.75rem); }
+.hm .hm-title { align-self: start; font-size: var(--t); }
+@media (min-width: 901px) { .hm .hm-title { font-size: var(--t); } .hm .hm-stats { margin-top: calc(var(--t) * .04); } }

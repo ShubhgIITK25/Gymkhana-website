@@ -7,7 +7,7 @@ export type ClubType = keyof typeof data.types;
 
 export const bodies = data;
 export const typeLabels = data.types as Record<string, string>;
-export const typePlurals: Record<string, string> = { club: "Clubs", society: "Societies", "hobby-group": "Hobby groups", team: "Teams" };
+export const typePlurals: Record<string, string> = { club: "Clubs", society: "Societies", "hobby-group": "Hobby groups", team: "Teams", wing: "Wings" };
 export const councils = data.councils;
 export const cells = data.cells;
 export const clubs = data.clubs;

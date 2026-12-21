@@ -6,7 +6,7 @@ Everything you edit lives here. JSON files hold the words, names and contacts. `
 public/content/
   home/          home page text (president's quote)
   councils/      the four councils shown on cards
-  bodies/        councils (full), cells, and every club, society, hobby group and team
+  bodies/        councils (full), cells, and every club, society, hobby group, team and wing
   governance/    office bearers, DoSA and DOAA officials, archive, constitution links, awards
   support/       emergency and support phone numbers and emails
   events/ fests/ initiatives/ guide/ gallery/   Campus Life pages

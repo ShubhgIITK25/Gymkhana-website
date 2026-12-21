@@ -6,35 +6,21 @@ import { ExternalIcon } from "@/components/icons";
 import { CampusMedia } from "@/components/campus-media";
 import { councils, type Council } from "@/lib/bodies";
 
-const tabs = [
-  { label: "Councils", href: "/councils" },
-  { label: "Cells", href: "/cells" },
-  { label: "Clubs & teams", href: "/clubs" },
-] as const;
-
 export type Stat = { value: string | number; label: string };
 
 /** Shared frame for the Bodies pages: nav, peach opening, tabs, footer. A council passes `council` to get its own slim bar. */
-export function BodiesShell({ title, description, current, tabs: tabList = tabs, image, imageAlt, stats, cta, council, children }: {
+export function BodiesShell({ title, description, current, tabs: tabList = [], image, imageAlt, stats, cta, cta2, council, children }: {
   title: string; description: string; current?: string; tabs?: readonly { label: string; href: string }[]; image?: string; imageAlt?: string; stats?: Stat[];
-  cta?: { label: string; href: string }; council?: Council; crumbs?: { label: string; href?: string }[]; children: React.ReactNode;
+  cta?: { label: string; href: string }; cta2?: { label: string; href: string; external?: boolean }; council?: Council; crumbs?: { label: string; href?: string }[]; children: React.ReactNode;
 }) {
   return <div className="campus-page bodies-page" id="top" style={council ? { "--tone": council.tone } as React.CSSProperties : undefined}>
     <a href="#bodies-content" className="skip-link">Skip to content</a>
     <Navigation />
     <main id="bodies-content" className="campus-main">
-      {council && <div className="council-bar">
-        <Link className="council-bar-name" href={`/${council.slug}`}>{council.name}</Link>
-        <div>
-          <Link href={`/${council.slug}#clubs`}>Clubs &amp; teams</Link>
-          <a href={council.site} rel="noopener noreferrer">{council.siteLabel}<ExternalIcon /><span className="sr-only"> (opens another site)</span></a>
-          <Link href="/councils">All councils</Link>
-        </div>
-      </div>}
       <div className={`campus-hero${image ? "" : " campus-hero-solo"}`}>
         <div className="campus-hero-copy">
           <h1>{title}</h1><p>{description}</p>
-          {cta && <a className="campus-button" href={cta.href}>{cta.label}</a>}
+          {(cta || cta2) && <div className="campus-actions">{cta && <a className="campus-button" href={cta.href}>{cta.label}</a>}{cta2 && <a className="campus-button campus-button-ghost" href={cta2.href} {...(cta2.external ? { rel: "noopener noreferrer" } : {})}>{cta2.label}{cta2.external && <><ExternalIcon /><span className="sr-only"> (opens another site)</span></>}</a>}</div>}
           {stats && <dl className="campus-stats">{stats.map(stat => <div key={stat.label}><dt>{stat.label}</dt><dd>{stat.value}</dd></div>)}</dl>}
         </div>
         {image && <div className="campus-hero-image"><CampusMedia src={image} alt={imageAlt} sizes="(max-width: 900px) 100vw, 40vw" priority /></div>}

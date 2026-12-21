@@ -1,4 +1,7 @@
-# Bodies research notes (reviewed 21 December 2026)
+# Bodies research notes
+
+Update: the Science & Technology, Academics & Career and Media & Cultural lists now come from the Gymkhana (supplied list), so those entries are `listed`. Games & Sports is still compiled from institute pages. Entries with `"ownPage": false` link to the council website because no institute page for them was found.
+ (reviewed 21 December 2026)
 
 Every entry in `content.json` comes from an IIT Kanpur page. `placement: listed` means an official page names the group under that council. `inferred` means it was placed by subject; check it against the council before relying on it.
 
