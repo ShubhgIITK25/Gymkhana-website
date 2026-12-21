@@ -1,5 +1,6 @@
 "use client";
 
+import { GroupLogo } from "@/components/group-logo";
 import Link from "next/link";
 import { useId, useState } from "react";
 import { useSearchParams } from "next/navigation";
@@ -10,7 +11,7 @@ import { directoryFor } from "@/lib/council-directories";
 
 const typeKeys = Object.keys(typeLabels);
 
-export function ClubsDirectory({ lockCouncil }: { lockCouncil?: string }) {
+export function ClubsDirectory({ lockCouncil, logos = {} }: { lockCouncil?: string; logos?: Record<string, string> }) {
   const params = useSearchParams();
   const initialType = params.get("type");
   const initialCouncil = params.get("council");
@@ -44,7 +45,7 @@ export function ClubsDirectory({ lockCouncil }: { lockCouncil?: string }) {
       <p className="campus-result-count" role="status">{visible.length} {visible.length === 1 ? "result" : "results"}{filtered && <> · <button type="button" onClick={reset}>Clear filters</button></>}</p>
     </div>
     {carousel && lockCouncil ? (
-      visible.length > 0 && <ClubCarousel key={visible.map(club => club.id).join(",")} items={visible} council={lockCouncil} />
+      visible.length > 0 && <ClubCarousel key={visible.map(club => club.id).join(",")} items={visible} council={lockCouncil} logos={logos} />
     ) : (lockCouncil ? [councils.find(c => c.slug === lockCouncil)!] : councils).map(owner => {
       const group = visible.filter(club => club.council === owner.slug);
       if (group.length === 0) return null;
@@ -53,7 +54,7 @@ export function ClubsDirectory({ lockCouncil }: { lockCouncil?: string }) {
         <ul className="bodies-grid">{group.map(club => {
           return <li key={club.id} style={{ "--tone": owner.tone } as React.CSSProperties}>
         <Link href={clubPath(club)} className="bodies-card">
-          <span className="bodies-card-meta"><span>{typeLabels[club.type]}</span>{!lockCouncil && <span>{owner.short}</span>}</span>
+          <span className="bodies-card-top"><GroupLogo src={logos[club.slug]} name={club.name} /><span className="bodies-card-meta"><span>{typeLabels[club.type]}</span>{!lockCouncil && <span>{owner.short}</span>}</span></span>
           <b>{club.name}</b><span className="bodies-card-text">{club.description}</span>
           {club.placement === "inferred" && <small>Council placement inferred</small>}
         </Link>

@@ -434,3 +434,16 @@ nav.campus-tabs { position: relative; }
 .person-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); justify-content: stretch; }
 @media (max-width: 1100px) { .person-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 700px) { .person-grid { grid-template-columns: minmax(0, 1fr); } }
+
+/* Group logos on cards and pages */
+.group-logo { display: inline-grid; place-items: center; flex: none; padding: .3rem; border: 1px solid var(--c-line); border-radius: .6rem; background: #fff; }
+.group-logo[data-size="sm"] { inline-size: 3rem; block-size: 3rem; }
+.group-logo[data-size="lg"] { inline-size: 8rem; block-size: 8rem; padding: .6rem; border-radius: .9rem; }
+.group-logo img { inline-size: 100%; block-size: 100%; object-fit: contain; }
+.bodies-card-top { display: flex; align-items: center; justify-content: space-between; gap: .75rem; }
+.bodies-card-top .bodies-card-meta { flex: 1; align-self: flex-start; }
+.bodies-card-top:not(:has(.group-logo)) { display: block; }
+.bodies-logo-row { grid-column: 1 / -1; margin-bottom: .4rem; }
+.bodies-cells .group-logo { margin-bottom: .25rem; align-self: flex-start; }
+.club-seal[data-logo] { padding: 0; overflow: visible; }
+.club-seal[data-logo] img { inline-size: 100%; block-size: 100%; padding: .4rem; border-radius: 50%; background: #fff; object-fit: contain; }

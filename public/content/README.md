@@ -50,3 +50,10 @@ Swap the file in `images/` and keep its name, or change the path in the matching
 
 ## Sources and gaps
 `bodies/RESEARCH.md` lists where each fact came from, which pages could not be reached and what was left out. Pages say "not available" wherever nothing was verified. Re-check phone numbers in `support/content.json` before publishing: institute pages sometimes disagree.
+
+## Logos and websites for clubs, teams, societies and cells
+
+- **Logo:** save a picture named after the group's slug as `images/logos/<slug>.png` (`.svg`, `.jpg` and `.webp` also work), for example `images/logos/pclub.png`. It appears by itself on the group's card and page. Square pictures of at least 256 px look best.
+- **Website or GitHub link:** add or edit the group's line in `bodies/identity.json`, using the same slug. Only add an address you have opened and checked.
+- Slugs are in `bodies/content.json` (the `slug` of each club, and of each cell).
+- Logos belong to the groups that made them.

@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { useCallback, useEffect, useRef, useState, type CSSProperties } from "react";
 import { clubPath, type Club } from "@/lib/bodies";
@@ -7,7 +8,7 @@ import { directoryFor, monogram } from "@/lib/council-directories";
 
 const number = (n: number) => String(n).padStart(2, "0");
 
-export function ClubCarousel({ items, council }: { items: Club[]; council: string }) {
+export function ClubCarousel({ items, council, logos = {} }: { items: Club[]; council: string; logos?: Record<string, string> }) {
   const settings = directoryFor(council);
   const [active, setActive] = useState(0);
   const [flipped, setFlipped] = useState(false);
@@ -97,7 +98,7 @@ export function ClubCarousel({ items, council }: { items: Club[]; council: strin
                 }
               }}>
               <span className="club-index">{settings?.tag ?? council.toUpperCase()} <span>№ {number(i + 1)}</span></span>
-              <span className="club-seal" aria-hidden="true">{monogram(club)}</span>
+              <span className="club-seal" data-logo={logos[club.slug] ? "" : undefined} aria-hidden="true">{logos[club.slug] ? <Image src={logos[club.slug]} alt="" width={96} height={96} sizes="96px" /> : monogram(club)}</span>
               <strong>{club.name}</strong>
               <span className="club-hint">{distance ? "View club" : "Flip card"} <span aria-hidden="true">↻</span></span>
             </button>
