@@ -215,11 +215,21 @@ nav.campus-tabs { position: relative; }
   .campus-breadcrumb { margin-bottom: 1rem; }
 }
 
-/* Science & Technology directory */
-[data-science] .campus-toolbar { margin-bottom: .5rem; }
-[data-science] .campus-search { max-width: none; }
-[data-science] .campus-filter-row { margin-bottom: 1rem; justify-content: flex-end; }
-.club-carousel { container-type: inline-size; }
+/* Council club carousel (S&T, MnC, AnC, GnS) */
+[data-carousel] .campus-toolbar { margin-bottom: .5rem; }
+[data-carousel] .campus-search { max-width: none; }
+[data-carousel] .campus-filter-row { margin-bottom: 1rem; justify-content: flex-end; }
+.club-carousel {
+  container-type: inline-size;
+  /* Centre card theme. S&T keeps the shared peach; toned councils override below. */
+  --club-active-bg: var(--campus-peach); --club-active-ink: #1a1a1a; --club-active-accent: #672f00; --club-active-line: #672f0044;
+}
+/* MnC, AnC and GnS: the council's own tone on the active pill, centre card and highlights. */
+[data-toned] { --c-accent: var(--tone); --c-accent-ink: #fff; }
+.dark-theme [data-toned] { --c-accent: color-mix(in srgb, var(--tone) 45%, #fff); --c-accent-ink: #1a1a1a; }
+[data-toned] .club-carousel { --club-active-bg: var(--tone); --club-active-ink: #fff; --club-active-accent: #fff; --club-active-line: #ffffff55; }
+[data-toned] .campus-filters button[aria-pressed="true"] { background: var(--tone); border-color: var(--tone); color: #fff; }
+[data-toned] .campus-filters button[aria-pressed="true"] small { background: #ffffff2e; color: inherit; }
 .club-scroll-tip { text-align: center; color: var(--c-muted); font-size: .9rem; }
 .club-stage {
   position: relative;
@@ -280,10 +290,10 @@ nav.campus-tabs { position: relative; }
   pointer-events: none;
 }
 [data-distance="0"] .club-front {
-  background: var(--campus-peach);
-  color: #1a1a1a;
-  border-color: #672f0044;
-  --c-accent: #672f00;
+  background: var(--club-active-bg);
+  color: var(--club-active-ink);
+  border-color: var(--club-active-line);
+  --c-accent: var(--club-active-accent);
 }
 .club-front:hover { text-decoration: none; }
 .club-index, .club-hint, .club-controls span {

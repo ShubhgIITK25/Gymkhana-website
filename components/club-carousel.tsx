@@ -3,19 +3,12 @@
 import Link from "next/link";
 import { useCallback, useEffect, useRef, useState, type CSSProperties } from "react";
 import { clubPath, type Club } from "@/lib/bodies";
-
-const initials: Record<string, string> = {
-  "robotics-club": "RC", "electronics-club": "EC", "astronomy-club": "AC",
-  "aeromodelling-club": "AM", financeclub: "FA", pclub: "PC", "speedcubing-club": "SC",
-  "brain-and-cognitive-society": "BCS", descon: "DS", "game-development-society": "GDS",
-  "iitk-consulting-group": "ICG", "science-coffee-house": "SCH", "aerial-robotics": "AR",
-  auv: "AUV", era: "ERA", humanoid: "TH", motorsports: "IM", "team-vision": "TV",
-  "outreach-and-connect-wing": "OCW", web: "W",
-};
+import { directoryFor, monogram } from "@/lib/council-directories";
 
 const number = (n: number) => String(n).padStart(2, "0");
 
-export function ClubCarousel({ items }: { items: Club[] }) {
+export function ClubCarousel({ items, council }: { items: Club[]; council: string }) {
+  const settings = directoryFor(council);
   const [active, setActive] = useState(0);
   const [flipped, setFlipped] = useState(false);
   const stage = useRef<HTMLDivElement>(null);
@@ -60,7 +53,7 @@ export function ClubCarousel({ items }: { items: Club[] }) {
     };
   }, [count, move]);
 
-  return <div className="club-carousel" role="region" aria-label="Science and Technology clubs"
+  return <div className="club-carousel" role="region" aria-label={settings?.label ?? "Clubs"}
     aria-roledescription="carousel" onKeyDown={event => {
       if (event.key === "Escape") setFlipped(false);
       if (count > 1 && ["ArrowRight", "ArrowLeft"].includes(event.key)) {
@@ -103,8 +96,8 @@ export function ClubCarousel({ items }: { items: Club[] }) {
                   requestAnimationFrame(() => backButton?.focus({ preventScroll: true }));
                 }
               }}>
-              <span className="club-index">S&amp;T <span>№ {number(i + 1)}</span></span>
-              <span className="club-seal" aria-hidden="true">{initials[club.slug] ?? club.name[0]}</span>
+              <span className="club-index">{settings?.tag ?? council.toUpperCase()} <span>№ {number(i + 1)}</span></span>
+              <span className="club-seal" aria-hidden="true">{monogram(club)}</span>
               <strong>{club.name}</strong>
               <span className="club-hint">{distance ? "View club" : "Flip card"} <span aria-hidden="true">↻</span></span>
             </button>
