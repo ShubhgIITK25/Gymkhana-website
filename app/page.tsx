@@ -1,11 +1,14 @@
 import Link from "next/link";
 import Image from "next/image";
+import { Avatar } from "@/components/avatar";
 import { Navigation } from "@/components/home-interactions";
 import { HomeOpening } from "@/components/home-opening";
 import { HomeSlideshow } from "@/components/home-slideshow";
 import { SiteFooter } from "@/components/site-footer";
 import { BookIcon, ChatIcon, ExternalIcon, MailIcon, UsersIcon } from "@/components/icons";
 import homeContent from "@/content/home/content.json";
+import governance from "@/content/governance/content.json";
+import { bodies } from "@/lib/bodies";
 import councils from "@/content/councils/content.json";
 import events from "@/content/events/content.json";
 import fests from "@/content/fests/content.json";
@@ -35,9 +38,9 @@ export default function Home() {
 <Navigation />
 
 <main id="content">
-<HomeOpening councilCount={councils.length} festivalCount={fests.items.length} />
+<HomeOpening councilCount={councils.length} festivalCount={fests.items.length} clubCount={bodies.clubs.length} established={governance.about.established} />
 
-<section className="hm-sec hm-start" aria-labelledby="hm-start-h">
+<section id="hm-next" className="hm-sec hm-start" aria-labelledby="hm-start-h">
 <h2 id="hm-start-h">Start here</h2>
 <ul>{startHere.map(item => <li key={item.href}><Link href={item.href}><b>{item.title}</b><span>{item.text}</span></Link></li>)}</ul>
 </section>
@@ -67,7 +70,7 @@ export default function Home() {
 </section>
 
 <section className="hm-sec hm-president" aria-labelledby="hm-president-h">
-<Image src={homeContent.presidentImage} alt="Illustration of the Students’ Gymkhana president" width={720} height={840} />
+<Avatar id={homeContent.presidentId} name={homeContent.presidentName} shape="portrait" />
 <div><h2 id="hm-president-h">A message from the president</h2>
 <blockquote><p>“{homeContent.presidentQuote}”</p><p>{homeContent.presidentBody}</p></blockquote>
 <p className="hm-sample">Sample text. The president’s own words will replace it.</p>

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import Image from "next/image";
+import { Avatar } from "@/components/avatar";
 import { BodiesShell } from "@/components/bodies-shell";
 import { CampusSectionTitle } from "@/components/campus-shell";
 import { ExternalIcon } from "@/components/icons";
@@ -8,8 +8,6 @@ import sup from "@/content/support/content.json";
 import homeContent from "@/content/home/content.json";
 import { bodies, cells, councils } from "@/lib/bodies";
 
-const date = (value: string) => new Date(value).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
-const checked = date(gov.verifiedOn);
 const tel = (value: string) => `tel:${value.replace(/[^\d+]/g, "")}`;
 const isExternal = (href: string) => /^https?:/.test(href);
 
@@ -29,20 +27,19 @@ function Smart({ href, children }: { href: string; children: React.ReactNode }) 
   return isExternal(href) ? <Ext href={href}>{children}</Ext> : <Link href={href}>{children}</Link>;
 }
 function Gap({ title = "Not available yet", children }: { title?: string; children: React.ReactNode }) {
-  return <div className="campus-note"><div><span>{title}</span><p>{children}</p></div><small>Checked {checked}</small></div>;
-}
-function Source({ href, label }: { href: string; label?: string }) {
-  return <p className="bodies-source">Source: <Ext href={href}>{label ?? new URL(href).hostname}</Ext>. Checked {checked}.</p>;
+  return <div className="campus-note"><div><span>{title}</span><p>{children}</p></div></div>;
 }
 function LinkCards({ items }: { items: readonly { title: string; text: string; href: string; label?: string }[] }) {
   return <ul className="bodies-cells">{items.map(item => <li key={item.title}><Smart href={item.href}><b>{item.title}</b><span>{item.text}</span>{item.label && <em>{item.label}</em>}</Smart></li>)}</ul>;
 }
-function People({ people }: { people: readonly { name: string; role: string }[] }) {
-  return <ul className="info-people">{people.map(person => <li key={person.role + person.name}><b>{person.name}</b><span>{person.role}</span></li>)}</ul>;
+function People({ people }: { people: readonly { id?: string; name: string; role: string }[] }) {
+  return <ul className="info-people">{people.map(person => <li key={person.role + person.name}>
+    {person.id && <Avatar id={person.id} name={person.name} shape="round" sizes="64px" />}
+    <span className="info-person"><b>{person.name}</b><span>{person.role}</span></span></li>)}</ul>;
 }
 
 export function GovernanceHub() {
-  return <BodiesShell title="How the Gymkhana is run" description="The students’ government, its Senate, its offices and the rules it follows." tabs={govTabs} crumbs={[{ label: "Home", href: "/" }, { label: "Governance" }]} image="/images/kelkar-library.jpg" imageAlt="The P. K. Kelkar Library at IIT Kanpur">
+  return <BodiesShell title="How the Gymkhana is run" description="The students’ government, its Senate, its offices and the rules it follows." tabs={govTabs} crumbs={[{ label: "Home", href: "/" }, { label: "Governance" }]} image="/content/images/campus/kelkar-library.jpg" imageAlt="The P. K. Kelkar Library at IIT Kanpur">
     <CampusSectionTitle eyebrow="" title="Find an office or a document" />
     <LinkCards items={[
       { title: "About the Gymkhana", text: "What it is, when it began and how it is organised.", href: "/about", label: "Read more" },
@@ -63,7 +60,7 @@ export function AboutPage() {
         <p>A President heads the student body, supported by General Secretaries. Four councils carry out its work with {cells.length} independent cells, and the Students’ Senate is its legislative and advisory body.</p>
         <p>The councils are <Link href="/snt">Science &amp; Technology</Link>, <Link href="/anc">Academics &amp; Career</Link>, <Link href="/mnc">Media &amp; Cultural</Link> and <Link href="/gns">Games &amp; Sports</Link>. They look after {bodies.clubs.length} clubs, societies, hobby groups and teams that we could confirm.</p>
         <p>The Gymkhana also stages three festivals: {gov.about.festivals.map((fest, index) => <span key={fest.name}>{index > 0 && (index === gov.about.festivals.length - 1 ? " and " : ", ")}<Ext href={fest.href}>{fest.name}</Ext></span>)}.</p>
-        <Source href={gov.about.source} />
+        
       </div>
     </div>
     <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Go further" /><LinkCards items={[{ title: "Councils", text: "See each council and its clubs.", href: "/councils", label: "All councils" }, { title: "Independent cells", text: "Welfare, enterprise, journalism, outreach, policy and elections.", href: "/cells", label: "All cells" }]} /></div>
@@ -74,7 +71,7 @@ export function SenatePage() {
   return <BodiesShell title="Students’ Senate" description={gov.senate.text} tabs={govTabs} current="/senate" crumbs={govCrumbs("Students’ Senate")} stats={[{ value: gov.representatives.apex[1].name, label: "Chairperson" }]}>
     <div className="bodies-detail">
       <dl className="bodies-facts"><div><dt>Chairperson</dt><dd>{gov.representatives.apex[1].name}</dd></div><div><dt>Rules</dt><dd><Ext href={gov.constitution.documents[1].href}>Appendix I: Rules and Procedures</Ext></dd></div></dl>
-      <div className="bodies-detail-copy"><h2>What it does</h2><p>It is the Gymkhana’s main legislative and advisory body. Its rules and procedures are in Appendix I of the Gymkhana constitution.</p><p className="bodies-source">The member count comes from an older, undated Gymkhana page. The chairperson is from the current institute page, which shows no term.</p><Source href={gov.senate.source} /></div>
+      <div className="bodies-detail-copy"><h2>What it does</h2><p>It is the Gymkhana’s main legislative and advisory body. Its rules and procedures are in Appendix I of the Gymkhana constitution.</p><p className="bodies-source">The member count comes from an older, undated Gymkhana page. The chairperson is from the current institute page, which shows no term.</p></div>
     </div>
     <Gap title="Meetings and minutes">We found no published meeting minutes or senator list on the pages we could reach.</Gap>
   </BodiesShell>;
@@ -84,21 +81,21 @@ export function CoshaPage() {
   return <BodiesShell title="COSHA" description="COSHA is listed under Hall Management on the Dean of Student Affairs page." tabs={govTabs} current="/cosha" crumbs={govCrumbs("COSHA")}>
     <Gap title="What we could confirm">The DoSA page lists COSHA under Hall Management and links to a page on the Gymkhana’s student site. We could not open that page, so we don’t describe what COSHA does or who is in it.</Gap>
     <LinkCards items={[{ title: "COSHA on the student site", text: "The page the DoSA site links to.", href: "http://students.iitk.ac.in/ss/home/cosha-2/", label: "Open COSHA page" }, { title: "Hall management at DoSA", text: "Hall affairs, wardens and the Council of Wardens.", href: "https://www.iitk.ac.in/dosa/", label: "Open DoSA page" }]} />
-    <Source href="https://www.iitk.ac.in/dosa/" />
+    
   </BodiesShell>;
 }
 
 export function PresidentsOfficePage() {
-  const president = gov.representatives.apex[0];
+  const president = gov.representatives.apex[0] as { id: string; name: string; role: string };
   return <BodiesShell title="The President’s Office" description="The President heads the Students’ Gymkhana, with the General Secretaries of the councils." tabs={govTabs} current="/presidents-office" crumbs={govCrumbs("President’s Office")}>
     <div className="info-president">
-      <Image src={homeContent.presidentImage} alt="Illustration of the Students’ Gymkhana president" width={720} height={840} />
+      <Avatar id={president.id} name={president.name} shape="portrait" sizes="(max-width: 900px) 50vw, 20rem" />
       <div><p className="info-name">{president.name}</p><p className="bodies-source">President, as listed on the institute’s Students’ Gymkhana page. No term is shown.</p>
         <blockquote><p>“{homeContent.presidentQuote}”</p><p>{homeContent.presidentBody}</p></blockquote>
         <p className="bodies-source">This message is sample text. The President’s own words will replace it.</p></div>
     </div>
     <Gap title="Not published yet">We found no page describing the President’s portfolio holders or committees. Add them to <code>content/governance/content.json</code> when the Gymkhana supplies them.</Gap>
-    <Source href={gov.representatives.source} />
+    
   </BodiesShell>;
 }
 
@@ -108,13 +105,13 @@ export function OfficeBearersPage() {
     <CampusSectionTitle eyebrow="" title="Apex executives" /><People people={reps.apex} />
     <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Council General Secretaries" /><People people={reps.councils} /></div>
     <Gap title="Not listed yet">{reps.note} We found no published list of cell heads or hall representatives, and no photos, terms or contact details.</Gap>
-    <p className="bodies-source">Looking for earlier years? See the <Link href="/archive">archive</Link>. Source: <Ext href={reps.source}>iitk.ac.in</Ext>.</p>
+    <p className="bodies-source">Looking for earlier years? See the <Link href="/archive">archive</Link>.</p>
   </BodiesShell>;
 }
 
 export function ArchivePage() {
   return <BodiesShell title="Past office bearers" description="Earlier Gymkhana leaders, kept so the record is not lost." tabs={govTabs} crumbs={govCrumbs("Archive")} stats={[{ value: gov.archive.length, label: "Years on record" }]}>
-    {gov.archive.map(entry => <div key={entry.year} className="bodies-more"><CampusSectionTitle eyebrow="" title={entry.year} /><People people={entry.people} /><p className="bodies-source">{entry.note}</p><Source href={entry.source} /></div>)}
+    {gov.archive.map(entry => <div key={entry.year} className="bodies-more"><CampusSectionTitle eyebrow="" title={entry.year} /><People people={entry.people} /><p className="bodies-source">{entry.note}</p></div>)}
     <Gap title="Other years">We found no published list for any other year. Add each year to <code>archive</code> in <code>content/governance/content.json</code> as it is confirmed.</Gap>
   </BodiesShell>;
 }
@@ -136,7 +133,7 @@ export function ConstitutionPage() {
   return <BodiesShell title="Constitution and rules" description="The documents that set out how the Gymkhana and the Institute’s rules work." tabs={govTabs} current="/constitution" crumbs={govCrumbs("Constitution")}>
     <div className="bodies-detail">
       <div className="info-lead"><h2>The preamble</h2></div>
-      <div className="bodies-detail-copy"><blockquote className="info-quote">“{c.preamble}”</blockquote><Source href={c.source} /></div>
+      <div className="bodies-detail-copy"><blockquote className="info-quote">“{c.preamble}”</blockquote></div>
     </div>
     <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Documents" description="These open on the institute’s own site. We have not reproduced their text here." /><LinkCards items={c.documents.map(doc => ({ ...doc, label: "Open document" }))} /></div>
     <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Gymkhana forms" description="DoSA publishes these forms for the Gymkhana and the festivals." />
@@ -149,12 +146,13 @@ export function AdministrationPage() {
   const a = gov.administration;
   return <BodiesShell title="Faculty advisors and administration" description="The Dean of Student Affairs office looks after student life, halls and the Gymkhana’s paperwork." tabs={govTabs} current="/administration" crumbs={govCrumbs("Administration")} stats={[{ value: a.people.length, label: "Contacts listed" }]}>
     <CampusSectionTitle eyebrow="" title="Student affairs office" />
-    <ul className="info-contacts">{a.people.map(person => <li key={person.role + person.name}><b>{person.role}</b><span className="info-name">{person.name}</span><a href={`mailto:${person.email}`}>{person.email}</a><a href={tel(person.phone)}>{person.phone}</a></li>)}</ul>
+    <ul className="info-contacts">{a.people.map(person => <li key={person.role + person.name}><Avatar id={person.id} name={person.name} shape="round" sizes="64px" /><b>{person.role}</b><span className="info-name">{person.name}</span><a href={`mailto:${person.email}`}>{person.email}</a><a href={tel(person.phone)}>{person.phone}</a></li>)}</ul>
     <p className="bodies-source">The DoSA page lists these officeholders without a date. Confirm before you rely on a name.</p>
-    <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Call the right desk" /><ul className="info-rows">{a.queries.map(row => <li key={row.topic}><span>{row.topic}</span><b>{row.phone}</b></li>)}</ul><Source href={a.queriesSource} label="DoSA contact page" /></div>
+    <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Academic affairs office" /><People people={a.doaa.people} /><p className="bodies-source">{a.doaa.note} <Ext href={a.doaa.source}>DOAA, IIT Kanpur</Ext></p></div>
+    <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Call the right desk" /><ul className="info-rows">{a.queries.map(row => <li key={row.topic}><span>{row.topic}</span><b>{row.phone}</b></li>)}</ul></div>
     <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Ombudsperson, appeals and rules" /><p className="bodies-source">{a.ombudsman}</p><LinkCards items={a.docs.map(doc => ({ title: doc.title, text: "PDF or page on the institute’s site.", href: doc.href, label: "Open" }))} /></div>
     <Gap title="Faculty advisors">We found no list of the Gymkhana’s faculty advisors or council advisors on the pages we could reach.</Gap>
-    <Source href={a.source} label="DoSA, IIT Kanpur" />
+    
   </BodiesShell>;
 }
 
@@ -171,14 +169,14 @@ export function HallOfFamePage({ view }: { view: "hub" | "awards" | "inter-iit" 
     {view === "awards" && <>
       <CampusSectionTitle eyebrow="" title="Institute Blues awardees" description={h.blues.note} />
       <ul className="info-rows">{h.blues.awardees.map(([name, year]) => <li key={`${name}${year}`}><span>{name}</span><b>{year}</b></li>)}</ul>
-      <Source href={h.blues.source} />
-      <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Convocation medals" description="Awarded to students at convocation. The institute publishes the lists as PDFs." /><LinkCards items={h.convocation.map(item => ({ title: item.title, text: "PDF from the Dean of Academic Affairs.", href: item.href, label: "Open list" }))} /><Source href={h.convocationSource} /></div>
+      
+      <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Convocation medals" description="Awarded to students at convocation. The institute publishes the lists as PDFs." /><LinkCards items={h.convocation.map(item => ({ title: item.title, text: "PDF from the Dean of Academic Affairs.", href: item.href, label: "Open list" }))} /></div>
       <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Student awards and honours" /><LinkCards items={[{ title: h.honours.title, text: "The institute’s running list of student congratulations.", href: h.honours.href, label: "Open list" }]} /></div>
     </>}
     {view === "inter-iit" && <>
       <CampusSectionTitle eyebrow="" title="Results we could confirm" />
       <ul className="info-rows">{h.badminton.map(item => <li key={item.text}><span>{item.text}</span><b>Badminton</b></li>)}</ul>
-      <Source href={h.badminton[0].source} label="Badminton, IIT Kanpur" />
+      
       <Gap title="Other sports">We found no Inter-IIT results for any other sport. Add them to <code>content/governance/content.json</code> once the Games &amp; Sports Council supplies them.</Gap>
     </>}
     {view === "general" && <Gap title="No results found">We found no General Championship results, years or positions on the institute pages we could reach.</Gap>}
@@ -199,7 +197,7 @@ export function ContactPage() {
     <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Support and offices" /><ContactList items={sup.support} /></div>
     <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Committees" />
       <ul className="info-contacts">{sup.pending.map(item => <li key={item.name}><b>{item.name}</b><span>{item.text}</span><Ext href={item.href}>{item.label}</Ext></li>)}</ul></div>
-    <Gap title="Check before you rely on a number">Institute pages sometimes disagree. We note where they do. Phone numbers were last compared on {checked}, and some offices list their lines differently.</Gap>
+    <Gap title="Check before you rely on a number">Institute pages sometimes disagree. We note where they do. Some offices list their lines differently.</Gap>
     <p className="bodies-source">Looking for a DoSA desk by topic? See <Link href="/administration">administration</Link>.</p>
   </BodiesShell>;
 }
@@ -224,7 +222,7 @@ export function WebTeamPage() {
   return <BodiesShell title="About this website" description="Spot something wrong or out of date? This is how the pages are kept." tabs={[]} crumbs={[{ label: "Home", href: "/" }, { label: "Web team" }]}>
     <div className="bodies-detail">
       <div className="info-lead"><h2>How it works</h2></div>
-      <div className="bodies-detail-copy"><p>Councils, clubs, cells, events, contacts and offices live in plain data files, not in the page code. Each fact shows its source and the date it was checked.</p><p>Clubs whose council we inferred, numbers that institute pages list differently, and sample text are all labelled on the pages.</p></div>
+      <div className="bodies-detail-copy"><p>Councils, clubs, cells, events, contacts and offices live in plain data files, not in the page code.</p><p>Clubs whose council we inferred, numbers that institute pages list differently, and sample text are all labelled on the pages.</p></div>
     </div>
     <Gap title="Report a mistake">The web team’s contact has not been set up. Until it is, tell the Gymkhana, naming the page and the correct source.</Gap>
   </BodiesShell>;

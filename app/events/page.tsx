@@ -11,7 +11,7 @@ export default function Page() {
   const items = content.items as CampusEntry[];
   const count = (status: string) => items.filter(item => item.status === status).length;
   const spotlight = items.find(item => item.status === "Announced");
-  return <CampusShell current="/events" title={content.title} eyebrow="Go where your interests take you" description={content.description} image="/content/gallery/images/antaragni.jpg" imageAlt="Antaragni festival artwork from IIT Kanpur" imageFit="contain" cta={{ label: "Browse the agenda", href: "#agenda" }}
+  return <CampusShell current="/events" title={content.title} eyebrow="Go where your interests take you" description={content.description} image="/content/images/gallery/antaragni.jpg" imageAlt="Antaragni festival artwork from IIT Kanpur" imageFit="contain" cta={{ label: "Browse the agenda", href: "#agenda" }}
     stats={[{ value: items.length, label: "Listings" }, { value: count("Announced"), label: "Announced" }, { value: count("Recurring"), label: "Recurring" }, { value: count("Past edition"), label: "Past editions" }]}>
     {spotlight && <article className="campus-spotlight" aria-labelledby="spotlight-title">
       <div className="campus-spotlight-media"><CampusMedia src={spotlight.image} alt={spotlight.imageAlt} fit={spotlight.imageFit} sizes="(max-width: 900px) 90vw, 40vw" label={spotlight.title} /></div>
@@ -26,7 +26,7 @@ export default function Page() {
       </div>
     </article>}
     <CampusSectionTitle id="agenda" eyebrow="The campus agenda" title="Find something to be part of" />
-    <div className="campus-note"><div><span>Plan with confidence</span><p>{content.notice}</p></div><small>Sources checked {content.verifiedOn}</small></div>
+    <div className="campus-note"><div><span>Plan with confidence</span><p>{content.notice}</p></div></div>
     <CampusList items={items} kind="events" searchLabel="Search events" showStatusFilter />
   </CampusShell>;
 }

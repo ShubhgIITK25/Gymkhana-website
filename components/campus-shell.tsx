@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Navigation } from "@/components/home-interactions";
 import { CampusMedia } from "@/components/campus-media";
+import { SectionTabs } from "@/components/section-tabs";
 import { SiteFooter } from "@/components/site-footer";
 import { ArrowIcon, CalendarIcon, CompassIcon, HeartIcon, ImageIcon, SparkIcon } from "@/components/icons";
 
@@ -22,11 +23,10 @@ export function CampusShell({ title, eyebrow, description, image, imageAlt, imag
   const more = [1, 2].map(step => pages[(index + step) % pages.length]);
   return <div className="campus-page" id="top">
     <a href="#campus-content" className="skip-link">Skip to content</a>
-    <Navigation alwaysVisible />
+    <Navigation />
     <main id="campus-content" className="campus-main">
       <div className="campus-hero">
         <div className="campus-hero-copy">
-          <div className="campus-breadcrumb"><Link href="/">Home</Link><span aria-hidden="true">/</span><span>Campus life</span></div>
           <span className="campus-eyebrow">{eyebrow}</span>
           <h1>{title}</h1><p>{description}</p>
           {cta && <a className="campus-button" href={cta.href}>{cta.label}<ArrowIcon /></a>}
@@ -34,7 +34,7 @@ export function CampusShell({ title, eyebrow, description, image, imageAlt, imag
         </div>
         <div className="campus-hero-image"><CampusMedia src={image} alt={imageAlt} fit={imageFit} sizes="(max-width: 900px) 100vw, 45vw" priority /><span>IIT KANPUR · CAMPUS LIFE</span></div>
       </div>
-      <div className="campus-tabs-wrap"><nav className="campus-tabs" aria-label="Campus life pages">{pages.map(({ label, href, Icon }) => <Link href={href} key={href} aria-current={current === href ? "page" : undefined}><Icon />{label}</Link>)}</nav></div>
+      <SectionTabs label="Campus life pages" current={current} items={pages.map(({ label, href, Icon }) => ({ label, href, icon: <Icon /> }))} />
       <div className="campus-body">
         {children}
         <aside className="campus-more" aria-label="Keep exploring">

@@ -15,7 +15,7 @@ const steps = [
 
 export default function Page() {
   const items = content.items as CampusEntry[];
-  return <CampusShell current="/initiatives" title={content.title} eyebrow="A campus that gives back" description={content.description} image="/content/gallery/images/prayas.png" imageAlt="Prayas Annual Day photograph from IITK DoRA" cta={{ label: "Explore programmes", href: "#programmes" }}
+  return <CampusShell current="/initiatives" title={content.title} eyebrow="A campus that gives back" description={content.description} image="/content/images/gallery/prayas.png" imageAlt="Prayas Annual Day photograph from IITK DoRA" cta={{ label: "Explore programmes", href: "#programmes" }}
     stats={[{ value: items.length, label: "Programmes" }, { value: new Set(items.map(item => item.category)).size, label: "Focus areas" }]}>
     <CampusSectionTitle id="programmes" eyebrow="People making a difference" title="Discover ways to contribute" description={content.notice} />
     <CampusList items={items} searchLabel="Search initiatives" columns={2} />

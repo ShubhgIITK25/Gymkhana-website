@@ -25,38 +25,45 @@
   "apex": [
    {
     "name": "Dhruv Misra",
-    "role": "President"
+    "role": "President",
+    "id": "president"
    },
    {
     "name": "Siddhant Jakhotiya",
-    "role": "Chairperson, Students’ Senate"
+    "role": "Chairperson, Students’ Senate",
+    "id": "senate-chairperson"
    }
   ],
   "councils": [
    {
     "name": "Hardik Agrawal",
     "role": "General Secretary, Science & Technology",
-    "council": "snt"
+    "council": "snt",
+    "id": "gs-snt"
    },
    {
     "name": "Lakshay Gupta",
     "role": "General Secretary, Media & Cultural",
-    "council": "mnc"
+    "council": "mnc",
+    "id": "gs-mnc"
    },
    {
     "name": "Utkarsh Gupta",
     "role": "General Secretary, UG Academics & Career",
-    "council": "anc"
+    "council": "anc",
+    "id": "gs-ug-anc"
    },
    {
     "name": "Yogesh Ram Gopal Singh",
     "role": "General Secretary, PG Academics & Career",
-    "council": "anc"
+    "council": "anc",
+    "id": "gs-pg-anc"
    },
    {
     "name": "Vaibhav Kadiyan",
     "role": "General Secretary, Games & Sports",
-    "council": "gns"
+    "council": "gns",
+    "id": "gs-gns"
    }
   ]
  },
@@ -153,43 +160,50 @@
     "role": "Dean of Student Affairs",
     "name": "Prof. Pratik Sen",
     "email": "dosa@iitk.ac.in",
-    "phone": "0512-679-7203"
+    "phone": "0512-679-7203",
+    "id": "dosa-dean"
    },
    {
     "role": "Associate Dean, Student Activities",
     "name": "Prof. Dipin S Pillai",
     "email": "adsa@iitk.ac.in",
-    "phone": "0512-679-6451"
+    "phone": "0512-679-6451",
+    "id": "dosa-associate-dean-activities"
    },
    {
     "role": "Associate Dean (Hall Affairs)",
     "name": "Prof. Suman Saurabh",
     "email": "adha@iitk.ac.in",
-    "phone": "0512-679-7779"
+    "phone": "0512-679-7779",
+    "id": "dosa-associate-dean-halls"
    },
    {
     "role": "Deputy Registrar (Student Affairs)",
     "name": "P. D. Anand",
     "email": "officer1_sa@iitk.ac.in",
-    "phone": "0512-679-6866"
+    "phone": "0512-679-6866",
+    "id": "dosa-deputy-registrar-1"
    },
    {
     "role": "Deputy Registrar (Student Affairs)",
     "name": "DC Mishra",
     "email": "officer2_sa@iitk.ac.in",
-    "phone": "0512-679-7249"
+    "phone": "0512-679-7249",
+    "id": "dosa-deputy-registrar-2"
    },
    {
     "role": "Hall Management Officer (Security)",
     "name": "Praveen",
     "email": "hmo_sec@iitk.ac.in",
-    "phone": "0512-679-6483"
+    "phone": "0512-679-6483",
+    "id": "dosa-hmo-security"
    },
    {
     "role": "Hall Management Officer (Medical)",
     "name": "Pawan Kumar Mishra",
     "email": "hmo_med@iitk.ac.in",
-    "phone": "0512-679-2518"
+    "phone": "0512-679-2518",
+    "id": "dosa-hmo-medical"
    }
   ],
   "ombudsman": "The DoSA page lists a Students’ Ombudsman panel: Prof. Sanjeev Sanghi (IIT Delhi) as Chairperson, Dr. Richa Verma (Govt. Leather Institute Kanpur) as Member, and the Liaison Officer of the Cell for SC/ST/OBC/PWD as Secretary.",
@@ -245,7 +259,23 @@
     "phone": "0512-679-6923"
    }
   ],
-  "queriesSource": "https://www.iitk.ac.in/dosa/contact-us"
+  "queriesSource": "https://www.iitk.ac.in/dosa/contact-us",
+  "doaa": {
+   "source": "https://www.iitk.ac.in/doaa/",
+   "note": "The DOAA page lists these officeholders without a date. Add phone and email when confirmed.",
+   "people": [
+    {
+     "id": "doaa-dean",
+     "role": "Dean, Academic Affairs",
+     "name": "Prof. Ashoke De"
+    },
+    {
+     "id": "doaa-associate-dean",
+     "role": "Associate Dean, Academic Affairs",
+     "name": "Prof. Abheejeet Mohapatra"
+    }
+   ]
+  }
  },
  "hall": {
   "blues": {

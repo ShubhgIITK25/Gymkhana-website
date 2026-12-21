@@ -1,5 +1,5 @@
 import type { NextConfig } from "next";
-import bodies from "./content/bodies/content.json";
+import bodies from "./public/content/bodies/content.json";
 
 const nextConfig: NextConfig = {
   async redirects() {

@@ -7,7 +7,7 @@ export const metadata: Metadata = { title: "Fests & Flagships" };
 
 export default function Page() {
   const items = content.items as CampusEntry[];
-  return <CampusShell current="/fests" title={content.title} eyebrow="The big campus occasions" description={content.description} image="/content/gallery/images/techkriti.jpg" imageAlt="Techkriti festival artwork from IIT Kanpur" imageFit="contain" cta={{ label: "Meet the festivals", href: "#flagships" }}
+  return <CampusShell current="/fests" title={content.title} eyebrow="The big campus occasions" description={content.description} image="/content/images/gallery/techkriti.jpg" imageAlt="Techkriti festival artwork from IIT Kanpur" imageFit="contain" cta={{ label: "Meet the festivals", href: "#flagships" }}
     stats={[{ value: items.length, label: "Flagship festivals" }, { value: new Set(items.map(item => item.category)).size, label: "Fields: culture, technology, sport" }]}>
     <CampusSectionTitle id="flagships" eyebrow="The flagships" title="Find your festival" description="Three different ways to experience the energy of campus. Dates and access details belong to each organizer’s current edition." />
     <CampusList items={items} kind="feature" searchLabel="Search festivals" />

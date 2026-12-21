@@ -11,7 +11,7 @@ const external = (href: string) => /^https?:/.test(href);
 
 export default function Page() {
   const items = content.items as CampusEntry[];
-  return <CampusShell current="/guide" title={content.title} eyebrow="Your starting point at IITK" description={content.description} image="/content/gallery/images/halls.jpg" imageAlt="IIT Kanpur halls of residence" cta={{ label: "Start the checklist", href: "#first-steps" }}
+  return <CampusShell current="/guide" title={content.title} eyebrow="Your starting point at IITK" description={content.description} image="/content/images/gallery/halls.jpg" imageAlt="IIT Kanpur halls of residence" cta={{ label: "Start the checklist", href: "#first-steps" }}
     stats={[{ value: content.checklist.length, label: "First steps" }, { value: items.length, label: "Official resources" }]}>
     <div className="campus-guide-layout" id="first-steps">
       <div className="campus-guide-intro"><CampusSectionTitle eyebrow="Settle in" title="Your first few steps" description="Keep the essentials close. Expand a step for the right official resource." /></div>
