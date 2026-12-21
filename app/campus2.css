@@ -213,3 +213,135 @@ nav.campus-tabs { position: relative; }
   .campus-hero .campus-stats { margin-top: 1.1rem; }
   .campus-breadcrumb { margin-bottom: 1rem; }
 }
+
+/* Science & Technology directory */
+[data-science] .campus-toolbar { margin-bottom: .5rem; }
+[data-science] .campus-search { max-width: none; }
+[data-science] .campus-filter-row { margin-bottom: 1rem; justify-content: flex-end; }
+.club-carousel { container-type: inline-size; }
+.club-scroll-tip { text-align: center; color: var(--c-muted); font-size: .9rem; }
+.club-stage {
+  position: relative;
+  height: 27rem;
+  overflow: clip;
+  perspective: 72rem;
+  touch-action: pan-y pinch-zoom;
+  user-select: none;
+  outline: none;
+}
+.club-slot {
+  position: absolute;
+  inset: 1rem 0;
+  margin: auto;
+  width: min(20rem, 76cqw);
+  transform: translateX(calc(var(--position) * min(104%, 46cqw)))
+    translateZ(calc(var(--depth) * -13rem)) rotateY(calc(var(--position) * -38deg));
+  transition: transform .58s cubic-bezier(.22,.72,.25,1), opacity .38s;
+}
+.club-slot[data-distance="1"] { filter: brightness(.86); }
+.club-slot[data-distance="2"] { filter: brightness(.6); }
+.club-slot:not([data-distance="0"],[data-distance="1"],[data-distance="2"]) {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .18s;
+}
+.club-turn {
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform .6s cubic-bezier(.2,.65,.25,1);
+}
+.club-turn[data-flipped="true"] { transform: rotateY(180deg); }
+.club-face {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.65rem;
+  border: 1px solid #859c83;
+  border-radius: 1.25rem;
+  background: linear-gradient(135deg,#214b41,#102d28);
+  color: #eee3bc;
+  backface-visibility: hidden;
+  box-shadow: 0 8px 18px #0002;
+  text-align: center;
+}
+.club-face::before {
+  content: "";
+  position: absolute;
+  inset: .48rem;
+  border: 1px solid currentColor;
+  opacity: .36;
+  border-radius: .82rem;
+  pointer-events: none;
+}
+[data-distance="0"] .club-front {
+  background: linear-gradient(145deg,#fffdf2,#eee1bd);
+  color: #143d35;
+  border-color: #c9b685;
+}
+.club-front:hover { text-decoration: none; }
+.club-index, .club-hint, .club-controls span {
+  font: 600 .82rem/1.3 ui-monospace, monospace;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+.club-index { display: flex; width: 100%; justify-content: space-between; }
+.club-seal {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 7rem;
+  aspect-ratio: 1;
+  border: 4px double currentColor;
+  border-radius: 50%;
+  font: italic 2.95rem/1 Georgia, serif;
+  letter-spacing: -.09em;
+  padding-right: .12em;
+}
+.club-seal::before {
+  content: "";
+  position: absolute;
+  inset: -.95rem;
+  background: repeating-conic-gradient(currentColor 0 1deg, transparent 1deg 4deg);
+  mask: radial-gradient(closest-side, transparent 86%, #000 87% 98%, transparent 99%);
+}
+.club-face strong {
+  font: 500 clamp(1.45rem, 4cqw, 2rem)/1.08 Georgia, serif;
+  letter-spacing: -.04em;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+.club-hint { display: flex; gap: .65rem; align-items: center; }
+.club-hint span { font: 1.5rem/1 sans-serif; }
+.club-back {
+  transform: rotateY(180deg);
+  gap: .6rem;
+  font-size: .98rem;
+  line-height: 1.4;
+  overflow-y: auto;
+}
+.club-back button { align-self: start; font-size: .9rem; }
+.club-back a { color: #15392f; background: #f5e7bf; padding: .65rem 1.25rem; border-radius: 2rem; font-weight: 600; }
+.club-controls { display: flex; justify-content: center; align-items: center; gap: 1.5rem; margin: .75rem 0 1.5rem; }
+.club-controls button {
+  border-radius: 50%;
+  border: 1px solid var(--c-line);
+  width: 3rem;
+  height: 3rem;
+  font-size: 1.5rem;
+  color: var(--c-text);
+  background: var(--c-surface);
+}
+.club-controls button:hover { background: var(--c-text); color: var(--c-surface); text-decoration: none; }
+@container (max-width: 32rem) {
+  .club-slot { transform: translateX(calc(var(--position) * 82%)) translateZ(calc(var(--depth) * -12rem)) rotateY(calc(var(--position) * -42deg)); }
+  .club-face { padding: 1.4rem 1.1rem; }
+  .club-back { font-size: .9rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .club-stage .club-slot, .club-turn { transition: none; }
+}

@@ -3,7 +3,8 @@
 import Link from "next/link";
 import { useId, useState } from "react";
 import { useSearchParams } from "next/navigation";
-import { ExternalIcon } from "@/components/icons";
+import { ClubCarousel } from "./club-carousel";
+import { ExternalIcon, SearchIcon } from "@/components/icons";
 import { clubs, councils, typeLabels, typePlurals, clubPath } from "@/lib/bodies";
 
 const typeKeys = Object.keys(typeLabels);
@@ -23,20 +24,25 @@ export function ClubsDirectory({ lockCouncil }: { lockCouncil?: string }) {
   const filtered = type !== "all" || needle !== "" || (!lockCouncil && council !== "all");
   const countType = (key: string) => pool.filter(club => (key === "all" || club.type === key) && (council === "all" || club.council === council)).length;
 
-  return <div className="campus-list bodies-directory">
+  const science = lockCouncil === "snt";
+  const singleType = science && pool.every(club => club.type === pool[0].type);
+
+  return <div className="campus-list bodies-directory" data-science={science || undefined}>
     <div className="campus-toolbar">
       <div className="campus-search"><label htmlFor={id}>Search clubs and teams</label>
-        <div className="campus-input"><input id={id} type="search" value={query} onChange={event => setQuery(event.target.value)} placeholder="Try robotics, music or chess" style={{ paddingLeft: 16 }} /></div></div>
+        <div className="campus-input"><SearchIcon width={20} height={20} /><input id={id} type="search" value={query} onChange={event => setQuery(event.target.value)} placeholder={science ? "Try robotics or astronomy" : "Try robotics, music or chess"} /></div></div>
       {!lockCouncil && <div className="campus-select"><label htmlFor={`${id}-c`}>Council</label>
         <select id={`${id}-c`} value={council} onChange={event => setCouncil(event.target.value)}><option value="all">All councils</option>{councils.map(c => <option key={c.slug} value={c.slug}>{c.short}</option>)}</select></div>}
     </div>
     <div className="campus-filter-row">
-      <div className="campus-filters" role="group" aria-label="Filter by type">
+      {!singleType && <div className="campus-filters" role="group" aria-label="Filter by type">
         {["all", ...typeKeys].map(key => <button type="button" key={key} aria-pressed={type === key} onClick={() => setType(key)}>{key === "all" ? "All" : typePlurals[key]}<small>{countType(key)}</small></button>)}
-      </div>
+      </div>}
       <p className="campus-result-count" role="status">{visible.length} {visible.length === 1 ? "result" : "results"}{filtered && <> · <button type="button" onClick={reset}>Clear filters</button></>}</p>
     </div>
-    <ul className="bodies-grid">{visible.map(club => {
+    {science ? (
+      visible.length > 0 && <ClubCarousel key={visible.map(club => club.id).join(",")} items={visible} />
+    ) : <ul className="bodies-grid">{visible.map(club => {
       const owner = councils.find(c => c.slug === club.council)!;
       return <li key={club.id} style={{ "--tone": owner.tone } as React.CSSProperties}>
         <Link href={clubPath(club)} className="bodies-card">
@@ -45,7 +51,7 @@ export function ClubsDirectory({ lockCouncil }: { lockCouncil?: string }) {
           {club.placement === "inferred" && <small>Council placement inferred</small>}
         </Link>
       </li>;
-    })}</ul>
+    })}</ul>}
     {visible.length === 0 && <div className="campus-empty"><h3>No matches</h3><p>{lockCouncil && pool.length === 0 ? "No clubs are listed for this council yet." : "Try another word or type."}</p>{filtered && <button type="button" onClick={reset}>Clear filters</button>}</div>}
     <p className="bodies-note"><ExternalIcon /> Each club page links to the institute’s own page for it.</p>
   </div>;
