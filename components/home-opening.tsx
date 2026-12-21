@@ -42,7 +42,7 @@ export function HomeOpening({ councilCount, festivalCount, clubCount, establishe
     <div className="hm-open-side">
       <p className="hm-context">The student government of IIT Kanpur. {councilCount} councils, {festivalCount} festivals and the programmes that make campus life.</p>
       <p className="hm-caption" aria-live="polite"><b>{current.label}</b><br />Photograph: {current.credit}. <Link href={current.href}>{current.action}</Link></p>
-      <Link className="hm-button" href="/events">Explore campus life</Link>
+      <Link className="hm-button" href="/events">Events and festivals</Link>
     </div>
     <a className="hm-more-btn" href="#hm-next" data-show={showMore || undefined} tabIndex={showMore ? 0 : -1} aria-hidden={showMore ? undefined : true}>
       <span className="hm-more-ring" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" strokeWidth="1.6"><circle className="hm-ring-line" cx="24" cy="24" r="22" pathLength="100" /><g className="hm-arrow"><path d="M24 15v18M16.5 26l7.5 7.5 7.5-7.5" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" /></g></svg></span>

@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { CampusMedia } from "@/components/campus-media";
 
-export type SliderPhoto = { id: string; title: string; category: string; credit: string; image: string; alt: string; imageFit?: "cover" | "contain" };
+export type SliderPhoto = { id: string; title: string; category: string; credit: string; source: string; image: string; alt: string; imageFit?: "cover" | "contain" };
 
 /** One photo in front, the next waiting on the right, the last one on the left, both tucked behind the front photo. */
 export function GallerySlider({ items, label = "Featured photographs" }: { items: readonly SliderPhoto[]; label?: string }) {

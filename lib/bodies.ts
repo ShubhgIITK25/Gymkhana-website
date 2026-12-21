@@ -18,3 +18,7 @@ export const clubsOf = (council: string) => clubs.filter(club => club.council ==
 export const clubFor = (council: string, slug: string) => clubs.find(club => club.council === council && club.slug === slug);
 export const clubPath = (club: Club) => `/${club.council}/clubs/${club.slug}`;
 export const verifiedOn = new Date(data.verifiedOn).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+
+/** Some descriptions only restate the council or the type. Those read as filler in a list. */
+const genericBlurb = /^(a|the) (club|team|society|wing|hobby group) (of|for)\b|^(a|the) .+ (club|team|society|wing|hobby group)\.$/i;
+export const clubBlurb = (club: Club) => (genericBlurb.test(club.description.trim()) ? "" : club.description);

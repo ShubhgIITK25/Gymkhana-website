@@ -35,7 +35,7 @@ const programme = events.items.slice(0, 4);
 const verified = new Date(events.verifiedOn).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
 
 export default function Home() {
-  return (<div className="hm">
+  return (<div className="hm" id="top">
 <a className="skip-link" href="#content">Skip to content</a>
 <Navigation />
 
@@ -43,7 +43,7 @@ export default function Home() {
 <HomeOpening councilCount={councils.length} festivalCount={fests.items.length} clubCount={bodies.clubs.length} established={governance.about.established} />
 
 <section id="hm-next" className="hm-sec hm-start" aria-labelledby="hm-start-h">
-<h2 id="hm-start-h">Start here</h2>
+<div className="hm-start-head"><h2 id="hm-start-h">Start here</h2><p>Four quick paths into student life, from raising a concern to finding the right person.</p></div>
 <ul>{startHere.map(item => <li key={item.href}><Link href={item.href}><b>{item.title}</b><span>{item.text}</span></Link></li>)}</ul>
 </section>
 
@@ -60,7 +60,7 @@ export default function Home() {
 <section className="hm-sec hm-bodies" aria-labelledby="hm-bodies-h">
 <div className="hm-bodies-head"><h2 id="hm-bodies-h">Four councils run student activities</h2><p>Pick the one that matches what you like to do, then ask about its clubs and teams.</p></div>
 <ul>{councils.map(council => <li key={council.id} style={{ "--tone": council.tone } as React.CSSProperties}><Link href={council.href}>
-<b>{council.title}</b><span>{council.description}</span><em>Explore {council.title}</em>
+<b>{council.title}</b><span>{council.description}</span><em>Open {council.title}</em>
 </Link></li>)}</ul>
 </section>
 
@@ -77,7 +77,7 @@ export default function Home() {
 <Avatar id={homeContent.presidentId} name={homeContent.presidentName} shape="portrait" />
 <div><h2 id="hm-president-h">A message from the president</h2>
 <blockquote><p>“{homeContent.presidentQuote}”</p><p>{homeContent.presidentBody}</p></blockquote>
-<p className="hm-sample">Sample text. The president’s own words will replace it.</p>
+<p className="hm-sample">Placeholder text. The President’s Office has not supplied a message for this site yet.</p>
 <Link className="hm-more" href="/presidents-office">Visit the President’s Office</Link></div>
 </section>
 
@@ -102,6 +102,6 @@ export default function Home() {
 <div className="hm-everyday"><h3>Everyday links</h3><ul>{everyday.map(({ href, title, text, Icon }) => <li key={href}><a href={href} rel="noopener noreferrer"><Icon /><span><b>{title}</b>{text}</span><ExternalIcon className="hm-ext" /></a></li>)}</ul></div>
 </section>
 </main>
-<SiteFooter note={<>Demo theme · Sample president’s message · <a href="https://www.iitk.ac.in/data/media/service-library.jpg" rel="noopener noreferrer">Library photograph courtesy of IIT Kanpur</a></>} />
+<SiteFooter note={<><a href="https://www.iitk.ac.in/data/media/service-library.jpg" rel="noopener noreferrer">Library photograph courtesy of IIT Kanpur</a></>} />
 </div>);
 }

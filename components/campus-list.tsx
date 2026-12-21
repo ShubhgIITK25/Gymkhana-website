@@ -30,26 +30,25 @@ function Entry({ item, kind, index }: { item: CampusEntry; kind: Kind; index: nu
   const sizes = kind === "cards" ? "(max-width: 760px) 90vw, (max-width: 1100px) 45vw, 30vw" : kind === "events" ? "(max-width: 760px) 90vw, 280px" : "(max-width: 900px) 90vw, 560px";
   const media = <div className="campus-card-image"><CampusMedia src={item.image} alt={item.imageAlt ?? item.title} fit={item.imageFit} sizes={sizes} label={item.title} /></div>;
   const head = <div className="campus-card-meta"><span className="campus-category">{item.category}</span><StatusBadge status={item.status} /></div>;
-  const source = null;
 
   if (kind === "events") {
     return <article className="campus-event">{media}
       <div className="campus-event-body">{head}<h3>{item.title}</h3><p>{item.description}</p><Meta item={item} /></div>
-      <div className="campus-event-side"><Cta item={item} />{source}</div>
+      <div className="campus-event-side"><Cta item={item} /></div>
     </article>;
   }
   if (kind === "feature") {
     return <article className="campus-feature" data-flip={index % 2 === 1 || undefined}>{media}
-      <div className="campus-feature-body"><span className="campus-index" aria-hidden="true">{String(index + 1).padStart(2, "0")}</span>{head}<h3>{item.title}</h3><p>{item.description}</p><Meta item={item} /><Cta item={item} />{source}</div>
+      <div className="campus-feature-body"><span className="campus-index" aria-hidden="true">{String(index + 1).padStart(2, "0")}</span>{head}<h3>{item.title}</h3><p>{item.description}</p><Meta item={item} /><Cta item={item} /></div>
     </article>;
   }
   if (!item.image) {
     return <article className="campus-card campus-card-plain" style={{ "--tone": toneFor(item.title) } as React.CSSProperties}>
-      <div className="campus-card-body"><span className="campus-card-chip" aria-hidden="true">{item.title.charAt(0)}</span>{head}<h3>{item.title}</h3><p>{item.description}</p><Cta item={item} />{source}</div>
+      <div className="campus-card-body"><span className="campus-card-chip" aria-hidden="true">{item.title.charAt(0)}</span>{head}<h3>{item.title}</h3><p>{item.description}</p><Cta item={item} /></div>
     </article>;
   }
   return <article className="campus-card">{media}
-    <div className="campus-card-body">{head}<h3>{item.title}</h3><p>{item.description}</p><Meta item={item} /><Cta item={item} />{source}</div>
+    <div className="campus-card-body">{head}<h3>{item.title}</h3><p>{item.description}</p><Meta item={item} /><Cta item={item} /></div>
   </article>;
 }
 

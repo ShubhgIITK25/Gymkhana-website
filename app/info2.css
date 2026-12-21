@@ -1,0 +1,457 @@
+/* info2 — interior design layer for governance, support and static information pages. Imported after campus2.css. */
+
+/* Opening: the bodies masthead already carries the editorial headline. Give info pages
+   a little more air and let long titles sit on two lines rather than three. */
+.bodies-page:has(.info-block) .bodies-mast {
+  padding-top: clamp(2.5rem, 5.5vw, 5.5rem);
+  padding-bottom: clamp(1.75rem, 3.5vw, 3rem);
+}
+.bodies-page:has(.info-block) .bodies-mast h1 {
+  max-width: 17ch;
+  font-size: clamp(2.6rem, 6.6vw, 7rem);
+}
+.bodies-page:has(.info-block) .campus-body {
+  padding-top: clamp(2.5rem, 5vw, 5rem);
+}
+
+/* Tabs: an editorial rule with an underline marker instead of a dark pill. */
+.bodies-page:has(.info-block) .campus-tabs-pill {
+  top: auto;
+  bottom: 0;
+  height: 2px;
+  border-radius: 0;
+  background: var(--c-accent);
+}
+.bodies-page:has(.info-block) .campus-tabs a {
+  border-radius: 0;
+  padding-inline: .15rem;
+  margin-inline: .75rem;
+  color: var(--c-muted);
+}
+.bodies-page:has(.info-block) .campus-tabs a[aria-current="page"],
+.bodies-page:has(.info-block) .campus-tabs:not([data-ready]) a[aria-current="page"] {
+  background: transparent;
+  color: var(--c-text);
+  font-weight: 650;
+}
+.dark-theme .bodies-page:has(.info-block) .campus-tabs a[aria-current="page"],
+.dark-theme .bodies-page:has(.info-block) .campus-tabs:not([data-ready]) a[aria-current="page"] {
+  background: transparent;
+  color: var(--c-text);
+}
+.bodies-page:has(.info-block) .campus-tabs a:not([aria-current="page"]):hover {
+  background: transparent;
+  color: var(--c-text);
+  text-decoration: underline;
+  text-decoration-thickness: .08em;
+  text-underline-offset: .25em;
+}
+.bodies-page:has(.info-block) .campus-tabs a:focus-visible {
+  outline: 2px solid var(--c-accent);
+  outline-offset: 3px;
+}
+
+/* Blocks: generous rhythm, separated by hairlines rather than boxes. */
+.info-block + .info-block {
+  margin-top: clamp(2.5rem, 5vw, 4.5rem);
+  padding-top: clamp(1.75rem, 3vw, 2.5rem);
+  border-top: 1px solid var(--c-line);
+}
+
+/* Asymmetric section head: title left, description right, aligned to the baseline. */
+.info-head {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  gap: .75rem clamp(1.5rem, 4vw, 4rem);
+  align-items: end;
+  margin-bottom: clamp(1.25rem, 2.5vw, 2rem);
+  scroll-margin-top: 8rem;
+}
+.info-head h2 {
+  margin: 0;
+  max-width: 17ch;
+  color: var(--c-text);
+  font-size: clamp(1.9rem, 4vw, 3.75rem);
+  line-height: 1;
+  letter-spacing: -.01em;
+}
+.info-head p {
+  max-width: 46ch;
+  margin: 0;
+  color: var(--c-muted);
+  font-size: clamp(1rem, 1.1vw, 1.15rem);
+  line-height: 1.5;
+}
+
+/* Prose and text links */
+.info-prose {
+  display: grid;
+  gap: .9rem;
+  max-width: 68ch;
+  color: var(--c-text);
+  font-size: clamp(1.05rem, 1.15vw, 1.2rem);
+  line-height: 1.6;
+}
+.info-prose p { margin: 0; }
+.info-prose a,
+.info-head a,
+.info-note a,
+.info-after a,
+.info-source a,
+.info-president a,
+.info-rows a,
+.info-contacts a,
+.info-forms a {
+  color: var(--c-text);
+  text-decoration: underline;
+  text-decoration-thickness: .07em;
+  text-underline-offset: .2em;
+}
+.info-prose a:hover,
+.info-note a:hover,
+.info-after a:hover,
+.info-source a:hover,
+.info-president a:hover,
+.info-rows a:hover,
+.info-contacts a:hover {
+  color: var(--c-accent);
+}
+.info-prose a:focus-visible,
+.info-note a:focus-visible,
+.info-after a:focus-visible,
+.info-source a:focus-visible,
+.info-index a:focus-visible,
+.info-more:focus-visible,
+.info-rows a:focus-visible,
+.info-contacts a:focus-visible,
+.info-roster a:focus-visible {
+  outline: 2px solid var(--c-accent);
+  outline-offset: 3px;
+}
+
+/* Contents index: numbered hairline rows, no card grid. */
+.info-index {
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--c-line);
+  list-style: none;
+}
+.info-index li { border-bottom: 1px solid var(--c-line); }
+.info-index a {
+  display: grid;
+  grid-template-columns: 2.75rem minmax(0, 1fr) auto;
+  gap: .25rem 1.25rem;
+  align-items: baseline;
+  padding: clamp(.9rem, 1.7vw, 1.35rem) .25rem;
+  color: var(--c-text);
+  text-decoration: none;
+}
+.info-index a:hover {
+  background: color-mix(in srgb, var(--c-accent) 6%, transparent);
+}
+.info-index a:hover .info-index-body b {
+  text-decoration: underline;
+  text-decoration-thickness: .07em;
+  text-underline-offset: .2em;
+}
+.info-index-num {
+  color: var(--c-muted);
+  font: 610 1rem/1.4 var(--display);
+  font-stretch: 78%;
+  font-variant-numeric: tabular-nums;
+}
+.info-index-body { display: grid; gap: .2rem; min-inline-size: 0; }
+.info-index-body b {
+  font: 610 clamp(1.35rem, 2.1vw, 1.9rem)/1.1 var(--display);
+  font-stretch: 78%;
+  color: var(--c-text);
+}
+.info-index-body > span {
+  max-inline-size: 62ch;
+  color: var(--c-muted);
+  font-size: .98rem;
+  line-height: 1.45;
+}
+.info-index-tail {
+  align-self: center;
+  color: var(--c-muted);
+  font-size: 1.1rem;
+  white-space: nowrap;
+}
+.info-index-tail svg { display: block; inline-size: 1.05rem; block-size: 1.05rem; }
+
+/* Masthead roster: names in rows, role right-aligned. */
+.info-roster {
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--c-line);
+  list-style: none;
+}
+.info-roster li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .35rem 1rem;
+  padding: .9rem .25rem;
+  border-bottom: 1px solid var(--c-line);
+}
+.info-roster .avatar { inline-size: 3rem; block-size: 3rem; }
+.info-roster-name {
+  flex: 1 1 14rem;
+  min-inline-size: 0;
+  color: var(--c-text);
+  font: 610 clamp(1.25rem, 1.7vw, 1.55rem)/1.15 var(--display);
+  font-stretch: 78%;
+  overflow-wrap: anywhere;
+}
+.info-roster-role {
+  color: var(--c-muted);
+  font-size: .98rem;
+  text-align: end;
+}
+
+/* Two-column facts and copy */
+.info-columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.8fr);
+  gap: clamp(1.75rem, 4vw, 4rem);
+  align-items: start;
+}
+.info-facts {
+  display: grid;
+  gap: 0;
+  margin: 0;
+  border-top: 1px solid var(--c-line);
+}
+.info-facts div {
+  display: grid;
+  gap: .25rem;
+  padding: .85rem 0;
+  border-bottom: 1px solid var(--c-line);
+}
+.info-facts dt { color: var(--c-muted); font-size: .9rem; }
+.info-facts dd {
+  margin: 0;
+  color: var(--c-text);
+  font-weight: 600;
+  font-size: 1.1rem;
+  overflow-wrap: anywhere;
+}
+
+/* Notes: an aside marked by a rule, not a rounded card. */
+.info-note {
+  max-width: 72ch;
+  padding: .2rem 0 .2rem 1.25rem;
+  border-left: 2px solid var(--c-accent);
+  color: var(--c-muted);
+}
+.info-note b {
+  display: block;
+  margin-bottom: .3rem;
+  color: var(--c-text);
+  font: 610 clamp(1.15rem, 1.5vw, 1.4rem)/1.15 var(--display);
+  font-stretch: 78%;
+}
+.info-note p { margin: 0; line-height: 1.55; }
+
+.info-source {
+  margin: .9rem 0 0;
+  color: var(--c-muted);
+  font-size: .9rem;
+  line-height: 1.5;
+}
+.info-source a { color: var(--c-muted); }
+.info-source a:hover { color: var(--c-text); }
+
+.info-more {
+  display: inline-block;
+  margin-top: .25rem;
+  color: var(--c-text);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-thickness: .07em;
+  text-underline-offset: .22em;
+}
+.info-more:hover { color: var(--c-accent); }
+.info-more svg { inline-size: .9em; block-size: .9em; margin-left: .25em; vertical-align: -.05em; }
+.info-after { max-width: 68ch; margin: 0; color: var(--c-muted); line-height: 1.55; }
+
+/* Pull quote and the preamble */
+.info-quote {
+  max-width: 60ch;
+  margin: 0;
+  padding-left: clamp(1rem, 2vw, 1.5rem);
+  border-left: 2px solid var(--c-accent);
+  color: var(--c-text);
+  font: 500 clamp(1.35rem, 2.3vw, 2.15rem)/1.25 var(--text);
+  text-wrap: balance;
+}
+
+/* President's office: portrait and copy sit side by side, no card chrome. */
+.info-president {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 8fr);
+  gap: clamp(1.75rem, 5vw, 5rem);
+  align-items: start;
+  margin-bottom: clamp(2rem, 4vw, 3.5rem);
+}
+.info-president-figure { margin: 0; display: grid; gap: .65rem; }
+.info-president-figure .avatar { max-inline-size: 14rem; }
+.info-president-figure figcaption { display: grid; gap: .1rem; }
+.info-president-figure b {
+  color: var(--c-text);
+  font: 610 1.35rem/1.15 var(--display);
+  font-stretch: 78%;
+}
+.info-president-figure span { color: var(--c-muted); font-size: .95rem; }
+.info-president-copy { display: grid; gap: .75rem; }
+.info-president blockquote {
+  display: grid;
+  gap: .9rem;
+  margin: 0;
+  padding: 0;
+}
+.info-president blockquote p { margin: 0; max-width: 54ch; color: var(--c-text); line-height: 1.5; }
+.info-president blockquote p:first-child {
+  font: 500 clamp(1.35rem, 2.3vw, 2.15rem)/1.25 var(--text);
+  text-wrap: balance;
+}
+
+/* Forms: hairline rows in two columns */
+.info-forms {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 clamp(1.5rem, 3vw, 3rem);
+  margin: 0 0 1rem;
+  padding: 0;
+  border-top: 1px solid var(--c-line);
+  list-style: none;
+  counter-reset: form;
+}
+.info-forms li {
+  display: flex;
+  gap: .75rem;
+  padding: .7rem 0;
+  border-bottom: 1px solid var(--c-line);
+  color: var(--c-text);
+  line-height: 1.4;
+  break-inside: avoid;
+}
+.info-forms li::before {
+  counter-increment: form;
+  content: counter(form, decimal-leading-zero);
+  flex: none;
+  color: var(--c-muted);
+  font: 610 .9rem/1.6 var(--display);
+  font-stretch: 78%;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Contacts and phone rows */
+.info-contacts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 clamp(1.5rem, 3vw, 3rem);
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--c-line);
+  list-style: none;
+}
+.info-contacts li {
+  display: flex;
+  flex-direction: column;
+  gap: .3rem;
+  padding: 1rem .25rem 1.1rem;
+  border: 0;
+  border-bottom: 1px solid var(--c-line);
+  border-radius: 0;
+  background: none;
+  overflow-wrap: anywhere;
+}
+.info-contacts b {
+  color: var(--c-text);
+  font: 610 clamp(1.3rem, 1.8vw, 1.6rem)/1.15 var(--display);
+  font-stretch: 78%;
+}
+.info-contacts span { color: var(--c-muted); }
+.info-contacts small { color: var(--c-muted); font-size: .88rem; }
+.info-contacts .avatar { margin-bottom: .2rem; }
+.info-contacts-emergency {
+  grid-template-columns: minmax(0, 1fr);
+  border-top-width: 2px;
+  border-top-color: var(--c-accent);
+}
+.info-contacts-emergency li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: .15rem 1.5rem;
+  align-items: baseline;
+  padding-block: 1.1rem;
+}
+.info-contacts-emergency b { grid-column: 1; }
+.info-contacts-emergency > li > span:not(.info-numbers) { grid-column: 1; }
+.info-contacts-emergency .info-numbers { grid-column: 2; grid-row: 1; justify-content: flex-end; }
+.info-contacts-emergency > li > a[href^="mailto:"] { grid-column: 1; }
+.info-contacts-emergency small { grid-column: 1 / -1; }
+
+.info-numbers {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .2rem 1.25rem;
+}
+.info-numbers a {
+  color: var(--c-text);
+  font: 610 clamp(1.35rem, 1.9vw, 1.7rem)/1.2 var(--display);
+  font-stretch: 78%;
+  font-variant-numeric: tabular-nums;
+  text-decoration: none;
+}
+.info-numbers a:hover { text-decoration: underline; text-decoration-thickness: .07em; text-underline-offset: .18em; }
+.info-contacts-emergency .info-numbers a { color: var(--c-accent); }
+
+.info-rows {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--c-line);
+  list-style: none;
+}
+.info-rows li {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1.5rem;
+  padding: .85rem .25rem;
+  border-bottom: 1px solid var(--c-line);
+  line-height: 1.45;
+}
+.info-rows li + li { border-top: 0; }
+.info-rows b {
+  color: var(--c-text);
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+  text-align: end;
+  white-space: nowrap;
+}
+
+@media (max-width: 900px) {
+  .info-head { grid-template-columns: minmax(0, 1fr); align-items: start; gap: .5rem; }
+  .info-head h2 { max-width: 20ch; }
+  .info-columns { grid-template-columns: minmax(0, 1fr); }
+  .info-president { grid-template-columns: minmax(0, 1fr); }
+  .info-president-figure .avatar { max-inline-size: 12rem; }
+  .info-contacts { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 600px) {
+  .info-head h2 { font-size: clamp(1.75rem, 9vw, 2.6rem); }
+  .info-index a { grid-template-columns: 1.9rem minmax(0, 1fr) auto; gap: .25rem .75rem; }
+  .info-index-tail { font-size: .95rem; }
+  .info-forms { grid-template-columns: minmax(0, 1fr); }
+  .info-roster-role { text-align: start; flex-basis: 100%; }
+  .info-rows li { gap: 1rem; }
+  .info-contacts-emergency li { grid-template-columns: minmax(0, 1fr); }
+  .info-contacts-emergency .info-numbers { grid-column: 1; grid-row: auto; justify-content: flex-start; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .info-index a { transition: none; }
+}

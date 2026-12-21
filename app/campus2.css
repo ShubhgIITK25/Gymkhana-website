@@ -259,3 +259,99 @@ nav.campus-tabs { position: relative; }
   .gslide[data-place="-1"] .gslide-frame { transform: translate(calc(-50% - 15%), -50%) scale(.8); }
 }
 @media (prefers-reduced-motion: reduce) { .gslide-frame, .gslider-arrow, .gslider-dots button { transition: none !important; } }
+
+/* ───────── Mobile navigation ───────── */
+.nav-links { display: flex; align-items: center; gap: 8px; }
+.nav-menu, .nav-mobile { display: none; }
+
+@media (max-width: 1000px) {
+  /* One compact bar: seal, theme, menu. The grouped links move into a panel. */
+  .site-nav {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: flex-start;
+    gap: .4rem;
+    height: 3.75rem;
+    padding: 0 clamp(.75rem, 2.5vw, 1.25rem);
+    text-align: left;
+  }
+  .site-nav .mark { display: inline-flex; margin-right: auto; }
+  .site-nav .nav-links { display: none; }
+  .theme-toggle { grid-column: auto; justify-self: auto; margin: 0; padding: .45rem .65rem; }
+  .theme-toggle-label { display: none; }
+  .nav-menu {
+    display: inline-flex;
+    align-items: center;
+    gap: .5rem;
+    padding: .55rem .75rem;
+    border: 1px solid #102f2c33;
+    border-radius: .4rem;
+    color: var(--ink);
+    font: 600 .9rem/1 Arial, Helvetica, sans-serif;
+  }
+  .nav-menu:hover { background: #102f2c0a; text-decoration: none; }
+  .nav-menu-bars { display: grid; gap: 4px; width: 1.05rem; }
+  .nav-menu-bars i { display: block; block-size: 2px; border-radius: 2px; background: currentColor; transition: transform 200ms, opacity 200ms; }
+  .nav-menu[aria-expanded="true"] .nav-menu-bars i:nth-child(1) { transform: translateY(6px) rotate(45deg); }
+  .nav-menu[aria-expanded="true"] .nav-menu-bars i:nth-child(2) { opacity: 0; }
+  .nav-menu[aria-expanded="true"] .nav-menu-bars i:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
+
+  .nav-mobile {
+    display: block;
+    position: absolute;
+    inset: 100% 0 auto;
+    max-block-size: calc(100svh - 3.75rem);
+    overflow-y: auto;
+    padding: .75rem clamp(.75rem, 2.5vw, 1.25rem) 1.5rem;
+    border-top: 1px solid #102f2c14;
+    background: #fffdf6;
+    color: var(--ink);
+    box-shadow: 0 18px 36px #102f2c24;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-.5rem);
+    pointer-events: none;
+    transition: opacity 200ms ease, transform 200ms ease, visibility 200ms;
+  }
+  .nav-mobile.is-open { opacity: 1; visibility: visible; transform: none; pointer-events: auto; }
+  .nav-mobile-home { display: block; padding: .7rem .25rem; border-bottom: 1px solid #102f2c14; font: 650 1.1rem/1.2 Arial, Helvetica, sans-serif; }
+  .nav-mobile-group { padding: .9rem .25rem 0; }
+  .nav-mobile-group p { margin: 0 0 .4rem; color: var(--accent); font: 700 .72rem/1.5 Arial, Helvetica, sans-serif; letter-spacing: .13em; text-transform: uppercase; }
+  .nav-mobile-links { display: grid; grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr)); gap: .1rem .9rem; }
+  .nav-mobile-links a { display: block; padding: .4rem 0; color: var(--ink); font-size: .98rem; }
+  .nav-mobile-links a:hover { color: var(--accent); text-decoration: underline; text-underline-offset: .2em; }
+  .nav-mobile-links a[aria-current="page"] { color: var(--accent); font-weight: 650; }
+
+  .dark-theme .nav-menu { border-color: #ffffff2e; color: var(--ink); }
+  .dark-theme .nav-menu:hover { background: #ffffff10; }
+  .dark-theme .nav-mobile { border-color: #ffffff18; background: #172a27; box-shadow: 0 18px 40px #0009; }
+  .dark-theme .nav-mobile-home { border-color: #ffffff20; }
+}
+
+@media (max-width: 420px) {
+  .nav-menu-label { display: none; }
+  .nav-menu { padding: .55rem .6rem; }
+  .theme-toggle { padding: .45rem .55rem; }
+}
+
+/* Slider arrows sit beside the active print instead of the page edges. */
+.gslider-arrow[data-dir="prev"] { left: max(.75rem, calc(50% - min(28rem, 39%) - 3.5rem)); }
+.gslider-arrow[data-dir="next"] { right: max(.75rem, calc(50% - min(28rem, 39%) - 3.5rem)); }
+@media (max-width: 700px) {
+  .gslider-arrow[data-dir="prev"] { left: .75rem; }
+  .gslider-arrow[data-dir="next"] { right: .75rem; }
+}
+
+/* Keep the sticky tab bar clear of the 72px desktop navbar. */
+@media (min-width: 1001px) {
+  .campus-tabs-wrap { top: 71px; }
+}
+
+/* On narrow phones keep the slider arrows clear of the photograph. */
+@media (max-width: 480px) {
+  .gslide-frame { inline-size: 74%; }
+  .gslider-arrow { inline-size: 2.4rem; block-size: 2.4rem; margin-top: -1.2rem; }
+  .gslider-arrow[data-dir="prev"] { left: .5rem; }
+  .gslider-arrow[data-dir="next"] { right: .5rem; }
+}

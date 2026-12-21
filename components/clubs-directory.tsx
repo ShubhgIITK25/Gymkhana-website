@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useId, useState } from "react";
 import { useSearchParams } from "next/navigation";
-import { clubs, councils, typeLabels, typePlurals, clubPath } from "@/lib/bodies";
+import { clubs, councils, typeLabels, typePlurals, clubBlurb, clubPath } from "@/lib/bodies";
 
 const typeKeys = Object.keys(typeLabels);
 
@@ -21,6 +21,7 @@ export function ClubsDirectory({ lockCouncil }: { lockCouncil?: string }) {
   const reset = () => { setType("all"); setQuery(""); if (!lockCouncil) setCouncil("all"); };
   const filtered = type !== "all" || needle !== "" || (!lockCouncil && council !== "all");
   const countType = (key: string) => pool.filter(club => (key === "all" || club.type === key) && (council === "all" || club.council === council)).length;
+  const owners = lockCouncil ? councils.filter(owner => owner.slug === lockCouncil) : councils;
 
   return <div className="campus-list bodies-directory">
     <div className="campus-toolbar">
@@ -33,19 +34,19 @@ export function ClubsDirectory({ lockCouncil }: { lockCouncil?: string }) {
       <div className="campus-filters" role="group" aria-label="Filter by type">
         {["all", ...typeKeys].map(key => <button type="button" key={key} aria-pressed={type === key} onClick={() => setType(key)}>{key === "all" ? "All" : typePlurals[key]}<small>{countType(key)}</small></button>)}
       </div>
-      <p className="campus-result-count" role="status">{visible.length} {visible.length === 1 ? "result" : "results"}{filtered && <> · <button type="button" onClick={reset}>Clear filters</button></>}</p>
+      <p className="campus-result-count" role="status">{visible.length} {visible.length === 1 ? "group" : "groups"}{filtered && <> · <button type="button" onClick={reset}>Clear filters</button></>}</p>
     </div>
-    {(lockCouncil ? [councils.find(c => c.slug === lockCouncil)!] : councils).map(owner => {
-      const group = visible.filter(club => club.council === owner.slug);
+    {owners.map(owner => {
+      const group = visible.filter(club => club.council === owner.slug).sort((a, b) => a.name.localeCompare(b.name));
       if (group.length === 0) return null;
       return <section key={owner.slug} className="bodies-group" style={{ "--tone": owner.tone } as React.CSSProperties} aria-labelledby={`group-${owner.slug}`}>
         {!lockCouncil && <div className="bodies-group-head"><h2 id={`group-${owner.slug}`}><Link href={`/${owner.slug}`}>{owner.name}</Link></h2><span>{group.length} {group.length === 1 ? "group" : "groups"}</span></div>}
-        <ul className="bodies-grid">{group.map(club => {
-          return <li key={club.id} style={{ "--tone": owner.tone } as React.CSSProperties}>
-        <Link href={clubPath(club)} className="bodies-card">
-          <span className="bodies-card-meta"><span>{typeLabels[club.type]}</span>{!lockCouncil && <span>{owner.short}</span>}</span>
-          <b>{club.name}</b><span className="bodies-card-text">{club.description}</span>
-          {club.placement === "inferred" && <small>Council placement inferred</small>}
+        <ul className="bodies-rows">{group.map(club => {
+          return <li key={club.id}>
+        <Link href={clubPath(club)} className="bodies-row">
+          <b>{club.name}</b>
+          <span className="bodies-row-text">{clubBlurb(club)}</span>
+          <span className="bodies-row-type">{typeLabels[club.type]}</span>
         </Link>
       </li>
         })}</ul>

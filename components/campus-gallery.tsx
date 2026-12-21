@@ -25,9 +25,9 @@ export function CampusGallery() {
     <div className="campus-gallery-grid" data-count={visible.length}>{visible.map((item, index) => <figure key={item.id}>
       <button type="button" className="campus-photo" aria-label={`Enlarge ${item.title}`} onClick={() => { setSelected(index); dialog.current?.showModal(); }}>
         <CampusMedia src={item.image} alt={item.alt} fit={item.imageFit} sizes={index === 0 ? "(max-width: 760px) 90vw, 66vw" : "(max-width: 760px) 90vw, 33vw"} label={item.title} />
-        <span className="campus-photo-caption"><small>{item.category}</small><b>{item.title}</b></span>
         <span className="campus-photo-zoom" aria-hidden="true">+</span>
       </button>
+      <figcaption className="campus-photo-caption"><small>{item.category}</small><b>{item.title}</b></figcaption>
     </figure>)}</div>
     {current && <dialog ref={dialog} className="campus-lightbox" aria-labelledby="photo-title" onClick={event => { if (event.target === event.currentTarget) dialog.current?.close(); }} onKeyDown={event => { if (event.key === "ArrowRight") { event.preventDefault(); move(1); } if (event.key === "ArrowLeft") { event.preventDefault(); move(-1); } }}>
       <div className="campus-lightbox-top"><span>{current.category} · {selected + 1} / {visible.length}</span><button type="button" autoFocus onClick={() => dialog.current?.close()} aria-label="Close photograph">Close ×</button></div>

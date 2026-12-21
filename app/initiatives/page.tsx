@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { CampusShell, CampusSectionTitle } from "@/components/campus-shell";
+import { CampusShell, CampusOpening, CampusSectionTitle } from "@/components/campus-shell";
 import { CampusList, type CampusEntry } from "@/components/campus-list";
 import { ArrowIcon } from "@/components/icons";
 import content from "@/content/initiatives/content.json";
@@ -15,14 +15,17 @@ const steps = [
 
 export default function Page() {
   const items = content.items as CampusEntry[];
-  return <CampusShell current="/initiatives" title={content.title} eyebrow="A campus that gives back" description={content.description} image="/content/images/gallery/prayas.png" imageAlt="Prayas Annual Day photograph from IITK DoRA" cta={{ label: "Explore programmes", href: "#programmes" }}
-    stats={[{ value: items.length, label: "Programmes" }, { value: new Set(items.map(item => item.category)).size, label: "Focus areas" }]}>
-    <CampusSectionTitle id="programmes" eyebrow="People making a difference" title="Discover ways to contribute" description={content.notice} />
+  const areas = new Set(items.map(item => item.category)).size;
+  return <CampusShell current="/initiatives" opening={
+    <CampusOpening variant="initiatives" title={content.title} description={content.description}
+      meta={<span>{items.length} programmes across {areas} focus areas</span>} />
+  }>
+    <CampusSectionTitle id="programmes" title="The programmes" description={content.notice} />
     <CampusList items={items} searchLabel="Search initiatives" columns={2} />
     <div className="campus-steps">
-      <CampusSectionTitle eyebrow="Getting involved" title="From curiosity to contribution" />
+      <CampusSectionTitle title="How to start" />
       <ol>{steps.map((step, index) => <li key={step.title}><span aria-hidden="true">{index + 1}</span><h3>{step.title}</h3><p>{step.text}</p></li>)}</ol>
     </div>
-    <div className="campus-feature-band campus-cta-band"><div><span className="campus-eyebrow">An idea for a better campus?</span><h2>Start a conversation.</h2><p>Share a suggestion or raise a concern with the Gymkhana through the Support &amp; Contact section.</p></div><Link className="campus-button" href="/grievances">Grievances &amp; feedback<ArrowIcon /></Link></div>
+    <div className="campus-feature-band campus-cta-band"><div><h2>Have an idea for campus?</h2><p>Share a suggestion or raise a concern with the Gymkhana through Grievances &amp; feedback.</p></div><Link className="campus-button" href="/grievances">Grievances &amp; feedback<ArrowIcon /></Link></div>
   </CampusShell>;
 }
