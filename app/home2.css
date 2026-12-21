@@ -219,3 +219,11 @@
 .hm .hm-feature { padding-bottom: 0; }
 .hm .hm-slider-host { background: transparent; font-family: var(--text); --edge: 0px; }
 .hm .hm-slider-host .gslider { margin-bottom: 0; }
+.hm .hm-links { padding-top: 0; }
+.hm .hm-links .hm-everyday { margin-top: 0; }
+
+/* Festivals inside the dark block */
+.hm .hm-programme.hm-fests .hm-fests-head p, .hm .hm-programme.hm-fests li p:not(.hm-fest-date) { color: #cdb9a4; }
+.hm .hm-programme.hm-fests .hm-fest-date { color: var(--peach); }
+.hm .hm-programme.hm-fests li a { color: var(--night-ink); }
+.hm .hm-programme.hm-fests a:focus-visible { outline-color: var(--peach); }
