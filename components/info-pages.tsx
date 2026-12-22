@@ -80,7 +80,10 @@ export function SenatePage() {
 export function CoshaPage() {
   const convener = leadersOfBody("cosha");
   return <BodiesShell title="COSHA" description="COSHA is listed under Hall Management on the Dean of Student Affairs page." tabs={govTabs} current="/cosha" crumbs={govCrumbs("COSHA")}>
-    {convener.length > 0 && <PositionGrid holders={convener} />}
+    {convener.map(person => <div key={person.id} className="info-president">
+      <Avatar id={person.id} name={person.name} shape="portrait" sizes="(max-width: 900px) 50vw, 20rem" />
+      <div><p className="info-name">{person.name}</p><p className="bodies-source">{person.title}, {person.unit}</p></div>
+    </div>)}
     <LinkCards items={[{ title: "COSHA on the student site", text: "The page the DoSA site links to.", href: "http://students.iitk.ac.in/ss/home/cosha-2/", label: "Open COSHA page" }, { title: "Hall management at DoSA", text: "Hall affairs, wardens and the Council of Wardens.", href: "https://www.iitk.ac.in/dosa/", label: "Open DoSA page" }]} />
   </BodiesShell>;
 }

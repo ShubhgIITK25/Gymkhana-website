@@ -365,7 +365,7 @@ nav.campus-tabs { position: relative; }
 .senator-groups { display: grid; gap: 2rem; margin-block-start: 1.25rem; }
 .senator-group h3 { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; margin: 0 0 .6rem; padding-block-start: .6rem; border-block-start: 2px solid var(--c-text); font: 610 1.3rem/1.2 var(--display); font-stretch: 78%; color: var(--c-text); }
 .senator-group h3 small { color: var(--c-muted); font: 500 .95rem var(--text); }
-.senator-group ul { margin: 0; padding: 0; list-style: none; columns: 3 15rem; column-gap: 2rem; }
+.senator-group ul { margin: 0; padding: 0; list-style: none; }
 .senator-group li { break-inside: avoid; padding-block: .3rem; border-block-end: 1px solid var(--c-line); }
 .campus-page .campus-body section.senator-group { padding: 0; margin: 0; }
 .campus-page .campus-body section.senator-group h3 { margin-inline: 0; }
