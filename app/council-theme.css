@@ -5,7 +5,7 @@
 /* Opening: council colour with ripple rings behind the photograph, echoing the club tiles */
 [data-council] .campus-hero {
   --c-text: #fff; --c-muted: #ffffffdb; --c-accent: #fff; --c-accent-ink: var(--tone); --c-line: #ffffff66;
-  background: repeating-radial-gradient(circle at 76% 52%, #fff0 0 2.4rem, #ffffff1a 2.4rem calc(2.4rem + 1px)), var(--tone); color: #fff;
+  background: var(--tone); color: #fff;
 }
 [data-council] .campus-hero h1, [data-council] .campus-hero-copy > p, [data-council] .campus-stats dt, [data-council] .campus-stats dd { color: #fff; }
 [data-council] .campus-hero-copy > p { color: #ffffffeb; }

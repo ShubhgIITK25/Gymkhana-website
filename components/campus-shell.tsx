@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Navigation } from "@/components/home-interactions";
-import { CampusMedia } from "@/components/campus-media";
+import { HeroArt, type HeroMotif } from "@/components/hero-art";
 import { SectionTabs } from "@/components/section-tabs";
 import { SiteFooter } from "@/components/site-footer";
 import { ArrowIcon, CalendarIcon, CompassIcon, HeartIcon, ImageIcon, SparkIcon } from "@/components/icons";
@@ -12,6 +12,9 @@ const pages = [
   { label: "Student guide", href: "/guide", Icon: CompassIcon, blurb: "Everything you need to settle in." },
   { label: "Gallery", href: "/gallery", Icon: ImageIcon, blurb: "Campus life through the lens." },
 ] as const;
+
+/** Each campus-life page has its own shape of photograph window. */
+const heroMotifs: Record<string, HeroMotif> = { "/events": "ticket", "/fests": "leaf", "/initiatives": "stack", "/guide": "circle", "/gallery": "film" };
 
 export type CampusStat = { value: string | number; label: string };
 
@@ -32,7 +35,7 @@ export function CampusShell({ title, eyebrow, description, image, imageAlt, imag
           {cta && <a className="campus-button" href={cta.href}>{cta.label}<ArrowIcon /></a>}
           {stats && <dl className="campus-stats">{stats.map(stat => <div key={stat.label}><dt>{stat.label}</dt><dd>{stat.value}</dd></div>)}</dl>}
         </div>
-        <div className="campus-hero-image"><CampusMedia src={image} alt={imageAlt} fit={imageFit} sizes="(max-width: 900px) 100vw, 45vw" priority /><span>IIT KANPUR · CAMPUS LIFE</span></div>
+        <HeroArt image={image} alt={imageAlt} fit={imageFit} motif={heroMotifs[current] ?? "arch"} />
       </div>
       <SectionTabs label="Campus life pages" current={current} items={pages.map(({ label, href, Icon }) => ({ label, href, icon: <Icon /> }))} />
       <div className="campus-body">

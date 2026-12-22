@@ -1,0 +1,74 @@
+/* Page banners: ripple rings, a photograph in a shaped window, a turning seal of text. Same peach, ink and brown as before. */
+.hero-art { --art-ink: #1a1a1a; --art-ring: #1a1a1a26; --art-back: #672f00; --art-cream: #fff8ee;
+  position: relative; inline-size: 100%; max-inline-size: 29rem; aspect-ratio: 1; justify-self: end; color: var(--art-ink); }
+[data-council] .hero-art { --art-ink: #fff; --art-ring: #ffffff2e; --art-back: #0000004d; }
+.campus-hero { overflow: hidden; }
+
+.hero-art .hero-rings { position: absolute; inset: -14%; inline-size: 128%; block-size: 128%; fill: none; stroke: var(--art-ring); stroke-width: .35; overflow: visible; pointer-events: none; animation: hero-grow 1400ms cubic-bezier(.2, .7, .2, 1) both; }
+.hero-art .hero-dial { position: absolute; inset: 0; inline-size: 100%; block-size: 100%; fill: none; stroke: var(--art-ink); opacity: 0; pointer-events: none; animation: hero-spin 90s linear infinite reverse; }
+.hero-art .hero-seal { position: absolute; inline-size: 40%; aspect-ratio: 1; inset: auto auto -7% -8%; z-index: 3; border-radius: 50%; background: var(--art-cream); box-shadow: 0 .6rem 1.2rem #3a1a0a40; pointer-events: none; }
+.hero-art .hero-seal-ring { position: absolute; inset: 0; inline-size: 100%; block-size: 100%; animation: hero-spin 42s linear infinite; }
+/* The emblem stays still; only the ring of text turns around it */
+.hero-art .hero-emblem { position: absolute; inset: 0; margin: auto; display: grid; place-items: center; inline-size: 52%; aspect-ratio: 1; border-radius: 50%; background: #fff; }
+.hero-art .hero-emblem img { inline-size: 94%; block-size: auto; }
+.hero-art .hero-seal text { fill: #1a1a1a; font: 610 15.5px var(--display); font-stretch: 78%; letter-spacing: .02em; }
+
+/* Frame: sized per motif; window and back share its shape */
+.hero-frame { position: absolute; inset-inline: 0; margin-inline: auto; inset-block: 0; margin-block: auto; border-radius: var(--shape, 1rem); }
+.hero-back, .hero-window { position: absolute; inset: 0; border-radius: inherit; }
+.hero-back { background: var(--art-back); transform: translate(.9rem, .9rem); animation: hero-slide 900ms 200ms cubic-bezier(.2, .7, .2, 1) both; }
+.hero-window { overflow: hidden; border: .45rem solid var(--art-cream); background: var(--art-cream); box-shadow: 0 1.1rem 2.2rem #3a1a0a40; animation: hero-open 1000ms cubic-bezier(.2, .7, .2, 1) both; }
+.hero-photo { position: absolute; inset: 0; }
+.hero-photo img { transition: transform 900ms cubic-bezier(.2, .7, .2, 1); }
+.hero-art:hover .hero-photo img { transform: scale(1.04); }
+
+.hero-art[data-motif="arch"] .hero-frame { --shape: 999px 999px 1rem 1rem; inline-size: 66%; block-size: 88%; }
+.hero-art[data-motif="circle"] .hero-frame { --shape: 50%; inline-size: 72%; block-size: 72%; }
+.hero-art[data-motif="circle"] .hero-dial { opacity: .7; }
+.hero-art[data-motif="circle"] .hero-seal { inset: 0; inline-size: 100%; background: none; box-shadow: none; }
+.hero-art[data-motif="circle"] .hero-seal text { fill: var(--art-ink); }
+.hero-art[data-motif="leaf"] .hero-frame { --shape: 5rem .4rem 5rem .4rem; inline-size: 78%; block-size: 80%; }
+.hero-art[data-motif="stack"] .hero-frame { --shape: .4rem; inline-size: 76%; block-size: 62%; }
+.hero-art[data-motif="stack"] .hero-back { transform: rotate(-6deg); background: var(--art-cream); box-shadow: 0 .6rem 1.4rem #3a1a0a33; }
+.hero-art[data-motif="stack"] .hero-frame::before { content: ""; position: absolute; inset: 0; border-radius: inherit; background: var(--art-back); transform: rotate(5deg); }
+
+/* Ticket: round notches cut into both long sides */
+.hero-art[data-motif="ticket"] .hero-frame { --shape: .6rem; inline-size: 92%; block-size: 64%; }
+.hero-art[data-motif="ticket"] :is(.hero-window, .hero-back) {
+  -webkit-mask: radial-gradient(circle 1.1rem at 0 50%, #0000 97%, #000) left / 51% 100% no-repeat, radial-gradient(circle 1.1rem at 100% 50%, #0000 97%, #000) right / 51% 100% no-repeat;
+          mask: radial-gradient(circle 1.1rem at 0 50%, #0000 97%, #000) left / 51% 100% no-repeat, radial-gradient(circle 1.1rem at 100% 50%, #0000 97%, #000) right / 51% 100% no-repeat; }
+.hero-art[data-motif="ticket"] .hero-window { box-shadow: none; }
+
+/* Film strip: dark strip with sprocket holes down both sides */
+.hero-art[data-motif="film"] .hero-frame { --shape: .5rem; inline-size: 62%; block-size: 86%; }
+.hero-art[data-motif="film"] .hero-window { border: 0; background: #1a1a1a; }
+.hero-art[data-motif="film"] .hero-photo { inset: .9rem 1.7rem; }
+.hero-art[data-motif="film"] .hero-window::before, .hero-art[data-motif="film"] .hero-window::after { content: ""; position: absolute; inset-block: .6rem; inline-size: .7rem; z-index: 2;
+  background: repeating-linear-gradient(to bottom, var(--art-cream) 0 .65rem, #0000 .65rem 1.2rem); border-radius: .12rem; }
+.hero-art[data-motif="film"] .hero-window::before { inset-inline-start: .5rem; }
+.hero-art[data-motif="film"] .hero-window::after { inset-inline-end: .5rem; }
+
+/* No photograph: the seal of text, with the institute's seal at its centre */
+.hero-art[data-motif="seal"] .hero-seal { inset: 7%; inline-size: 86%; z-index: 1; background: none; box-shadow: none; }
+.hero-art[data-motif="seal"] .hero-seal text { fill: var(--art-ink); }
+.hero-art[data-motif="seal"] .hero-emblem { inline-size: 40%; background: var(--art-cream); box-shadow: 0 .9rem 2rem #3a1a0a40, 0 0 0 .5rem var(--art-back); }
+[data-council] .hero-art[data-motif="seal"] .hero-emblem { box-shadow: 0 .9rem 2rem #00000059, 0 0 0 .5rem #ffffff40; }
+.hero-art[data-motif="seal"] .hero-seal text { font-size: 17px; }
+.hero-art[data-motif="seal"] .hero-dial { opacity: .7; }
+
+@keyframes hero-spin { to { transform: rotate(360deg); } }
+@keyframes hero-grow { from { transform: scale(.55); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes hero-open { from { clip-path: inset(100% 0 0 0); } to { clip-path: inset(0); } }
+@keyframes hero-slide { from { transform: translate(0, 0); opacity: 0; } }
+
+@media (max-width: 900px) {
+  .hero-art { max-inline-size: 22rem; justify-self: start; margin-block-start: 1.5rem; }
+  .hero-art:not([data-motif="circle"], [data-motif="seal"]) .hero-seal { inset: auto auto -4% 2%; inline-size: 34%; }
+  .hero-art .hero-rings { inset: -10%; inline-size: 120%; block-size: 120%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-rings, .hero-dial, .hero-seal-ring, .hero-back, .hero-window { animation: none; }
+  .hero-photo img { transition: none; }
+}
+
+/* On photo pages the seal is a cream sticker with dark text; on circle and seal pages it is a bare ring */
