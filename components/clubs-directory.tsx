@@ -22,10 +22,13 @@ export function ClubsDirectory({ lockCouncil, logos = {}, identities = {} }: { l
   const id = useId();
   const needle = query.trim().toLowerCase();
   const pool = lockCouncil ? clubs.filter(club => club.council === lockCouncil) : clubs;
-  const visible = pool.filter(club => (type === "all" || club.type === type) && (council === "all" || club.council === council) && `${club.name} ${club.description}`.toLowerCase().includes(needle));
-  const reset = () => { setType("all"); setQuery(""); if (!lockCouncil) setCouncil("all"); };
-  const filtered = type !== "all" || needle !== "" || (!lockCouncil && council !== "all");
   const countType = (key: string) => pool.filter(club => (key === "all" || club.type === key) && (council === "all" || club.council === council)).length;
+  // A type with no groups under the current council is not offered; if the chosen type vanishes, fall back to All.
+  const shownTypes = typeKeys.filter(key => countType(key) > 0);
+  const activeType = shownTypes.includes(type) ? type : "all";
+  const visible = pool.filter(club => (activeType === "all" || club.type === activeType) && (council === "all" || club.council === council) && `${club.name} ${club.description}`.toLowerCase().includes(needle));
+  const reset = () => { setType("all"); setQuery(""); if (!lockCouncil) setCouncil("all"); };
+  const filtered = activeType !== "all" || needle !== "" || (!lockCouncil && council !== "all");
 
   // Councils with carousel settings get the 3D card deck; the all-councils directory keeps the grid.
   const settings = directoryFor(lockCouncil);
@@ -40,8 +43,8 @@ export function ClubsDirectory({ lockCouncil, logos = {}, identities = {} }: { l
         <select id={`${id}-c`} value={council} onChange={event => setCouncil(event.target.value)}><option value="all">All councils</option>{councils.map(c => <option key={c.slug} value={c.slug}>{c.short}</option>)}</select></div>}
     </div>
     <div className="campus-filter-row">
-      {!singleType && <div className="campus-filters" role="group" aria-label="Filter by type">
-        {["all", ...typeKeys].map(key => <button type="button" key={key} aria-pressed={type === key} onClick={() => setType(key)}>{key === "all" ? "All" : typePlurals[key]}<small>{countType(key)}</small></button>)}
+      {!singleType && shownTypes.length > 1 && <div className="campus-filters" role="group" aria-label="Filter by type">
+        {["all", ...shownTypes].map(key => <button type="button" key={key} aria-pressed={activeType === key} onClick={() => setType(key)}>{key === "all" ? "All" : typePlurals[key]}<small>{countType(key)}</small></button>)}
       </div>}
       <p className="campus-result-count" role="status">{visible.length} {visible.length === 1 ? "result" : "results"}{filtered && <> · <button type="button" onClick={reset}>Clear filters</button></>}</p>
     </div>

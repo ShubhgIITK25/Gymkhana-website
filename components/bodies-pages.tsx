@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { Suspense } from "react";
 import { notFound } from "next/navigation";
-import { BodiesShell, CouncilPanels } from "@/components/bodies-shell";
+import { BodiesShell } from "@/components/bodies-shell";
+import { CouncilBlocks } from "@/components/council-blocks";
 import { ClubsDirectory } from "@/components/clubs-directory";
 import { CampusSectionTitle } from "@/components/campus-shell";
 import { GroupLogo } from "@/components/group-logo";
@@ -29,7 +30,7 @@ export function CouncilPage({ slug }: { slug: string }) {
     {list.length > 0 ? <Suspense fallback={null}><ClubsDirectory lockCouncil={slug} logos={allLogos(list.map(c => c.slug))} identities={identitiesFor(list.map(c => c.slug))} /></Suspense> : <p className="bodies-empty-note">Visit the <Ext href={council.site}>council’s own website</Ext> for its clubs, or ask the council’s General Secretary.</p>}
     {theme?.fest && <CouncilFest council={council.short} fest={theme.fest} photo={theme.festPhoto} />}
     {theme && theme.pictures.length > 0 && <CouncilPictures council={council.short} photos={theme.pictures} />}
-    <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Other councils" /><CouncilPanelsFor list={others.map(o => o.slug)} /></div>
+    <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Other councils" /><CouncilBlocks only={others.map(o => o.slug)} compact /></div>
   </BodiesShell>;
 }
 
@@ -64,9 +65,6 @@ function CouncilPictures({ council, photos }: { council: string; photos: Photo[]
   </section>;
 }
 
-function CouncilPanelsFor({ list }: { list: string[] }) {
-  return <ul className="bodies-panels bodies-panels-short">{councils.filter(c => list.includes(c.slug)).map(council => <li key={council.id} style={{ "--tone": council.tone } as React.CSSProperties}><Link href={`/${council.slug}`}><b>{council.short}</b><em>Open {council.short}</em></Link></li>)}</ul>;
-}
 
 export function ClubPage({ council: councilSlug, slug }: { council: string; slug: string }) {
   const council = councilBySlug(councilSlug);
@@ -137,7 +135,7 @@ export function ClubsIndex() {
 export function CouncilsIndex() {
   return <BodiesShell title="Four councils run student activities" description="Each council looks after a part of student life and the clubs, societies and teams that belong to it." current="/councils" image="/content/images/campus/kelkar-library.jpg" imageAlt="The P. K. Kelkar Library at IIT Kanpur" stats={[{ value: councils.length, label: "Councils" }, { value: bodies.clubs.length, label: "Groups listed" }, { value: cells.length, label: "Cells" }]} cta={{ label: "Meet the councils", href: "#council-list" }}>
     <CampusSectionTitle id="council-list" eyebrow="" title="Pick a council" />
-    <CouncilPanels />
+    <CouncilBlocks />
     <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Also at the Gymkhana" />
       <ul className="bodies-cells"><li><Link href="/cells"><b>Independent cells</b><span>Welfare, enterprise, journalism, outreach, policy and elections.</span><em>{cells.length} cells</em></Link></li><li><Link href="/clubs"><b>All clubs and teams</b><span>Search every group across the councils.</span><em>{bodies.clubs.length} groups</em></Link></li></ul></div>
     <Notice />

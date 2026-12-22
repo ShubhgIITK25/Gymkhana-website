@@ -9,16 +9,9 @@ import { SiteFooter } from "@/components/site-footer";
 import { ArrowIcon, BookIcon, ChatIcon, ExternalIcon, MailIcon, UsersIcon } from "@/components/icons";
 import homeContent from "@/content/home/content.json";
 import governance from "@/content/governance/content.json";
-import { bodies, clubFor, clubsOf } from "@/lib/bodies";
-import { themeFor } from "@/lib/council-themes";
+import { bodies } from "@/lib/bodies";
+import { CouncilBlocks } from "@/components/council-blocks";
 
-/** Three real groups shown on each council block (club slugs). Names come from bodies/content.json. */
-const councilExamples: Record<string, string[]> = {
-  snt: ["robotics-club", "pclub", "astronomy-club"],
-  mnc: ["music-club", "dramatics-club", "photography-club"],
-  gns: ["football", "chess-club", "cricket"],
-  anc: ["ug-academics-wing", "research-wing", "career-development-wing"],
-};
 import councils from "@/content/councils/content.json";
 import fests from "@/content/fests/content.json";
 import initiatives from "@/content/initiatives/content.json";
@@ -70,21 +63,7 @@ export default function Home() {
 
 <section className="hm-sec hm-bodies" aria-labelledby="hm-bodies-h">
 <div className="hm-bodies-head"><h2 id="hm-bodies-h">Four councils run student activities</h2><p>Pick the one that matches what you like to do, then ask about its clubs and teams.</p></div>
-<ul>{councils.map(council => {
-  const slug = council.href.replace("/", "");
-  const photo = themeFor(slug)?.hero;
-  const examples = (councilExamples[slug] ?? []).map(id => clubFor(slug, id)?.name).filter(Boolean);
-  return <li key={council.id} style={{ "--tone": council.tone } as React.CSSProperties}>
-    {photo && <Image className="hm-council-bg" src={photo.src} alt="" fill sizes="(max-width: 900px) 100vw, 40vw" />}
-    <Link href={council.href}>
-      <span className="hm-council-count"><b>{clubsOf(slug).length}</b> clubs, societies, teams and wings</span>
-      <b>{council.title}</b>
-      <span className="hm-council-desc">{council.description}</span>
-      <span className="hm-council-eg"><small>Includes</small>{examples.map(name => <i key={name}>{name}</i>)}</span>
-      <em>Explore council<span className="sr-only"> {council.title}</span><ArrowIcon /></em>
-    </Link>
-  </li>;
-})}</ul>
+<CouncilBlocks />
 </section>
 
 

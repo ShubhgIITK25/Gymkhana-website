@@ -71,14 +71,6 @@
 .hm .hm-bodies { padding-bottom: 0; }
 .hm .hm-bodies-head { display: grid; grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); gap: 2rem; align-items: end; margin-bottom: clamp(2rem, 5vw, 4.5rem); }
 .hm .hm-bodies-head p { color: var(--soft); max-inline-size: 36ch; }
-.hm .hm-bodies ul { display: flex; margin-inline: calc(var(--pad) * -1); min-block-size: clamp(26rem, 46vw, 40rem); }
-.hm .hm-bodies li { flex: 1 1 0; min-inline-size: 0; background: var(--tone); color: #fff; transition: flex-grow 480ms cubic-bezier(.23, 1, .32, 1); }
-.hm .hm-bodies li a { box-sizing: border-box; display: flex; flex-direction: column; justify-content: flex-end; gap: 1rem; block-size: 100%; padding: clamp(1.25rem, 2.4vw, 2.75rem); }
-.hm .hm-bodies li a:hover { text-decoration: none; }
-.hm .hm-bodies li b { font: 610 clamp(2rem, 3.5vw, 3.6rem)/1 var(--display); font-stretch: 78%; text-wrap: balance; overflow-wrap: normal; hyphens: none; }
-.hm .hm-bodies li span { max-inline-size: 30ch; font-size: 1.05rem; }
-.hm .hm-bodies li em { font-style: normal; font-weight: 650; text-decoration: underline; text-underline-offset: .22em; }
-.hm .hm-bodies a:focus-visible { outline-color: #fff; outline-offset: -6px; }
 
 /* Festivals */
 .hm .hm-fests-head { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: 2rem; align-items: end; margin-bottom: clamp(2rem, 5vw, 4.5rem); }
@@ -150,9 +142,6 @@
   .hm .hm-programme li a { grid-template-columns: minmax(0, 1fr); gap: .35rem; }
   .hm .hm-meta { text-align: start; }
   .hm .hm-bodies { padding-bottom: 0; }
-  .hm .hm-bodies ul { flex-direction: column; min-block-size: 0; }
-  .hm .hm-bodies li { flex: none; }
-  .hm .hm-bodies li a { min-block-size: 15rem; }
   .hm .hm-fests ul { grid-template-columns: minmax(0, 1fr); }
   .hm .hm-mark { aspect-ratio: 4 / 3; }
   .hm .hm-president img, .hm .hm-president .avatar { max-inline-size: 14rem; justify-self: start; }
@@ -238,41 +227,5 @@
 .hm .hm-fests li a { margin-top: .6rem; }
 .hm .hm-first-head { top: 5rem; }
 
-/* Home: council blocks. A block widens on hover, as before, but its content has a fixed width (the narrowest a block gets),
-   so nothing re-wraps while it resizes. */
-.hm .hm-bodies ul { --cpad: clamp(1.25rem, 2.4vw, 2.75rem); container-type: inline-size; min-block-size: clamp(34rem, 46vw, 42rem); }
-.hm .hm-bodies li { position: relative; overflow: hidden; isolation: isolate; }
-.hm .hm-bodies li:is(:hover, :focus-within) { flex-grow: 1.7; }
-.hm .hm-council-bg { object-fit: cover; z-index: -2; transition: transform 900ms cubic-bezier(.23, 1, .32, 1); }
-.hm .hm-bodies li:is(:hover, :focus-within) .hm-council-bg { transform: scale(1.06); }
-/* Council colour over the photograph; it thins on hover so the photograph shows through */
-.hm .hm-bodies li::after { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; transition: opacity 480ms ease;
-  background: linear-gradient(to top, var(--tone) 6%, color-mix(in srgb, var(--tone) 86%, transparent) 55%, color-mix(in srgb, var(--tone) 66%, transparent)); }
-.hm .hm-bodies li:is(:hover, :focus-within)::after { opacity: .82; }
-.hm .hm-bodies li a { position: relative; gap: .9rem; padding-inline: var(--cpad); }
-.hm .hm-bodies li a > * { inline-size: calc(21.2cqw - 2 * var(--cpad)); flex: none; }
-.hm .hm-council-count { margin-block-end: auto; max-inline-size: none; color: #ffffffe6; font-size: .95rem; line-height: 1.35; }
-.hm .hm-council-count b { display: block; color: #fff; font: 610 clamp(2.8rem, 4.4vw, 4.2rem)/.9 var(--display); font-stretch: 78%; font-variant-numeric: tabular-nums; }
-.hm .hm-bodies li b { font: 610 clamp(2rem, 3.5vw, 3.6rem)/1 var(--display); font-stretch: 78%; text-wrap: balance; overflow-wrap: normal; hyphens: none; }
-.hm .hm-bodies li .hm-council-count b { font-size: clamp(2.8rem, 4.4vw, 4.2rem); }
-.hm .hm-bodies li .hm-council-desc { min-block-size: 5.2rem; color: #fff; max-inline-size: none; }
-.hm .hm-council-eg { display: flex; flex-direction: column; gap: .15rem; padding-block-start: .8rem; border-top: 1px solid #ffffff59; font-size: .95rem; }
-.hm .hm-council-eg small { margin-block-end: .2rem; color: #ffffffd9; font-size: .85rem; }
-.hm .hm-council-eg i { font-style: normal; font-weight: 600; }
-.hm .hm-bodies li em { display: inline-flex; align-items: center; gap: .4rem; margin-block-start: .4rem; }
-.hm .hm-bodies li em svg { inline-size: 1.05rem; block-size: 1.05rem; transition: transform 300ms cubic-bezier(.23, 1, .32, 1); }
-.hm .hm-bodies li:is(:hover, :focus-within) em svg { transform: translateX(.35rem); }
-.hm .hm-council-credits { margin: .75rem 0 0; color: var(--soft); font-size: .8rem; }
-.hm .hm-council-credits a { text-decoration: underline; text-underline-offset: .2em; }
-@media (max-width: 900px) {
-  .hm .hm-bodies ul { container-type: normal; min-block-size: 0; }
-  .hm .hm-bodies li:is(:hover, :focus-within) { flex-grow: 0; }
-  .hm .hm-bodies li a { min-block-size: 24rem; }
-  .hm .hm-bodies li a > * { inline-size: auto; }
-  .hm .hm-bodies li .hm-council-desc { min-block-size: 0; }
-}
-@media (prefers-reduced-motion: reduce) { .hm .hm-council-bg, .hm .hm-bodies li::after, .hm .hm-bodies li em svg { transition: none; } }
-.hm .hm-bodies li a > em { inline-size: fit-content; max-inline-size: calc(21.2cqw - 2 * var(--cpad)); }
-@media (max-width: 900px) { .hm .hm-bodies li a > em { max-inline-size: none; } }
-.hm .hm-bodies li a > em { display: block; inline-size: auto; }
-.hm .hm-bodies li a > em svg { display: inline-block; vertical-align: -.15em; margin-inline-start: .4rem; }
+
+.hm .hm-bodies .cb-list { margin-inline: calc(var(--pad) * -1); }
