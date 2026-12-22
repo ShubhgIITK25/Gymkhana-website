@@ -1,0 +1,63 @@
+/* Dark theme, "Ember": warm espresso surfaces, cream text, peach for everything that acts.
+   The peach banners become a deep ember so the page opens without glare. Imported last so it can restate any earlier colour. */
+html.dark-theme { color-scheme: dark; --ember: #3e200f; --ember-glow: #7b3f1c; --peach-lit: #f2a878; --cream: #fff1e0; --cream-dim: #ebd5bd; }
+.dark-theme ::selection { background: var(--peach-lit); color: #1a1a1a; }
+
+/* Surfaces, text and lines: five clear steps, borders you can see */
+.dark-theme .campus-page {
+  --c-bg: #15100b; --c-surface: #211811; --c-soft: #2b2018; --c-text: #f6eadb; --c-muted: #d3c0aa; --c-line: #4d3d2f;
+  --c-accent: var(--peach-lit); --c-accent-ink: #1a1a1a; --c-deep: #0d0907;
+}
+.dark-theme .hm { --paper: #15100b; --ink: #f6eadb; --soft: #d3c0aa; --tint: #211811; --night: #0d0907; --brick: var(--peach-lit); }
+.dark-theme .hm .hm-button, .dark-theme .hm .hm-button:hover { color: #1a1a1a; }
+.dark-theme { --ink: #f6eadb; --paper: #15100b; --gold: var(--peach-lit); --accent: var(--peach-lit);
+  --hx-surface: #211811; --hx-soft: #1a130d; --hx-line: #4d3d2f; --hx-muted: #d3c0aa; --hx-deep: #0d0907; }
+.dark-theme body { background: #15100b; }
+.dark-theme .campus-toolbar input::placeholder { color: var(--c-muted); opacity: .78; }
+.dark-theme .campus-toolbar :is(input, select) { border-bottom-color: #a48c74; }
+.dark-theme .campus-toolbar :is(input, select):focus-visible { border-bottom-color: var(--peach-lit); }
+
+/* Navigation: it was still the old teal */
+.dark-theme .site-nav { background: #1a130df5; box-shadow: 0 1px 0 #ffffff14, 0 12px 30px #000a; }
+.dark-theme .nav-dropdown { background: #251b13; border-color: #4d3d2f; box-shadow: 0 16px 36px #000c; }
+.dark-theme .nav-dropdown a { color: #f6eadb; }
+.dark-theme .nav-dropdown a:hover, .dark-theme .nav-dropdown a:focus-visible { background: #ffffff12; color: var(--peach-lit); }
+.dark-theme .theme-toggle { border-color: #ffffff4d; }
+.dark-theme .theme-toggle:hover { background: #f6eadb; color: #1a1a1a; border-color: #f6eadb; }
+.dark-theme .skip-link { color: #1a1a1a; }
+.dark-theme .site-footer { border-top: 1px solid #3a2d22; }
+
+/* Page banners: ember instead of the bright peach slab, same layout and art */
+.dark-theme .campus-hero {
+  --c-text: var(--cream); --c-muted: var(--cream-dim); --c-accent: var(--peach-lit); --c-accent-ink: #1a1a1a; --c-line: #ffffff40;
+  background: radial-gradient(70% 120% at 82% 45%, var(--ember-glow) 0%, #7b3f1c00 70%), var(--ember); color: var(--cream);
+}
+.dark-theme .campus-hero :is(h1, .campus-stats dt, .campus-stats dd) { color: var(--cream); }
+.dark-theme .campus-hero-copy > p, .dark-theme .campus-breadcrumb { color: var(--cream-dim); }
+.dark-theme .campus-hero .campus-button-ghost { color: var(--cream); box-shadow: inset 0 0 0 2px var(--cream); }
+.dark-theme .campus-hero .campus-button-ghost:hover { background: var(--cream); color: #2a170c; }
+.dark-theme .hero-art { --art-ink: var(--cream); --art-ring: #ffffff2b; --art-back: var(--peach-lit); }
+.dark-theme [data-council] .campus-hero { background: color-mix(in srgb, var(--tone) 55%, #0f0a07); --c-accent-ink: color-mix(in srgb, var(--tone) 55%, #0f0a07); }
+.dark-theme [data-council] .hero-art { --art-ink: #fff; --art-ring: #ffffff2e; --art-back: #00000066; }
+.dark-theme [data-council] .campus-button-ghost:hover { color: color-mix(in srgb, var(--tone) 55%, #0f0a07); }
+
+/* Home: opening and the "Give time" section get the same ember */
+.dark-theme .hm .hm-open, .dark-theme .hm .hm-give { --on: var(--cream); color: var(--cream); background: radial-gradient(60% 90% at 78% 40%, var(--ember-glow) 0%, #7b3f1c00 70%), var(--ember); }
+.dark-theme .hm .hm-open :is(a, button):focus-visible, .dark-theme .hm .hm-give :is(a, .hm-more):focus-visible { outline-color: var(--cream); }
+.dark-theme .hm .hm-more-btn { color: var(--cream); }
+.dark-theme .hm .hm-more-ring::after { border-color: var(--cream); }
+.dark-theme .hm .hm-give { color: var(--cream); }
+
+/* Slider */
+.dark-theme .gslider { --sl-back: #e99b69; --sl-on: #1a1a1a; --sl-hover: #fff1e0; --sl-hover-on: #1a1a1a; --sl-ring: #ffffff12; }
+
+/* Placeholder portraits were a bright beige block */
+.dark-theme .avatar { background: #2b2018; color: #8a735c; }
+.dark-theme .hm .hm-president .avatar { background: #2b2018; }
+
+/* Leftovers from the old green palette */
+.dark-theme blockquote p, .dark-theme .hm .hm-president blockquote p:first-child { color: var(--cream); }
+.dark-theme .hm .hm-president blockquote p:last-child { color: var(--c-muted, #d3c0aa); }
+
+/* Logos with black backgrounds need an edge of their own */
+.dark-theme .emblem-disc { box-shadow: 0 0 0 2px #f6eadb66; }

@@ -1,382 +1,381 @@
 {
- "verifiedOn": "2026-12-21",
- "about": {
-  "established": 1962,
-  "text": "The Students’ Gymkhana is the students’ government organisation of IIT Kanpur. It was established in 1962 and aims to build leadership among students.",
-  "source": "https://iitk.ac.in/students-gymkhana",
-  "festivals": [
-   {
-    "name": "Antaragni",
-    "href": "https://antaragni.in/"
-   },
-   {
-    "name": "Techkriti",
-    "href": "https://techkriti.org/"
-   },
-   {
-    "name": "Udghosh",
-    "href": "https://udghosh.org.in/"
-   }
-  ]
- },
- "representatives": {
-  "source": "https://iitk.ac.in/students-gymkhana",
-  "note": "The institute’s Students’ Gymkhana page lists these representatives without a year or term. Check it for changes.",
-  "apex": [
-   {
-    "name": "Gaurav Yadav",
-    "role": "President",
-    "id": "president"
-   },
-   {
-    "name": "Siddhant Jakhotiya",
-    "role": "Chairperson, Students’ Senate",
-    "id": "senate-chairperson"
-   }
-  ],
-  "councils": [
-   {
-    "name": "Hardik Agrawal",
-    "role": "General Secretary, Science & Technology",
-    "council": "snt",
-    "id": "gs-snt"
-   },
-   {
-    "name": "Lakshay Gupta",
-    "role": "General Secretary, Media & Cultural",
-    "council": "mnc",
-    "id": "gs-mnc"
-   },
-   {
-    "name": "Utkarsh Gupta",
-    "role": "General Secretary, UG Academics & Career",
-    "council": "anc",
-    "id": "gs-ug-anc"
-   },
-   {
-    "name": "Yogesh Ram Gopal Singh",
-    "role": "General Secretary, PG Academics & Career",
-    "council": "anc",
-    "id": "gs-pg-anc"
-   },
-   {
-    "name": "Vaibhav Kadiyan",
-    "role": "General Secretary, Games & Sports",
-    "council": "gns",
-    "id": "gs-gns"
-   }
-  ]
- },
- "archive": [
-  {
-   "year": "2003–04",
-   "source": "https://www.iitk.ac.in/gymkhana/",
-   "note": "From the archived Gymkhana site, which lists the elected members for 2003–04.",
-   "people": [
-    {
-     "name": "Sanchit Singhal",
-     "role": "President"
-    },
-    {
-     "name": "Shantanu",
-     "role": "General Secretary, Cultural"
-    },
-    {
-     "name": "Anurag Agrawal",
-     "role": "General Secretary, Sports"
-    },
-    {
-     "name": "Abhinav Prateek",
-     "role": "General Secretary, Science & Technology"
-    },
-    {
-     "name": "Rohit Singh",
-     "role": "General Secretary, Films & Media"
-    }
-   ]
-  }
- ],
- "senate": {
-  "text": "The Students’ Senate is the main legislative and advisory body of the Students’ Gymkhana. It is made up of the executives and the senators elected from the general body of students. An older Gymkhana page counts 29 members: 5 executives and 24 senators.",
-  "source": "https://www.iitk.ac.in/gymkhana/senate.html"
- },
- "constitution": {
-  "preamble": "We, the Students of Indian Institute of Technology, Kanpur resolve to constitute a self governing democratic organization called Student’s Gymkhana and do hereby adopt this Constitution.",
-  "source": "https://www.iitk.ac.in/gymkhana/constitution.html",
-  "documents": [
-   {
-    "title": "Constitution of the Students’ Gymkhana",
-    "text": "The constitution itself.",
-    "href": "https://www.iitk.ac.in/gymkhana/constitution1.html"
-   },
-   {
-    "title": "Appendix I: Rules and Procedures of the Students’ Senate",
-    "text": "How the Senate works.",
-    "href": "https://www.iitk.ac.in/gymkhana/constitution%20APPENDIX1.html"
-   },
-   {
-    "title": "Appendix II: Financial affairs of the Gymkhana",
-    "text": "Rules and procedures for the Gymkhana’s money.",
-    "href": "https://www.iitk.ac.in/gymkhana/constitution%20APPENDIX2.html"
-   },
-   {
-    "title": "Statutes of the Institute",
-    "text": "PDF, from the DoSA page.",
-    "href": "https://www.iitk.ac.in/new/data/statutes.pdf"
-   },
-   {
-    "title": "Ordinances",
-    "text": "PDF, from the DoSA page.",
-    "href": "https://www.iitk.ac.in/new/data/ordinances_03.pdf"
-   },
-   {
-    "title": "Senate Manual (Institute Senate)",
-    "text": "PDF from the Dean of Academic Affairs. This is the Institute’s academic Senate, not the Students’ Senate.",
-    "href": "https://www.iitk.ac.in/doaa/data/Senate-Manual.pdf"
-   }
-  ],
-  "forms": [
-   {
-    "title": "Event Approval Form",
-    "href": "https://www.iitk.ac.in/dosa/data/forms/students-gymkhana-forms/Event-Approval-Form-SG_FS-01.pdf"
-   }
-  ],
-  "formsIndex": "https://www.iitk.ac.in/dosa/students-gymkhana-forms",
-  "formNames": [
-   "Consumable and Contingency Advance",
-   "Disbursement of Honorarium",
-   "Event Approval Form",
-   "Festival Account Direct Payment Form",
-   "Lecture Hall Booking",
-   "Pronite Event OAT Booking",
-   "Settlement of Temporary Advance",
-   "SG Direct Payment Form"
-  ]
- },
- "administration": {
-  "source": "https://www.iitk.ac.in/dosa/",
-  "people": [
-   {
-    "role": "Dean of Student Affairs",
-    "name": "Prof. Pratik Sen",
-    "email": "dosa@iitk.ac.in",
-    "phone": "0512-679-7203",
-    "id": "dosa-dean",
-    "website": "https://iitk.ac.in/pratik-sen"
-   },
-   {
-    "role": "Associate Dean, Student Activities",
-    "name": "Prof. Dipin S Pillai",
-    "email": "adsa@iitk.ac.in",
-    "phone": "0512-679-6451",
-    "id": "dosa-associate-dean-activities",
-    "website": "https://iitk.ac.in/che/dipinsp.htm"
-   },
-   {
-    "role": "Associate Dean (Hall Affairs)",
-    "name": "Prof. Suman Saurabh",
-    "email": "adha@iitk.ac.in",
-    "phone": "0512-679-7779",
-    "id": "dosa-associate-dean-halls",
-    "website": "https://iitk.ac.in/suman-saurabh"
-   },
-   {
-    "role": "Deputy Registrar (Student Affairs)",
-    "name": "P. D. Anand",
-    "email": "officer1_sa@iitk.ac.in",
-    "phone": "0512-679-6866",
-    "id": "dosa-deputy-registrar-1"
-   },
-   {
-    "role": "Deputy Registrar (Student Affairs)",
-    "name": "DC Mishra",
-    "email": "officer2_sa@iitk.ac.in",
-    "phone": "0512-679-7249",
-    "id": "dosa-deputy-registrar-2"
-   },
-   {
-    "role": "Hall Management Officer (Security)",
-    "name": "Praveen",
-    "email": "hmo_sec@iitk.ac.in",
-    "phone": "0512-679-6483",
-    "id": "dosa-hmo-security"
-   },
-   {
-    "role": "Hall Management Officer (Medical)",
-    "name": "Pawan Kumar Mishra",
-    "email": "hmo_med@iitk.ac.in",
-    "phone": "0512-679-2518",
-    "id": "dosa-hmo-medical"
-   }
-  ],
-  "ombudsman": "The DoSA page lists a Students’ Ombudsman panel: Prof. Sanjeev Sanghi (IIT Delhi) as Chairperson, Dr. Richa Verma (Govt. Leather Institute Kanpur) as Member, and the Liaison Officer of the Cell for SC/ST/OBC/PWD as Secretary.",
-  "docs": [
-   {
-    "title": "Students’ Ombudsperson",
-    "href": "https://www.iitk.ac.in/dosa/data/Students-Ombudsperson.pdf"
-   },
-   {
-    "title": "Appeals Committee",
-    "href": "https://www.iitk.ac.in/dosa/data/Appeals-committe.pdf"
-   },
-   {
-    "title": "Council of Wardens",
-    "href": "https://www.iitk.ac.in/dosa/data/councel-of-wardens-13-10-2026.pdf"
-   },
-   {
-    "title": "Anti-Ragging Committee 2026",
-    "href": "https://www.iitk.ac.in/dosa/data/anti-ragging2026-14-07-26.pdf"
-   },
-   {
-    "title": "Students’ Medical Insurance FAQ",
-    "href": "https://www.iitk.ac.in/dosa/data/Student_Medical_Insurance_FAQ-05-08-24.pdf"
-   },
-   {
-    "title": "DoSA office orders",
-    "href": "https://www.iitk.ac.in/new/office-orders-dosa-office"
-   }
-  ],
-  "queries": [
-   {
-    "topic": "Students’ Gymkhana and festival queries",
-    "phone": "0512-679-6922"
-   },
-   {
-    "topic": "New Student Activity Centre (SAC)",
-    "phone": "0512-679-6924"
-   },
-   {
-    "topic": "Student insurance",
-    "phone": "0512-679-6899"
-   },
-   {
-    "topic": "Scholarships",
-    "phone": "0512-679-6187"
-   },
-   {
-    "topic": "Hostel accommodation",
-    "phone": "0512-679-6865 / 6452"
-   },
-   {
-    "topic": "Mess establishment charges",
-    "phone": "0512-679-6923"
-   }
-  ],
-  "queriesSource": "https://www.iitk.ac.in/dosa/contact-us",
-  "doaa": {
-   "source": "https://www.iitk.ac.in/doaa/",
-   "note": "The DOAA page lists these officeholders without a date. Add phone and email when confirmed.",
-   "people": [
-    {
-     "id": "doaa-dean",
-     "website": "https://home.iitk.ac.in/~ashoke/",
-     "role": "Dean, Academic Affairs",
-     "name": "Prof. Ashoke De"
-    },
-    {
-     "id": "doaa-associate-dean",
-     "website": "https://iitk.ac.in/abheejeet-mohapatra",
-     "role": "Associate Dean, Academic Affairs",
-     "name": "Prof. Abheejeet Mohapatra"
-    }
-   ]
-  }
- },
- "hall": {
-  "blues": {
-   "source": "https://iitk.ac.in/pes/institute-blues-awardees",
-   "note": "The institute’s list gives names and years only. It does not say which sport or what the award is for.",
-   "awardees": [
-    [
-     "Ashish Milindd Ganvir",
-     2013
-    ],
-    [
-     "Brijesh Kumar Yadav",
-     2013
-    ],
-    [
-     "Veer Singh Meena",
-     2014
-    ],
-    [
-     "Namita Bhatia",
-     2014
-    ],
-    [
-     "Mohit Gupta",
-     2014
-    ],
-    [
-     "Parth Ranjan",
-     2014
-    ],
-    [
-     "Aaditya Ranade",
-     2015
-    ],
-    [
-     "Maitrey Verma",
-     2016
-    ],
-    [
-     "Mutyala Devi",
-     2016
-    ],
-    [
-     "Mendraguthi Surya Prakash",
-     2017
-    ],
-    [
-     "Anisha Thomas",
-     2017
-    ],
-    [
-     "Sagar Batra",
-     2018
-    ],
-    [
-     "Arshil Abbas Naqvi",
-     2019
-    ],
-    [
-     "N Ajay Chandra",
-     2020
-    ],
-    [
-     "Soumarup Bhattacharyya",
-     2021
+  "verifiedOn": "2026-12-21",
+  "about": {
+    "established": 1962,
+    "text": "The Students’ Gymkhana is the students’ government organisation of IIT Kanpur. It was established in 1962 and aims to build leadership among students.",
+    "source": "https://iitk.ac.in/students-gymkhana",
+    "festivals": [
+      {
+        "name": "Antaragni",
+        "href": "https://antaragni.in/"
+      },
+      {
+        "name": "Techkriti",
+        "href": "https://techkriti.org/"
+      },
+      {
+        "name": "Udghosh",
+        "href": "https://udghosh.org.in/"
+      }
     ]
-   ]
   },
-  "convocation": [
-   {
-    "title": "President’s Gold Medal",
-    "href": "https://www.iitk.ac.in/doaa/data/awards/PGM.pdf"
-   },
-   {
-    "title": "Director’s Gold Medal",
-    "href": "https://www.iitk.ac.in/doaa/data/awards/DGM.pdf"
-   }
+  "archive": [
+    {
+      "year": "Institute page listing (no year shown)",
+      "source": "https://iitk.ac.in/students-gymkhana",
+      "note": "The institute’s Students’ Gymkhana page lists these people without a year or term. Kept for the record; the current office holders are in people.json.",
+      "people": [
+        {
+          "name": "Gaurav Yadav",
+          "role": "President",
+          "id": "president"
+        },
+        {
+          "name": "Siddhant Jakhotiya",
+          "role": "Chairperson, Students’ Senate",
+          "id": "senate-chairperson"
+        },
+        {
+          "name": "Hardik Agrawal",
+          "role": "General Secretary, Science & Technology",
+          "council": "snt",
+          "id": "gs-snt"
+        },
+        {
+          "name": "Lakshay Gupta",
+          "role": "General Secretary, Media & Cultural",
+          "council": "mnc",
+          "id": "gs-mnc"
+        },
+        {
+          "name": "Utkarsh Gupta",
+          "role": "General Secretary, UG Academics & Career",
+          "council": "anc",
+          "id": "gs-ug-anc"
+        },
+        {
+          "name": "Yogesh Ram Gopal Singh",
+          "role": "General Secretary, PG Academics & Career",
+          "council": "anc",
+          "id": "gs-pg-anc"
+        },
+        {
+          "name": "Vaibhav Kadiyan",
+          "role": "General Secretary, Games & Sports",
+          "council": "gns",
+          "id": "gs-gns"
+        }
+      ]
+    },
+    {
+      "year": "2003–04",
+      "source": "https://www.iitk.ac.in/gymkhana/",
+      "note": "From the archived Gymkhana site, which lists the elected members for 2003–04.",
+      "people": [
+        {
+          "name": "Sanchit Singhal",
+          "role": "President"
+        },
+        {
+          "name": "Shantanu",
+          "role": "General Secretary, Cultural"
+        },
+        {
+          "name": "Anurag Agrawal",
+          "role": "General Secretary, Sports"
+        },
+        {
+          "name": "Abhinav Prateek",
+          "role": "General Secretary, Science & Technology"
+        },
+        {
+          "name": "Rohit Singh",
+          "role": "General Secretary, Films & Media"
+        }
+      ]
+    }
   ],
-  "convocationSource": "https://www.iitk.ac.in/doaa/awards-medals",
-  "honours": {
-   "title": "Student Awards & Honours",
-   "href": "https://www.iitk.ac.in/doaa/student-awards-honours"
+  "senate": {
+    "text": "The Students’ Senate is the main legislative and advisory body of the Students’ Gymkhana. It is made up of the executives, the office holders of the Senate and the senators elected from each programme and batch.",
+    "source": "https://www.iitk.ac.in/gymkhana/senate.html"
   },
-  "badminton": [
-   {
-    "text": "Silver medal for the girls’ team at Inter IIT 2019.",
-    "source": "https://iitk.ac.in/badminton"
-   },
-   {
-    "text": "Gold for the girls’ team and silver for the boys’ team at Udghosh 2019.",
-    "source": "https://iitk.ac.in/badminton"
-   },
-   {
-    "text": "Bronze at Sportech 2019.",
-    "source": "https://iitk.ac.in/badminton"
-   }
-  ]
- }
+  "constitution": {
+    "preamble": "We, the Students of Indian Institute of Technology, Kanpur resolve to constitute a self governing democratic organization called Student’s Gymkhana and do hereby adopt this Constitution.",
+    "source": "https://www.iitk.ac.in/gymkhana/constitution.html",
+    "documents": [
+      {
+        "title": "Constitution of the Students’ Gymkhana",
+        "text": "The constitution itself.",
+        "href": "https://www.iitk.ac.in/gymkhana/constitution1.html"
+      },
+      {
+        "title": "Appendix I: Rules and Procedures of the Students’ Senate",
+        "text": "How the Senate works.",
+        "href": "https://www.iitk.ac.in/gymkhana/constitution%20APPENDIX1.html"
+      },
+      {
+        "title": "Appendix II: Financial affairs of the Gymkhana",
+        "text": "Rules and procedures for the Gymkhana’s money.",
+        "href": "https://www.iitk.ac.in/gymkhana/constitution%20APPENDIX2.html"
+      },
+      {
+        "title": "Statutes of the Institute",
+        "text": "PDF, from the DoSA page.",
+        "href": "https://www.iitk.ac.in/new/data/statutes.pdf"
+      },
+      {
+        "title": "Ordinances",
+        "text": "PDF, from the DoSA page.",
+        "href": "https://www.iitk.ac.in/new/data/ordinances_03.pdf"
+      },
+      {
+        "title": "Senate Manual (Institute Senate)",
+        "text": "PDF from the Dean of Academic Affairs. This is the Institute’s academic Senate, not the Students’ Senate.",
+        "href": "https://www.iitk.ac.in/doaa/data/Senate-Manual.pdf"
+      }
+    ],
+    "forms": [
+      {
+        "title": "Event Approval Form",
+        "href": "https://www.iitk.ac.in/dosa/data/forms/students-gymkhana-forms/Event-Approval-Form-SG_FS-01.pdf"
+      }
+    ],
+    "formsIndex": "https://www.iitk.ac.in/dosa/students-gymkhana-forms",
+    "formNames": [
+      "Consumable and Contingency Advance",
+      "Disbursement of Honorarium",
+      "Event Approval Form",
+      "Festival Account Direct Payment Form",
+      "Lecture Hall Booking",
+      "Pronite Event OAT Booking",
+      "Settlement of Temporary Advance",
+      "SG Direct Payment Form"
+    ]
+  },
+  "administration": {
+    "source": "https://www.iitk.ac.in/dosa/",
+    "people": [
+      {
+        "role": "Dean of Student Affairs",
+        "name": "Prof. Pratik Sen",
+        "email": "dosa@iitk.ac.in",
+        "phone": "0512-679-7203",
+        "id": "dosa-dean",
+        "website": "https://iitk.ac.in/pratik-sen"
+      },
+      {
+        "role": "Associate Dean, Student Activities",
+        "name": "Prof. Dipin S Pillai",
+        "email": "adsa@iitk.ac.in",
+        "phone": "0512-679-6451",
+        "id": "dosa-associate-dean-activities",
+        "website": "https://iitk.ac.in/che/dipinsp.htm"
+      },
+      {
+        "role": "Associate Dean (Hall Affairs)",
+        "name": "Prof. Suman Saurabh",
+        "email": "adha@iitk.ac.in",
+        "phone": "0512-679-7779",
+        "id": "dosa-associate-dean-halls",
+        "website": "https://iitk.ac.in/suman-saurabh"
+      },
+      {
+        "role": "Deputy Registrar (Student Affairs)",
+        "name": "P. D. Anand",
+        "email": "officer1_sa@iitk.ac.in",
+        "phone": "0512-679-6866",
+        "id": "dosa-deputy-registrar-1"
+      },
+      {
+        "role": "Deputy Registrar (Student Affairs)",
+        "name": "DC Mishra",
+        "email": "officer2_sa@iitk.ac.in",
+        "phone": "0512-679-7249",
+        "id": "dosa-deputy-registrar-2"
+      },
+      {
+        "role": "Hall Management Officer (Security)",
+        "name": "Praveen",
+        "email": "hmo_sec@iitk.ac.in",
+        "phone": "0512-679-6483",
+        "id": "dosa-hmo-security"
+      },
+      {
+        "role": "Hall Management Officer (Medical)",
+        "name": "Pawan Kumar Mishra",
+        "email": "hmo_med@iitk.ac.in",
+        "phone": "0512-679-2518",
+        "id": "dosa-hmo-medical"
+      }
+    ],
+    "ombudsman": "The DoSA page lists a Students’ Ombudsman panel: Prof. Sanjeev Sanghi (IIT Delhi) as Chairperson, Dr. Richa Verma (Govt. Leather Institute Kanpur) as Member, and the Liaison Officer of the Cell for SC/ST/OBC/PWD as Secretary.",
+    "docs": [
+      {
+        "title": "Students’ Ombudsperson",
+        "href": "https://www.iitk.ac.in/dosa/data/Students-Ombudsperson.pdf"
+      },
+      {
+        "title": "Appeals Committee",
+        "href": "https://www.iitk.ac.in/dosa/data/Appeals-committe.pdf"
+      },
+      {
+        "title": "Council of Wardens",
+        "href": "https://www.iitk.ac.in/dosa/data/councel-of-wardens-13-10-2026.pdf"
+      },
+      {
+        "title": "Anti-Ragging Committee 2026",
+        "href": "https://www.iitk.ac.in/dosa/data/anti-ragging2026-14-07-26.pdf"
+      },
+      {
+        "title": "Students’ Medical Insurance FAQ",
+        "href": "https://www.iitk.ac.in/dosa/data/Student_Medical_Insurance_FAQ-05-08-24.pdf"
+      },
+      {
+        "title": "DoSA office orders",
+        "href": "https://www.iitk.ac.in/new/office-orders-dosa-office"
+      }
+    ],
+    "queries": [
+      {
+        "topic": "Students’ Gymkhana and festival queries",
+        "phone": "0512-679-6922"
+      },
+      {
+        "topic": "New Student Activity Centre (SAC)",
+        "phone": "0512-679-6924"
+      },
+      {
+        "topic": "Student insurance",
+        "phone": "0512-679-6899"
+      },
+      {
+        "topic": "Scholarships",
+        "phone": "0512-679-6187"
+      },
+      {
+        "topic": "Hostel accommodation",
+        "phone": "0512-679-6865 / 6452"
+      },
+      {
+        "topic": "Mess establishment charges",
+        "phone": "0512-679-6923"
+      }
+    ],
+    "queriesSource": "https://www.iitk.ac.in/dosa/contact-us",
+    "doaa": {
+      "source": "https://www.iitk.ac.in/doaa/",
+      "note": "The DOAA page lists these officeholders without a date. Add phone and email when confirmed.",
+      "people": [
+        {
+          "id": "doaa-dean",
+          "website": "https://home.iitk.ac.in/~ashoke/",
+          "role": "Dean, Academic Affairs",
+          "name": "Prof. Ashoke De"
+        },
+        {
+          "id": "doaa-associate-dean",
+          "website": "https://iitk.ac.in/abheejeet-mohapatra",
+          "role": "Associate Dean, Academic Affairs",
+          "name": "Prof. Abheejeet Mohapatra"
+        }
+      ]
+    }
+  },
+  "hall": {
+    "blues": {
+      "source": "https://iitk.ac.in/pes/institute-blues-awardees",
+      "note": "The institute’s list gives names and years only. It does not say which sport or what the award is for.",
+      "awardees": [
+        [
+          "Ashish Milindd Ganvir",
+          2013
+        ],
+        [
+          "Brijesh Kumar Yadav",
+          2013
+        ],
+        [
+          "Veer Singh Meena",
+          2014
+        ],
+        [
+          "Namita Bhatia",
+          2014
+        ],
+        [
+          "Mohit Gupta",
+          2014
+        ],
+        [
+          "Parth Ranjan",
+          2014
+        ],
+        [
+          "Aaditya Ranade",
+          2015
+        ],
+        [
+          "Maitrey Verma",
+          2016
+        ],
+        [
+          "Mutyala Devi",
+          2016
+        ],
+        [
+          "Mendraguthi Surya Prakash",
+          2017
+        ],
+        [
+          "Anisha Thomas",
+          2017
+        ],
+        [
+          "Sagar Batra",
+          2018
+        ],
+        [
+          "Arshil Abbas Naqvi",
+          2019
+        ],
+        [
+          "N Ajay Chandra",
+          2020
+        ],
+        [
+          "Soumarup Bhattacharyya",
+          2021
+        ]
+      ]
+    },
+    "convocation": [
+      {
+        "title": "President’s Gold Medal",
+        "href": "https://www.iitk.ac.in/doaa/data/awards/PGM.pdf"
+      },
+      {
+        "title": "Director’s Gold Medal",
+        "href": "https://www.iitk.ac.in/doaa/data/awards/DGM.pdf"
+      }
+    ],
+    "convocationSource": "https://www.iitk.ac.in/doaa/awards-medals",
+    "honours": {
+      "title": "Student Awards & Honours",
+      "href": "https://www.iitk.ac.in/doaa/student-awards-honours"
+    },
+    "badminton": [
+      {
+        "text": "Silver medal for the girls’ team at Inter IIT 2019.",
+        "source": "https://iitk.ac.in/badminton"
+      },
+      {
+        "text": "Gold for the girls’ team and silver for the boys’ team at Udghosh 2019.",
+        "source": "https://iitk.ac.in/badminton"
+      },
+      {
+        "text": "Bronze at Sportech 2019.",
+        "source": "https://iitk.ac.in/badminton"
+      }
+    ]
+  }
 }

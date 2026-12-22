@@ -356,3 +356,25 @@ nav.campus-tabs { position: relative; }
   .campus-result-count { padding-block-end: .5rem; }
 }
 @media (prefers-reduced-motion: reduce) { .campus-filters.campus-filters.campus-filters button::after { transition: none; } }
+
+/* Office holders and senators */
+.person-card-note { margin: 0; color: var(--c-muted); font-size: .9rem; }
+.position-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr)); gap: 1.5rem 1rem; margin: 0; padding: 0; list-style: none; }
+.position { display: grid; align-content: start; gap: .7rem; }
+.position-title { margin: 0; padding-block-start: .6rem; border-block-start: 2px solid var(--c-text); font: 610 1.15rem/1.2 var(--display); font-stretch: 78%; color: var(--c-text); }
+.senator-groups { display: grid; gap: 2rem; margin-block-start: 1.25rem; }
+.senator-group h3 { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; margin: 0 0 .6rem; padding-block-start: .6rem; border-block-start: 2px solid var(--c-text); font: 610 1.3rem/1.2 var(--display); font-stretch: 78%; color: var(--c-text); }
+.senator-group h3 small { color: var(--c-muted); font: 500 .95rem var(--text); }
+.senator-group ul { margin: 0; padding: 0; list-style: none; columns: 3 15rem; column-gap: 2rem; }
+.senator-group li { break-inside: avoid; padding-block: .3rem; border-block-end: 1px solid var(--c-line); }
+.campus-page .campus-body section.senator-group { padding: 0; margin: 0; }
+.campus-page .campus-body section.senator-group h3 { margin-inline: 0; }
+.council-leaders { margin-block-end: clamp(2.5rem, 5vw, 4.5rem); }
+/* Apex executives and General Secretaries: bigger cards, two to a row */
+.position-grid[data-large] { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem 1.5rem; }
+.position-grid[data-large] .position-title { font-size: 1.4rem; }
+.position-grid[data-large] .person-card { gap: 2.25rem; padding: 1.5rem; }
+.position-grid[data-large] .avatar[data-shape="card"] { inline-size: 10rem; }
+.position-grid[data-large] .person-card h3 { font-size: 2.1rem; }
+.position-grid[data-large] .person-card-role { font-size: 1.15rem; }
+@media (max-width: 700px) { .position-grid[data-large] { grid-template-columns: minmax(0, 1fr); } .position-grid[data-large] .avatar[data-shape="card"] { inline-size: 6.5rem; } .position-grid[data-large] .person-card h3 { font-size: 1.6rem; } }

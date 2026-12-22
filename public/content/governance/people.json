@@ -1,0 +1,388 @@
+{
+ "_about": "Office holders and senators of the Students’ Gymkhana. Everything the site shows about them comes from this file. Edit a name, add a person or move a senator to another batch here; no code changes are needed. Keep each id unique and unchanged: a photo saved in images/people/ named after the id (for example president.jpg) appears on its own.",
+ "term": "2026-27",
+ "strength": 51,
+ "source": {
+  "title": "Draft Minutes of the 1st (Regular) Meeting of the Students’ Senate, 2026-27",
+  "held": "2026-08-08"
+ },
+ "groups": {
+  "apex": "Apex executives",
+  "council": "Council General Secretaries",
+  "senate": "Senate officers",
+  "convener": "Conveners"
+ },
+ "officers": [
+  {
+   "id": "president",
+   "name": "Gourav Yadav",
+   "title": "President",
+   "unit": "Students’ Gymkhana",
+   "group": "apex"
+  },
+  {
+   "id": "senate-chairperson",
+   "name": "Aarnav Gupta",
+   "title": "Chairperson",
+   "unit": "Students’ Senate",
+   "group": "apex"
+  },
+  {
+   "id": "gs-ug-anc",
+   "name": "Adwaaiit Pande",
+   "title": "General Secretary (UG)",
+   "unit": "Academics & Career Council",
+   "group": "council",
+   "council": "anc"
+  },
+  {
+   "id": "gs-pg-anc",
+   "name": "Animesh Kumar Soni",
+   "title": "General Secretary (PG)",
+   "unit": "Academics & Career Council",
+   "group": "council",
+   "council": "anc"
+  },
+  {
+   "id": "gs-snt",
+   "name": "Aayush Jhawar",
+   "title": "Officiating General Secretary",
+   "unit": "Science & Technology Council",
+   "group": "council",
+   "council": "snt"
+  },
+  {
+   "id": "gs-mnc",
+   "name": "Prathvi Rathore",
+   "title": "Officiating General Secretary",
+   "unit": "Media & Cultural Council",
+   "group": "council",
+   "council": "mnc"
+  },
+  {
+   "id": "gs-gns",
+   "name": "Vedant Shekhar Tiwari",
+   "title": "Officiating General Secretary",
+   "unit": "Games & Sports Council",
+   "group": "council",
+   "council": "gns"
+  },
+  {
+   "id": "senate-parliamentarian",
+   "name": "Daksh Nandan",
+   "title": "Parliamentarian",
+   "unit": "Students’ Senate",
+   "group": "senate"
+  },
+  {
+   "id": "senate-finance-convenor",
+   "name": "Rajat",
+   "title": "Finance Convenor",
+   "unit": "Students’ Senate",
+   "group": "senate"
+  },
+  {
+   "id": "cosha-convener",
+   "name": "Avinav Alankar",
+   "title": "Convener",
+   "unit": "CoSHA",
+   "group": "convener",
+   "body": "cosha"
+  },
+  {
+   "id": "pgsac-convener",
+   "name": "Aditi Saxena",
+   "title": "Convener",
+   "unit": "PG-SAC",
+   "group": "convener"
+  },
+  {
+   "id": "coca-convener",
+   "name": "Khush Maheshwari",
+   "title": "Convener",
+   "unit": "CoCA",
+   "group": "convener"
+  }
+ ],
+ "batches": [
+  {
+   "id": "phd-y25",
+   "filter": "Y25",
+   "label": "PhD Y25",
+   "full": "Senator PhD Y25 (including MSc-PhD Y23)"
+  },
+  {
+   "id": "phd-y24",
+   "filter": "Y24",
+   "label": "PhD Y24",
+   "full": "Senator PhD Y24 (including MSc-PhD Y22)"
+  },
+  {
+   "id": "phd-y23",
+   "filter": "Y23",
+   "label": "PhD Y23 and earlier",
+   "full": "Senator PhD Y23 and earlier batches (including MSc-PhD Y21)"
+  },
+  {
+   "id": "msr",
+   "filter": "MSR",
+   "label": "MSR",
+   "full": "Senator MSR"
+  },
+  {
+   "id": "msc-y25",
+   "filter": "Y25",
+   "label": "MSc Y25",
+   "full": "Senator MSc Y25 (including MSc-PhD Y25)"
+  },
+  {
+   "id": "two-year-y25",
+   "filter": "Y25",
+   "label": "MBA, MDes and other two-year programmes Y25",
+   "full": "Senator MBA, MDes and other two-year programmes Y25"
+  },
+  {
+   "id": "mtech-y25",
+   "filter": "Y25",
+   "label": "M.Tech (2 Year) Y25",
+   "full": "Senator M.Tech (2 Year) Y25"
+  },
+  {
+   "id": "mtech-y24",
+   "filter": "Y24",
+   "label": "M.Tech (2 Year) Y24",
+   "full": "Senator M.Tech (2 Year) Y24"
+  },
+  {
+   "id": "btbs-y25",
+   "filter": "Y25",
+   "label": "BT/BS Y25",
+   "full": "Senator BT/BS Y25"
+  },
+  {
+   "id": "btbs-y24",
+   "filter": "Y24",
+   "label": "BT/BS Y24",
+   "full": "Senator BT/BS Y24"
+  },
+  {
+   "id": "btbs-y23",
+   "filter": "Y23",
+   "label": "BT/BS Y23",
+   "full": "Senator BT/BS Y23"
+  },
+  {
+   "id": "btbs-y22",
+   "filter": "Y22",
+   "label": "BT/BS, Double Major, MT, MS, MBA, MDes Y22",
+   "full": "Senator BT/BS-Double Major/MT/MS/MBA/MDes Y22"
+  }
+ ],
+ "senators": [
+  {
+   "id": "senator-sourov-paul",
+   "name": "Sourov Paul",
+   "batch": "phd-y25"
+  },
+  {
+   "id": "senator-srinjoy-sarkar",
+   "name": "Srinjoy Sarkar",
+   "batch": "phd-y25"
+  },
+  {
+   "id": "senator-vivek-kumar",
+   "name": "Vivek Kumar",
+   "batch": "phd-y25"
+  },
+  {
+   "id": "senator-avanish-pandey",
+   "name": "Avanish Pandey",
+   "batch": "phd-y25"
+  },
+  {
+   "id": "senator-sharad-yadav",
+   "name": "Sharad Yadav",
+   "batch": "phd-y24"
+  },
+  {
+   "id": "senator-sudhakar-matia",
+   "name": "Sudhakar Matia",
+   "batch": "phd-y24"
+  },
+  {
+   "id": "senator-a-shivnag-sharma",
+   "name": "A Shivnag Sharma",
+   "batch": "phd-y23"
+  },
+  {
+   "id": "senator-akhouri-prateek-sinha",
+   "name": "Akhouri Prateek Sinha",
+   "batch": "phd-y23"
+  },
+  {
+   "id": "senator-ankan-majumdar",
+   "name": "Ankan Majumdar",
+   "batch": "phd-y23"
+  },
+  {
+   "id": "senator-anupam-roy",
+   "name": "Anupam Roy",
+   "batch": "phd-y23"
+  },
+  {
+   "id": "senator-himanshu-yadav",
+   "name": "Himanshu Yadav",
+   "batch": "phd-y23"
+  },
+  {
+   "id": "senator-kshitiz-gupta",
+   "name": "Kshitiz Gupta",
+   "batch": "msr"
+  },
+  {
+   "id": "senator-sameet",
+   "name": "Sameet",
+   "batch": "msc-y25"
+  },
+  {
+   "id": "senator-ravi-parkash-sharma",
+   "name": "Ravi Parkash Sharma",
+   "batch": "two-year-y25"
+  },
+  {
+   "id": "senator-dharmesh-charde",
+   "name": "Dharmesh Charde",
+   "batch": "mtech-y25"
+  },
+  {
+   "id": "senator-manveer",
+   "name": "Manveer",
+   "batch": "mtech-y25"
+  },
+  {
+   "id": "senator-niranjan-p-shankar",
+   "name": "Niranjan P Shankar",
+   "batch": "mtech-y25"
+  },
+  {
+   "id": "senator-rajdatta-g-kohale",
+   "name": "Rajdatta G Kohale",
+   "batch": "mtech-y25"
+  },
+  {
+   "id": "senator-vishal-dixit",
+   "name": "Vishal Dixit",
+   "batch": "mtech-y25"
+  },
+  {
+   "id": "senator-thutta-mohan",
+   "name": "Thutta Mohan",
+   "batch": "mtech-y24"
+  },
+  {
+   "id": "senator-arush-jain",
+   "name": "Arush Jain",
+   "batch": "btbs-y25"
+  },
+  {
+   "id": "senator-atharv-upadhyay",
+   "name": "Atharv Upadhyay",
+   "batch": "btbs-y25"
+  },
+  {
+   "id": "senator-gauri-singh",
+   "name": "Gauri Singh",
+   "batch": "btbs-y25"
+  },
+  {
+   "id": "senator-kushal-kharkia",
+   "name": "Kushal Kharkia",
+   "batch": "btbs-y25"
+  },
+  {
+   "id": "senator-moksh-dalal",
+   "name": "Moksh Dalal",
+   "batch": "btbs-y25"
+  },
+  {
+   "id": "senator-pranav-sable",
+   "name": "Pranav Sable",
+   "batch": "btbs-y25"
+  },
+  {
+   "id": "senator-rujay-gupta",
+   "name": "Rujay Gupta",
+   "batch": "btbs-y25"
+  },
+  {
+   "id": "senator-sukhwinder",
+   "name": "Sukhwinder",
+   "batch": "btbs-y25"
+  },
+  {
+   "id": "senator-chitrank-singh-shekhawat",
+   "name": "Chitrank Singh Shekhawat",
+   "batch": "btbs-y24"
+  },
+  {
+   "id": "senator-dwij-sukhadiya",
+   "name": "Dwij Sukhadiya",
+   "batch": "btbs-y24"
+  },
+  {
+   "id": "senator-eklavya-pratap-singh",
+   "name": "Eklavya Pratap Singh",
+   "batch": "btbs-y24"
+  },
+  {
+   "id": "senator-madhur-kumar",
+   "name": "Madhur Kumar",
+   "batch": "btbs-y23"
+  },
+  {
+   "id": "senator-paveet-singh-saluja",
+   "name": "Paveet Singh Saluja",
+   "batch": "btbs-y23"
+  },
+  {
+   "id": "senator-utkarsh-aman",
+   "name": "Utkarsh Aman",
+   "batch": "btbs-y23"
+  },
+  {
+   "id": "senator-vishvas-patel",
+   "name": "Vishvas Patel",
+   "batch": "btbs-y23"
+  },
+  {
+   "id": "senator-aditya-sati",
+   "name": "Aditya Sati",
+   "batch": "btbs-y23"
+  },
+  {
+   "id": "senator-arihant-satpathy",
+   "name": "Arihant Satpathy",
+   "batch": "btbs-y23"
+  },
+  {
+   "id": "senator-atishay-jain",
+   "name": "Atishay Jain",
+   "batch": "btbs-y23"
+  },
+  {
+   "id": "senator-jaiveer-deepak-sabharwal",
+   "name": "Jaiveer Deepak Sabharwal",
+   "batch": "btbs-y23"
+  },
+  {
+   "id": "senator-parth-arya-bhat",
+   "name": "Parth Arya Bhat",
+   "batch": "btbs-y23"
+  },
+  {
+   "id": "senator-naman-tyagi",
+   "name": "Naman Tyagi",
+   "batch": "btbs-y22"
+  }
+ ]
+}

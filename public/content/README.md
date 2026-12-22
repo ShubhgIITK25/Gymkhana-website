@@ -7,7 +7,7 @@ public/content/
   home/          home page text (president's quote)
   councils/      the four councils shown on cards
   bodies/        councils (full), cells, and every club, society, hobby group, team and wing
-  governance/    office bearers, DoSA and DOAA officials, archive, constitution links, awards
+  governance/    people.json (office holders and senators), DoSA and DOAA officials, archive, constitution links, awards
   support/       emergency and support phone numbers and emails
   events/ fests/ initiatives/ guide/ gallery/   Campus Life pages
   images/
@@ -19,7 +19,9 @@ public/content/
 
 ## Change a name, number or email
 Open the JSON file, find the entry, edit the text, save. Examples:
-- A new President: `governance/content.json` → `representatives.apex` → the entry with `"id": "president"`. Change `name`. Keep the `id`.
+- A new President, General Secretary, convener or Senate officer: `governance/people.json` → `officers` → the entry with that `id` (for example `"id": "president"`). Change `name`. Keep the `id`. Each entry's `group` decides where it is listed (office bearers page); `council` puts a General Secretary on that council's page; `body: "cosha"` puts a convener on the COSHA page.
+- A senator: `governance/people.json` → `senators`. Each has a `batch` that matches a batch `id` in `batches`; the Senate page groups and filters by it. To add a senator, copy an entry, give it a new unique `id` and set `name` and `batch`. To add a batch, add it to `batches` (its `filter` is the year tab it appears under).
+- The `source` and `term` in the same file say which document the list comes from. Update them when a new list is supplied.
 - A DoSA phone number: `governance/content.json` → `administration.people`.
 - An emergency number: `support/content.json` → `emergency` or `support`.
 - A club: `bodies/content.json` → `clubs`. Set `"placement": "listed"` once the council confirms it.
