@@ -15,8 +15,8 @@ const pages = [
 
 export type CampusStat = { value: string | number; label: string };
 
-export function CampusShell({ title, eyebrow, description, image, imageAlt, imageFit = "cover", current, stats, cta, children }: {
-  title: string; eyebrow: string; description: string; image: string; imageAlt: string; imageFit?: "cover" | "contain";
+export function CampusShell({ title, eyebrow, description, image, imageAlt, imageFit = "cover", imageCredit, current, stats, cta, children }: {
+  title: string; eyebrow: string; description: string; image: string; imageAlt: string; imageFit?: "cover" | "contain"; imageCredit?: { text: string; href: string };
   current: string; stats?: CampusStat[]; cta?: { label: string; href: string }; children: React.ReactNode;
 }) {
   const index = pages.findIndex(page => page.href === current);
@@ -32,7 +32,7 @@ export function CampusShell({ title, eyebrow, description, image, imageAlt, imag
           {cta && <a className="campus-button" href={cta.href}>{cta.label}<ArrowIcon /></a>}
           {stats && <dl className="campus-stats">{stats.map(stat => <div key={stat.label}><dt>{stat.label}</dt><dd>{stat.value}</dd></div>)}</dl>}
         </div>
-        <div className="campus-hero-image"><CampusMedia src={image} alt={imageAlt} fit={imageFit} sizes="(max-width: 900px) 100vw, 45vw" priority /><span>IIT KANPUR · CAMPUS LIFE</span></div>
+        <div className="campus-hero-image"><CampusMedia src={image} alt={imageAlt} fit={imageFit} sizes="(max-width: 900px) 100vw, 45vw" priority /><span>IIT KANPUR · CAMPUS LIFE</span>{imageCredit && <small className="campus-hero-credit"><a href={imageCredit.href} rel="noopener noreferrer">Photo: {imageCredit.text}</a></small>}</div>
       </div>
       <SectionTabs label="Campus life pages" current={current} items={pages.map(({ label, href, Icon }) => ({ label, href, icon: <Icon /> }))} />
       <div className="campus-body">

@@ -47,14 +47,16 @@ export default function Home() {
 <section className="hm-sec hm-programme hm-fests" aria-labelledby="hm-fests-h">
 <div className="hm-fests-head"><h2 id="hm-fests-h">Three festivals each year</h2><p>{fests.description}</p></div>
 <ul>{fests.items.map(fest => <li key={fest.id}>
-<div className="hm-mark"><Image src={fest.image} alt={fest.imageAlt} width={500} height={350} sizes="(max-width: 900px) 80vw, 28vw" /></div>
+<div className="hm-mark"><Image src={fest.image} alt={fest.imageAlt} width={960} height={640} sizes="(max-width: 900px) 90vw, 30vw" />
+<span className="hm-fest-logo" style={{ background: fest.logoBg }}><Image src={fest.logo} alt={`${fest.title} logo`} width={160} height={160} sizes="80px" /></span>
+<small className="hm-photo-credit"><a href={fest.creditHref} rel="noopener noreferrer">{fest.credit}</a></small></div>
 <h3>{fest.title}</h3><p className="hm-fest-date">{fest.date}</p><p>{fest.description}</p>
 <a href={fest.href} rel="noopener noreferrer">{fest.linkLabel}<ExternalIcon className="hm-ext" /></a>
 </li>)}</ul>
 </section>
 
 <section className="hm-sec hm-gallery" aria-labelledby="hm-gallery-h">
-<div className="hm-gallery-head"><h2 id="hm-gallery-h">Life at IITK</h2><p>Official photographs of festivals, halls and playing fields.</p></div>
+<div className="hm-gallery-head"><h2 id="hm-gallery-h">Life at IITK</h2><p>Photographs of festivals, halls and playing fields.</p></div>
 <div className="campus-page hm-slider-host"><GallerySlider items={slider.items as SliderPhoto[]} label="Life at IITK photographs" /></div>
 </section>
 
