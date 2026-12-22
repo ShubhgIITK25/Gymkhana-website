@@ -30,3 +30,7 @@ Found for 13 groups; the rest have none yet because their pages could not be rea
 - gamedev-iitk.github.io redirects to gamedevii.tk, which did not respond, so only its GitHub organisation is linked.
 - humanoid-iitk.github.io returned "Site not found", so it is not used.
 - Logos: pclub.in (Programming Club), voxiitk.com site icon (Vox Populi), iitk.ac.in/cwc (CWC), and the GitHub organisation avatars for the rest.
+
+## Logos added 22 December 2026
+Astronomy Club, Robotics Club and Electronics Club now have logos (GitHub organisation avatars; each organisation's name and site match the club). Websites opened and checked: astroclubiitk.in, roboticsclubiitk.github.io. The Electronics Club site (eclub.iitk.ac.in) did not load, so only its GitHub page is linked.
+Still without a logo: the remaining S&T, ANC, Media & Cultural and Games & Sports groups. sntiitk.com, anciitk.in and students.iitk.ac.in could not be reached from the build machine (timeouts, and a certificate error from the page reader), and iitk.ac.in club pages only carry photos. Logos can be added by saving `images/logos/<slug>.png`.

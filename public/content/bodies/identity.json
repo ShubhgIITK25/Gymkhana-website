@@ -13,6 +13,9 @@
     "financeclub": { "website": "https://fac.sntiitk.com" },
     "ecell": { "website": "https://www.ecelliitk.org/", "github": "https://github.com/ecell-iitk", "logoFrom": "GitHub organisation avatar" },
     "vox-populi": { "website": "https://voxiitk.com", "logoFrom": "voxiitk.com site icon" },
-    "cwc": { "website": "https://www.iitk.ac.in/cwc/", "logoFrom": "iitk.ac.in/cwc" }
+    "cwc": { "website": "https://www.iitk.ac.in/cwc/", "logoFrom": "iitk.ac.in/cwc" },
+    "astronomy-club": { "website": "https://astroclubiitk.in", "github": "https://github.com/astroclubiitk", "logoFrom": "GitHub organisation avatar" },
+    "robotics-club": { "website": "https://roboticsclubiitk.github.io/", "github": "https://github.com/RoboticsClubIITK", "logoFrom": "GitHub organisation avatar" },
+    "electronics-club": { "github": "https://github.com/eclubiitk", "logoFrom": "GitHub organisation avatar" }
   }
 }
