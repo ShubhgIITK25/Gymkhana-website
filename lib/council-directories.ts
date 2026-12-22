@@ -24,7 +24,7 @@ export const councilDirectories: Record<string, CouncilDirectory> = {
     tag: "S&T",
     label: "Science and Technology clubs",
     placeholder: "Try robotics or astronomy",
-    toned: false,
+    toned: true,
     monograms: {
       "robotics-club": "RC", "electronics-club": "EC", "astronomy-club": "AC",
       "aeromodelling-club": "AM", financeclub: "FA", pclub: "PC", "speedcubing-club": "SC",

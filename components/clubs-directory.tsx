@@ -1,13 +1,13 @@
 "use client";
 
-import { GroupLogo } from "@/components/group-logo";
+import { ClubEmblem } from "@/components/club-emblem";
 import Link from "next/link";
 import { useId, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import { ClubDeck } from "@/components/club-deck";
-import { SearchIcon } from "@/components/icons";
+import { ArrowIcon, SearchIcon } from "@/components/icons";
 import { clubs, councils, typeLabels, typePlurals, clubPath } from "@/lib/bodies";
-import { directoryFor } from "@/lib/council-directories";
+import { directoryFor, monogram } from "@/lib/council-directories";
 import type { GroupIdentity } from "@/lib/identity";
 
 const typeKeys = Object.keys(typeLabels);
@@ -50,17 +50,20 @@ export function ClubsDirectory({ lockCouncil, logos = {}, identities = {} }: { l
     ) : (lockCouncil ? [councils.find(c => c.slug === lockCouncil)!] : councils).map(owner => {
       const group = visible.filter(club => club.council === owner.slug);
       if (group.length === 0) return null;
-      return <section key={owner.slug} className="bodies-group" style={{ "--tone": owner.tone } as React.CSSProperties} aria-labelledby={`group-${owner.slug}`}>
-        {!lockCouncil && <div className="bodies-group-head"><h2 id={`group-${owner.slug}`}><Link href={`/${owner.slug}`}>{owner.name}</Link></h2><span>{group.length} {group.length === 1 ? "group" : "groups"}</span></div>}
-        <ul className="bodies-grid">{group.map(club => {
-          return <li key={club.id} style={{ "--tone": owner.tone } as React.CSSProperties}>
-        <Link href={clubPath(club)} className="bodies-card">
-          <span className="bodies-card-top"><GroupLogo src={logos[club.slug]} name={club.name} /><span className="bodies-card-meta"><span>{typeLabels[club.type]}</span>{!lockCouncil && <span>{owner.short}</span>}</span></span>
-          <b>{club.name}</b><span className="bodies-card-text">{club.description}</span>
-          {club.placement === "inferred" && <small>Council placement inferred</small>}
-        </Link>
-      </li>
-        })}</ul>
+      return <section key={owner.slug} className="bodies-group tile-section" style={{ "--tone": owner.tone } as React.CSSProperties} aria-labelledby={`group-${owner.slug}`}>
+        {!lockCouncil && <div className="tiles-head"><h2 id={`group-${owner.slug}`}><Link href={`/${owner.slug}`}>{owner.name}</Link></h2><p><b>{group.length}</b> {group.length === 1 ? "group" : "groups"}</p></div>}
+        <ul className="tile-grid">{group.map(club => <li key={club.id} className="tile-item" style={{ "--tone": owner.tone } as React.CSSProperties}>
+          <Link href={clubPath(club)} className="tile">
+            <span className="tile-plate" aria-hidden="true" />
+            <span className="tile-top">{typeLabels[club.type]}</span>
+            <span className="tile-emblem"><ClubEmblem logo={logos[club.slug]} monogram={monogram(club)} size="lg" dial /></span>
+            <b className="tile-name" data-long={club.name.length > 26 || undefined}>{club.name}</b>
+            <span className="tile-text">{club.description}</span>
+            <span className="tile-cue" aria-hidden="true">More</span>
+            <span className="tile-go"><span>Open club page</span><ArrowIcon /></span>
+            {club.placement === "inferred" && <small className="tile-note">Council placement inferred</small>}
+          </Link>
+        </li>)}</ul>
       </section>;
     })}
     {visible.length === 0 && <div className="campus-empty"><h3>No matches</h3><p>{lockCouncil && pool.length === 0 ? "No clubs are listed for this council yet." : "Try another word or type."}</p>{filtered && <button type="button" onClick={reset}>Clear filters</button>}</div>}

@@ -1,0 +1,59 @@
+/* /clubs directory: medal-and-shutter tiles. Same card-stock language as the council decks (club-deck.css). */
+.bodies-group.tile-section { margin-top: clamp(3rem, 6vw, 5rem); }
+.bodies-group.tile-section:first-of-type { margin-top: 2rem; }
+.tiles-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 1.5rem; margin-block-end: 1.5rem; }
+.tiles-head h2 { margin: 0; font: 610 clamp(2.3rem, 4.8vw, 4rem)/.95 var(--display); font-stretch: 78%; letter-spacing: -.01em; text-wrap: balance; }
+.tiles-head h2 a { color: var(--tone); background: linear-gradient(currentColor, currentColor) 0 100% / 0 .09em no-repeat; transition: background-size 320ms cubic-bezier(.2, .7, .2, 1); }
+.tiles-head h2 a:is(:hover, :focus-visible) { background-size: 100% .09em; }
+.dark-theme .tiles-head h2 a { color: color-mix(in srgb, var(--tone), #fff 48%); }
+.tiles-head p { display: flex; align-items: baseline; gap: .4rem; margin: 0; color: var(--c-muted); font: 500 1rem/1 var(--text); white-space: nowrap; }
+.tiles-head p b { color: var(--c-text); font: 610 clamp(2.3rem, 4.8vw, 4rem)/.9 var(--display); font-stretch: 78%; font-variant-numeric: tabular-nums; }
+
+.tile-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(15.5rem, 1fr)); gap: 1.5rem 1.25rem; margin: 0; padding: 0; list-style: none; }
+.tile-item { min-inline-size: 0; }
+
+.tile { --open: 0; --e: cubic-bezier(.2, .7, .2, 1); --paper: var(--c-surface); --cut: 63%;
+  position: relative; display: block; isolation: isolate; block-size: 23rem; overflow: hidden; border: 1px solid var(--c-line); border-radius: 1.1rem; background: var(--paper); color: var(--c-text); text-align: center;
+  transition: transform 420ms var(--e), box-shadow 420ms var(--e); }
+.tile:is(:hover, :focus-visible) { --open: 1; transform: translateY(-.4rem); box-shadow: 0 1.8rem 2.2rem -1.5rem color-mix(in srgb, var(--tone) 75%, #000); }
+.tile:focus-visible { outline: 3px solid var(--tone); outline-offset: 4px; }
+@media (hover: none) { .tile { --open: 1; } }
+/* The inner hairline frame, as on the deck cards */
+.tile::after { content: ""; position: absolute; inset: .55rem; z-index: 2; border: 1px solid currentColor; border-radius: .7rem; opacity: .16; pointer-events: none; transition: color 300ms; color: color-mix(in srgb, var(--c-text), #fff calc(var(--open) * 100%)); }
+
+/* Plate: a block of council colour with ripple rings that echo the dial. It rises to cover the whole card. */
+.tile-plate { position: absolute; inset: 0; z-index: -1; background: repeating-radial-gradient(circle at 50% 8.6rem, #fff0 0 1.15rem, #ffffff1f 1.15rem calc(1.15rem + 1px)), var(--tone);
+  clip-path: inset(0 0 calc((1 - var(--open)) * var(--cut)) 0); transition: clip-path 560ms var(--e); }
+.tile-top { position: absolute; inset: 1.25rem 1.4rem auto; z-index: 1; color: #fff; font: 600 .9rem/1.2 var(--text); letter-spacing: .02em; }
+
+.tile-emblem { position: absolute; inset-block-start: 5rem; inset-inline-start: 50%; z-index: 1; transform: translate(-50%, calc(var(--open) * -1.55rem)) scale(calc(1 - var(--open) * .24)); transition: transform 560ms var(--e); }
+.tile .emblem[data-size] { --emblem: 7.25rem; --ground: color-mix(in srgb, var(--paper), var(--tone) calc(var(--open) * 100%)); border-radius: 50%; background: var(--ground); box-shadow: 0 0 0 .5rem var(--ground);
+  color: color-mix(in srgb, var(--tone), #fff calc(var(--open) * 100%)); transition: background-color 400ms, box-shadow 400ms, color 400ms; }
+.tile .emblem-dial { position: absolute; inset: 0; inline-size: 100%; block-size: 100%; fill: none; stroke: currentColor; transition: transform 900ms var(--e); }
+.tile:is(:hover, :focus-visible) .emblem-dial { transform: rotate(30deg); }
+@media (hover: none) { .tile .emblem-dial { transform: rotate(30deg); } }
+.tile .emblem[data-monogram] .emblem-disc { background: var(--paper); color: var(--tone); }
+.tile .emblem[data-monogram] .emblem-disc::after { box-shadow: inset 0 0 0 1.5px var(--tone); }
+
+.tile-name { position: absolute; inset: 13.7rem 1.4rem auto; z-index: 1; font: 610 1.85rem/1.02 var(--display); font-stretch: 78%; letter-spacing: -.005em; text-wrap: balance; overflow-wrap: anywhere;
+  color: color-mix(in srgb, var(--c-text), #fff calc(var(--open) * 100%)); transform: translateY(calc(var(--open) * -3.75rem)); transition: transform 560ms var(--e), color 320ms; }
+.tile-name[data-long] { font-size: 1.5rem; }
+.tile-text { position: absolute; inset: 14.35rem 1.5rem auto; z-index: 1; display: -webkit-box; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 3; color: #fff; font: 400 .98rem/1.4 var(--text);
+  opacity: var(--open); transform: translateY(calc((1 - var(--open)) * 1rem)); transition: opacity 320ms var(--e) 100ms, transform 560ms var(--e) 60ms; }
+.tile-go { position: absolute; inset: auto 1.5rem 1.35rem; z-index: 1; display: flex; align-items: center; justify-content: space-between; padding-block-start: .7rem; border-top: 1px solid #ffffff59; color: #fff; font: 650 .95rem/1 var(--text);
+  opacity: var(--open); transform: translateY(calc((1 - var(--open)) * 1rem)); transition: opacity 320ms var(--e) 160ms, transform 560ms var(--e) 120ms; }
+.tile-go svg { inline-size: 1.1rem; block-size: 1.1rem; transition: transform 300ms var(--e); }
+.tile:is(:hover, :focus-visible) .tile-go svg { transform: translateX(.3rem); }
+.tile-cue { position: absolute; inset: auto 0 1.35rem; z-index: 1; color: var(--c-muted); font: 500 .85rem/1 var(--text); opacity: calc(1 - var(--open)); transition: opacity 240ms; }
+.tile-note { position: absolute; inset: auto 1.5rem .5rem; z-index: 1; color: #ffffffcc; font-size: .72rem; opacity: var(--open); }
+
+/* Tiles rise into place as they scroll in (browsers without scroll-driven animation just show them). */
+@keyframes tile-rise { from { opacity: 0; transform: translateY(2.2rem) rotate(1.2deg); } to { opacity: 1; transform: none; } }
+@supports (animation-timeline: view()) {
+  .tile-item { animation: tile-rise linear both; animation-timeline: view(); animation-range: entry 0% entry 42%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .tile-item { animation: none; }
+  .tile, .tile-plate, .tile-emblem, .tile-name, .tile-text, .tile-go, .tile .emblem-dial, .tile .emblem[data-size] { transition: none; }
+}
+@media (max-width: 520px) { .tile-grid { grid-template-columns: 1fr; } .tile { block-size: 22rem; } }

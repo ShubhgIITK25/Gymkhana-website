@@ -6,10 +6,19 @@ import { HomeOpening } from "@/components/home-opening";
 import { GallerySlider, type SliderPhoto } from "@/components/gallery-slider";
 import slider from "@/content/home/slider.json";
 import { SiteFooter } from "@/components/site-footer";
-import { BookIcon, ChatIcon, ExternalIcon, MailIcon, UsersIcon } from "@/components/icons";
+import { ArrowIcon, BookIcon, ChatIcon, ExternalIcon, MailIcon, UsersIcon } from "@/components/icons";
 import homeContent from "@/content/home/content.json";
 import governance from "@/content/governance/content.json";
-import { bodies } from "@/lib/bodies";
+import { bodies, clubFor, clubsOf } from "@/lib/bodies";
+import { themeFor } from "@/lib/council-themes";
+
+/** Three real groups shown on each council block (club slugs). Names come from bodies/content.json. */
+const councilExamples: Record<string, string[]> = {
+  snt: ["robotics-club", "pclub", "astronomy-club"],
+  mnc: ["music-club", "dramatics-club", "photography-club"],
+  gns: ["football", "chess-club", "cricket"],
+  anc: ["ug-academics-wing", "research-wing", "career-development-wing"],
+};
 import councils from "@/content/councils/content.json";
 import fests from "@/content/fests/content.json";
 import initiatives from "@/content/initiatives/content.json";
@@ -48,8 +57,7 @@ export default function Home() {
 <div className="hm-fests-head"><h2 id="hm-fests-h">Three festivals each year</h2><p>{fests.description}</p></div>
 <ul>{fests.items.map(fest => <li key={fest.id}>
 <div className="hm-mark"><Image src={fest.image} alt={fest.imageAlt} width={960} height={640} sizes="(max-width: 900px) 90vw, 30vw" />
-<span className="hm-fest-logo" style={{ background: fest.logoBg }}><Image src={fest.logo} alt={`${fest.title} logo`} width={160} height={160} sizes="80px" /></span>
-<small className="hm-photo-credit"><a href={fest.creditHref} rel="noopener noreferrer">{fest.credit}</a></small></div>
+<span className="hm-fest-logo" style={{ background: fest.logoBg }}><Image src={fest.logo} alt={`${fest.title} logo`} width={160} height={160} sizes="80px" /></span></div>
 <h3>{fest.title}</h3><p className="hm-fest-date">{fest.date}</p><p>{fest.description}</p>
 <a href={fest.href} rel="noopener noreferrer">{fest.linkLabel}<ExternalIcon className="hm-ext" /></a>
 </li>)}</ul>
@@ -62,9 +70,21 @@ export default function Home() {
 
 <section className="hm-sec hm-bodies" aria-labelledby="hm-bodies-h">
 <div className="hm-bodies-head"><h2 id="hm-bodies-h">Four councils run student activities</h2><p>Pick the one that matches what you like to do, then ask about its clubs and teams.</p></div>
-<ul>{councils.map(council => <li key={council.id} style={{ "--tone": council.tone } as React.CSSProperties}><Link href={council.href}>
-<b>{council.title}</b><span>{council.description}</span><em>Explore {council.title}</em>
-</Link></li>)}</ul>
+<ul>{councils.map(council => {
+  const slug = council.href.replace("/", "");
+  const photo = themeFor(slug)?.hero;
+  const examples = (councilExamples[slug] ?? []).map(id => clubFor(slug, id)?.name).filter(Boolean);
+  return <li key={council.id} style={{ "--tone": council.tone } as React.CSSProperties}>
+    {photo && <Image className="hm-council-bg" src={photo.src} alt="" fill sizes="(max-width: 900px) 100vw, 40vw" />}
+    <Link href={council.href}>
+      <span className="hm-council-count"><b>{clubsOf(slug).length}</b> clubs, societies, teams and wings</span>
+      <b>{council.title}</b>
+      <span className="hm-council-desc">{council.description}</span>
+      <span className="hm-council-eg"><small>Includes</small>{examples.map(name => <i key={name}>{name}</i>)}</span>
+      <em>Explore council<span className="sr-only"> {council.title}</span><ArrowIcon /></em>
+    </Link>
+  </li>;
+})}</ul>
 </section>
 
 

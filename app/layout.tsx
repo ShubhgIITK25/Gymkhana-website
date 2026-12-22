@@ -6,6 +6,8 @@ import "./home.css";
 import "./home2.css";
 import "./campus2.css";
 import "./club-deck.css";
+import "./club-tiles.css";
+import "./council-theme.css";
 
 export const metadata: Metadata = {
   title: { default: "Students’ Gymkhana · IIT Kanpur", template: "%s · Students’ Gymkhana" },

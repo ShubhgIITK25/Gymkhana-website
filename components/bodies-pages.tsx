@@ -6,15 +6,11 @@ import { ClubsDirectory } from "@/components/clubs-directory";
 import { CampusSectionTitle } from "@/components/campus-shell";
 import { GroupLogo } from "@/components/group-logo";
 import { allLogos, identitiesFor, identityFor, prettyUrl } from "@/lib/identity";
+import Image from "next/image";
 import { ExternalIcon } from "@/components/icons";
+import { themeFor } from "@/lib/council-themes";
 import { bodies, cells, cellBySlug, clubFor, clubPath, clubsOf, councilBySlug, councils, typeLabels, typePlurals } from "@/lib/bodies";
 
-const photo: Record<string, { src: string; alt: string }> = {
-  snt: { src: "/content/images/campus/kelkar-library.jpg", alt: "The P. K. Kelkar Library at IIT Kanpur" },
-  anc: { src: "/content/images/campus/kelkar-library.jpg", alt: "The P. K. Kelkar Library at IIT Kanpur" },
-  mnc: { src: "/content/images/gallery/antaragni.jpg", alt: "Antaragni festival artwork from IIT Kanpur" },
-  gns: { src: "/content/images/gallery/sports.jpg", alt: "Students playing football on a campus ground" },
-};
 
 const Ext = ({ href, children }: { href: string; children: React.ReactNode }) => <a href={href} rel="noopener noreferrer">{children}<ExternalIcon /><span className="sr-only"> (opens another site)</span></a>;
 const Notice = () => <div className="campus-note"><div><span>About this list</span><p>{bodies.notice}</p></div></div>;
@@ -26,12 +22,46 @@ export function CouncilPage({ slug }: { slug: string }) {
   const count = (type: string) => list.filter(club => club.type === type).length;
   const stats = [{ value: list.length, label: "Groups listed" }, ...(["club", "society", "hobby-group", "team", "wing"] as const).filter(type => count(type) > 0).map(type => ({ value: count(type), label: typePlurals[type] }))];
   const others = councils.filter(other => other.slug !== slug);
-  return <BodiesShell council={council} title={council.name} description={council.description} image={photo[slug].src} imageAlt={photo[slug].alt} stats={stats} cta={{ label: "See clubs and teams", href: "#clubs" }} cta2={{ label: "Council website", href: council.site, external: true }} crumbs={[{ label: "Home", href: "/" }, { label: "Councils", href: "/councils" }, { label: council.short }]}>
+  const theme = themeFor(slug);
+  return <BodiesShell council={council} title={council.name} description={council.description} image={theme?.hero.src} imageAlt={theme?.hero.alt} stats={stats} cta={{ label: "See clubs and teams", href: "#clubs" }} cta2={{ label: "Council website", href: council.site, external: true }} crumbs={[{ label: "Home", href: "/" }, { label: "Councils", href: "/councils" }, { label: council.short }]}>
     <CampusSectionTitle id="clubs" eyebrow="" title={list.length ? `${list.length} clubs, societies, teams and wings` : "Clubs and teams"} description={list.length ? undefined : `No club list for ${council.short} was available when this page was built.`} />
     <Notice />
     {list.length > 0 ? <Suspense fallback={null}><ClubsDirectory lockCouncil={slug} logos={allLogos(list.map(c => c.slug))} identities={identitiesFor(list.map(c => c.slug))} /></Suspense> : <p className="bodies-empty-note">Visit the <Ext href={council.site}>council’s own website</Ext> for its clubs, or ask the council’s General Secretary.</p>}
+    {theme?.fest && <CouncilFest council={council.short} fest={theme.fest} photo={theme.festPhoto} />}
+    {theme && theme.pictures.length > 0 && <CouncilPictures council={council.short} photos={theme.pictures} />}
     <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Other councils" /><CouncilPanelsFor list={others.map(o => o.slug)} /></div>
   </BodiesShell>;
+}
+
+type Fest = NonNullable<ReturnType<typeof themeFor>>["fest"];
+type Photo = NonNullable<ReturnType<typeof themeFor>>["hero"];
+
+/** The council's flagship festival: council colour, ripple rings, the festival's own mark and (where one exists) a photograph. */
+function CouncilFest({ council, fest, photo }: { council: string; fest: NonNullable<Fest>; photo: Photo | null }) {
+  return <section className="cth-fest" aria-labelledby="cth-fest-h" data-photo={photo ? "" : undefined}>
+    <div className="cth-fest-media">
+      {photo && <Image src={photo.src} alt={photo.alt} fill sizes="(max-width: 900px) 92vw, 46vw" />}
+      <span className="cth-fest-logo" style={{ background: fest.logoBg }}><Image src={fest.logo} alt={`${fest.title} logo`} width={200} height={200} sizes="120px" /></span>
+    </div>
+    <div className="cth-fest-copy">
+      <p>{council}’s flagship festival</p>
+      <h2 id="cth-fest-h">{fest.title}</h2>
+      <p>{fest.description}</p>
+      <p className="cth-fest-date">{fest.date}</p>
+      <a className="campus-button" href={fest.href} rel="noopener noreferrer">{fest.linkLabel}<ExternalIcon /><span className="sr-only"> (opens another site)</span></a>
+    </div>
+  </section>;
+}
+
+/** Two or three of the gallery's photographs that belong to this council. */
+function CouncilPictures({ council, photos }: { council: string; photos: Photo[] }) {
+  return <section className="cth-pictures" aria-labelledby="cth-pictures-h">
+    <div className="cth-pictures-head"><h2 id="cth-pictures-h">{council} in pictures</h2><Link href="/gallery">Open the gallery</Link></div>
+    <ul data-count={photos.length}>{photos.map(photo => <li key={photo.id}>
+      <Image src={photo.src} alt={photo.alt} fill sizes="(max-width: 900px) 92vw, 40vw" />
+      <span className="cth-caption">{photo.title}</span>
+    </li>)}</ul>
+  </section>;
 }
 
 function CouncilPanelsFor({ list }: { list: string[] }) {

@@ -32,7 +32,6 @@ function Entry({ item, kind, index }: { item: CampusEntry; kind: Kind; index: nu
   const sizes = kind === "cards" ? "(max-width: 760px) 90vw, (max-width: 1100px) 45vw, 30vw" : kind === "events" ? "(max-width: 760px) 90vw, 280px" : "(max-width: 900px) 90vw, 560px";
   const media = <div className="campus-card-image"><CampusMedia src={item.image} alt={item.imageAlt ?? item.title} fit={item.imageFit} sizes={sizes} label={item.title} />
     {item.logo && <span className="campus-fest-logo" style={{ background: item.logoBg }}><Image src={item.logo} alt={`${item.title} logo`} width={160} height={160} sizes="96px" /></span>}
-    {item.credit && <small className="campus-photo-credit">{item.creditHref ? <a href={item.creditHref} rel="noopener noreferrer">{item.credit}</a> : item.credit}</small>}
   </div>;
   const head = <div className="campus-card-meta"><span className="campus-category">{item.category}</span><StatusBadge status={item.status} /></div>;
   const source = null;
