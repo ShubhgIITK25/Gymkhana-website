@@ -5,7 +5,7 @@ import { BodiesShell, CouncilPanels } from "@/components/bodies-shell";
 import { ClubsDirectory } from "@/components/clubs-directory";
 import { CampusSectionTitle } from "@/components/campus-shell";
 import { GroupLogo } from "@/components/group-logo";
-import { allLogos, identityFor, prettyUrl } from "@/lib/identity";
+import { allLogos, identitiesFor, identityFor, prettyUrl } from "@/lib/identity";
 import { ExternalIcon } from "@/components/icons";
 import { bodies, cells, cellBySlug, clubFor, clubPath, clubsOf, councilBySlug, councils, typeLabels, typePlurals } from "@/lib/bodies";
 
@@ -29,7 +29,7 @@ export function CouncilPage({ slug }: { slug: string }) {
   return <BodiesShell council={council} title={council.name} description={council.description} image={photo[slug].src} imageAlt={photo[slug].alt} stats={stats} cta={{ label: "See clubs and teams", href: "#clubs" }} cta2={{ label: "Council website", href: council.site, external: true }} crumbs={[{ label: "Home", href: "/" }, { label: "Councils", href: "/councils" }, { label: council.short }]}>
     <CampusSectionTitle id="clubs" eyebrow="" title={list.length ? `${list.length} clubs, societies, teams and wings` : "Clubs and teams"} description={list.length ? undefined : `No club list for ${council.short} was available when this page was built.`} />
     <Notice />
-    {list.length > 0 ? <Suspense fallback={null}><ClubsDirectory lockCouncil={slug} logos={allLogos(list.map(c => c.slug))} /></Suspense> : <p className="bodies-empty-note">Visit the <Ext href={council.site}>council’s own website</Ext> for its clubs, or ask the council’s General Secretary.</p>}
+    {list.length > 0 ? <Suspense fallback={null}><ClubsDirectory lockCouncil={slug} logos={allLogos(list.map(c => c.slug))} identities={identitiesFor(list.map(c => c.slug))} /></Suspense> : <p className="bodies-empty-note">Visit the <Ext href={council.site}>council’s own website</Ext> for its clubs, or ask the council’s General Secretary.</p>}
     <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Other councils" /><CouncilPanelsFor list={others.map(o => o.slug)} /></div>
   </BodiesShell>;
 }

@@ -4,14 +4,15 @@ import { GroupLogo } from "@/components/group-logo";
 import Link from "next/link";
 import { useId, useState } from "react";
 import { useSearchParams } from "next/navigation";
-import { ClubCarousel } from "./club-carousel";
+import { ClubDeck } from "@/components/club-deck";
 import { SearchIcon } from "@/components/icons";
 import { clubs, councils, typeLabels, typePlurals, clubPath } from "@/lib/bodies";
 import { directoryFor } from "@/lib/council-directories";
+import type { GroupIdentity } from "@/lib/identity";
 
 const typeKeys = Object.keys(typeLabels);
 
-export function ClubsDirectory({ lockCouncil, logos = {} }: { lockCouncil?: string; logos?: Record<string, string> }) {
+export function ClubsDirectory({ lockCouncil, logos = {}, identities = {} }: { lockCouncil?: string; logos?: Record<string, string>; identities?: Record<string, GroupIdentity> }) {
   const params = useSearchParams();
   const initialType = params.get("type");
   const initialCouncil = params.get("council");
@@ -26,7 +27,7 @@ export function ClubsDirectory({ lockCouncil, logos = {} }: { lockCouncil?: stri
   const filtered = type !== "all" || needle !== "" || (!lockCouncil && council !== "all");
   const countType = (key: string) => pool.filter(club => (key === "all" || club.type === key) && (council === "all" || club.council === council)).length;
 
-  // Councils with carousel settings get the 3D card carousel; the all-councils directory keeps the grid.
+  // Councils with carousel settings get the 3D card deck; the all-councils directory keeps the grid.
   const settings = directoryFor(lockCouncil);
   const carousel = Boolean(settings) && pool.length > 0;
   const singleType = carousel && pool.every(club => club.type === pool[0].type);
@@ -45,7 +46,7 @@ export function ClubsDirectory({ lockCouncil, logos = {} }: { lockCouncil?: stri
       <p className="campus-result-count" role="status">{visible.length} {visible.length === 1 ? "result" : "results"}{filtered && <> · <button type="button" onClick={reset}>Clear filters</button></>}</p>
     </div>
     {carousel && lockCouncil ? (
-      visible.length > 0 && <ClubCarousel key={visible.map(club => club.id).join(",")} items={visible} council={lockCouncil} logos={logos} />
+      visible.length > 0 && <ClubDeck key={visible.map(club => club.id).join(",")} items={visible} serials={Object.fromEntries(pool.map((club, i) => [club.id, i + 1]))} label={settings!.label} identities={identities} />
     ) : (lockCouncil ? [councils.find(c => c.slug === lockCouncil)!] : councils).map(owner => {
       const group = visible.filter(club => club.council === owner.slug);
       if (group.length === 0) return null;
