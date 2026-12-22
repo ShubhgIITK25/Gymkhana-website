@@ -1,15 +1,75 @@
 {
-  "title": "Three festivals. Countless stories.",
-  "description": "Culture, technology and sport take centre stage at IIT Kanpur’s student festivals. Find your kind of celebration.",
-  "verifiedOn": "2026-12-21",
-  "items": [
-    { "id": "antaragni", "title": "Antaragni", "category": "Culture", "status": "Annual festival", "description": "Music, dance, theatre and literary expression come together at IIT Kanpur’s cultural festival. Explore the official edition for performances, competitions and festival memories.", "image": "/content/images/gallery/antaragni.jpg", "imageFit": "contain", "imageAlt": "Antaragni, pictured on IIT Kanpur’s official Gymkhana website", "date": "2026 edition: 29 October – 1 November (past)", "href": "https://antaragni.in/", "linkLabel": "Discover Antaragni", "source": "https://antaragni.in/", "sourceLabel": "Antaragni organizers" },
-    { "id": "techkriti", "title": "Techkriti", "category": "Technology", "status": "Annual festival", "description": "A meeting place for technical ideas and entrepreneurship: competitions, hackathons, workshops and conversations with people building what comes next.", "image": "/content/images/gallery/techkriti.jpg", "imageFit": "contain", "imageAlt": "Techkriti, pictured on IIT Kanpur’s official Gymkhana website", "date": "2027 edition announced; consult organizer for dates", "href": "https://techkriti.org/", "linkLabel": "Discover Techkriti", "source": "https://techkriti.org/", "sourceLabel": "Techkriti organizers" },
-    { "id": "udghosh", "title": "Udghosh", "category": "Sports", "status": "Annual festival", "description": "IIT Kanpur’s inter-college sports festival celebrates sporting competition and team spirit. For the next edition, follow official festival announcements.", "image": "/content/images/gallery/udghosh.jpg", "imageFit": "contain", "imageAlt": "Udghosh, pictured on IIT Kanpur’s official Gymkhana website", "date": "Next edition dates not verified", "href": "https://iitk.ac.in/students-gymkhana", "linkLabel": "View the institute’s festival guide", "source": "https://spo.iitk.ac.in/about", "sourceLabel": "IITK Students’ Placement Office" }
-  ],
-  "tips": [
-    { "title": "Find your event", "text": "Start with the official programme. Pick something you want to watch, enter, build or help organize." },
-    { "title": "Check the details", "text": "Read the organizer’s eligibility, registration and access requirements for the current edition." },
-    { "title": "Make it a team effort", "text": "Share the programme with friends and check each event’s rules before forming a team." }
-  ]
+ "title": "Three festivals. Countless stories.",
+ "description": "Culture, technology and sport take centre stage at IIT Kanpur\u2019s student festivals. Find your kind of celebration.",
+ "verifiedOn": "2026-12-22",
+ "items": [
+  {
+   "id": "antaragni",
+   "title": "Antaragni",
+   "category": "Culture",
+   "status": "Annual festival",
+   "description": "Music, dance, theatre and literary expression come together at IIT Kanpur\u2019s cultural festival. Explore the official edition for performances, competitions and festival memories.",
+   "image": "/content/images/gallery/antaragni-dance.jpg",
+   "imageAlt": "A classical dancer performing on the Antaragni stage",
+   "date": "2026 edition: 29 October \u2013 1 November (past)",
+   "href": "https://antaragni.in/",
+   "linkLabel": "Discover Antaragni",
+   "source": "https://antaragni.in/",
+   "sourceLabel": "Antaragni organizers",
+   "logo": "/content/images/logos/antaragni.svg",
+   "logoBg": "#f7ede1",
+   "credit": "Vineethkuruvath \u00b7 CC BY-SA 3.0",
+   "creditHref": "https://commons.wikimedia.org/wiki/File:Indian_IITK.JPG"
+  },
+  {
+   "id": "techkriti",
+   "title": "Techkriti",
+   "category": "Technology",
+   "status": "Annual festival",
+   "description": "A meeting place for technical ideas and entrepreneurship: competitions, hackathons, workshops and conversations with people building what comes next.",
+   "image": "/content/images/gallery/techkriti-aeromodelling.jpg",
+   "imageAlt": "A participant holding a model aeroplane overhead at Techkriti",
+   "date": "2027 edition announced; consult organizer for dates",
+   "href": "https://techkriti.org/",
+   "linkLabel": "Discover Techkriti",
+   "source": "https://techkriti.org/",
+   "sourceLabel": "Techkriti organizers",
+   "logo": "/content/images/logos/techkriti.svg",
+   "logoBg": "#14213d",
+   "credit": "Qwsxza123890 \u00b7 CC BY-SA 4.0",
+   "creditHref": "https://commons.wikimedia.org/wiki/File:Take_Off_Techkriti.JPG"
+  },
+  {
+   "id": "udghosh",
+   "title": "Udghosh",
+   "category": "Sports",
+   "status": "Annual festival",
+   "description": "IIT Kanpur\u2019s inter-college sports festival celebrates sporting competition and team spirit. For the next edition, follow official festival announcements.",
+   "image": "/content/images/gallery/sports.jpg",
+   "imageAlt": "Players in a football match on a campus ground",
+   "date": "Next edition dates not verified",
+   "href": "https://iitk.ac.in/students-gymkhana",
+   "linkLabel": "View the institute\u2019s festival guide",
+   "source": "https://spo.iitk.ac.in/about",
+   "sourceLabel": "IITK Students\u2019 Placement Office",
+   "logo": "/content/images/logos/udghosh.png",
+   "logoBg": "#f3f7f6",
+   "credit": "IIT Kanpur \u00b7 Campus life",
+   "creditHref": "https://iitk.ac.in/student-campus-life"
+  }
+ ],
+ "tips": [
+  {
+   "title": "Find your event",
+   "text": "Start with the official programme. Pick something you want to watch, enter, build or help organize."
+  },
+  {
+   "title": "Check the details",
+   "text": "Read the organizer\u2019s eligibility, registration and access requirements for the current edition."
+  },
+  {
+   "title": "Make it a team effort",
+   "text": "Share the programme with friends and check each event\u2019s rules before forming a team."
+  }
+ ]
 }

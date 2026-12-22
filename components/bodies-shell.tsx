@@ -13,7 +13,7 @@ export function BodiesShell({ title, description, current, tabs: tabList = [], i
   title: string; description: string; current?: string; tabs?: readonly { label: string; href: string }[]; image?: string; imageAlt?: string; stats?: Stat[];
   cta?: { label: string; href: string }; cta2?: { label: string; href: string; external?: boolean }; council?: Council; crumbs?: { label: string; href?: string }[]; children: React.ReactNode;
 }) {
-  return <div className="campus-page bodies-page" id="top" style={council ? { "--tone": council.tone } as React.CSSProperties : undefined}>
+  return <div className="campus-page bodies-page" id="top" data-council={council?.slug} style={council ? { "--tone": council.tone } as React.CSSProperties : undefined}>
     <a href="#bodies-content" className="skip-link">Skip to content</a>
     <Navigation />
     <main id="bodies-content" className="campus-main">

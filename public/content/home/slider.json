@@ -2,12 +2,36 @@
  "_help": "Photos for the slider at the top of the home page. Change image, title, category, credit and alt. Add up to 8. Set \"imageFit\": \"contain\" for logos. The gallery page has its own list in gallery/content.json.",
  "items": [
   {
-   "id": "library",
-   "title": "The library by the pool",
+   "id": "campus-library-pool",
+   "title": "The library by the water",
    "category": "Campus",
-   "credit": "IIT Kanpur",
-   "image": "/content/images/campus/kelkar-library.jpg",
-   "alt": "The P. K. Kelkar Library, a brick building with square towers, a footbridge and a pool"
+   "credit": "Lalujbad · CC BY-SA 3.0",
+   "image": "/content/images/gallery/campus-library-pool.jpg",
+   "alt": "The brick library building seen across a lawn and a pool in morning mist"
+  },
+  {
+   "id": "antaragni-dance",
+   "title": "The cultural stage",
+   "category": "Festivals",
+   "credit": "Vineethkuruvath · CC BY-SA 3.0",
+   "image": "/content/images/gallery/antaragni-dance.jpg",
+   "alt": "A classical dancer balancing on a stage platform while two dancers perform behind him"
+  },
+  {
+   "id": "campus-hall-2",
+   "title": "Peacocks of Hall 2",
+   "category": "Campus",
+   "credit": "Vaibhav.jndl · CC BY-SA 4.0",
+   "image": "/content/images/gallery/campus-hall-2.jpg",
+   "alt": "Two peacocks on a green lawn in front of a red-brick hall of residence"
+  },
+  {
+   "id": "techkriti-aeromodelling",
+   "title": "Take-off",
+   "category": "Festivals",
+   "credit": "Qwsxza123890 · CC BY-SA 4.0",
+   "image": "/content/images/gallery/techkriti-aeromodelling.jpg",
+   "alt": "A participant holding a model aeroplane overhead on a green field while a teammate holds the remote controller"
   },
   {
    "id": "halls",
@@ -18,6 +42,14 @@
    "alt": "A hall of residence at IIT Kanpur, built in red brick with green balconies"
   },
   {
+   "id": "techkriti-robotics",
+   "title": "Robots at work",
+   "category": "Festivals",
+   "credit": "Qwsxza123890 · CC BY-SA 4.0",
+   "image": "/content/images/gallery/techkriti-robotics.jpg",
+   "alt": "A small wheeled robot crossing a wooden ramp over water while a hand steadies it"
+  },
+  {
    "id": "sports",
    "title": "Room to move",
    "category": "Sports",
@@ -26,12 +58,12 @@
    "alt": "Players in a muddy football match on a campus ground"
   },
   {
-   "id": "prayas",
-   "title": "Learning, together",
-   "category": "Community",
-   "credit": "IIT Kanpur · DoRA / Prayas",
-   "image": "/content/images/gallery/prayas.png",
-   "alt": "Prayas Annual Day celebration"
+   "id": "campus-computer-centre",
+   "title": "Bougainvillea season",
+   "category": "Campus",
+   "credit": "Dr Vinamra · CC BY-SA 4.0",
+   "image": "/content/images/gallery/campus-computer-centre.jpg",
+   "alt": "Pink bougainvillea flowers in front of the red-brick Computer Centre"
   }
  ]
 }

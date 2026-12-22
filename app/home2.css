@@ -71,15 +71,6 @@
 .hm .hm-bodies { padding-bottom: 0; }
 .hm .hm-bodies-head { display: grid; grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); gap: 2rem; align-items: end; margin-bottom: clamp(2rem, 5vw, 4.5rem); }
 .hm .hm-bodies-head p { color: var(--soft); max-inline-size: 36ch; }
-.hm .hm-bodies ul { display: flex; margin-inline: calc(var(--pad) * -1); min-block-size: clamp(26rem, 46vw, 40rem); }
-.hm .hm-bodies li { flex: 1 1 0; min-inline-size: 0; background: var(--tone); color: #fff; transition: flex-grow 480ms cubic-bezier(.23, 1, .32, 1); }
-.hm .hm-bodies li:hover, .hm .hm-bodies li:focus-within { flex-grow: 1.7; }
-.hm .hm-bodies li a { box-sizing: border-box; display: flex; flex-direction: column; justify-content: flex-end; gap: 1rem; block-size: 100%; padding: clamp(1.25rem, 2.4vw, 2.75rem); }
-.hm .hm-bodies li a:hover { text-decoration: none; }
-.hm .hm-bodies li b { font: 610 clamp(2rem, 4.4vw, 4.75rem)/1 var(--display); font-stretch: 78%; overflow-wrap: anywhere; }
-.hm .hm-bodies li span { max-inline-size: 30ch; font-size: 1.05rem; }
-.hm .hm-bodies li em { font-style: normal; font-weight: 650; text-decoration: underline; text-underline-offset: .22em; }
-.hm .hm-bodies a:focus-visible { outline-color: #fff; outline-offset: -6px; }
 
 /* Festivals */
 .hm .hm-fests-head { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: 2rem; align-items: end; margin-bottom: clamp(2rem, 5vw, 4.5rem); }
@@ -151,9 +142,6 @@
   .hm .hm-programme li a { grid-template-columns: minmax(0, 1fr); gap: .35rem; }
   .hm .hm-meta { text-align: start; }
   .hm .hm-bodies { padding-bottom: 0; }
-  .hm .hm-bodies ul { flex-direction: column; min-block-size: 0; }
-  .hm .hm-bodies li { flex: none; }
-  .hm .hm-bodies li a { min-block-size: 15rem; }
   .hm .hm-fests ul { grid-template-columns: minmax(0, 1fr); }
   .hm .hm-mark { aspect-ratio: 4 / 3; }
   .hm .hm-president img, .hm .hm-president .avatar { max-inline-size: 14rem; justify-self: start; }
@@ -238,3 +226,6 @@
 .hm .hm-programme.hm-fests { padding-block: clamp(2rem, 4vw, 3.5rem); }
 .hm .hm-fests li a { margin-top: .6rem; }
 .hm .hm-first-head { top: 5rem; }
+
+
+.hm .hm-bodies .cb-list { margin-inline: calc(var(--pad) * -1); }

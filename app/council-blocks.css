@@ -1,0 +1,41 @@
+/* Council blocks (home page, "Other councils", /councils). Photograph under the council colour; a block widens on hover
+   while its content keeps a fixed width, so nothing re-wraps. */
+.cb-list { --cpad: clamp(1.25rem, 2.4vw, 2.75rem); --n: 4; display: flex; container-type: inline-size; margin: 0; padding: 0; list-style: none; min-block-size: clamp(34rem, 46vw, 42rem); }
+.cb-item { position: relative; flex: 1 1 0; min-inline-size: 0; overflow: hidden; isolation: isolate; background: var(--tone); color: #fff; transition: flex-grow 480ms cubic-bezier(.23, 1, .32, 1); }
+.cb-item:is(:hover, :focus-within) { flex-grow: 1.7; }
+.cb-photo { object-fit: cover; z-index: -2; transition: transform 900ms cubic-bezier(.23, 1, .32, 1); }
+.cb-item:is(:hover, :focus-within) .cb-photo { transform: scale(1.06); }
+/* Council colour over the photograph; it thins on hover so the photograph shows through */
+.cb-item::after { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; transition: opacity 480ms ease;
+  background: linear-gradient(to top, var(--tone) 6%, color-mix(in srgb, var(--tone) 86%, transparent) 55%, color-mix(in srgb, var(--tone) 66%, transparent)); }
+.cb-item:is(:hover, :focus-within)::after { opacity: .82; }
+.cb-item a { position: relative; box-sizing: border-box; display: flex; flex-direction: column; justify-content: flex-end; gap: .9rem; block-size: 100%; padding: var(--cpad); color: #fff; }
+.cb-item a:hover { text-decoration: none; }
+.cb-item a:focus-visible { outline: 2px solid #fff; outline-offset: -6px; }
+.cb-item a > * { flex: none; inline-size: calc(100cqw / (var(--n) + .7) - 2 * var(--cpad)); }
+.cb-count { margin-block-end: auto; color: #ffffffe6; font-size: .95rem; line-height: 1.35; }
+.cb-count b { display: block; color: #fff; font: 610 clamp(2.8rem, 4.4vw, 4.2rem)/.9 var(--display); font-stretch: 78%; font-variant-numeric: tabular-nums; }
+.cb-title { font: 610 clamp(2rem, 3.5vw, 3.6rem)/1 var(--display); font-stretch: 78%; text-wrap: balance; overflow-wrap: normal; hyphens: none; }
+.cb-desc { min-block-size: 5.2rem; color: #fff; font-size: 1.05rem; }
+.cb-eg { display: flex; flex-direction: column; gap: .15rem; padding-block-start: .8rem; border-top: 1px solid #ffffff59; font-size: .95rem; }
+.cb-eg small { margin-block-end: .2rem; color: #ffffffd9; font-size: .85rem; }
+.cb-eg i { font-style: normal; font-weight: 600; }
+.cb-item em { display: block; inline-size: auto; font-style: normal; font-weight: 650; text-decoration: underline; text-underline-offset: .22em; margin-block-start: .4rem; }
+.cb-item em svg { display: inline-block; inline-size: 1.05rem; block-size: 1.05rem; vertical-align: -.15em; margin-inline-start: .4rem; transition: transform 300ms cubic-bezier(.23, 1, .32, 1); }
+.cb-item:is(:hover, :focus-within) em svg { transform: translateX(.35rem); }
+/* Where the strip is a short row of other councils */
+/* Compact: "Other councils" on a council page. Name, one line and the link, in a short block. */
+.cb-compact { min-block-size: 16rem; border-radius: 1rem; overflow: hidden; }
+.cb-compact :is(.cb-count, .cb-eg) { display: none; }
+.cb-compact .cb-desc { min-block-size: 0; }
+.cb-compact .cb-title { font-size: clamp(1.9rem, 3vw, 2.9rem); }
+@media (max-width: 900px) {
+  .cb-list { flex-direction: column; container-type: normal; min-block-size: 0; }
+  .cb-compact .cb-item a { min-block-size: 14rem; }
+  .cb-item { flex: none; }
+  .cb-item:is(:hover, :focus-within) { flex-grow: 0; }
+  .cb-item a { min-block-size: 24rem; }
+  .cb-item a > * { inline-size: auto; }
+  .cb-desc { min-block-size: 0; }
+}
+@media (prefers-reduced-motion: reduce) { .cb-item, .cb-photo, .cb-item::after, .cb-item em svg { transition: none; } }
