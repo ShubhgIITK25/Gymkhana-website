@@ -1,6 +1,6 @@
 import { Avatar } from "@/components/avatar";
 
-export type Person = { id?: string; name: string; role: string; email?: string; phone?: string };
+export type Person = { id?: string; name: string; role: string; email?: string; phone?: string; website?: string };
 
 const tel = (value: string) => `tel:${value.replace(/[^\d+]/g, "")}`;
 
@@ -11,9 +11,10 @@ export function PersonCard({ person }: { person: Person }) {
     <div className="person-card-body">
       <h3>{person.name}</h3>
       <p className="person-card-role">{person.role}</p>
-      {(person.email || person.phone) && <p className="person-card-contact">
+      {(person.email || person.phone || person.website) && <p className="person-card-contact">
         {person.email && <a href={`mailto:${person.email}`}>{person.email}</a>}
         {person.phone && <a href={tel(person.phone)}>{person.phone}</a>}
+        {person.website && <a href={person.website} target="_blank" rel="noopener noreferrer">Personal webpage<span className="sr-only"> of {person.name} (opens in a new tab)</span></a>}
       </p>}
     </div>
   </article>;

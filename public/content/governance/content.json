@@ -161,21 +161,24 @@
     "name": "Prof. Pratik Sen",
     "email": "dosa@iitk.ac.in",
     "phone": "0512-679-7203",
-    "id": "dosa-dean"
+    "id": "dosa-dean",
+    "website": "https://iitk.ac.in/pratik-sen"
    },
    {
     "role": "Associate Dean, Student Activities",
     "name": "Prof. Dipin S Pillai",
     "email": "adsa@iitk.ac.in",
     "phone": "0512-679-6451",
-    "id": "dosa-associate-dean-activities"
+    "id": "dosa-associate-dean-activities",
+    "website": "https://iitk.ac.in/che/dipinsp.htm"
    },
    {
     "role": "Associate Dean (Hall Affairs)",
     "name": "Prof. Suman Saurabh",
     "email": "adha@iitk.ac.in",
     "phone": "0512-679-7779",
-    "id": "dosa-associate-dean-halls"
+    "id": "dosa-associate-dean-halls",
+    "website": "https://iitk.ac.in/suman-saurabh"
    },
    {
     "role": "Deputy Registrar (Student Affairs)",
@@ -266,11 +269,13 @@
    "people": [
     {
      "id": "doaa-dean",
+     "website": "https://home.iitk.ac.in/~ashoke/",
      "role": "Dean, Academic Affairs",
      "name": "Prof. Ashoke De"
     },
     {
      "id": "doaa-associate-dean",
+     "website": "https://iitk.ac.in/abheejeet-mohapatra",
      "role": "Associate Dean, Academic Affairs",
      "name": "Prof. Abheejeet Mohapatra"
     }

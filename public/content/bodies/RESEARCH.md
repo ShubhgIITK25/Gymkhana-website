@@ -34,3 +34,8 @@ Found for 13 groups; the rest have none yet because their pages could not be rea
 ## Logos added 22 December 2026
 Astronomy Club, Robotics Club and Electronics Club now have logos (GitHub organisation avatars; each organisation's name and site match the club). Websites opened and checked: astroclubiitk.in, roboticsclubiitk.github.io. The Electronics Club site (eclub.iitk.ac.in) did not load, so only its GitHub page is linked.
 Still without a logo: the remaining S&T, ANC, Media & Cultural and Games & Sports groups. sntiitk.com, anciitk.in and students.iitk.ac.in could not be reached from the build machine (timeouts, and a certificate error from the page reader), and iitk.ac.in club pages only carry photos. Logos can be added by saving `images/logos/<slug>.png`.
+
+## Administration photos added 22 December 2026
+Photos of the 7 DoSA contacts come from iitk.ac.in/dosa (Our Team tab) and of the 2 DOAA officeholders from iitk.ac.in/doaa, each matched to the name printed beside it on the page. They are saved in `images/people/` under the role ids (`dosa-dean`, `doaa-dean` and so on). The source photos are small (90–250 px wide), so they look soft on large cards. Replace a file with a larger one of the same name to improve it. If an office changes hands, replace the photo too.
+
+Personal webpages (22 December 2026): five administration people have a `website` in `governance/content.json` and a "Personal webpage" link on their card. All five were opened and checked: Pratik Sen, Suman Saurabh and Abheejeet Mohapatra (iitk.ac.in profiles), Dipin S Pillai (Chemical Engineering faculty page) and Ashoke De (home.iitk.ac.in/~ashoke). The two Deputy Registrars and the two Hall Management Officers have no page on the DoSA site, so none is linked.
