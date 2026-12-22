@@ -15,6 +15,8 @@ export type CouncilDirectory = {
   toned: boolean;
   /** Monogram on the card seal, by club slug. Clubs not listed get initials from their name. */
   monograms: Record<string, string>;
+  /** Focus tags on the back of a card, by club slug. Optional: a club without tags shows its type only. */
+  focus?: Record<string, string[]>;
 };
 
 export const councilDirectories: Record<string, CouncilDirectory> = {
@@ -30,6 +32,15 @@ export const councilDirectories: Record<string, CouncilDirectory> = {
       "iitk-consulting-group": "ICG", "science-coffee-house": "SCH", "aerial-robotics": "AR",
       auv: "AUV", era: "ERA", humanoid: "TH", motorsports: "IM", "team-vision": "TV",
       "outreach-and-connect-wing": "OCW", web: "W",
+    },
+    // Taken from each group's own name or logo. Ask the club before adding anything more specific.
+    focus: {
+      "aeromodelling-club": ["Model aircraft"], "astronomy-club": ["Astronomy"], "electronics-club": ["Electronics"],
+      financeclub: ["Finance", "Analytics"], pclub: ["Programming"], "robotics-club": ["Robotics"], "speedcubing-club": ["Speedcubing"],
+      "brain-and-cognitive-society": ["Brain science", "Cognition"], descon: ["Design", "Construction"], "game-development-society": ["Game development"],
+      "iitk-consulting-group": ["Consulting"], "science-coffee-house": ["Science"], "aerial-robotics": ["Aerial robotics"],
+      auv: ["Underwater vehicles", "Autonomy"], era: ["Robotics", "Autonomy"], humanoid: ["Humanoid robots"], motorsports: ["Motorsport"],
+      "team-vision": ["Ground vehicles", "Autonomy"], "outreach-and-connect-wing": ["Outreach"], web: ["Web"],
     },
   },
   mnc: {
