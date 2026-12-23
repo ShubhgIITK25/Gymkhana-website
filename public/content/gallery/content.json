@@ -1,6 +1,6 @@
 {
   "title": "A little more life in every frame.",
-  "description": "Campus and festival photographs. Most are openly licensed pictures from Wikimedia Commons, credited to their photographers and resized for the web; a few come from IIT Kanpur’s official pages. Explore a photograph, then visit its original collection.",
+  "description": "Campus and festival photographs. Explore a photograph, then visit its collection.",
   "verifiedOn": "2026-12-22",
   "items": [
     {
@@ -64,14 +64,26 @@
       "albumLabel": "Explore Antaragni"
     },
     {
-      "id": "campus-library-pool",
-      "title": "The library by the water",
+      "id": "campus-library-lawn",
+      "title": "The library across the lawn",
       "category": "Campus",
-      "image": "/content/images/gallery/campus-library-pool.jpg",
-      "alt": "The brick library building seen across a lawn and a pool in morning mist",
-      "caption": "The P. K. Kelkar Library, one of the campus’s best-known buildings.",
-      "credit": "Lalujbad · CC BY-SA 3.0 · Wikimedia Commons",
-      "source": "https://commons.wikimedia.org/wiki/File:P.K.kelkar_library_iit_kanpur.jpg",
+      "image": "/content/images/gallery/campus-library-lawn.jpg",
+      "alt": "The red-brick library behind a dark angular sculpture, a lawn, flower beds and fountains",
+      "caption": "The P. K. Kelkar Library, seen from across the lawn.",
+      "credit": "",
+      "source": "/content/images/gallery/campus-library-lawn.jpg",
+      "album": "https://commons.wikimedia.org/wiki/Category:IIT_Kanpur",
+      "albumLabel": "More campus photographs"
+    },
+    {
+      "id": "campus-auditorium",
+      "title": "Before the talk",
+      "category": "Campus",
+      "image": "/content/images/gallery/campus-auditorium.jpg",
+      "alt": "A wood-panelled auditorium with rows of empty seats and a few students near the back",
+      "caption": "A few early arrivals in one of the campus auditoriums.",
+      "credit": "",
+      "source": "/content/images/gallery/campus-auditorium.jpg",
       "album": "https://commons.wikimedia.org/wiki/Category:IIT_Kanpur",
       "albumLabel": "More campus photographs"
     },

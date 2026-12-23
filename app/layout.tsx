@@ -3,7 +3,6 @@ import "./globals.css";
 import "./fonts.css";
 import "./campus-life.css";
 import "./home.css";
-import "./home2.css";
 import "./campus2.css";
 import "./club-deck.css";
 import "./club-tiles.css";
@@ -11,7 +10,6 @@ import "./council-theme.css";
 import "./hero-art.css";
 import "./slider.css";
 import "./council-blocks.css";
-import "./intro.css";
 import "./interhall.css";
 import "./rules.css";
 

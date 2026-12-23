@@ -1,37 +1,13 @@
 {
- "_help": "Photos for the slider at the top of the home page. Change image, title, category, credit and alt. Add up to 8. Set \"imageFit\": \"contain\" for logos. The gallery page has its own list in gallery/content.json.",
+ "_help": "Photos for the \"Life at IITK\" reel on the home page. Change image, title, category, credit and alt. Add up to 8. Choose photographs that do not already open the page (home/opening.json). The gallery page has its own list in gallery/content.json.",
  "items": [
   {
-   "id": "campus-library-pool",
-   "title": "The library by the water",
+   "id": "campus-gate",
+   "title": "The red-brick wall",
    "category": "Campus",
-   "credit": "Lalujbad · CC BY-SA 3.0",
-   "image": "/content/images/gallery/campus-library-pool.jpg",
-   "alt": "The brick library building seen across a lawn and a pool in morning mist"
-  },
-  {
-   "id": "antaragni-dance",
-   "title": "The cultural stage",
-   "category": "Festivals",
-   "credit": "Vineethkuruvath · CC BY-SA 3.0",
-   "image": "/content/images/gallery/antaragni-dance.jpg",
-   "alt": "A classical dancer balancing on a stage platform while two dancers perform behind him"
-  },
-  {
-   "id": "campus-hall-2",
-   "title": "Peacocks of Hall 2",
-   "category": "Campus",
-   "credit": "Vaibhav.jndl · CC BY-SA 4.0",
-   "image": "/content/images/gallery/campus-hall-2.jpg",
-   "alt": "Two peacocks on a green lawn in front of a red-brick hall of residence"
-  },
-  {
-   "id": "techkriti-aeromodelling",
-   "title": "Take-off",
-   "category": "Festivals",
-   "credit": "Qwsxza123890 · CC BY-SA 4.0",
-   "image": "/content/images/gallery/techkriti-aeromodelling.jpg",
-   "alt": "A participant holding a model aeroplane overhead on a green field while a teammate holds the remote controller"
+   "credit": "Ravi Dwivedi · CC BY-SA 4.0",
+   "image": "/content/images/gallery/campus-gate.jpg",
+   "alt": "A red brick wall with the institute’s name in metal letters"
   },
   {
    "id": "halls",
@@ -39,23 +15,31 @@
    "category": "Campus",
    "credit": "IIT Kanpur · Campus life",
    "image": "/content/images/gallery/halls.jpg",
-   "alt": "A hall of residence at IIT Kanpur, built in red brick with green balconies"
+   "alt": "Halls of residence photograph from IIT Kanpur’s campus-life page"
   },
   {
-   "id": "techkriti-robotics",
-   "title": "Robots at work",
+   "id": "antaragni-concert",
+   "title": "Concert night",
+   "category": "Festivals",
+   "credit": "Vineethkuruvath · CC BY-SA 3.0",
+   "image": "/content/images/gallery/antaragni-concert.jpg",
+   "alt": "A night concert on a floodlit open-air stage in front of a large crowd"
+  },
+  {
+   "id": "techkriti-lecture",
+   "title": "A lecture at dusk",
    "category": "Festivals",
    "credit": "Qwsxza123890 · CC BY-SA 4.0",
-   "image": "/content/images/gallery/techkriti-robotics.jpg",
-   "alt": "A small wheeled robot crossing a wooden ramp over water while a hand steadies it"
+   "image": "/content/images/gallery/techkriti-lecture.jpg",
+   "alt": "A speaker writing equations on a blackboard on an easel outdoors"
   },
   {
-   "id": "sports",
-   "title": "Room to move",
-   "category": "Sports",
-   "credit": "IIT Kanpur · Campus life",
-   "image": "/content/images/gallery/sports.jpg",
-   "alt": "Players in a muddy football match on a campus ground"
+   "id": "antaragni-floor-art",
+   "title": "Colour on the floor",
+   "category": "Festivals",
+   "credit": "Vineethkuruvath · CC BY-SA 3.0",
+   "image": "/content/images/gallery/antaragni-floor-art.jpg",
+   "alt": "A large painted face on a floor with an artist at work beside it"
   },
   {
    "id": "campus-computer-centre",
@@ -64,6 +48,22 @@
    "credit": "Dr Vinamra · CC BY-SA 4.0",
    "image": "/content/images/gallery/campus-computer-centre.jpg",
    "alt": "Pink bougainvillea flowers in front of the red-brick Computer Centre"
+  },
+  {
+   "id": "campus-lecture-hall",
+   "title": "A full house",
+   "category": "Campus",
+   "credit": "Qwsxza123890 · CC BY-SA 4.0",
+   "image": "/content/images/gallery/campus-lecture-hall.jpg",
+   "alt": "A packed auditorium facing a panel of speakers at a long desk"
+  },
+  {
+   "id": "campus-samtel",
+   "title": "Research on campus",
+   "category": "Campus",
+   "credit": "Johannes Bader · CC BY 2.0",
+   "image": "/content/images/gallery/campus-samtel.jpg",
+   "alt": "A stone-clad research building with Hindi and English signage"
   }
  ]
 }

@@ -4,7 +4,7 @@ Everything you edit lives here. JSON files hold the words, names and contacts. `
 
 ```
 public/content/
-  home/          home page text (president's quote)
+  home/          home page: president's quote (content.json), the opening and festival photographs (opening.json), the "Life at IITK" reel (slider.json)
   councils/      the four councils shown on cards
   bodies/        councils (full), cells, and every club, society, hobby group, team and wing
   governance/    people.json (office holders and senators), DoSA and DOAA officials, archive, constitution links, awards
@@ -49,6 +49,9 @@ To use a file with a different name, set `"image": "/content/images/people/other
 
 ## Replace other pictures
 Swap the file in `images/` and keep its name, or change the path in the matching JSON (`gallery/content.json`, `fests/content.json` and so on). Paths start with `/content/images/`.
+
+## Change the home page photographs
+The home page uses photographs by their `id` in `gallery/content.json`. Add the photograph there first. Then edit `home/opening.json` for the opening and the festivals, or `home/slider.json` for the reel. Use landscape files at least 1600 px wide. The president's portrait appears beside the message once `images/people/president.jpg` exists.
 
 ## Sources and gaps
 `bodies/RESEARCH.md` lists where each fact came from, which pages could not be reached and what was left out. Pages say "not available" wherever nothing was verified. Re-check phone numbers in `support/content.json` before publishing: institute pages sometimes disagree.

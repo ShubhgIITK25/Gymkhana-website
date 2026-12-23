@@ -6,7 +6,7 @@ import { clubFor, clubsOf } from "@/lib/bodies";
 import { themeFor } from "@/lib/council-themes";
 
 /** Three real groups shown on each council block (club slugs). Names come from bodies/content.json. */
-const examples: Record<string, string[]> = {
+export const councilExamples: Record<string, string[]> = {
   snt: ["robotics-club", "pclub", "astronomy-club"],
   mnc: ["music-club", "dramatics-club", "photography-club"],
   gns: ["football", "chess-club", "cricket"],
@@ -23,7 +23,7 @@ export function CouncilBlocks({ only, compact = false, counts = true }: { only?:
   return <ul className={`cb-list${compact ? " cb-compact" : ""}`} style={{ "--n": list.length } as React.CSSProperties}>{list.map(council => {
     const slug = council.href.replace("/", "");
     const photo = themeFor(slug)?.hero;
-    const names = (examples[slug] ?? []).map(id => clubFor(slug, id)?.name).filter(Boolean);
+    const names = (councilExamples[slug] ?? []).map(id => clubFor(slug, id)?.name).filter(Boolean);
     return <li key={council.id} className="cb-item" style={{ "--tone": council.tone } as React.CSSProperties}>
       {photo && <Image className="cb-photo" src={photo.src} alt="" fill sizes="(max-width: 900px) 100vw, 40vw" />}
       <Link href={council.href}>
