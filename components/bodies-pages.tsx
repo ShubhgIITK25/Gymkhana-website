@@ -12,7 +12,7 @@ import { ExternalIcon } from "@/components/icons";
 import { themeFor } from "@/lib/council-themes";
 import { Avatar } from "@/components/avatar";
 import { leadersOfCouncil } from "@/lib/office-holders";
-import { bodies, cells, cellBySlug, clubFor, clubPath, clubsOf, councilBySlug, councils, typeLabels, typePlurals } from "@/lib/bodies";
+import { bodies, cells, cellBySlug, clubFor, clubPath, clubsOf, councilBySlug, councils, typeLabels, typePlurals, wingPath } from "@/lib/bodies";
 
 
 const Ext = ({ href, children }: { href: string; children: React.ReactNode }) => <a href={href} rel="noopener noreferrer">{children}<ExternalIcon /><span className="sr-only"> (opens another site)</span></a>;
@@ -114,11 +114,37 @@ export function CellPage({ slug }: { slug: string }) {
         {"email" in cell && cell.email && <div><dt>Email</dt><dd><a href={`mailto:${cell.email}`}>{cell.email}</a></dd></div>}
       </dl>
       <div className="bodies-detail-copy">
-        {cell.wings.length > 0 && <><h2>Wings</h2><ul className="bodies-wings">{cell.wings.map(wing => <li key={wing.name}><b>{wing.href ? <Ext href={wing.href}>{wing.name}</Ext> : wing.name}</b>{wing.text && <span>{wing.text}</span>}</li>)}</ul></>}
+        {cell.wings.length > 0 && <><h2>Wings</h2><ul className="bodies-wings">{cell.wings.map(wing => <li key={wing.slug}><b><Link href={wingPath(cell.slug, wing.slug)}>{wing.name}</Link></b><span>{wing.text}</span></li>)}</ul></>}
         
       </div>
     </div>
     <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Other cells" /><ul className="bodies-grid">{others.map(item => <li key={item.id}><Link className="bodies-card" href={`/cells/${item.slug}`}><span className="bodies-card-top"><GroupLogo src={identityFor(item.slug).logo} name={item.name} /></span><b>{item.name}</b></Link></li>)}</ul></div>
+  </BodiesShell>;
+}
+
+export function WingPage({ cell: cellSlug, slug }: { cell: string; slug: string }) {
+  const cell = cellBySlug(cellSlug);
+  const wing = cell?.wings.find(item => item.slug === slug);
+  if (!cell || !wing) notFound();
+  const own = identityFor(wing.slug);
+  const others = cell.wings.filter(item => item.slug !== slug);
+  return <BodiesShell title={wing.name} description={wing.text} current="/cells" cta={{ label: `Back to ${cell.short}`, href: `/cells/${cell.slug}` }} cta2={wing.href ? { label: "Wing website", href: wing.href, external: true } : undefined}>
+    <div className="bodies-detail">
+      <dl className="bodies-facts">
+        {own.logo && <div className="bodies-logo-row"><GroupLogo src={own.logo} name={wing.name} size="lg" /></div>}
+        <div><dt>Part of</dt><dd><Link href={`/cells/${cell.slug}`}>{cell.name}</Link></dd></div>
+        {wing.email && <div><dt>Email</dt><dd><a href={`mailto:${wing.email}`}>{wing.email}</a></dd></div>}
+        {wing.links.length > 0 && <div><dt>Find it online</dt>{wing.links.map(link => <dd key={link.url}><Ext href={link.url}>{link.label}</Ext></dd>)}</div>}
+      </dl>
+      <div className="bodies-detail-copy">
+        <h2>About</h2>
+        {wing.about.map(text => <p key={text}>{text}</p>)}
+        <h2>What it does</h2>
+        <ul className="bodies-activities">{wing.activities.map(item => <li key={item}>{item}</li>)}</ul>
+        <p className="bodies-source">Sources: {wing.sources.map((source, index) => <span key={source.url}>{index > 0 && ", "}<Ext href={source.url}>{source.label}</Ext></span>)}.</p>
+      </div>
+    </div>
+    <div className="bodies-more"><CampusSectionTitle eyebrow="" title={`Other ${cell.short} wings`} /><ul className="bodies-grid">{others.map(item => <li key={item.slug}><Link className="bodies-card" href={wingPath(cell.slug, item.slug)}><span className="bodies-card-top"><GroupLogo src={identityFor(item.slug).logo} name={item.name} /></span><b>{item.name}</b></Link></li>)}</ul></div>
   </BodiesShell>;
 }
 

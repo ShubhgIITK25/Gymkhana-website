@@ -14,6 +14,7 @@ import "./council-blocks.css";
 import "./dark-theme.css";
 import "./intro.css";
 import "./interhall.css";
+import "./rules.css";
 
 export const metadata: Metadata = {
   title: { default: "Students’ Gymkhana · IIT Kanpur", template: "%s · Students’ Gymkhana" },

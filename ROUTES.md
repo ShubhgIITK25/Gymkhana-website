@@ -14,6 +14,8 @@ Campus Life includes searchable events at `/events`, festival profiles at `/fest
 - `/archive` — Past Office Bearers Archive
 - `/elections` — Elections
 - `/constitution` — Constitution
+- `/constitution/appendix-1` — Senate Rules and Procedures
+- `/constitution/appendix-2` — Financial Rules and Procedures
 - `/administration` — Faculty Advisors & Administration
 - `/councils` — Councils
 - `/cells` — Independent Cells
@@ -36,6 +38,7 @@ Campus Life includes searchable events at `/events`, festival profiles at `/fest
 ## Nested pages
 
 - `/cells/[slug]`
+- `/cells/[slug]/[wing]` (wings of the Community Welfare Cell and the Outreach Cell)
 - `/snt/[slug]`, `/anc/[slug]`, `/mnc/[slug]`, `/gns/[slug]`
 - `/snt/clubs/[slug]`, `/anc/clubs/[slug]`, `/mnc/clubs/[slug]`, `/gns/clubs/[slug]`
 

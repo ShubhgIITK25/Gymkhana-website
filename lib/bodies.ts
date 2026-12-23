@@ -17,4 +17,5 @@ export const cellBySlug = (slug: string) => cells.find(cell => cell.slug === slu
 export const clubsOf = (council: string) => clubs.filter(club => club.council === council);
 export const clubFor = (council: string, slug: string) => clubs.find(club => club.council === council && club.slug === slug);
 export const clubPath = (club: Club) => `/${club.council}/clubs/${club.slug}`;
+export const wingPath = (cell: string, slug: string) => `/cells/${cell}/${slug}`;
 export const verifiedOn = new Date(data.verifiedOn).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });

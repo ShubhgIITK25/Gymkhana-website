@@ -69,7 +69,7 @@ export function SenatePage() {
   const chair = officerById("senate-chairperson")!;
   return <BodiesShell title="Students’ Senate" description={gov.senate.text} tabs={govTabs} current="/senate" crumbs={govCrumbs("Students’ Senate")} stats={[{ value: strength, label: `Members, ${term}` }, { value: senators.length, label: "Senators" }, { value: chair.name, label: "Chairperson" }]}>
     <div className="bodies-detail">
-      <dl className="bodies-facts"><div><dt>Chairperson</dt><dd>{chair.name}</dd></div><div><dt>Rules</dt><dd><Ext href={gov.constitution.documents[1].href}>Appendix I: Rules and Procedures</Ext></dd></div></dl>
+      <dl className="bodies-facts"><div><dt>Chairperson</dt><dd>{chair.name}</dd></div><div><dt>Rules</dt><dd><Link href={gov.constitution.documents[1].href}>Appendix I: Rules and Procedures</Link></dd></div></dl>
       <div className="bodies-detail-copy"><h2>What it does</h2><p>It is the Gymkhana’s main legislative and advisory body. Its rules and procedures are in Appendix I of the Gymkhana constitution.</p><p className="bodies-source">The {term} Senate has {strength} voting members: the President, the General Secretaries, the Senate’s own officers and {senators.length} senators.</p></div>
     </div>
     <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Who leads the Senate" /><PositionGrid holders={[chair, ...officersIn("senate")]} /></div>
@@ -134,7 +134,7 @@ export function ConstitutionPage() {
       <div className="info-lead"><h2>The preamble</h2></div>
       <div className="bodies-detail-copy"><blockquote className="info-quote">“{c.preamble}”</blockquote></div>
     </div>
-    <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Documents" description="These open on the institute’s own site. We have not reproduced their text here." /><LinkCards items={c.documents.map(doc => ({ ...doc, label: "Open document" }))} /></div>
+    <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Documents" description="The two appendices can be read here. The other documents open on the institute’s own site." /><LinkCards items={c.documents.map(doc => ({ ...doc, label: "Open document" }))} /></div>
     <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Gymkhana forms" description="DoSA publishes these forms for the Gymkhana and the festivals." />
       <ul className="info-chips">{c.formNames.map(name => <li key={name}>{name}</li>)}</ul><p><a className="campus-button" href={c.formsIndex} rel="noopener noreferrer">Open the forms page<ExternalIcon /></a></p></div>
   </BodiesShell>;

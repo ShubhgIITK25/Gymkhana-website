@@ -67,27 +67,176 @@
     {
      "name": "Prakriti",
      "text": "Works to preserve the biodiversity of the campus, with plantation drives, film screenings and talks by environmentalists.",
-     "href": "https://iitkprakriti.github.io/index.html"
+     "href": "https://iitkprakriti.github.io/index.html",
+     "slug": "prakriti",
+     "email": "iitkprakriti@gmail.com",
+     "about": [
+      "Prakriti was founded by a group of students to preserve the biodiversity of the IIT Kanpur campus, which it describes as a small ecosystem of its own.",
+      "Its wider aim is a community that works for sustainable development, where everyone does their part to conserve natural resources."
+     ],
+     "activities": [
+      "Plantation drives",
+      "Screenings of films and documentaries",
+      "Talks by environmentalists and NGOs",
+      "Awareness about climate change, wildlife protection and conservation, on campus and outside it"
+     ],
+     "links": [
+      {
+       "label": "Instagram",
+       "url": "https://www.instagram.com/prakriti_iitk/"
+      },
+      {
+       "label": "Facebook",
+       "url": "http://www.facebook.com/prakritiiitk"
+      },
+      {
+       "label": "GitHub",
+       "url": "http://www.github.com/iitkprakriti"
+      }
+     ],
+     "sources": [
+      {
+       "label": "Prakriti’s history page",
+       "url": "https://iitkprakriti.github.io/history.html"
+      },
+      {
+       "label": "Prakriti’s mission page",
+       "url": "https://iitkprakriti.github.io/mission.html"
+      }
+     ]
     },
     {
      "name": "Prayas",
      "text": "Gives education to marginalised children.",
-     "href": "https://students.iitk.ac.in/prayas/about.html"
+     "href": "https://students.iitk.ac.in/prayas/about.html",
+     "slug": "prayas",
+     "email": "",
+     "about": [
+      "Prayas is a student-led effort that gives free education and learning support to marginalised children from in and around the campus. Volunteers run it, with support from alumni, donors and well-wishers. Its mission is “Education for All”.",
+      "A 2023 report by Careers360 says final-year B.Tech students started it in 2000, and that it was then teaching around 120 children at a time.",
+      "The institute’s current Prayas page places it under the Presidential Council of the Students’ Gymkhana, while the Community Welfare Cell’s site still lists it as one of its wings."
+     ],
+     "activities": [
+      "Classes and learning support, including English",
+      "Sessions run with IIT Kanpur clubs such as Dance, Music, Chess, Finance and Astronomy",
+      "Awareness sessions on gender equality, menstrual health and sexual health",
+      "Annual Day, festival celebrations and an annual picnic",
+      "Volunteer intake drives"
+     ],
+     "links": [
+      {
+       "label": "Institute page",
+       "url": "https://iitk.ac.in/dora/prayas"
+      }
+     ],
+     "sources": [
+      {
+       "label": "Institute page on Prayas",
+       "url": "https://iitk.ac.in/dora/prayas"
+      },
+      {
+       "label": "Careers360, 2023",
+       "url": "https://news.careers360.com/iit-kanpur-students-prayas-children-physics-chemistry-maths-coaching-scholarships-jee-main-nest"
+      }
+     ]
     },
     {
      "name": "Raktarpan",
      "text": "A youth-run effort that connects voluntary blood donors with people who need blood. It began as an NSS IIT Kanpur project.",
-     "href": "https://students.iitk.ac.in/raktarpan/"
+     "href": "https://students.iitk.ac.in/raktarpan/",
+     "slug": "raktarpan",
+     "email": "",
+     "about": [
+      "Raktarpan connects voluntary blood donors with people who need blood. It is run by young volunteers, gives its help free and works especially for those who cannot afford it.",
+      "It began as a project of NSS IIT Kanpur to tackle the shortage of blood, and promotes voluntary, unpaid donation.",
+      "A 2014 Vox Populi article, updated in 2020, reported 9 donation camps and more than 1,000 units of blood collected up to then."
+     ],
+     "activities": [
+      "Blood donation camps",
+      "Linking donors with patients",
+      "Encouraging voluntary, unpaid donation"
+     ],
+     "links": [],
+     "sources": [
+      {
+       "label": "Community Welfare Cell",
+       "url": "https://www.iitk.ac.in/cwc/"
+      },
+      {
+       "label": "Vox Populi on Raktarpan",
+       "url": "https://voxiitk.com/raktarpan/"
+      }
+     ]
     },
     {
      "name": "Unmukt",
      "text": "A students’ collective that is a forum for gender and sexual diversity.",
-     "href": "https://unmuktiitk.wordpress.com/"
+     "href": "https://unmuktiitk.wordpress.com/",
+     "slug": "unmukt",
+     "email": "unmukt.iitk@gmail.com",
+     "about": [
+      "Unmukt is a students’ collective that acts as a forum for gender and sexual diversity. It raises issues and awareness on gender and sexuality, with a focus on marginalised communities.",
+      "It is also a group for allies. You can reach it by email or on its social pages."
+     ],
+     "activities": [
+      "Discussions and articles on gender and sexuality",
+      "Talk series such as QueerPeCharcha and Talk Gender",
+      "Events such as Untaming Spirits, an open mic held with the Music Club"
+     ],
+     "links": [
+      {
+       "label": "X (Twitter)",
+       "url": "https://twitter.com/IitkUnmukt"
+      }
+     ],
+     "sources": [
+      {
+       "label": "Unmukt’s website",
+       "url": "https://unmuktiitk.wordpress.com/"
+      },
+      {
+       "label": "Community Welfare Cell",
+       "url": "https://www.iitk.ac.in/cwc/"
+      }
+     ]
     },
     {
      "name": "Vivekananda Samiti",
      "text": "Turns Swami Vivekananda’s teachings into practical activity and social service.",
-     "href": "https://www.iitk.ac.in/vs/"
+     "href": "https://www.iitk.ac.in/vs/",
+     "slug": "vivekananda-samiti",
+     "email": "",
+     "about": [
+      "Vivekananda Samiti puts Swami Vivekananda’s teachings into practice through activities for the IIT Kanpur community and social service.",
+      "It describes itself as one of the oldest clubs under the Students’ Gymkhana."
+     ],
+     "activities": [
+      "Cloth and blanket donation",
+      "Health camps",
+      "Lectures, talks and workshops",
+      "VYLC, an annual convention for Vivekananda’s birth anniversary",
+      "Weekly meditation classes"
+     ],
+     "links": [
+      {
+       "label": "Contact page",
+       "url": "https://iitk.ac.in/vs/contact"
+      },
+      {
+       "label": "Newer website",
+       "url": "https://vs-iitk.netlify.app/"
+      }
+     ],
+     "sources": [
+      {
+       "label": "Vivekananda Samiti’s website",
+       "url": "https://www.iitk.ac.in/vs/"
+      },
+      {
+       "label": "Its activities page",
+       "url": "https://iitk.ac.in/vs/activities"
+      }
+     ]
     }
    ],
    "source": "https://iitk.ac.in/cwc/services.html"
@@ -123,18 +272,69 @@
    "wings": [
     {
      "name": "Alumni",
-     "text": "",
-     "href": null
+     "text": "The cell’s direct point of contact with alumni and the outside world.",
+     "href": null,
+     "slug": "alumni",
+     "email": "",
+     "about": [
+      "The Alumni Relations wing keeps in touch with alumni by attending meetups and alumni chapters across the country."
+     ],
+     "activities": [
+      "Alumni meetups and chapter meetings",
+      "Information sessions in cities for prospective students",
+      "Contacting companies for collaborations"
+     ],
+     "links": [],
+     "sources": [
+      {
+       "label": "Vox Populi, the student journalism body",
+       "url": "https://voxiitk.com/iitk101-students-gymkhana/"
+      }
+     ]
     },
     {
      "name": "Creative",
-     "text": "",
-     "href": null
+     "text": "Makes content that presents the institute to students, alumni and companies.",
+     "href": null,
+     "slug": "creative",
+     "email": "",
+     "about": [
+      "The Creative wing writes and designs material that builds a positive picture of the institute. The design and web teams publish it."
+     ],
+     "activities": [
+      "Content for the website for future students and for offline sessions",
+      "Presentations for alumni meets",
+      "Collating Students’ Gymkhana proposals and pitching them to companies"
+     ],
+     "links": [],
+     "sources": [
+      {
+       "label": "Vox Populi, the student journalism body",
+       "url": "https://voxiitk.com/iitk101-students-gymkhana/"
+      }
+     ]
     },
     {
      "name": "Campus",
-     "text": "",
-     "href": null
+     "text": "Runs student–faculty events and publicises student work.",
+     "href": null,
+     "slug": "campus",
+     "email": "",
+     "about": [
+      "The Campus wing works on events that bring students and faculty together, and publicises student research and the achievements of cells and clubs to help raise funds for student projects."
+     ],
+     "activities": [
+      "Student–faculty events",
+      "Publicising student research and club achievements",
+      "Campaigns for prospective students, such as #ThatsIITK and #AskIITK"
+     ],
+     "links": [],
+     "sources": [
+      {
+       "label": "Vox Populi, the student journalism body",
+       "url": "https://voxiitk.com/iitk101-students-gymkhana/"
+      }
+     ]
     }
    ],
    "source": "https://students.iitk.ac.in/outreach-cell"
