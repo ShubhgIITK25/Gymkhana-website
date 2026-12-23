@@ -19,6 +19,7 @@ public/content/
 
 ## Change a name, number or email
 Open the JSON file, find the entry, edit the text, save. Examples:
+- The homepage notices: `home/announcement.json` → replace the sample entries with announcements, each with `text`, `linkLabel` and `href`. Keep each text short enough for one line. An empty `items` list hides the notice.
 - A new President, General Secretary, convener or Senate officer: `governance/people.json` → `officers` → the entry with that `id` (for example `"id": "president"`). Change `name`. Keep the `id`. Each entry's `group` decides where it is listed (office bearers page); `council` puts a General Secretary on that council's page; `body: "cosha"` puts a convener on the COSHA page.
 - A senator: `governance/people.json` → `senators`. Each has a `batch` that matches a batch `id` in `batches`; the Senate page groups and filters by it. To add a senator, copy an entry, give it a new unique `id` and set `name` and `batch`. To add a batch, add it to `batches` (its `filter` is the year tab it appears under).
 - The `source` and `term` in the same file say which document the list comes from. Update them when a new list is supplied.

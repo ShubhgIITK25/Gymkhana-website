@@ -15,6 +15,8 @@ import { CouncilBlocks } from "@/components/council-blocks";
 import fests from "@/content/fests/content.json";
 import initiatives from "@/content/initiatives/content.json";
 import guide from "@/content/guide/content.json";
+import announcement from "@/content/home/announcement.json";
+import { AnnouncementStrip } from "@/components/announcement-strip";
 
 const everyday = [
   { href: "https://webmail.iitk.ac.in/", title: "Webmail", text: "Institute email", Icon: MailIcon },
@@ -33,6 +35,8 @@ export default function Home() {
 
 <main id="content">
 <HomeOpening established={governance.about.established} />
+
+<AnnouncementStrip items={announcement.items} />
 
 <section id="hm-next" className="hm-sec hm-gallery" aria-labelledby="hm-gallery-h">
 <div className="hm-gallery-head"><h2 id="hm-gallery-h">Life at IITK</h2><p>Photographs of festivals, halls and playing fields.</p></div>
