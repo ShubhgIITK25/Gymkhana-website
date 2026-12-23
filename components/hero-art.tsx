@@ -1,7 +1,8 @@
 import Image from "next/image";
 import { CampusMedia } from "@/components/campus-media";
+import { brandLogo } from "@/lib/brand";
 
-/** The shape of the photograph window in a page banner. Pages without a photograph always get the seal. */
+/** The shape of the photograph window in a page banner. Pages without a photograph always get the seal and logo. */
 export type HeroMotif = "arch" | "circle" | "ticket" | "leaf" | "stack" | "film" | "seal";
 
 const rings = [14, 24, 34, 44, 54, 64, 74, 84, 94];
@@ -10,8 +11,8 @@ const rings = [14, 24, 34, 44, 54, 64, 74, 84, 94];
  * Right-hand side of a page banner: ripple rings, a photograph in a shaped window with an offset shadow shape,
  * and a slowly turning seal of text. Colours come from CSS (the peach theme, or the council colour on council pages).
  */
-export function HeroArt({ image, alt = "", fit, motif = "arch", seal = "Students’ Gymkhana · IIT Kanpur", sizes = "(max-width: 900px) 70vw, 30vw" }: {
-  image?: string; alt?: string; fit?: "cover" | "contain"; motif?: HeroMotif; seal?: string; sizes?: string;
+export function HeroArt({ council, image, alt = "", fit, motif = "arch", seal = "Students’ Gymkhana · IIT Kanpur", sizes = "(max-width: 900px) 70vw, 30vw" }: {
+  council?: string; image?: string; alt?: string; fit?: "cover" | "contain"; motif?: HeroMotif; seal?: string; sizes?: string;
 }) {
   const shape = image ? motif : "seal";
   const ring = `${seal} · ${seal} · `;
@@ -27,7 +28,7 @@ export function HeroArt({ image, alt = "", fit, motif = "arch", seal = "Students
         <defs><path id="hero-seal-path" d="M100 100m-80 0a80 80 0 1 1 160 0a80 80 0 1 1-160 0" /></defs>
         <text><textPath href="#hero-seal-path" textLength="498" lengthAdjust="spacing">{ring}</textPath></text>
       </svg>
-      {shape !== "circle" && <span className="hero-emblem" aria-hidden="true"><Image src="/content/images/brand/iitk-emblem.svg" alt="" width={240} height={240} sizes="160px" /></span>}
+      {shape !== "circle" && <span className="hero-emblem" aria-hidden="true"><Image src={brandLogo(council)} alt="" width={240} height={240} sizes="160px" /></span>}
     </div>
   </div>;
 }

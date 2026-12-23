@@ -190,6 +190,13 @@ export function ContactPage() {
     <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Support and offices" /><ContactList items={sup.support} /></div>
     <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Committees" />
       <ul className="info-contacts">{sup.pending.map(item => <li key={item.name}><b>{item.name}</b><span>{item.text}</span><Ext href={item.href}>{item.label}</Ext></li>)}</ul></div>
+    <div className="bodies-more"><CampusSectionTitle id="start-here" eyebrow="" title="Start here" />
+      <LinkCards items={[
+        { href: "/grievances", title: "Raise a concern", text: "Send feedback or a grievance to the Gymkhana." },
+        { href: "/guide", title: "Settle in", text: "Official resources for your first weeks." },
+        { href: "/events", title: "See what’s on", text: "Festivals and recurring activities, with their sources." },
+        { href: "#emergency", title: "Find a person", text: "Contacts and helplines for students." },
+      ]} /></div>
     <p className="bodies-source">Looking for a DoSA desk by topic? See <Link href="/administration">administration</Link>.</p>
   </BodiesShell>;
 }

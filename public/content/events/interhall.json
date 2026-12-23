@@ -1,0 +1,17 @@
+{
+  "_help": "Interhall events and pools, shown on the Events page and /events/interhall. Change names, text, colours and pool logos here.",
+  "intro": "Halls are grouped into pools, and the pools compete for the General Championship (GC). Freshers get their own contests to start with.",
+  "events": [
+    { "id": "takneek", "name": "Takneek", "field": "Science and technology", "text": "The pools take on each other with what they can design, build and solve.", "about": "IIT Kanpur’s own science and technology championship, run by the Science and Technology Council. Pools fight for the trophy; past editions ran over several days, with robotics, aeromodelling, electronics, programming and quizzes.", "colour": "#22627a", "href": "/snt", "link": "Science & Technology Council" },
+    { "id": "galaxy", "name": "Galaxy", "field": "Media and culture", "text": "The inter-pool cultural contest: stage, screen, words and art.", "about": "The inter-pool cultural championship. Pools compete in dramatics, dance, music, design and literature. The institute’s 2024–25 annual report records its 40th edition, held in February 2025.", "colour": "#a04427", "href": "/mnc", "link": "Media & Cultural Council" },
+    { "id": "inferno", "name": "Inferno", "field": "Games and sports", "text": "Pool against pool on the fields and courts.", "about": "The inter-hall sports festival, where pools play for General Championship points. Freshers’ Inferno, only for first-year students, opens the GC and can lead to a place in the institute teams.", "colour": "#2f6650", "href": "/gns", "link": "Games & Sports Council" }
+  ],
+  "pools": [
+    { "name": "Nawabs", "logo": "/content/images/pools/nawabs.png", "colour": "#14523f" },
+    { "name": "Kshatriyas", "logo": "/content/images/pools/kshatriyas.png", "colour": "#8c1f1f" },
+    { "name": "Aryans", "logo": "/content/images/pools/aryans.png", "colour": "#1f3a78" },
+    { "name": "Peshwas", "logo": "/content/images/pools/peshwas.png", "colour": "#a34e0b" },
+    { "name": "Shauryas", "logo": "/content/images/pools/shauryas.png", "colour": "#55226b" },
+    { "name": "Bhishmas", "logo": "", "colour": "#23262d" }
+  ]
+}

@@ -2,6 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { Avatar } from "@/components/avatar";
 import { Navigation } from "@/components/home-interactions";
+import { Intro } from "@/components/intro";
 import { HomeOpening } from "@/components/home-opening";
 import { GallerySlider, type SliderPhoto } from "@/components/gallery-slider";
 import slider from "@/content/home/slider.json";
@@ -9,20 +10,11 @@ import { SiteFooter } from "@/components/site-footer";
 import { ArrowIcon, BookIcon, ChatIcon, ExternalIcon, MailIcon, UsersIcon } from "@/components/icons";
 import homeContent from "@/content/home/content.json";
 import governance from "@/content/governance/content.json";
-import { bodies } from "@/lib/bodies";
 import { CouncilBlocks } from "@/components/council-blocks";
 
-import councils from "@/content/councils/content.json";
 import fests from "@/content/fests/content.json";
 import initiatives from "@/content/initiatives/content.json";
 import guide from "@/content/guide/content.json";
-
-const startHere = [
-  { href: "/grievances", title: "Raise a concern", text: "Send feedback or a grievance to the Gymkhana." },
-  { href: "/guide", title: "Settle in", text: `${guide.items.length} official resources for your first weeks.` },
-  { href: "/events", title: "See what’s on", text: "Festivals and recurring activities, with their sources." },
-  { href: "/contact", title: "Find a person", text: "Contacts and helplines for students." },
-];
 
 const everyday = [
   { href: "https://webmail.iitk.ac.in/", title: "Webmail", text: "Institute email", Icon: MailIcon },
@@ -37,13 +29,14 @@ export default function Home() {
   return (<div className="hm">
 <a className="skip-link" href="#content">Skip to content</a>
 <Navigation />
+<Intro />
 
 <main id="content">
-<HomeOpening councilCount={councils.length} festivalCount={fests.items.length} clubCount={bodies.clubs.length} established={governance.about.established} />
+<HomeOpening established={governance.about.established} />
 
-<section id="hm-next" className="hm-sec hm-start" aria-labelledby="hm-start-h">
-<h2 id="hm-start-h">Start here</h2>
-<ul>{startHere.map(item => <li key={item.href}><Link href={item.href}><b>{item.title}</b><span>{item.text}</span></Link></li>)}</ul>
+<section id="hm-next" className="hm-sec hm-gallery" aria-labelledby="hm-gallery-h">
+<div className="hm-gallery-head"><h2 id="hm-gallery-h">Life at IITK</h2><p>Photographs of festivals, halls and playing fields.</p></div>
+<div className="campus-page hm-slider-host"><GallerySlider items={slider.items as SliderPhoto[]} label="Life at IITK photographs" /></div>
 </section>
 
 <section className="hm-sec hm-programme hm-fests" aria-labelledby="hm-fests-h">
@@ -56,14 +49,9 @@ export default function Home() {
 </li>)}</ul>
 </section>
 
-<section className="hm-sec hm-gallery" aria-labelledby="hm-gallery-h">
-<div className="hm-gallery-head"><h2 id="hm-gallery-h">Life at IITK</h2><p>Photographs of festivals, halls and playing fields.</p></div>
-<div className="campus-page hm-slider-host"><GallerySlider items={slider.items as SliderPhoto[]} label="Life at IITK photographs" /></div>
-</section>
-
 <section className="hm-sec hm-bodies" aria-labelledby="hm-bodies-h">
 <div className="hm-bodies-head"><h2 id="hm-bodies-h">Four councils run student activities</h2><p>Pick the one that matches what you like to do, then ask about its clubs and teams.</p></div>
-<CouncilBlocks />
+<CouncilBlocks counts={false} />
 </section>
 
 

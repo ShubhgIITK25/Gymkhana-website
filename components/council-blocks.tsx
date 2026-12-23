@@ -18,7 +18,7 @@ const examples: Record<string, string[]> = {
  * A block widens on hover; its content keeps a fixed width (the narrowest a block gets) so nothing re-wraps.
  * `only` limits the blocks to some council slugs and `compact` drops the count and example groups (both used for "Other councils").
  */
-export function CouncilBlocks({ only, compact = false }: { only?: string[]; compact?: boolean }) {
+export function CouncilBlocks({ only, compact = false, counts = true }: { only?: string[]; compact?: boolean; counts?: boolean }) {
   const list = councils.filter(council => !only || only.includes(council.href.replace("/", "")));
   return <ul className={`cb-list${compact ? " cb-compact" : ""}`} style={{ "--n": list.length } as React.CSSProperties}>{list.map(council => {
     const slug = council.href.replace("/", "");
@@ -27,7 +27,7 @@ export function CouncilBlocks({ only, compact = false }: { only?: string[]; comp
     return <li key={council.id} className="cb-item" style={{ "--tone": council.tone } as React.CSSProperties}>
       {photo && <Image className="cb-photo" src={photo.src} alt="" fill sizes="(max-width: 900px) 100vw, 40vw" />}
       <Link href={council.href}>
-        <span className="cb-count"><b>{clubsOf(slug).length}</b> clubs, societies, teams and wings</span>
+        {counts && <span className="cb-count"><b>{clubsOf(slug).length}</b> clubs, societies, teams and wings</span>}
         <b className="cb-title">{council.title}</b>
         <span className="cb-desc">{council.description}</span>
         <span className="cb-eg"><small>Includes</small>{names.map(name => <i key={name}>{name}</i>)}</span>

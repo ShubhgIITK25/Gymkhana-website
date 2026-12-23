@@ -26,7 +26,7 @@
   --on: #1a1a1a; box-sizing: border-box; min-height: min(100svh, 62vw); padding: clamp(1.5rem, 3vw, 3rem) var(--pad) clamp(1.5rem, 3vw, 3rem);
   display: grid; gap: clamp(.9rem, 1.8vw, 2rem) clamp(1rem, 2.4vw, 3rem); align-items: center;
   grid-template-columns: minmax(0, 3.2fr) minmax(13rem, 1.15fr); grid-template-rows: auto 1fr;
-  grid-template-areas: "title stats" "work side"; position: relative;
+  grid-template-areas: "title since" "work side"; position: relative;
   background: var(--peach); color: var(--on);
 }
 .hm .hm-open > * { min-inline-size: 0; }
@@ -44,15 +44,6 @@
 .hm .hm-button:hover { text-decoration: none; transform: scale(1.03); }
 .hm .hm-button:active { transform: scale(.97); transition-duration: 90ms; }
 .hm .hm-open :is(a, button):focus-visible { outline-color: #1a1a1a; }
-
-/* Start */
-.hm .hm-start { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: clamp(2rem, 6vw, 8rem); align-items: start; }
-.hm .hm-start ul { display: grid; gap: clamp(1.5rem, 3vw, 2.75rem); }
-.hm .hm-start a { display: grid; gap: .25rem; }
-.hm .hm-start b { font: 610 clamp(1.75rem, 3.6vw, 3.5rem)/1.05 var(--display); font-stretch: 78%; }
-.hm .hm-start span { color: var(--soft); font-size: 1.1em; }
-.hm .hm-start a:hover b { color: var(--brick); text-decoration: underline; text-underline-offset: .12em; text-decoration-thickness: .06em; }
-.dark-theme .hm .hm-start a:hover b { color: var(--peach); }
 
 /* Programme */
 .hm .hm-programme { background: var(--night); color: var(--night-ink); }
@@ -130,13 +121,13 @@
   .hm .hm-everyday ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 900px) {
-  .hm .hm-open { min-height: auto; padding-top: 1.5rem; grid-template-columns: minmax(0, 1fr); grid-template-rows: none; grid-template-areas: "title" "stats" "side" "work"; }
+  .hm .hm-open { min-height: auto; padding-top: 1.5rem; grid-template-columns: minmax(0, 1fr); grid-template-rows: none; grid-template-areas: "title" "since" "side" "work"; }
   .hm .hm-title { font-size: clamp(2.3rem, 12.6vw, 6rem); }
   .hm .hm-open-side { align-self: start; }
   .hm .hm-context { max-inline-size: 36ch; }
   .hm .hm-open-work { padding-block: 2.5rem 1.5rem; }
   .hm .hm-print { max-inline-size: 70%; max-block-size: 40svh; }
-        .hm .hm-start, .hm .hm-first, .hm .hm-president { grid-template-columns: minmax(0, 1fr); }
+        .hm .hm-first, .hm .hm-president { grid-template-columns: minmax(0, 1fr); }
   .hm .hm-first-head { position: static; }
   .hm :is(.hm-programme-head, .hm-bodies-head, .hm-fests-head, .hm-give-head, .hm-gallery-head) { grid-template-columns: minmax(0, 1fr); align-items: start; }
   .hm .hm-programme li a { grid-template-columns: minmax(0, 1fr); gap: .35rem; }
@@ -153,11 +144,13 @@
   .hm .hm-print, .hm .hm-bodies li, .hm .hm-button { transition: none !important; }
 }
 
-/* At a glance, top right of the opening */
-.hm .hm-stats { grid-area: stats; align-self: start; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(.9rem, 1.6vw, 1.6rem) clamp(1rem, 2vw, 2rem); margin: .4rem 0 0; }
-.hm .hm-stats div { display: grid; gap: .1rem; padding-top: .7rem; border-top: 2px solid #1a1a1a; animation: hm-rise 700ms cubic-bezier(.22, 1, .36, 1) both; animation-delay: calc(var(--i) * 110ms + 200ms); }
-.hm .hm-stats dd { margin: 0; font: 610 clamp(2rem, 3.8vw, 3.75rem)/1 var(--display); font-stretch: 78%; }
-.hm .hm-stats dt { font-size: .95rem; }
+/* Since 1962, top right of the opening: the spiral turns slowly beside the year */
+.hm .hm-since { grid-area: since; align-self: start; display: flex; align-items: center; gap: clamp(.6rem, 1.2vw, 1.25rem); animation: hm-rise 700ms cubic-bezier(.22, 1, .36, 1) 200ms both; }
+.hm .hm-since-logo { inline-size: clamp(6rem, min(10vw, 18svh), 11rem); block-size: auto; animation: hm-turn 40s linear infinite; }
+.hm .hm-since > span { display: grid; }
+.hm .hm-since-word { font: italic 400 clamp(1.5rem, 2.4vw, 2.5rem)/1 var(--serif); }
+.hm .hm-since b { font: 610 clamp(2.75rem, min(5vw, 9svh), 5.5rem)/.95 var(--display); font-stretch: 78%; }
+@keyframes hm-turn { to { transform: rotate(360deg); } }
 @keyframes hm-rise { from { opacity: 0; transform: translateY(1rem); } }
 
 /* "Explore more": a drawn ring and a falling arrow on the peach, no box */
@@ -182,9 +175,9 @@
 @keyframes hm-fall { 0% { transform: translateY(-4px); opacity: 0; } 25% { opacity: 1; } 65% { transform: translateY(4px); opacity: 1; } 100% { transform: translateY(8px); opacity: 0; } }
 @keyframes hm-ripple { 0% { transform: scale(1); opacity: .45; } 100% { transform: scale(1.6); opacity: 0; } }
 @keyframes hm-label { from { opacity: 0; transform: translateX(-.75rem); } }
-@media (max-width: 900px) { .hm .hm-stats { margin-top: 0; } .hm .hm-more-btn { position: static; margin: .5rem 0 0; opacity: 1; visibility: visible; } .hm .hm-more-btn:not([data-show]) { display: none; } }
+@media (max-width: 900px) { .hm .hm-more-btn { position: static; margin: .5rem 0 0; opacity: 1; visibility: visible; } .hm .hm-more-btn:not([data-show]) { display: none; } }
 @media (prefers-reduced-motion: reduce) {
-  .hm .hm-stats div, .hm .hm-more-btn *, .hm .hm-more-btn { animation: none !important; transition: none !important; }
+  .hm .hm-since, .hm .hm-since-logo, .hm .hm-more-btn *, .hm .hm-more-btn { animation: none !important; transition: none !important; }
   .hm .hm-ring-line { stroke-dashoffset: 0 !important; }
 }
 @media (min-width: 901px) { .hm .hm-open { padding-bottom: 5.5rem; } }
@@ -195,13 +188,12 @@
   .hm .hm-title { font-size: clamp(2.2rem, min(5.4vw, 11.5svh), 5.75rem); }
   .hm .hm-open-work { min-height: 0; padding-block: 0; }
   .hm .hm-print { max-block-size: min(46svh, 28vw); }
-  .hm .hm-stats dd { font-size: clamp(1.75rem, min(3.8vw, 6.5svh), 3.75rem); }
 }
 
-/* Numbers line up with the top of the title letters, not above them */
+/* Title size */
 .hm .hm-open { --t: clamp(2.4rem, min(6.2vw, 12.5svh), 6.75rem); }
 .hm .hm-title { align-self: start; font-size: var(--t); }
-@media (min-width: 901px) { .hm .hm-title { font-size: var(--t); } .hm .hm-stats { margin-top: calc(var(--t) * .04); } }
+@media (min-width: 901px) { .hm .hm-title { font-size: var(--t); } }
 
 /* Photo slider before "Start here" */
 .hm .hm-feature { padding-bottom: 0; }

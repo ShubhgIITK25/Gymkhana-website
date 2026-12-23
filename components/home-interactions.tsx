@@ -5,8 +5,10 @@ import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { announcements, navigation } from "@/lib/navigation";
+import { brandLogo } from "@/lib/brand";
+import { Wordmark } from "@/components/wordmark";
 
-export function Navigation({ alwaysVisible = false }: { alwaysVisible?: boolean }) {
+export function Navigation({ alwaysVisible = false, council }: { alwaysVisible?: boolean; council?: string }) {
   const [visible, setVisible] = useState(false);
   const [openMenu, setOpenMenu] = useState<string | null>(null);
   const [dark, setDark] = useState<boolean | null>(null);
@@ -60,7 +62,10 @@ export function Navigation({ alwaysVisible = false }: { alwaysVisible?: boolean 
 
   return (
     <nav ref={nav} aria-label="Main navigation" className={`site-nav${visible || alwaysVisible ? " show" : ""}`}>
-      <Link className="mark" href="/" aria-label="IIT Kanpur, Students’ Gymkhana home"><Image src="/content/images/brand/iitk-seal.png" alt="" width={162} height={162} priority /></Link>
+      <Link className="mark" href="/" aria-label="Students’ Gymkhana, IIT Kanpur: home" data-lockup={brandLogo(council).endsWith("gymkhana.png") || undefined}>
+        {brandLogo(council).endsWith("gymkhana.png") && <Wordmark className="mark-word" />}
+        <Image className="mark-logo" src={brandLogo(council)} alt="" width={162} height={162} priority />
+      </Link>
       <Link className="nav-home" href="/" aria-current={pathname === "/" ? "page" : undefined} onPointerEnter={() => setOpenMenu(null)}>Home</Link>
       {navigation.map((group) => {
         const expanded = openMenu === group.label;

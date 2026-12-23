@@ -10,7 +10,7 @@ import { allLogos, identitiesFor, identityFor, prettyUrl } from "@/lib/identity"
 import Image from "next/image";
 import { ExternalIcon } from "@/components/icons";
 import { themeFor } from "@/lib/council-themes";
-import { PositionGrid } from "@/components/person-card";
+import { Avatar } from "@/components/avatar";
 import { leadersOfCouncil } from "@/lib/office-holders";
 import { bodies, cells, cellBySlug, clubFor, clubPath, clubsOf, councilBySlug, councils, typeLabels, typePlurals } from "@/lib/bodies";
 
@@ -27,7 +27,10 @@ export function CouncilPage({ slug }: { slug: string }) {
   const theme = themeFor(slug);
   const leaders = leadersOfCouncil(slug);
   return <BodiesShell council={council} title={council.name} description={council.description} image={theme?.hero.src} imageAlt={theme?.hero.alt} stats={stats} cta={{ label: "See clubs and teams", href: "#clubs" }} cta2={{ label: "Council website", href: council.site, external: true }} crumbs={[{ label: "Home", href: "/" }, { label: "Councils", href: "/councils" }, { label: council.short }]}>
-    {leaders.length > 0 && <div className="council-leaders"><CampusSectionTitle eyebrow="" title={leaders.length > 1 ? "General Secretaries" : "General Secretary"} /><PositionGrid holders={leaders} /></div>}
+    {leaders.length > 0 && <div className="council-leaders"><CampusSectionTitle eyebrow="" title={leaders.length > 1 ? "General Secretaries" : "General Secretary"} />{leaders.map(person => <div key={person.id} className="info-president">
+      <Avatar id={person.id} name={person.name} shape="portrait" sizes="(max-width: 900px) 50vw, 20rem" />
+      <div><p className="info-name">{person.name}</p><p className="bodies-source">{person.title}, {person.unit}</p></div>
+    </div>)}</div>}
     <CampusSectionTitle id="clubs" eyebrow="" title={list.length ? `${list.length} clubs, societies, teams and wings` : "Clubs and teams"} description={list.length ? undefined : `No club list for ${council.short} was available when this page was built.`} />
     {list.length > 0 ? <Suspense fallback={null}><ClubsDirectory lockCouncil={slug} logos={allLogos(list.map(c => c.slug))} identities={identitiesFor(list.map(c => c.slug))} /></Suspense> : <p className="bodies-empty-note">Visit the <Ext href={council.site}>council’s own website</Ext> for its clubs, or ask the council’s General Secretary.</p>}
     {theme?.fest && <CouncilFest council={council.short} fest={theme.fest} photo={theme.festPhoto} />}

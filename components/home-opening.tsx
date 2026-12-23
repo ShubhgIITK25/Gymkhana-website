@@ -11,7 +11,7 @@ const prints = [
 ] as const;
 
 /** Three real photographs fanned from one base. The chosen print stands upright; the others tilt away. */
-export function HomeOpening({ councilCount, festivalCount, clubCount, established }: { councilCount: number; festivalCount: number; clubCount: number; established: number }) {
+export function HomeOpening({ established }: { established: number }) {
   const [active, setActive] = useState(0);
   const [showMore, setShowMore] = useState(false);
   const current = prints[active];
@@ -30,9 +30,10 @@ export function HomeOpening({ councilCount, festivalCount, clubCount, establishe
 
   return <section className="hm-open" aria-labelledby="hm-title">
     <h1 id="hm-title" className="hm-title">Students’ Gymkhana, IIT Kanpur</h1>
-    <dl className="hm-stats" aria-label="The Gymkhana at a glance">
-      {[[established, "Established"], [councilCount, "Councils"], [festivalCount, "Festivals"], [clubCount, "Clubs and teams"]].map(([value, label], index) => <div key={label} style={{ "--i": index } as React.CSSProperties}><dd>{value}</dd><dt>{label}</dt></div>)}
-    </dl>
+    <p className="hm-since">
+      <Image className="hm-since-logo" src="/content/images/brand/gymkhana.png" alt="Students’ Gymkhana logo" width={176} height={176} priority />
+      <span><span className="hm-since-word">Since</span> <b>{established}</b></span>
+    </p>
     <div className="hm-open-work" role="group" aria-label="Campus photographs">
       {prints.map((print, index) => {
         const slot = (index - active + prints.length) % prints.length;
@@ -40,7 +41,7 @@ export function HomeOpening({ councilCount, festivalCount, clubCount, establishe
       })}
     </div>
     <div className="hm-open-side">
-      <p className="hm-context">The student government of IIT Kanpur. {councilCount} councils, {festivalCount} festivals and the programmes that make campus life.</p>
+      <p className="hm-context">The student government of IIT Kanpur, home to its councils, festivals and the programmes that make campus life.</p>
       <p className="hm-caption" aria-live="polite"><b>{current.label}</b><br />Photograph: {current.credit}. <Link href={current.href}>{current.action}</Link></p>
       <Link className="hm-button" href="/events">Explore campus life</Link>
     </div>

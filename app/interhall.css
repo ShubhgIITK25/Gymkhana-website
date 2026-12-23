@@ -1,0 +1,60 @@
+/* Interhall events: pool pennants and the three contests */
+.ih-pools, .ih-events { list-style: none; margin: 0; padding: 0; }
+.ih-pools { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: clamp(.5rem, 1.2vw, 1.25rem); padding-top: .55rem; border-top: .55rem solid var(--c-text, #1d1611); margin-bottom: 3rem; }
+.ih-pools li {
+  display: flex; flex-direction: column; align-items: center; justify-content: space-between; gap: 1rem; min-block-size: 19rem; padding: 1.5rem .4rem 3.5rem; color: #fff8ee;
+  background: var(--pool);
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% calc(100% - 2.5rem), 0 100%);
+  transform-origin: top; transition: transform 350ms cubic-bezier(.22, 1, .36, 1);
+}
+.ih-pools li:nth-child(even) { min-block-size: 21rem; }
+.ih-pools li { align-self: start; }
+.ih-pools li:hover { transform: scaleY(1.05); }
+.ih-logo { display: grid; place-items: center; inline-size: min(100% - .5rem, 10.5rem); aspect-ratio: 1; margin-block: auto; overflow: hidden; border-radius: 50%; background: #000; font: 610 clamp(2rem, 4vw, 4rem)/1 var(--display, system-ui); }
+.ih-logo img { display: block; inline-size: 100%; block-size: 100%; object-fit: cover; }
+.ih-pools b { font: 610 clamp(1.15rem, 1.7vw, 1.7rem)/1.1 var(--display, system-ui); font-stretch: 78%; }
+/* Contest cards: separate cards that lean towards the pointer and turn over, like the club cards */
+.ih-events { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1.25rem, 2.5vw, 2.25rem); margin-bottom: 3.5rem; }
+.ih-events li { perspective: 80rem; scroll-margin-top: 7rem; }
+/* Only the printed faces take the pointer, so a leaning card is still clickable in Firefox. */
+.ih-tilt, .ih-card { pointer-events: none; }
+.ih-tilt { block-size: 100%; transform-style: preserve-3d; transform: rotateX(calc(var(--tilt-y, 0) * -9deg)) rotateY(calc(var(--tilt-x, 0) * 11deg)); transition: transform 520ms cubic-bezier(.2, .7, .2, 1); }
+li[data-tilting] > .ih-tilt { transition-duration: 120ms; }
+.ih-card { display: grid; block-size: 100%; transform-style: preserve-3d; transition: transform 560ms cubic-bezier(.3, .65, .2, 1); }
+.ih-events li[data-flipped] .ih-card { transform: rotateY(180deg); }
+.ih-face {
+  grid-area: 1 / 1; position: relative; pointer-events: auto; display: flex; flex-direction: column; align-items: flex-start; gap: .75rem; box-sizing: border-box; min-inline-size: 0; min-block-size: 29rem; padding: 2.25rem; border: 0; border-radius: 1.25rem;
+  background: var(--pool); color: #fff8ee; font: inherit; text-align: start; backface-visibility: hidden; -webkit-backface-visibility: hidden;
+  box-shadow: 0 2px 4px #0003, 0 28px 44px -22px #3a1a0a80;
+}
+/* The light that follows the pointer across the card */
+.ih-face::before { content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; opacity: 0; transition: opacity 260ms;
+  background: radial-gradient(18rem circle at calc(50% + var(--tilt-x, 0) * 100%) calc(50% + var(--tilt-y, 0) * 100%), #fff, transparent 70%); }
+li[data-tilting] .ih-face::before { opacity: .22; }
+.ih-front { cursor: pointer; transform: translateZ(1px); }
+.ih-front:hover { color: #fff8ee; }
+.ih-front > *, .ih-back > * { position: relative; }
+.ih-front b { font: 610 clamp(2.75rem, 5.4vw, 5.5rem)/1 var(--display, system-ui); font-stretch: 78%; margin-top: auto; }
+.ih-field { font-weight: 650; font-size: 1.15rem; }
+.ih-back { transform: rotateY(180deg) translateZ(1px); }
+.ih-back h3 { margin: 0; color: inherit; font: 610 clamp(2rem, 2.8vw, 2.75rem)/1 var(--display, system-ui); font-stretch: 78%; }
+.ih-back p { margin: 0; color: inherit; font-size: 1.1rem; line-height: 1.55; }
+.ih-face em, .ih-back a { display: inline-flex; align-items: center; gap: .5rem; font-style: normal; font-weight: 650; color: inherit; }
+.ih-face em { margin-top: .75rem; }
+.ih-back a { margin-top: auto; text-decoration: underline; text-underline-offset: .25em; }
+.ih-face svg { inline-size: 1.1em; block-size: 1.1em; flex: none; }
+.ih-back button { cursor: pointer; padding: .55em 1.1em; border: 2px solid currentColor; border-radius: .5em; background: transparent; color: inherit; font: 600 1rem/1.2 inherit; font-family: inherit; }
+.ih-face:focus-visible, .ih-back :focus-visible { outline: 3px solid var(--c-accent, #672f00); outline-offset: 3px; }
+.ih-back :focus-visible { outline-color: #fff8ee; }
+@media (max-width: 1000px) {
+  .ih-events { grid-template-columns: minmax(0, 26rem); justify-content: center; }
+  .ih-face { min-block-size: 24rem; padding: 1.75rem; }
+}
+@media (max-width: 900px) {
+  .ih-pools { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 1rem; }
+  .ih-pools li, .ih-pools li:nth-child(even) { min-block-size: 14rem; }
+}
+@media (prefers-reduced-motion: reduce) { .ih-pools li, .ih-tilt, .ih-card { transition: none; } .ih-tilt { transform: none; } }
+.ih { margin-block: 3.5rem 4.5rem; }
+.ih-more { margin: 0; }
+.ih-more .campus-button { margin-top: 0; }

@@ -20,7 +20,7 @@ export const navigation = [
     ["General Championship", "/hall-of-fame/general-championship"],
   ] },
   { label: "Support & Contact", links: [
-    ["Grievances & Feedback", "/grievances"], ["Student Resources", "/guide"],
+    ["Start Here", "/contact#start-here"], ["Grievances & Feedback", "/grievances"], ["Student Resources", "/guide"],
     ["Counselling Service ↗", "https://www.iitk.ac.in/counsel/"], ["Contact & Helplines", "/contact"], ["Web Team", "/webteam"],
     ["IIT Kanpur ↗", "https://www.iitk.ac.in/"],
   ] },

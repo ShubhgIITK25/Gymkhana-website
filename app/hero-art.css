@@ -10,7 +10,7 @@
 .hero-art .hero-seal-ring { position: absolute; inset: 0; inline-size: 100%; block-size: 100%; animation: hero-spin 42s linear infinite; }
 /* The emblem stays still; only the ring of text turns around it */
 .hero-art .hero-emblem { position: absolute; inset: 0; margin: auto; display: grid; place-items: center; inline-size: 52%; aspect-ratio: 1; border-radius: 50%; background: #fff; }
-.hero-art .hero-emblem img { inline-size: 94%; block-size: auto; }
+.hero-art .hero-emblem img { inline-size: 76%; block-size: auto; }
 .hero-art .hero-seal text { fill: #1a1a1a; font: 610 15.5px var(--display); font-stretch: 78%; letter-spacing: .02em; }
 
 /* Frame: sized per motif; window and back share its shape */
@@ -72,3 +72,17 @@
 }
 
 /* On photo pages the seal is a cream sticker with dark text; on circle and seal pages it is a bare ring */
+
+/* Banner texture: solid rings spreading across the whole banner from behind the artwork, crossed by a second set from the lower left */
+.campus-hero { isolation: isolate; --ring: #5a2a001f; }
+[data-council] .campus-hero, .dark-theme .campus-hero { --ring: #ffffff1c; }
+.campus-hero::before {
+  content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background:
+    repeating-radial-gradient(circle at 76% 50%, transparent 0 34px, var(--ring) 34.5px 36px, transparent 36.5px 38px),
+    repeating-radial-gradient(circle at 0% 100%, transparent 0 20px, var(--ring) 20.5px 21.5px, transparent 22px 24px);
+}
+.campus-hero .hero-rings { display: none; }
+@media (max-width: 900px) {
+  .campus-hero::before { background: repeating-radial-gradient(circle at 50% 82%, transparent 0 26px, var(--ring) 26.5px 28px, transparent 28.5px 30px), repeating-radial-gradient(circle at 100% 0%, transparent 0 16px, var(--ring) 16.5px 17.5px, transparent 18px 20px); }
+}

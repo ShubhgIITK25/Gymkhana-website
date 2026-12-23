@@ -1,0 +1,23 @@
+/* Opening animation on the first visit: 2s of logo and name, then 0.8s opening onto the page. */
+@property --intro-hole { syntax: "<length-percentage>"; inherits: false; initial-value: 0%; }
+.intro { display: none; }
+.intro[data-play] {
+  position: fixed; inset: 0; z-index: 100; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1.5rem;
+  background: #f8f0e5; cursor: pointer;
+  -webkit-mask-image: radial-gradient(circle at 50% 50%, transparent var(--intro-hole), #000 calc(var(--intro-hole) + 1px));
+  mask-image: radial-gradient(circle at 50% 50%, transparent var(--intro-hole), #000 calc(var(--intro-hole) + 1px));
+  animation: intro-open 800ms cubic-bezier(.7, 0, .25, 1) 2s forwards;
+}
+.intro-logo { inline-size: min(48vw, 34svh, 20rem); block-size: auto; animation: intro-spin 1300ms cubic-bezier(.22, 1, .36, 1) both; }
+.intro-word { font-size: clamp(1.75rem, 7vw, 2.75rem); color: #17130f !important; animation: intro-write 900ms cubic-bezier(.65, 0, .35, 1) 700ms both; }
+.intro[data-play] > * { transition: none; }
+@keyframes intro-spin { from { opacity: 0; transform: rotate(-270deg) scale(.2); } }
+@keyframes intro-write { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+@keyframes intro-open { to { --intro-hole: 110vmax; visibility: hidden; } }
+
+/* The home page waits behind the opening, so its own entrance is seen. */
+.intro[data-play] ~ main .hm-since { animation-delay: 2.3s; }
+.intro[data-play] ~ main .hm-title { animation: intro-rise 800ms cubic-bezier(.22, 1, .36, 1) 2.2s both; }
+.intro[data-play] ~ main .hm-open-work { animation: intro-rise 900ms cubic-bezier(.22, 1, .36, 1) 2.3s both; }
+.intro[data-play] ~ main .hm-open-side { animation: intro-rise 900ms cubic-bezier(.22, 1, .36, 1) 2.4s both; }
+@keyframes intro-rise { from { opacity: 0; transform: translateY(2.5rem); } }

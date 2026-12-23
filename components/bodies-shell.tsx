@@ -15,7 +15,7 @@ export function BodiesShell({ title, description, current, tabs: tabList = [], i
 }) {
   return <div className="campus-page bodies-page" id="top" data-council={council?.slug} style={council ? { "--tone": council.tone } as React.CSSProperties : undefined}>
     <a href="#bodies-content" className="skip-link">Skip to content</a>
-    <Navigation />
+    <Navigation council={council?.slug} />
     <main id="bodies-content" className="campus-main">
       <div className="campus-hero">
         <div className="campus-hero-copy">
@@ -23,7 +23,7 @@ export function BodiesShell({ title, description, current, tabs: tabList = [], i
           {(cta || cta2) && <div className="campus-actions">{cta && <a className="campus-button" href={cta.href}>{cta.label}</a>}{cta2 && <a className="campus-button campus-button-ghost" href={cta2.href} {...(cta2.external ? { rel: "noopener noreferrer" } : {})}>{cta2.label}{cta2.external && <><ExternalIcon /><span className="sr-only"> (opens another site)</span></>}</a>}</div>}
           {stats && <dl className="campus-stats">{stats.map(stat => <div key={stat.label}><dt>{stat.label}</dt><dd>{stat.value}</dd></div>)}</dl>}
         </div>
-        <HeroArt image={image} alt={imageAlt} motif={motif} seal={!image && title.length <= 26 ? `${title} · Students’ Gymkhana` : undefined} />
+        <HeroArt council={council?.slug} image={image} alt={imageAlt} motif={motif} seal={!image && title.length <= 26 ? `${title} · Students’ Gymkhana` : undefined} />
       </div>
       {!council && tabList.length > 0 && <SectionTabs items={tabList} current={current} label="In this section" />}
       <div className="campus-body">{children}</div>

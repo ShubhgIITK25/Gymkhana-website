@@ -172,11 +172,13 @@
 /* The navbar is hidden at the top of these pages, so the opening starts at the top. */
 .campus-main { padding-top: 0; }
 
-/* Navbar logo: the IIT Kanpur seal */
+/* Navbar logo: the Gymkhana, or the council on its own pages */
 .site-nav .mark { display: inline-flex; align-items: center; padding: 0; line-height: 0; }
-.site-nav .mark img { inline-size: 2.75rem; block-size: 2.75rem; object-fit: contain; }
-.dark-theme .site-nav .mark img { filter: invert(1); }
-@media (max-width: 900px) { .site-nav .mark img { inline-size: 2.25rem; block-size: 2.25rem; } }
+.site-nav .mark { gap: .5rem; flex: none; }
+.site-nav .mark-logo { inline-size: 3rem; block-size: 3rem; object-fit: contain; }
+.site-nav .mark-word { font-size: 1.25rem; }
+.dark-theme .site-nav .mark:not([data-lockup]) .mark-logo { box-sizing: border-box; padding: .2rem; border-radius: 50%; background: #fff; }
+@media (max-width: 900px) { .site-nav .mark-logo { inline-size: 2.25rem; block-size: 2.25rem; } .site-nav .mark-word { font-size: 1rem; } }
 
 /* Avatars: photo or placeholder */
 .avatar { position: relative; display: block; flex: none; overflow: hidden; background: var(--c-soft, #efd6bf); color: #6b5442; }
@@ -378,3 +380,10 @@ nav.campus-tabs { position: relative; }
 .position-grid[data-large] .person-card h3 { font-size: 2.1rem; }
 .position-grid[data-large] .person-card-role { font-size: 1.15rem; }
 @media (max-width: 700px) { .position-grid[data-large] { grid-template-columns: minmax(0, 1fr); } .position-grid[data-large] .avatar[data-shape="card"] { inline-size: 6.5rem; } .position-grid[data-large] .person-card h3 { font-size: 1.6rem; } }
+/* Narrow desktops: keep every menu label on one line beside the two-line name */
+@media (min-width: 901px) and (max-width: 1200px) {
+  .site-nav { padding-inline: 1rem; }
+  .site-nav .nav-home, .site-nav .nav-trigger { padding-inline: 5px; gap: 6px; font-size: .85rem; white-space: nowrap; }
+  .site-nav .mark-word { font-size: 1.05rem; }
+  .site-nav .mark-logo { inline-size: 2.5rem; block-size: 2.5rem; }
+}
