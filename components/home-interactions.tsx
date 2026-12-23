@@ -10,6 +10,7 @@ import { Wordmark } from "@/components/wordmark";
 
 export function Navigation({ alwaysVisible = false, council }: { alwaysVisible?: boolean; council?: string }) {
   const [visible, setVisible] = useState(false);
+  const [nearTop, setNearTop] = useState(false);
   const [openMenu, setOpenMenu] = useState<string | null>(null);
   const pathname = usePathname();
   const nav = useRef<HTMLElement>(null);
@@ -17,7 +18,16 @@ export function Navigation({ alwaysVisible = false, council }: { alwaysVisible?:
   useEffect(() => {
     const onScroll = () => {
       setVisible(window.scrollY > 28);
-      if (window.scrollY <= 28) setOpenMenu(null);
+    };
+    const onPointerMove = (event: PointerEvent) => {
+      if (event.pointerType !== "mouse") return;
+      const inNav = event.target instanceof Node && nav.current?.contains(event.target);
+      const reveal = event.clientY <= 32 || !!inNav;
+      setNearTop(reveal);
+      if (!reveal && !nav.current?.contains(document.activeElement)) setOpenMenu(null);
+    };
+    const onPointerOut = (event: PointerEvent) => {
+      if (event.pointerType === "mouse" && !event.relatedTarget) setNearTop(false);
     };
     const onClick = (event: MouseEvent) => {
       const target = event.target as Element;
@@ -31,17 +41,21 @@ export function Navigation({ alwaysVisible = false, council }: { alwaysVisible?:
     };
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
+    document.addEventListener("pointermove", onPointerMove, { passive: true });
+    document.addEventListener("pointerout", onPointerOut);
     document.addEventListener("click", onClick);
     document.addEventListener("keydown", onKeyDown);
     return () => {
       window.removeEventListener("scroll", onScroll);
+      document.removeEventListener("pointermove", onPointerMove);
+      document.removeEventListener("pointerout", onPointerOut);
       document.removeEventListener("click", onClick);
       document.removeEventListener("keydown", onKeyDown);
     };
   }, []);
 
   return (
-    <nav ref={nav} aria-label="Main navigation" className={`site-nav${visible || alwaysVisible ? " show" : ""}`}>
+    <nav ref={nav} aria-label="Main navigation" className={`site-nav${visible || nearTop || alwaysVisible ? " show" : ""}`}>
       <Link className="mark" href="/" aria-label="Students’ Gymkhana, IIT Kanpur: home" data-lockup={brandLogo(council).endsWith("gymkhana.png") || undefined}>
         {brandLogo(council).endsWith("gymkhana.png") && <Wordmark className="mark-word" />}
         <Image className="mark-logo" src={brandLogo(council)} alt="" width={162} height={162} priority />
