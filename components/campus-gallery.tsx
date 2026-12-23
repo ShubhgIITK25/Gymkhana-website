@@ -32,7 +32,7 @@ export function CampusGallery() {
     {current && <dialog ref={dialog} className="campus-lightbox" aria-labelledby="photo-title" onClick={event => { if (event.target === event.currentTarget) dialog.current?.close(); }} onKeyDown={event => { if (event.key === "ArrowRight") { event.preventDefault(); move(1); } if (event.key === "ArrowLeft") { event.preventDefault(); move(-1); } }}>
       <div className="campus-lightbox-top"><span>{current.category} · {selected + 1} / {visible.length}</span><button type="button" autoFocus onClick={() => dialog.current?.close()} aria-label="Close photograph">Close ×</button></div>
       <div className="campus-lightbox-image"><CampusMedia src={current.image} alt={current.alt} fit="contain" sizes="90vw" /></div>
-      <div className="campus-lightbox-copy"><h2 id="photo-title">{current.title}</h2><p>{current.caption}</p></div>
+      <div className="campus-lightbox-copy"><h2 id="photo-title">{current.title}</h2><p>{current.caption}</p><a href={current.source} rel="noopener noreferrer">{current.credit}</a></div>
       <div className="campus-lightbox-controls">
         <button type="button" onClick={() => move(-1)}><ArrowIcon style={{ transform: "scaleX(-1)" }} />Previous</button>
         <a className="campus-button" href={current.album} rel="noopener noreferrer">{current.albumLabel}<ExternalIcon /></a>

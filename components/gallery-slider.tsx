@@ -39,7 +39,7 @@ export function GallerySlider({ items, label = "Featured photographs" }: { items
           {d === 0 || Math.abs(d) === 1
             ? <button type="button" className="gslide-frame" tabIndex={d === 0 ? -1 : 0} aria-label={d === 0 ? slide.title : `Show ${slide.title}`} onClick={() => go(i)}>
                 <CampusMedia src={slide.image} alt={d === 0 ? slide.alt : ""} fit={slide.imageFit} sizes="(max-width: 900px) 80vw, 46rem" label={slide.title} />
-                {d === 0 && <span className="gslide-label" aria-hidden="true"><b>{slide.title}</b><small>{slide.category}</small></span>}
+                {d === 0 && <span className="gslide-label" aria-hidden="true"><b>{slide.title}</b><small>{slide.category} · {slide.credit}</small></span>}
               </button>
             : <div className="gslide-frame" />}
         </figure>;

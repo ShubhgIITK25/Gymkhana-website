@@ -300,25 +300,28 @@ nav.campus-tabs { position: relative; }
 .bodies-cells .group-logo { margin-bottom: .25rem; align-self: flex-start; }
 
 /* Festival logos and photo credits (22 Dec 2026) */
-.campus-fest-logo { position: absolute; z-index: 2; inset-block-start: 1rem; inset-inline-start: 1rem; display: grid; place-items: center; inline-size: 5.5rem; block-size: 5.5rem; padding: .7rem; border: 1px solid #ffffff59; border-radius: var(--radius, 6px); box-shadow: 0 .4rem 1rem #1b130d4d; }
-.campus-fest-logo img { inline-size: 100%; block-size: 100%; object-fit: contain; }
-.campus-photo-credit { position: absolute; z-index: 2; inset-block-end: .6rem; inset-inline-end: .6rem; max-inline-size: calc(100% - 1.2rem); padding: .2rem .5rem; border-radius: 3px; background: #1b130dd9; color: #f3e3d1; font-size: .75rem; line-height: 1.3; }
-.campus-photo-credit a { color: inherit; text-decoration: underline; text-underline-offset: .2em; }
+.campus-fest-logo, .hm .hm-fest-logo { position: absolute; z-index: 2; inset-block-start: 1rem; inset-inline-start: 1rem; display: grid; place-items: center; inline-size: 5.5rem; block-size: 5.5rem; padding: .7rem; border: 1px solid #ffffff59; border-radius: var(--radius, 6px); box-shadow: 0 .4rem 1rem #1b130d4d; }
+.campus-fest-logo img, .hm .hm-fest-logo img { inline-size: 100%; block-size: 100%; object-fit: contain; }
+.campus-photo-credit, .hm .hm-photo-credit { position: absolute; z-index: 2; inset-block-end: .6rem; inset-inline-end: .6rem; max-inline-size: calc(100% - 1.2rem); padding: .2rem .5rem; border-radius: 3px; background: #1b130dd9; color: #f3e3d1; font-size: .75rem; line-height: 1.3; }
+.campus-photo-credit a, .hm .hm-photo-credit a { color: inherit; text-decoration: underline; text-underline-offset: .2em; }
 .campus-feature .campus-card-image { min-height: 440px; }
 .campus-feature .campus-fest-logo { inline-size: 6.5rem; block-size: 6.5rem; inset: 1.25rem auto auto 1.25rem; }
+.hm .hm-mark { position: relative; }
 .campus-hero-credit { position: absolute; inset-block-start: calc(100% + 1rem); inset-inline-end: 0; color: var(--c-muted); font-size: .8rem; }
 .campus-hero-credit a { text-decoration: underline; text-underline-offset: .2em; }
-@media (max-width: 760px) { .campus-fest-logo { inline-size: 4.5rem; block-size: 4.5rem; padding: .55rem; } .campus-feature .campus-card-image { min-height: 300px; } .campus-feature .campus-fest-logo { inline-size: 5rem; block-size: 5rem; } }
+@media (max-width: 760px) { .campus-fest-logo, .hm .hm-fest-logo { inline-size: 4.5rem; block-size: 4.5rem; padding: .55rem; } .campus-feature .campus-card-image { min-height: 300px; } .campus-feature .campus-fest-logo { inline-size: 5rem; block-size: 5rem; } }
+.hm .hm-fests li .hm-photo-credit { padding: .15rem .45rem; font-size: .7rem; font-weight: 400; line-height: 1.3; }
+.hm .hm-fests li .hm-photo-credit a { display: inline; margin: 0; padding: 0; border: 0; font-size: inherit; font-weight: 400; color: inherit; text-decoration: underline; text-underline-offset: .2em; }
 
 /* Festival cards: grey tint over the photo, logo centred on top (22 Dec 2026) */
-.campus-feature .campus-card-image::after { content: ""; position: absolute; inset: 0; z-index: 1; background: rgb(58 58 62 / .6); pointer-events: none; transition: background-color 300ms ease; }
-.campus-feature:hover .campus-card-image::after { background: rgb(58 58 62 / .4); }
-.campus-fest-logo, .campus-feature .campus-fest-logo { inset: 50% auto auto 50%; transform: translate(-50%, -50%); inline-size: 7rem; block-size: 7rem; padding: 1rem; box-shadow: 0 .6rem 1.6rem #00000059; }
+.hm .hm-mark::after, .campus-feature .campus-card-image::after { content: ""; position: absolute; inset: 0; z-index: 1; background: rgb(58 58 62 / .6); pointer-events: none; transition: background-color 300ms ease; }
+.hm .hm-fests li:hover .hm-mark::after, .campus-feature:hover .campus-card-image::after { background: rgb(58 58 62 / .4); }
+.campus-fest-logo, .hm .hm-fest-logo, .campus-feature .campus-fest-logo { inset: 50% auto auto 50%; transform: translate(-50%, -50%); inline-size: 7rem; block-size: 7rem; padding: 1rem; box-shadow: 0 .6rem 1.6rem #00000059; }
 .campus-feature .campus-fest-logo { inline-size: 8.5rem; block-size: 8.5rem; padding: 1.2rem; }
-@media (max-width: 760px) { .campus-fest-logo, .campus-feature .campus-fest-logo { inline-size: 6rem; block-size: 6rem; padding: .8rem; } }
-@media (prefers-reduced-motion: reduce) { .campus-feature .campus-card-image::after { transition: none; } }
-.campus-fest-logo { display: block; }
-.campus-fest-logo img { display: block; inline-size: 100%; block-size: 100%; object-fit: contain; }
+@media (max-width: 760px) { .campus-fest-logo, .hm .hm-fest-logo, .campus-feature .campus-fest-logo { inline-size: 6rem; block-size: 6rem; padding: .8rem; } }
+@media (prefers-reduced-motion: reduce) { .hm .hm-mark::after, .campus-feature .campus-card-image::after { transition: none; } }
+.campus-fest-logo, .hm .hm-fest-logo { display: block; }
+.campus-fest-logo img, .hm .hm-fest-logo img { display: block; inline-size: 100%; block-size: 100%; object-fit: contain; }
 
 /* Filters, search and selects: editorial tab row instead of pills (22 Dec 2026) */
 .campus-filter-row { align-items: flex-end; gap: .5rem 2rem; margin-bottom: 2rem; border-bottom: 1px solid var(--c-line); }

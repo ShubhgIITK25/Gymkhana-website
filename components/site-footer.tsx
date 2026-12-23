@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-export const footerColumns = [
+const columns = [
   { title: "Campus life", links: [["Events", "/events"], ["Fests & flagships", "/fests"], ["Initiatives", "/initiatives"], ["Student guide", "/guide"], ["Gallery", "/gallery"]] },
   { title: "The Gymkhana", links: [["About", "/about"], ["Councils", "/councils"], ["Students’ Senate", "/senate"], ["Office bearers", "/office-bearers"], ["Constitution", "/constitution"]] },
   { title: "Support", links: [["Grievances & feedback", "/grievances"], ["Contact & helplines", "/contact"], ["Web team", "/webteam"]] },
@@ -14,7 +14,7 @@ export function SiteFooter({ note }: { note?: React.ReactNode }) {
         <p>Indian Institute of Technology Kanpur<br />Kalyanpur, Kanpur, Uttar Pradesh 208016</p>
         <a className="site-footer-ext" href="https://www.iitk.ac.in/" rel="noopener noreferrer">Visit the institute website ↗</a>
       </div>
-      {footerColumns.map(column => <nav key={column.title} className="site-footer-col" aria-label={column.title}>
+      {columns.map(column => <nav key={column.title} className="site-footer-col" aria-label={column.title}>
         <h2>{column.title}</h2>
         <ul>{column.links.map(([label, href]) => <li key={href}><Link href={href}>{label}</Link></li>)}</ul>
       </nav>)}
