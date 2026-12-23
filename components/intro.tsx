@@ -3,9 +3,10 @@ import { InlineScript } from "@/components/inline-script";
 import { Wordmark } from "@/components/wordmark";
 
 /**
- * First visit to the home page: a two-second opening (the spiral turns in, the name writes itself),
+ * Each new visit to the home page: a two-second opening (the spiral turns in, the name writes itself),
  * then the screen opens from the centre onto the home page. All motion is CSS (app/intro.css).
- * The inline script runs before the first paint, so returning visitors never see a flash of it.
+ * The inline script runs before the first paint, so there is no flash. It plays once per tab: again after the
+ * site is closed and reopened, but not on reload or on coming back to the home page.
  * Add ?intro to the address to watch it again.
  */
 const script = `(function () {
@@ -14,8 +15,8 @@ const script = `(function () {
   var replay = /[?&]intro\\b/.test(location.search);
   if (!replay && location.hash) return;
   try {
-    if (!replay && localStorage.getItem("gymkhana-intro")) return;
-    localStorage.setItem("gymkhana-intro", "1");
+    if (!replay && sessionStorage.getItem("gymkhana-intro")) return;
+    sessionStorage.setItem("gymkhana-intro", "1");
   } catch (e) { return; }
   function done() {
     el.removeAttribute("data-play");

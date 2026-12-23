@@ -1,4 +1,4 @@
-/* Opening animation on the first visit: 2s of logo and name, then 0.8s opening onto the page. */
+/* Opening animation on each new visit: 2s of logo and name, then 0.8s opening onto the page. */
 @property --intro-hole { syntax: "<length-percentage>"; inherits: false; initial-value: 0%; }
 .intro { display: none; }
 .intro[data-play] {

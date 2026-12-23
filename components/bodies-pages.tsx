@@ -3,6 +3,7 @@ import { Suspense } from "react";
 import { notFound } from "next/navigation";
 import { BodiesShell } from "@/components/bodies-shell";
 import { CouncilBlocks } from "@/components/council-blocks";
+import { ClubDeck } from "@/components/club-deck";
 import { ClubsDirectory } from "@/components/clubs-directory";
 import { CampusSectionTitle } from "@/components/campus-shell";
 import { GroupLogo } from "@/components/group-logo";
@@ -12,7 +13,7 @@ import { ExternalIcon } from "@/components/icons";
 import { themeFor } from "@/lib/council-themes";
 import { Avatar } from "@/components/avatar";
 import { leadersOfCouncil } from "@/lib/office-holders";
-import { bodies, cells, cellBySlug, clubFor, clubPath, clubsOf, councilBySlug, councils, typeLabels, typePlurals, wingPath } from "@/lib/bodies";
+import { bodies, cells, cellBySlug, clubFor, clubPath, clubsOf, councilBySlug, councils, typeLabels, typePlurals, wingPath, type DeckItem } from "@/lib/bodies";
 
 
 const Ext = ({ href, children }: { href: string; children: React.ReactNode }) => <a href={href} rel="noopener noreferrer">{children}<ExternalIcon /><span className="sr-only"> (opens another site)</span></a>;
@@ -98,6 +99,19 @@ export function ClubPage({ council: councilSlug, slug }: { council: string; slug
   </BodiesShell>;
 }
 
+type Cell = NonNullable<ReturnType<typeof cellBySlug>>;
+
+/** A cell's wings in the shape the club card deck reads. */
+const wingCards = (cell: Cell): DeckItem[] => cell.wings.map(wing => ({
+  id: wing.slug, slug: wing.slug, name: wing.name, council: cell.slug, type: "wing", description: wing.text,
+  placement: "listed", href: wing.href ?? "", ownPage: true, source: wing.sources[0].url, path: wingPath(cell.slug, wing.slug),
+}));
+
+function wingIdentity(wing: Cell["wings"][number]) {
+  const instagram = wing.links.find(link => link.label === "Instagram")?.url;
+  return { ...identityFor(wing.slug), website: wing.href ?? undefined, email: wing.email || undefined, instagram };
+}
+
 export function CellPage({ slug }: { slug: string }) {
   const cell = cellBySlug(slug);
   if (!cell) notFound();
@@ -113,11 +127,13 @@ export function CellPage({ slug }: { slug: string }) {
         {own.github && <div><dt>GitHub</dt><dd><Ext href={own.github}>{own.github.replace("https://github.com/", "")}</Ext></dd></div>}
         {"email" in cell && cell.email && <div><dt>Email</dt><dd><a href={`mailto:${cell.email}`}>{cell.email}</a></dd></div>}
       </dl>
-      <div className="bodies-detail-copy">
-        {cell.wings.length > 0 && <><h2>Wings</h2><ul className="bodies-wings">{cell.wings.map(wing => <li key={wing.slug}><b><Link href={wingPath(cell.slug, wing.slug)}>{wing.name}</Link></b><span>{wing.text}</span></li>)}</ul></>}
-        
-      </div>
     </div>
+    {cell.wings.length > 0 && <div className="bodies-more">
+      <CampusSectionTitle eyebrow="" title={`${cell.wings.length} wings`} />
+      <div className="campus-list bodies-directory" data-carousel>
+        <ClubDeck items={wingCards(cell)} serials={Object.fromEntries(cell.wings.map((wing, i) => [wing.slug, i + 1]))} label={`${cell.name} wings`} identities={Object.fromEntries(cell.wings.map(wing => [wing.slug, wingIdentity(wing)]))} />
+      </div>
+    </div>}
     <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Other cells" /><ul className="bodies-grid">{others.map(item => <li key={item.id}><Link className="bodies-card" href={`/cells/${item.slug}`}><span className="bodies-card-top"><GroupLogo src={identityFor(item.slug).logo} name={item.name} /></span><b>{item.name}</b></Link></li>)}</ul></div>
   </BodiesShell>;
 }

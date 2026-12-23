@@ -5,6 +5,9 @@ export type Cell = (typeof data.cells)[number];
 export type Club = (typeof data.clubs)[number];
 export type ClubType = keyof typeof data.types;
 
+/** A card in the deck: a club, or a cell's wing that brings its own page address. */
+export type DeckItem = Club & { path?: string };
+
 export const bodies = data;
 export const typeLabels = data.types as Record<string, string>;
 export const typePlurals: Record<string, string> = { club: "Clubs", society: "Societies", "hobby-group": "Hobby groups", team: "Teams", wing: "Wings" };

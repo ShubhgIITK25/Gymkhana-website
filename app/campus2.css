@@ -121,9 +121,6 @@
 .bodies-detail-copy { display: grid; gap: 1rem; }
 .bodies-detail-copy h2 { font-size: clamp(1.8rem, 3vw, 2.75rem); }
 .bodies-detail-copy .campus-button { margin-top: 0; }
-.bodies-wings { display: grid; gap: 1.25rem; margin: 0; padding: 0; list-style: none; }
-.bodies-wings b { display: block; font: 610 1.6rem/1.1 var(--display); font-stretch: 78%; }
-.bodies-wings span { color: var(--c-muted); }
 .bodies-activities { display: grid; gap: .4rem; margin: 0; padding-inline-start: 1.25rem; list-style: disc; }
 .campus-list.bodies-directory { margin-top: 1.5rem; }
 

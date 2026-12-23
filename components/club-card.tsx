@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { Ref } from "react";
 import { ClubEmblem } from "@/components/club-emblem";
 import { ArrowIcon, ExternalIcon, FlipIcon } from "@/components/icons";
-import { clubPath, typeLabels, type Club } from "@/lib/bodies";
+import { clubPath, typeLabels, type DeckItem } from "@/lib/bodies";
 import { directoryFor, monogram } from "@/lib/council-directories";
 import type { GroupIdentity } from "@/lib/identity";
 
@@ -10,7 +10,7 @@ export const twoDigits = (n: number) => String(n).padStart(2, "0");
 
 /** Two-sided club card. The deck places it and turns it over on click; this file only knows what is printed on each side. */
 export function ClubCard({ club, serial, identity, active, flipped, frontRef, backRef }: {
-  club: Club; /** Fixed number of the club in its council, so it survives searching. */ serial: number; identity?: GroupIdentity;
+  club: DeckItem; /** Fixed number of the club in its council, so it survives searching. */ serial: number; identity?: GroupIdentity;
   active: boolean; flipped: boolean; frontRef?: Ref<HTMLButtonElement>; backRef?: Ref<HTMLButtonElement>;
 }) {
   const directory = directoryFor(club.council);
@@ -41,7 +41,7 @@ export function ClubCard({ club, serial, identity, active, flipped, frontRef, ba
       {club.placement === "inferred" && <small>Council placement inferred</small>}
       <ul className="card-links">
         {links.map(([label, href]) => <li key={label}><a href={href} rel="noopener noreferrer" draggable={false}>{label}<ExternalIcon /><span className="sr-only"> (opens another site)</span></a></li>)}
-        <li><Link className="card-main-link" href={clubPath(club)} draggable={false}>Open club page<ArrowIcon /></Link></li>
+        <li><Link className="card-main-link" href={club.path ?? clubPath(club)} draggable={false}>Open {club.path ? "wing" : "club"} page<ArrowIcon /></Link></li>
       </ul>
       {/* Stretched over the whole back, under the links, so a click anywhere turns the card over. */}
       <button ref={backRef} type="button" className="card-return">Flip back <FlipIcon /></button>
