@@ -5,7 +5,7 @@ import Image from "next/image";
 import { useEffect, useState } from "react";
 
 const prints = [
-  { id: "library", label: "P. K. Kelkar Library", src: "/content/images/campus/kelkar-library.jpg", width: 842, height: 512, alt: "The P. K. Kelkar Library: a brick building with square towers, a footbridge and a pool", href: "/guide", action: "Read the student guide", credit: "IIT Kanpur" },
+  { id: "library", label: "P. K. Kelkar Library", src: "/content/images/gallery/campus-kelkar-library.webp", width: 1600, height: 900, alt: "A geometric sculpture on the lawn in front of the red-brick P. K. Kelkar Library", href: "/guide", action: "Read the student guide", credit: "" },
   { id: "halls", label: "Halls of residence", src: "/content/images/gallery/halls.jpg", width: 842, height: 515, alt: "A hall of residence at IIT Kanpur, built in red brick with green balconies", href: "/guide", action: "Read the student guide", credit: "IIT Kanpur · Campus life" },
   { id: "sports", label: "Sports grounds", src: "/content/images/gallery/sports.jpg", width: 842, height: 515, alt: "Players in a muddy football match on a campus ground", href: "/gns", action: "See Games & Sports", credit: "IIT Kanpur · Campus life" },
 ] as const;
@@ -42,7 +42,7 @@ export function HomeOpening({ established }: { established: number }) {
     </div>
     <div className="hm-open-side">
       <p className="hm-context">The student government of IIT Kanpur, home to its councils, festivals and the programmes that make campus life.</p>
-      <p className="hm-caption" aria-live="polite"><b>{current.label}</b><br />Photograph: {current.credit}. <Link href={current.href}>{current.action}</Link></p>
+      <p className="hm-caption" aria-live="polite"><b>{current.label}</b><br />{current.credit && `Photograph: ${current.credit}. `}<Link href={current.href}>{current.action}</Link></p>
       <Link className="hm-button" href="/events">Explore campus life</Link>
     </div>
     <a className="hm-more-btn" href="#hm-next" data-show={showMore || undefined} tabIndex={showMore ? 0 : -1} aria-hidden={showMore ? undefined : true}>

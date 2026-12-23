@@ -2,12 +2,12 @@
  "_help": "Photos for the slider at the top of the home page. Change image, title, category, credit and alt. Add up to 8. Set \"imageFit\": \"contain\" for logos. The gallery page has its own list in gallery/content.json.",
  "items": [
   {
-   "id": "campus-library-pool",
-   "title": "The library by the water",
+   "id": "campus-kelkar-library",
+   "title": "P. K. Kelkar Library",
    "category": "Campus",
-   "credit": "Lalujbad · CC BY-SA 3.0",
-   "image": "/content/images/gallery/campus-library-pool.jpg",
-   "alt": "The brick library building seen across a lawn and a pool in morning mist"
+   "credit": "",
+   "image": "/content/images/gallery/campus-kelkar-library.webp",
+   "alt": "A geometric sculpture on the lawn in front of the red-brick P. K. Kelkar Library"
   },
   {
    "id": "antaragni-dance",

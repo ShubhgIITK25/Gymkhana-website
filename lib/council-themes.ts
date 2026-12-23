@@ -15,7 +15,7 @@ const photoById = (id: string): CouncilPhoto => {
  */
 const config: Record<string, { hero: string; pictures: string[]; fest?: string; festPhoto?: string }> = {
   snt: { hero: "techkriti-robotics", pictures: ["techkriti-robogames", "techkriti-lecture", "techkriti-tech-planet"], fest: "techkriti", festPhoto: "techkriti-aeromodelling" },
-  anc: { hero: "campus-library-reading", pictures: ["campus-library-pool", "campus-lecture-hall", "campus-samtel"] },
+  anc: { hero: "campus-library-reading", pictures: ["campus-kelkar-library", "campus-auditorium", "campus-lecture-hall", "campus-samtel"] },
   mnc: { hero: "antaragni-stage", pictures: ["antaragni-concert", "antaragni-floor-art", "antaragni-dance"], fest: "antaragni" },
   // No open-licence Udghosh photograph exists, so its festival panel has no photo.
   gns: { hero: "sports", pictures: [], fest: "udghosh" },

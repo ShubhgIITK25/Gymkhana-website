@@ -4,6 +4,18 @@
   "verifiedOn": "2026-12-22",
   "items": [
     {
+      "id": "campus-auditorium",
+      "title": "Lecture Hall",
+      "category": "Campus",
+      "image": "/content/images/gallery/campus-auditorium.webp",
+      "alt": "Students seated among rows of wooden seats in a tiered lecture hall",
+      "caption": "Students sit near the back of the lecture hall.",
+      "credit": "",
+      "source": "",
+      "album": "https://commons.wikimedia.org/wiki/Category:IIT_Kanpur",
+      "albumLabel": "More campus photographs"
+    },
+    {
       "id": "techkriti-aeromodelling",
       "title": "Take-off",
       "category": "Festivals",
@@ -64,14 +76,14 @@
       "albumLabel": "Explore Antaragni"
     },
     {
-      "id": "campus-library-pool",
-      "title": "The library by the water",
+      "id": "campus-kelkar-library",
+      "title": "P. K. Kelkar Library",
       "category": "Campus",
-      "image": "/content/images/gallery/campus-library-pool.jpg",
-      "alt": "The brick library building seen across a lawn and a pool in morning mist",
-      "caption": "The P. K. Kelkar Library, one of the campus’s best-known buildings.",
-      "credit": "Lalujbad · CC BY-SA 3.0 · Wikimedia Commons",
-      "source": "https://commons.wikimedia.org/wiki/File:P.K.kelkar_library_iit_kanpur.jpg",
+      "image": "/content/images/gallery/campus-kelkar-library.webp",
+      "alt": "A geometric sculpture on the lawn in front of the red-brick P. K. Kelkar Library",
+      "caption": "The library and its fountains in the late afternoon light.",
+      "credit": "",
+      "source": "",
       "album": "https://commons.wikimedia.org/wiki/Category:IIT_Kanpur",
       "albumLabel": "More campus photographs"
     },
