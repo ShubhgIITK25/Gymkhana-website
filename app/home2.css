@@ -8,7 +8,7 @@
   --pad: clamp(1.25rem, 5.2vw, 6rem);
   font-family: var(--text); font-size: clamp(1rem, .95rem + .25vw, 1.2rem); line-height: 1.5; color: var(--ink); background: var(--paper);
 }
-.dark-theme .hm { --paper: #17110c; --ink: #f3e6d6; --soft: #cdb9a4; --tint: #231a12; --night: #0e0a07; }
+
 .hm :is(h1, h2, h3, p, ul, ol, blockquote) { margin: 0; padding: 0; }
 .hm :is(ul, ol) { list-style: none; }
 .hm :is(h1, h2, h3) { font-family: var(--display); font-weight: 610; font-stretch: 78%; letter-spacing: -.005em; line-height: 1.04; text-wrap: balance; }
@@ -71,7 +71,7 @@
 .hm .hm-mark img { inline-size: 100%; block-size: 100%; object-fit: cover; }
 .hm .hm-fests h3 { margin-bottom: .35rem; }
 .hm .hm-fest-date { font-weight: 600; color: var(--brick); margin-bottom: .6rem; }
-.dark-theme .hm .hm-fest-date { color: var(--peach); }
+
 .hm .hm-fests li p:not(.hm-fest-date) { color: var(--soft); }
 .hm .hm-fests li a { display: inline-block; margin-top: 1rem; font-weight: 600; text-decoration: underline; text-underline-offset: .22em; }
 
@@ -218,6 +218,5 @@
 .hm .hm-programme.hm-fests { padding-block: clamp(2rem, 4vw, 3.5rem); }
 .hm .hm-fests li a { margin-top: .6rem; }
 .hm .hm-first-head { top: 5rem; }
-
 
 .hm .hm-bodies .cb-list { margin-inline: calc(var(--pad) * -1); }

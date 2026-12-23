@@ -40,8 +40,7 @@ blockquote p,cite{font-family:Arial,Helvetica,sans-serif}
 .president-copy blockquote { font-size: clamp(22px, 2vw, 32px); line-height: 1.2; }
 .president-copy blockquote p { margin: 10px 0; }
 .president-copy .section-link { margin-top: 12px; }
-.dark-theme .president-card { background: #1c302d; border-color: #ffffff24; box-shadow: 0 16px 40px #0005; }
-.dark-theme .president-portrait { background: #263d38; }
+
 #councils{background:#e9ede4}
 .council-grid{align-items:flex-start}
 .council-grid details{background:var(--tone);color:white;border:0;border-radius:16px;transition:transform .25s;min-height:260px}
@@ -167,8 +166,7 @@ nav details div { max-height: 70vh; overflow-y: auto; }
 }
 .nav-dropdown a:hover,
 .nav-dropdown a:focus-visible { color: var(--accent); background: #9845270c; padding-left: 17px; text-decoration: none; }
-.theme-toggle { display: inline-flex; align-items: center; gap: 7px; margin-left: 8px; padding: 9px 12px; border: 1px solid #102f2c33; border-radius: 24px; color: var(--ink); font: 600 13px Arial,Helvetica,sans-serif; transition: background 180ms ease, color 180ms ease, border-color 180ms ease, transform 180ms ease; }
-.theme-toggle:hover { background: var(--ink); color: var(--paper); border-color: var(--ink); text-decoration: none; transform: translateY(-2px); }
+
 .council-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin-top: 40px; }
 .council-card { min-height: 420px; perspective: 1200px; }
 .council-flip { display: block; width: 100%; height: 100%; padding: 0; border-radius: 18px; text-align: left; }
@@ -194,28 +192,7 @@ nav details div { max-height: 70vh; overflow-y: auto; }
   .site-nav .nav-home::before, .nav-trigger::before { bottom: 5px; }
   .nav-group:nth-child(3n+2) .nav-dropdown { left: 0; right: auto; }
   .nav-group:nth-child(3n) .nav-dropdown { left: 50%; right: auto; margin-left: -125px; }
-  .theme-toggle { grid-column: 3; justify-self: center; margin: 5px 0; padding: 7px 10px; }
+
 }
-.dark-theme { --ink: #edf3ed; --paper: #13201e; --gold: #ffe3a1; --accent: #f0a070; }
-.dark-theme body { background: var(--paper); color: var(--ink); }
-.dark-theme nav { background: #172a27f5; box-shadow: 0 1px 12px #0008; }
-.dark-theme .site-nav .nav-home, .dark-theme .nav-trigger, .dark-theme .theme-toggle { color: var(--ink); }
-.dark-theme .nav-dropdown { background: #1c302d; border-color: #ffffff18; box-shadow: 0 14px 30px #0008; }
-.dark-theme .nav-dropdown a:hover, .dark-theme .nav-dropdown a:focus-visible { background: #ffffff12; color: var(--gold); }
-.dark-theme #message { border-color: #ffffff20; }
-.dark-theme #councils { background: #1b2b28; }
-.dark-theme #events details { border-color: #ffffff20; }
-.dark-theme #events small { color: var(--ink); }
-.dark-theme .directory-hero { background: #1b2b28; }
-.dark-theme .directory-hero p { color: #c4d0cb; }
-.dark-theme .council-card-face { box-shadow: 0 12px 30px #0005; }
-.dark-theme .news { background: #0a1716; color: #edf3ed; }
-.dark-theme footer { background: #0a1716; color: #edf3ed; }
-.dark-theme footer small { color: #b9c9c4; border-color: #ffffff35; }
-.dark-theme footer a:hover { color: var(--gold); }
-.dark-theme .news .tag { color: var(--gold); }
-.dark-theme .news b { color: var(--gold); }
-.dark-theme .news button { border-color: #ffffff55; color: #edf3ed; }
-.dark-theme .news button:hover { background: var(--gold); color: #102f2c; }
-@media (prefers-reduced-motion: reduce) { .theme-toggle { transition: none; } }
+
 @media (prefers-reduced-motion: reduce) { .news-copy { animation: none; } }

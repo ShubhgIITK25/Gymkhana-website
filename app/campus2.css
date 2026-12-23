@@ -8,10 +8,7 @@
   --edge: clamp(1.25rem, 5.2vw, 6rem);
   font-family: var(--text); font-size: clamp(1rem, .95rem + .25vw, 1.15rem);
 }
-.dark-theme .campus-page {
-  --c-bg: #17110c; --c-surface: #231a12; --c-soft: #2c2016; --c-text: #f3e6d6; --c-muted: #cdb9a4; --c-line: #4a3a2c;
-  --c-accent: #e99b69; --c-accent-ink: #1a1a1a; --c-deep: #0e0a07; --c-shadow: 0 1px 2px #0006, 0 14px 30px -14px #000a;
-}
+
 .campus-page :is(h1, h2, h3, .campus-stats dd) { font-family: var(--display); font-weight: 610; font-stretch: 78%; letter-spacing: -.005em; text-wrap: balance; }
 .campus-page :is(input, select, button) { font-family: var(--text); }
 .campus-placeholder span { font-family: var(--display); font-stretch: 78%; }
@@ -67,7 +64,7 @@
 
 /* Shared footer, matching the home page */
 .site-footer { background: #1b130d; font-family: "Familjen Grotesk", system-ui, sans-serif; }
-.dark-theme .site-footer { background: #0e0a07; }
+
 .site-footer-brand, .site-footer-brand span { font-family: "Anybody", system-ui, sans-serif; font-stretch: 78%; font-weight: 610; }
 .campus-checklist summary, .campus-card-chip { font-family: var(--display); font-weight: 610; font-stretch: 78%; letter-spacing: -.005em; font-size: 1.5rem; }
 .campus-card-chip { font-size: 1.25rem; }
@@ -178,7 +175,7 @@
 .site-nav .mark { gap: .5rem; flex: none; }
 .site-nav .mark-logo { inline-size: 3rem; block-size: 3rem; object-fit: contain; }
 .site-nav .mark-word { font-size: 1.25rem; }
-.dark-theme .site-nav .mark:not([data-lockup]) .mark-logo { box-sizing: border-box; padding: .2rem; border-radius: 50%; background: #fff; }
+
 @media (max-width: 900px) { .site-nav .mark-logo { inline-size: 2.25rem; block-size: 2.25rem; } .site-nav .mark-word { font-size: 1rem; } }
 
 /* Avatars: photo or placeholder */
@@ -196,14 +193,14 @@
 /* Tab bar: one highlight slides between tabs */
 nav.campus-tabs { position: relative; }
 .campus-tabs-pill { position: absolute; top: 10px; bottom: 10px; left: 0; inline-size: 0; opacity: 0; border-radius: .4rem; background: var(--c-deep); pointer-events: none; transition: transform 480ms cubic-bezier(.22, 1, .36, 1), width 480ms cubic-bezier(.22, 1, .36, 1), opacity 200ms; will-change: transform, width; }
-.dark-theme .campus-tabs-pill { background: var(--c-accent); }
+
 .campus-tabs a { position: relative; z-index: 1; transition: color 260ms; }
 .campus-tabs a[aria-current="page"] { background: transparent; color: var(--c-deep-ink); }
-.dark-theme .campus-tabs a[aria-current="page"] { color: var(--c-accent-ink); }
+
 .campus-tabs a:not([aria-current="page"]):hover { background: var(--c-soft); color: var(--c-text); }
 /* Before the script runs, show the current tab as a plain highlight */
 .campus-tabs:not([data-ready]) a[aria-current="page"] { background: var(--c-deep); color: var(--c-deep-ink); }
-.dark-theme .campus-tabs:not([data-ready]) a[aria-current="page"] { background: var(--c-accent); color: var(--c-accent-ink); }
+
 @media (prefers-reduced-motion: reduce) { .campus-tabs-pill, .campus-tabs a { transition: none !important; } }
 
 /* One height for every orange opening on desktop */
@@ -224,7 +221,7 @@ nav.campus-tabs { position: relative; }
 [data-carousel] .campus-filter-row { margin-bottom: 1rem; justify-content: flex-end; }
 /* MnC, AnC and GnS: the council's own tone on the active pill, centre card and highlights. */
 [data-toned] { --c-accent: var(--tone); --c-accent-ink: #fff; }
-.dark-theme [data-toned] { --c-accent: color-mix(in srgb, var(--tone) 45%, #fff); --c-accent-ink: #1a1a1a; }
+
 [data-toned] .campus-filters button[aria-pressed="true"] { background: var(--tone); border-color: var(--tone); color: #fff; }
 [data-toned] .campus-filters button[aria-pressed="true"] small { background: #ffffff2e; color: inherit; }
 .campus-actions { display: flex; flex-wrap: wrap; gap: .75rem; align-items: center; margin-top: 1.1rem; }

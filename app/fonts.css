@@ -7,7 +7,6 @@
 
 /* The Gymkhana name, two centred lines */
 .wordmark { display: grid; justify-items: center; font-family: Papyrus, "Almendra", serif; font-weight: 400; font-style: normal; line-height: 1.1; letter-spacing: 0; white-space: nowrap; color: #17130f; }
-.dark-theme .wordmark { color: #f3e6d6; }
 
 :root {
   --serif: "Instrument Serif", Georgia, "Times New Roman", serif;

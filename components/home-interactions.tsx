@@ -11,28 +11,8 @@ import { Wordmark } from "@/components/wordmark";
 export function Navigation({ alwaysVisible = false, council }: { alwaysVisible?: boolean; council?: string }) {
   const [visible, setVisible] = useState(false);
   const [openMenu, setOpenMenu] = useState<string | null>(null);
-  const [dark, setDark] = useState<boolean | null>(null);
   const pathname = usePathname();
   const nav = useRef<HTMLElement>(null);
-
-  useEffect(() => {
-    const frame = window.requestAnimationFrame(() => {
-      const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
-      try {
-        const savedTheme = window.localStorage.getItem("gymkhana-theme");
-        setDark(savedTheme === "dark" ? true : savedTheme === "light" ? false : prefersDark);
-      } catch {
-        setDark(prefersDark);
-      }
-    });
-    return () => window.cancelAnimationFrame(frame);
-  }, []);
-
-  useEffect(() => {
-    if (dark === null) return;
-    document.documentElement.classList.toggle("dark-theme", dark);
-    try { window.localStorage.setItem("gymkhana-theme", dark ? "dark" : "light"); } catch { /* Theme remains usable when storage is unavailable. */ }
-  }, [dark]);
 
   useEffect(() => {
     const onScroll = () => {
@@ -110,9 +90,6 @@ export function Navigation({ alwaysVisible = false, council }: { alwaysVisible?:
           </div>
         );
       })}
-      <button className="theme-toggle" type="button" disabled={dark === null} onClick={() => setDark((current) => !current)} aria-label={dark ? "Switch to light theme" : "Switch to dark theme"} aria-pressed={dark === true}>
-        <span aria-hidden="true">{dark ? "☀" : "☾"}</span><span className="theme-toggle-label">{dark ? "Light" : "Dark"}</span>
-      </button>
     </nav>
   );
 }

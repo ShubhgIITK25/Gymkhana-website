@@ -7,21 +7,12 @@
   --hx-deep: #0f2c28;
   --hx-shadow: 0 1px 2px #102f2c0d, 0 12px 30px -14px #102f2c33;
 }
-.dark-theme {
-  --hx-surface: #1b2d29;
-  --hx-soft: #172724;
-  --hx-line: #355049;
-  --hx-muted: #b9cac3;
-  --hx-deep: #0a1716;
-  --hx-shadow: 0 1px 2px #0006, 0 14px 30px -14px #000a;
-}
 
 /* Typography from the reference design */
 h1, h2, h3, blockquote, .brand, .mark, .council-card-title, .council-card-back strong, .site-nav .mark { font-family: var(--serif); }
-.tag, .news, .section-link, .theme-toggle, .flip-hint, .council-card-kicker { font-family: var(--sans); }
+.tag, .news, .section-link, .flip-hint, .council-card-kicker { font-family: var(--sans); }
 .president-card cite { font-family: var(--sans); }
 blockquote p { font-family: var(--sans); }
-.dark-theme blockquote p { color: #c4d0cb; }
 
 /* Hero */
 header h1 { font-weight: 400; }
@@ -46,7 +37,6 @@ header .row svg.pin { width: 16px; height: 16px; }
 .quick-access b { color: var(--ink); font-size: 15.5px; }
 .quick-arrow { width: 18px !important; height: 18px !important; color: var(--accent); opacity: 0; transform: translateX(-6px); transition: opacity .2s, transform .2s; }
 .quick-access a:hover .quick-arrow { opacity: 1; transform: none; }
-.dark-theme .quick-access { border-color: var(--hx-line); }
 
 /* Stats band */
 .hx-stats { padding: clamp(36px, 5vw, 60px) var(--edge); background: var(--hx-deep); color: #f4f1e6; }

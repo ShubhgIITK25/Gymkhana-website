@@ -11,7 +11,6 @@ import "./council-theme.css";
 import "./hero-art.css";
 import "./slider.css";
 import "./council-blocks.css";
-import "./dark-theme.css";
 import "./intro.css";
 import "./interhall.css";
 import "./rules.css";

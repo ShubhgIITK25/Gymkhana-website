@@ -75,7 +75,7 @@
 
 /* Banner texture: solid rings spreading across the whole banner from behind the artwork, crossed by a second set from the lower left */
 .campus-hero { isolation: isolate; --ring: #5a2a001f; }
-[data-council] .campus-hero, .dark-theme .campus-hero { --ring: #ffffff1c; }
+[data-council] .campus-hero { --ring: #ffffff1c; }
 .campus-hero::before {
   content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
   background:

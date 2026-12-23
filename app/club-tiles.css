@@ -5,7 +5,7 @@
 .tiles-head h2 { margin: 0; font: 610 clamp(2.3rem, 4.8vw, 4rem)/.95 var(--display); font-stretch: 78%; letter-spacing: -.01em; text-wrap: balance; }
 .tiles-head h2 a { color: var(--tone); background: linear-gradient(currentColor, currentColor) 0 100% / 0 .09em no-repeat; transition: background-size 320ms cubic-bezier(.2, .7, .2, 1); }
 .tiles-head h2 a:is(:hover, :focus-visible) { background-size: 100% .09em; }
-.dark-theme .tiles-head h2 a { color: color-mix(in srgb, var(--tone), #fff 48%); }
+
 .tiles-head p { display: flex; align-items: baseline; gap: .4rem; margin: 0; color: var(--c-muted); font: 500 1rem/1 var(--text); white-space: nowrap; }
 .tiles-head p b { color: var(--c-text); font: 610 clamp(2.3rem, 4.8vw, 4rem)/.9 var(--display); font-stretch: 78%; font-variant-numeric: tabular-nums; }
 
