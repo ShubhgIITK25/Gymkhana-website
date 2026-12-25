@@ -1,0 +1,108 @@
+{
+  "short": "Security",
+  "title": "Campus security and emergencies",
+  "description": "Security staff are on duty 24 hours a day. Save the control room number in your phone.",
+  "checked": "25 December 2026",
+  "source": "the Security, Emergency Services and CMHW emergency pages",
+  "alert": {
+    "text": "Security control room, 24 hours. From a campus phone, dial 7999 or 7994.",
+    "phones": [
+      "0512-259-7999",
+      "0512-259-7994"
+    ]
+  },
+  "sections": [
+    {
+      "id": "numbers",
+      "heading": "Emergency numbers",
+      "contacts": [
+        {
+          "name": "Medical emergency",
+          "detail": "Health Centre, 24 hours.",
+          "phones": [
+            "0512-259-7222",
+            "0512-259-7777"
+          ]
+        },
+        {
+          "name": "Fire",
+          "phones": [
+            "0512-221-8999",
+            "0512-221-9477"
+          ]
+        },
+        {
+          "name": "Police chowki, IITK",
+          "phones": ["0512-259-7309"]
+        },
+        {
+          "name": "Main gate",
+          "phones": [
+            "0512-259-7301",
+            "0512-259-7217"
+          ]
+        },
+        {
+          "name": "Assistant Security Officer on duty",
+          "phones": ["0512-259-7254"]
+        },
+        {
+          "name": "Security Officer",
+          "phones": ["0512-259-7444"],
+          "emails": ["security_cell@iitk.ac.in"]
+        }
+      ],
+      "note": "Any four-digit campus extension works after either 0512-259 or 0512-679. If one does not connect, try the other."
+    },
+    {
+      "id": "guests",
+      "heading": "Guests in halls",
+      "list": [
+        "Visitors, parents included, must be with the student they are visiting and sign the register at the entrance.",
+        "Visitors leave by midnight unless the warden has approved an overnight stay.",
+        "Male students visiting a girls’ hall show their ID card and sign in.",
+        "In girls’ halls, a father can stay in the guest room only with the student’s mother; brothers and other male relatives cannot.",
+        "Vendors can enter until 6 PM."
+      ]
+    },
+    {
+      "id": "vehicles",
+      "heading": "Vehicles",
+      "list": [
+        "Students may not drive or park motor vehicles on campus, even with a licence, unless DoSA gives permission.",
+        "Married students may be allowed one with DoSA’s permission. They need copies of the registration, licence and insurance, and a vehicle pass.",
+        "Do not borrow a vehicle from staff or research scholars. Security can seize it."
+      ]
+    },
+    {
+      "id": "belongings",
+      "heading": "Looking after your things",
+      "list": [
+        "Lock your room, even for a short time and while you sleep.",
+        "Do not leave phones, laptops or watches at the edge of a field.",
+        "Use a chain and padlock for your cycle; body and wire locks are easy to break. Write your name on the frame.",
+        "Security collects unlocked cycles and returns them after two days, once you prove it is yours.",
+        "Always carry your ID card, and never share passwords or card details.",
+        "Avoid going out of the main gate at night. There have been many accidents on the highway."
+      ]
+    },
+    {
+      "id": "not-allowed",
+      "heading": "Not allowed in halls",
+      "list": [
+        "Firearms, ammunition, explosives and anything inflammable",
+        "Pets, including fish. Please do not feed stray dogs either."
+      ]
+    },
+    {
+      "id": "entry",
+      "heading": "Visitors at the main gate",
+      "text": ["Entry is restricted. Visitors are asked the reason for their visit, get a pass at the main gate, and need a separate pass for a vehicle. Security may search bags."]
+    },
+    {
+      "id": "complaint",
+      "heading": "Making a complaint to security",
+      "text": ["In an emergency, call the control room. For a written complaint, go through your warden and DoSA’s hall affairs office for hall matters, or DoSA’s student activities office for events."]
+    }
+  ]
+}

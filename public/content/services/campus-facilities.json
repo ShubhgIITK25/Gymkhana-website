@@ -1,0 +1,97 @@
+{
+  "short": "Campus facilities",
+  "title": "Halls, food and facilities",
+  "description": "What there is on campus, from your hall and mess to sport, shops and places to eat.",
+  "image": "/content/images/gallery/campus-hall-11.webp",
+  "imageAlt": "The entrance of Hall of Residence XI behind a lawn and beds of pink and purple flowers",
+  "checked": "25 December 2026",
+  "source": "the institute’s campus life pages",
+  "sections": [
+    {
+      "id": "halls",
+      "heading": "Halls of residence",
+      "text": [
+        "Almost every student lives on campus. Halls have furnished rooms, internet, a mess, a canteen and shops for stationery and photocopies."
+      ],
+      "links": [
+        {
+          "title": "Council of Wardens",
+          "text": "Who looks after each hall, and the hall office number.",
+          "href": "/services/council-of-wardens",
+          "label": "Find your warden"
+        },
+        {
+          "title": "COSHA",
+          "text": "The students’ council for hostel affairs.",
+          "href": "/cosha",
+          "label": "About COSHA"
+        }
+      ]
+    },
+    {
+      "id": "mess",
+      "heading": "Mess food",
+      "text": [
+        "Each hall runs its own mess, with regional and other dishes on the menu. If you have an allergy or a special diet, tell your hall’s mess."
+      ]
+    },
+    {
+      "id": "eat",
+      "heading": "Eating out on campus",
+      "list": [
+        "Campus Restaurant",
+        "Wazwan: started by IIT alumni",
+        "Kathi.inc: rolls",
+        "Crown Burgers: burgers, pizza and Chinese",
+        "Veggies: parathas, pasta and continental"
+      ],
+      "note": "Hall canteens serve snacks and light meals too."
+    },
+    {
+      "id": "sport",
+      "heading": "Sport",
+      "text": [
+        "The campus has a gymnasium, cricket and football grounds, tennis and basketball courts and a swimming pool."
+      ],
+      "links": [
+        {
+          "title": "Sports facilities",
+          "text": "Opening hours, gym fees and coaching.",
+          "href": "/services/sports-facilities",
+          "label": "See hours"
+        },
+        {
+          "title": "Games & Sports Council",
+          "text": "Teams, clubs and practice.",
+          "href": "/gns",
+          "label": "See teams and clubs"
+        }
+      ]
+    },
+    {
+      "id": "shops",
+      "heading": "Shops",
+      "text": [
+        "There are two shopping complexes, old and new, with groceries, stationery, toiletries and cycle shops. The campus also has banks and a post office."
+      ]
+    },
+    {
+      "id": "health",
+      "heading": "Health",
+      "links": [
+        {
+          "title": "Health Centre",
+          "text": "Open 24 hours for emergencies, with a pharmacy.",
+          "href": "/services/health-centre",
+          "label": "Timings and numbers"
+        },
+        {
+          "title": "Counselling and wellbeing",
+          "text": "Free and confidential.",
+          "href": "/services/wellbeing",
+          "label": "Get support"
+        }
+      ]
+    }
+  ]
+}

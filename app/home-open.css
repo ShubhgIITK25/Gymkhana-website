@@ -1,0 +1,124 @@
+/* The top of the home page: name and year, captioned prints that travel along a string, one row of links.
+   Everything is sized from --u, one hundredth of a 16:10 screen, so the whole opening scales together and always fits one screen. */
+@font-face { font-family: "Cedarville Cursive"; src: url(./fonts/cedarville-cursive.woff2) format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+
+.hm .hm-open {
+  --u: min(1vw, 1.6svh); --on: #19130e;
+  box-sizing: border-box; min-block-size: 100svh; padding: calc(var(--u) * 2.4) calc(var(--pad) * 1.1) calc(var(--u) * 3.3); overflow: clip;
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: auto 1fr auto; grid-template-areas: "title since" "prints prints" "foot foot"; align-items: center;
+  background: var(--peach); color: var(--on);
+}
+.hm .hm-open :is(a, button):focus-visible { outline-color: var(--on); }
+
+.hm .hm-title { grid-area: title; align-self: start; padding-inline-start: calc(var(--u) * 1.6); font-size: calc(var(--u) * 6.66); font-weight: 610; line-height: 1; }
+.hm .hm-title em { display: block; margin-block-start: .01em; margin-inline-start: -.045em; color: inherit; font: italic 400 1.27em/.92 var(--serif); letter-spacing: 0; -webkit-text-stroke: .011em currentColor; }
+
+/* Since 1962: the spiral turns slowly beside the year */
+.hm .hm-since { grid-area: since; align-self: start; display: flex; align-items: center; gap: calc(var(--u) * .9); margin-block-start: calc(var(--u) * .9); padding-inline-end: calc(var(--u) * 1.9); animation: hm-rise 700ms cubic-bezier(.22, 1, .36, 1) 200ms both; }
+.hm .hm-since-logo { inline-size: calc(var(--u) * 10); block-size: auto; animation: hm-turn 40s linear infinite; }
+.hm .hm-since > span { display: grid; }
+.hm .hm-since-word { font: italic 400 calc(var(--u) * 2.85)/1 var(--serif); -webkit-text-stroke: .011em currentColor; }
+.hm .hm-since b { font: 610 calc(var(--u) * 6.5)/.88 var(--display); font-stretch: 78%; }
+
+/* The prints travel along a string. --place says where a print is: 0 in the middle, 1 one print to the right. The string sags by --sag for
+   each place squared, so a print always sits on it. The script (print-line.tsx) moves --place, --moved and --sway.
+   On screens wider than 16:10 the prints get wider, not taller. */
+.hm .hm-line { --pitch: min(31.35vw, var(--u) * 40); --sag: calc(var(--u) * 1.2); --top: calc(var(--u) * 3.2); --moved: 0; --sway: 0; grid-area: prints; position: relative; isolation: isolate; margin-inline: calc(var(--pad) * -1.1); touch-action: pan-y; }
+.hm .hm-prints { display: grid; justify-items: center; padding-block: var(--top) calc(var(--u) * 2.6); }
+.hm .hm-prints li { --tilt: 0deg; grid-area: 1 / 1; position: relative; inline-size: var(--pitch); padding-inline: calc(var(--u) * .75); will-change: transform; transform: translate(calc(var(--place) * var(--pitch)), calc(var(--place) * var(--place) * var(--sag) * -1)); }
+.hm .hm-prints li:nth-child(1) { --tilt: -2.6deg; }
+.hm .hm-prints li:nth-child(2) { --tilt: 1.3deg; }
+.hm .hm-prints li:nth-child(3) { --tilt: 3deg; }
+.hm .hm-prints li:nth-child(4) { --tilt: -1.7deg; }
+.hm .hm-prints li:nth-child(5) { --tilt: 2.2deg; }
+.hm .hm-prints li:nth-child(6) { --tilt: -2.9deg; }
+.hm .hm-prints li:nth-child(7) { --tilt: 1.1deg; }
+.hm .hm-prints li:nth-child(8) { --tilt: -1.9deg; }
+.hm .hm-prints li:nth-child(9) { --tilt: 2.5deg; }
+.hm .hm-line[data-dragging], .hm .hm-line[data-dragging] a { cursor: grabbing; }
+
+/* Eight places wide, with its lowest point just above the middle print. The twist runs along with the prints, so the string is seen to move */
+.hm .hm-string { position: absolute; z-index: 0; inset-inline-start: calc(50% - var(--pitch) * 4); inset-block-start: calc(var(--top) - var(--u) * 1.25 - var(--sag) * 16); inline-size: calc(var(--pitch) * 8); block-size: calc(var(--sag) * 16); overflow: visible; fill: none; pointer-events: none; filter: drop-shadow(0 calc(var(--u) * .16) calc(var(--u) * .1) #5a240040); }
+.hm .hm-string path { stroke: #7d4c22; stroke-width: calc(var(--u) * .24); vector-effect: non-scaling-stroke; }
+.hm .hm-string .hm-string-twist { stroke: #b9814a; stroke-width: calc(var(--u) * .12); stroke-linecap: round; stroke-dasharray: calc(var(--u) * .2) calc(var(--u) * .26); stroke-dashoffset: calc(var(--moved) * var(--pitch)); }
+
+.hm .hm-peg { position: absolute; z-index: 2; inset: calc(var(--u) * -2.85) auto auto 50%; inline-size: calc(var(--u) * 1.55); translate: -50% 0; rotate: calc(var(--tilt) * .5); pointer-events: none; filter: drop-shadow(0 calc(var(--u) * .12) calc(var(--u) * .12) #5a240059); }
+
+/* Swings once as it is hung up, then with every pull of the line */
+.hm .hm-hang { position: relative; z-index: 1; display: block; transform-origin: 50% calc(var(--u) * -1); rotate: calc(var(--sway) * 1deg); animation: hm-swing 2100ms ease-in-out backwards; }
+.hm .hm-prints li:nth-child(2) .hm-hang { animation-delay: 110ms; }
+.hm .hm-prints li:nth-child(3) .hm-hang { animation-delay: 220ms; }
+.hm .hm-print {
+  --swing: cubic-bezier(.22, 1, .36, 1); display: block; padding: calc(var(--u) * .78) calc(var(--u) * .78) 0; background: #fdf0dc; color: #4a2208;
+  transform-origin: 50% calc(var(--u) * -1); rotate: var(--tilt);
+  box-shadow: 0 calc(var(--u) * .25) calc(var(--u) * .5) #5a240026, 0 calc(var(--u) * 1.5) calc(var(--u) * 2.4) #5a240059;
+  transition: rotate 1400ms var(--swing), box-shadow 420ms;
+}
+/* A real swing where the browser can draw one: past the mark, back, and to rest */
+@supports (transition-timing-function: linear(0, 1)) {
+  .hm .hm-print { --swing: linear(0, .32 6%, .82 12%, 1.24 18%, 1.42 24%, 1.36 30%, 1.13 37%, .9 44%, .81 50%, .85 57%, .96 65%, 1.05 73%, 1.07 79%, 1.03 87%, 1); }
+}
+.hm .hm-print:is(:hover, :focus-visible) { rotate: calc(var(--tilt) * -.9); text-decoration: none; box-shadow: 0 calc(var(--u) * .3) calc(var(--u) * .6) #5a240026, 0 calc(var(--u) * 2) calc(var(--u) * 3) #5a240066; }
+.hm .hm-print-photo { position: relative; display: block; block-size: calc(var(--u) * 22); overflow: hidden; background: #cbb294; }
+.hm .hm-print-photo img { object-fit: cover; }
+.hm .hm-print-caption { display: grid; place-items: center; block-size: calc(var(--u) * 3.7); font: 400 calc(var(--u) * 2.2)/1 "Cedarville Cursive", cursive; white-space: nowrap; -webkit-text-stroke: .026em currentColor; }
+
+/* Only for the keyboard: a mouse stops the line by pointing at a print, a finger by holding it */
+.hm .hm-line-pause { position: absolute; z-index: 5; inset: 0 auto auto 50%; translate: -50% 0; padding: .6rem 1rem; border: 0; border-radius: .45rem; background: #5a2a01; color: #fff8ee; font: inherit; font-size: 1rem; font-weight: 650; }
+.hm .hm-line-pause:not(:focus-visible) { inline-size: 1px; block-size: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); }
+
+/* One row: explore more, what the Gymkhana is, campus life */
+.hm .hm-open-foot { grid-area: foot; display: flex; align-items: center; gap: calc(var(--u) * 1.8); padding-inline: calc(var(--u) * .3) 0; font-size: max(1rem, var(--u) * 1.6); line-height: 1.3; }
+.hm .hm-context { flex: 1 1 auto; padding-inline-start: calc(var(--u) * 1.85); border-inline-start: 1.5px solid #19130eb3; padding-block: .14em; }
+.hm .hm-more-btn { flex: none; display: inline-flex; align-items: center; gap: calc(var(--u) * .95); font-weight: 650; }
+.hm .hm-more-btn:hover { text-decoration: none; }
+.hm .hm-more-ring { position: relative; display: grid; place-items: center; inline-size: max(2.75rem, var(--u) * 4.35); aspect-ratio: 1; border-radius: 50%; isolation: isolate; }
+.hm .hm-more-ring svg { inline-size: 100%; block-size: 100%; overflow: visible; transition: color 300ms; }
+.hm .hm-more-ring::before { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: 50%; background: var(--brick); transform: scale(0); transition: transform 380ms cubic-bezier(.22, 1, .36, 1); }
+.hm .hm-ring-line { stroke-dasharray: 100; animation: hm-draw 1100ms cubic-bezier(.65, 0, .35, 1) 500ms backwards; }
+.hm .hm-arrow { transition: transform 380ms cubic-bezier(.22, 1, .36, 1); }
+.hm .hm-more-btn:is(:hover, :focus-visible) .hm-more-ring::before { transform: scale(1); }
+.hm .hm-more-btn:is(:hover, :focus-visible) svg { color: #fff8ee; }
+.hm .hm-more-btn:is(:hover, :focus-visible) .hm-arrow { transform: translateY(3px); }
+.hm .hm-button { flex: none; display: inline-flex; align-items: center; gap: .3em; padding: .72em .85em .72em 1.05em; border-radius: .45em; background: #5a2a01; color: #fff8ee; font-weight: 650; font-size: 1.06em; line-height: 1.2; white-space: nowrap; transition: transform 230ms cubic-bezier(.23, 1, .32, 1), background-color 230ms; }
+.hm .hm-button svg { inline-size: 1.15em; block-size: 1.15em; transition: transform 300ms cubic-bezier(.22, 1, .36, 1); }
+.hm .hm-button:hover { text-decoration: none; background: var(--brick); }
+.hm .hm-button:hover svg { transform: translate(.12em, -.12em); }
+.hm .hm-button:active { transform: scale(.97); transition-duration: 90ms; }
+
+@keyframes hm-turn { to { transform: rotate(360deg); } }
+@keyframes hm-rise { from { opacity: 0; transform: translateY(1rem); } }
+@keyframes hm-draw { from { stroke-dashoffset: 100; } }
+@keyframes hm-swing { 0% { opacity: 0; rotate: 7deg; } 14% { opacity: 1; } 28% { rotate: -4.2deg; } 50% { rotate: 2.4deg; } 70% { rotate: -1.2deg; } 87% { rotate: .5deg; } 100% { rotate: 0deg; } }
+
+/* Tablets: the sentence takes its own line */
+@media (max-width: 1000px) {
+  .hm .hm-open { min-block-size: 0; row-gap: 1.25rem; padding-block: 1.75rem 2rem; --u: 1vw; }
+  .hm .hm-open-foot { flex-wrap: wrap; justify-content: space-between; gap: 1rem 1.5rem; }
+  .hm .hm-context { order: -1; flex: 1 0 100%; padding: 0; border: 0; }
+  .hm .hm-more-btn { gap: .75rem; }
+  .hm .hm-print-caption { font-size: max(1.15rem, var(--u) * 1.95); block-size: max(2.4rem, var(--u) * 3.7); }
+}
+
+/* Phones: one print in the middle, the ones before and after it peeking in */
+@media (max-width: 500px) {
+  .hm .hm-open { --u: 2.45vw; grid-template-columns: minmax(0, 1fr); grid-template-rows: none; grid-template-areas: "title" "since" "prints" "foot"; row-gap: 1rem; padding-block: 1.5rem 1.75rem; }
+  .hm .hm-title { padding-inline-start: 0; font-size: 11.4vw; }
+  .hm .hm-title em { margin-inline-start: 0; }
+  .hm .hm-since { gap: .6rem; margin: 0; padding: 0; }
+  .hm .hm-since-logo { inline-size: 4.75rem; }
+  .hm .hm-since-word { font-size: 1.35rem; }
+  .hm .hm-since b { font-size: 2.75rem; }
+  .hm .hm-line { --pitch: calc(var(--u) * 31.35 + .25rem); --top: 2.6rem; }
+  .hm .hm-prints { padding-block-end: 2.75rem; }
+  .hm .hm-print-caption { font-size: 1.45rem; block-size: 3rem; }
+  .hm .hm-open-foot { flex-wrap: wrap; gap: 1rem .5rem; padding-inline: 0; font-size: clamp(.9rem, 4.1vw, 1rem); }
+  .hm .hm-more-btn { gap: .6rem; }
+  .hm .hm-more-ring { inline-size: 2.6rem; }
+  .hm .hm-button { padding: .8em .8em .8em .95em; font-size: 1em; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hm .hm-since, .hm .hm-since-logo, .hm .hm-hang, .hm .hm-ring-line { animation: none; }
+  .hm .hm-print, .hm .hm-arrow, .hm .hm-button, .hm .hm-button svg, .hm .hm-more-ring::before { transition: none; }
+}

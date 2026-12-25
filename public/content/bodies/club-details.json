@@ -1,0 +1,857 @@
+{
+  "_help": "Details shown on club pages, by club slug. Written from IIT Kanpur's own pages so that readers do not have to leave this site. A fact can link to a page here with [label](/address). Leave out students' personal numbers: use offices, coaches and council addresses.",
+  "checked": "25 December 2026",
+  "clubs": {
+    "aeromodelling-club": {
+      "about": [
+        "Members design, build and fly model aircraft, with and without engines. Building is the hobby side; flying is a competitive sport.",
+        "Models are made from materials such as balsa wood and paper. Past builds include a quadplane and a composite aircraft."
+      ],
+      "activities": [
+        "Workshops and contests such as Takneek and Aeroweek",
+        "Summer projects",
+        "Entries at Techkriti and the Inter-IIT Tech Meet"
+      ],
+      "facts": [
+        [
+          "Who can join",
+          "Anyone who dreams of flying"
+        ]
+      ],
+      "contacts": [
+        {
+          "name": "Science & Technology Council",
+          "emails": [
+            "sntsecy@iitk.ac.in"
+          ]
+        }
+      ]
+    },
+    "astronomy-club": {
+      "about": [
+        "An amateur astronomy club for students and campus children.",
+        "Faculty and students give lectures, and institutions such as IUCAA and IIA have taken part in its events."
+      ],
+      "activities": [
+        "Star parties that run through the night",
+        "Astronomy quizzes and competitions",
+        "Planetarium programmes",
+        "Talks about space"
+      ],
+      "facts": [
+        [
+          "Where",
+          "Terrace of the New Students’ Activity Centre"
+        ],
+        [
+          "When",
+          "Star parties twice a month, announced by email"
+        ],
+        [
+          "Who can join",
+          "Anyone interested"
+        ]
+      ],
+      "contacts": [
+        {
+          "name": "Science & Technology Council",
+          "emails": [
+            "sntsecy@iitk.ac.in"
+          ]
+        }
+      ]
+    },
+    "electronics-club": {
+      "about": [
+        "Members learn how electronic devices work by building them.",
+        "Sessions go beyond analog and digital basics to embedded systems, the internet of things, VLSI, signal processing and machine learning. Projects from summer 2022 include haptic footwear and an automated chessboard."
+      ],
+      "activities": [
+        "Summer projects and winter camps with the council, starting from the basics",
+        "Workshops and competitions",
+        "Entries at Takneek and Techkriti",
+        "Projects offered by outside research groups"
+      ],
+      "facts": [
+        [
+          "Who can join",
+          "Anyone who enjoys gadgets and wants to learn more"
+        ]
+      ],
+      "contacts": [
+        {
+          "name": "Science & Technology Council",
+          "emails": [
+            "sntsecy@iitk.ac.in"
+          ]
+        }
+      ]
+    },
+    "robotics-club": {
+      "about": [
+        "An undergraduate club that builds robots. Members get tools, parts and a place to work, with tutorials and guidance.",
+        "Its Inter-IIT Tech Meet projects include a robot for step farms, a brain-controlled arm, a micromouse and a three-legged jumping robot."
+      ],
+      "activities": [
+        "Tutorials and training",
+        "Workshops",
+        "Robot projects",
+        "Entries at Takneek and the Inter-IIT Tech Meet"
+      ],
+      "facts": [
+        [
+          "When",
+          "Regular meetings, announced by email"
+        ],
+        [
+          "Who can join",
+          "Everyone, with or without experience"
+        ]
+      ],
+      "contacts": [
+        {
+          "name": "Science & Technology Council",
+          "emails": [
+            "sntsecy@iitk.ac.in"
+          ]
+        }
+      ]
+    },
+    "film-club": {
+      "about": [
+        "The club makes films, ads and trailers, and edits them. It also gives actors a chance to work on screen."
+      ],
+      "activities": [
+        "Lectures on film-making",
+        "Ad-making competitions",
+        "Movie projects"
+      ],
+      "facts": [],
+      "contacts": []
+    },
+    "music-club": {
+      "about": [
+        "A place to jam, learn and make music of every kind. Members also write their own songs, under the stage name Parivartan."
+      ],
+      "activities": [
+        "Shows on campus",
+        "Music competitions",
+        "Workshops",
+        "Contests around the country"
+      ],
+      "facts": [
+        [
+          "Where",
+          "Music Club, New Students’ Activity Centre"
+        ]
+      ],
+      "contacts": []
+    },
+    "dance-club": {
+      "about": [
+        "Also called K-OS, the club has more than 100 dancers. Styles include hip-hop, Bollywood, salsa, folk, classical, freestyle and contemporary.",
+        "It works by learning, teaching and performing, so members also teach each other."
+      ],
+      "activities": [
+        "Practice and peer teaching",
+        "Performances on campus",
+        "Inter-college events and competitions"
+      ],
+      "facts": [
+        [
+          "Where",
+          "New Students’ Activity Centre"
+        ],
+        [
+          "Who can join",
+          "Anyone, at any time. There is no registration fee."
+        ]
+      ],
+      "contacts": []
+    },
+    "dramatics-club": {
+      "about": [
+        "The club works on stage plays and nukkad natak, or street theatre. Members learn to write, direct and act."
+      ],
+      "activities": [
+        "Stage plays",
+        "Street plays",
+        "Dramatic Eves, where members perform"
+      ],
+      "facts": [
+        [
+          "Where",
+          "New Students’ Activity Centre"
+        ],
+        [
+          "Who can join",
+          "Free for all"
+        ]
+      ],
+      "contacts": []
+    },
+    "english-literary-society": {
+      "about": [
+        "The society runs literary events through the year. One of its aims is to help members feel as much at home in English as in their own languages."
+      ],
+      "activities": [
+        "Literary events and activities"
+      ],
+      "facts": [
+        [
+          "Where",
+          "New Students’ Activity Centre"
+        ],
+        [
+          "When",
+          "Announced to members by email"
+        ],
+        [
+          "Who can join",
+          "Anyone curious and keen to learn"
+        ]
+      ],
+      "contacts": []
+    },
+    "fine-arts-club": {
+      "about": [
+        "The club helps its members develop an eye for art. Its work includes sand art and wall painting."
+      ],
+      "activities": [
+        "Sand art",
+        "Wall painting"
+      ],
+      "facts": [
+        [
+          "Where",
+          "New Students’ Activity Centre. Members also work in their own rooms."
+        ],
+        [
+          "Who can join",
+          "Anyone who enjoys art. Beginners are encouraged."
+        ]
+      ],
+      "contacts": []
+    },
+    "quiz-club": {
+      "about": [
+        "The club runs quizzes on campus, often with puzzles, sound and video. Its members also compete in Inter-IIT quizzes."
+      ],
+      "activities": [
+        "Regular sessions and workshops",
+        "Quizzes on campus",
+        "Inter-IIT quizzes"
+      ],
+      "facts": [
+        [
+          "When",
+          "Announced to members by email"
+        ],
+        [
+          "Who can join",
+          "Anyone who loves quizzing"
+        ]
+      ],
+      "contacts": []
+    },
+    "athletics": {
+      "about": [
+        "Track and field, road running, cross-country and race walking. There is a grass track, a gymnasium and a weight-training area.",
+        "Athletes can use spikes, throwing and jumping shoes, hurdles, vaulting poles, shot, hammer and javelin."
+      ],
+      "activities": [
+        "Track and field practice",
+        "Cross-country runs",
+        "Marathons"
+      ],
+      "facts": [
+        [
+          "Where",
+          "Main Sports Stadium"
+        ],
+        [
+          "When",
+          "Daily, 5:30 AM to 9:30 PM"
+        ]
+      ],
+      "contacts": [
+        {
+          "name": "Dr. Ram Narain",
+          "detail": "Coach",
+          "phones": [
+            "0512-259-4709"
+          ]
+        },
+        {
+          "name": "Mrs. Anjani Dubey",
+          "detail": "Coach",
+          "phones": [
+            "0512-259-4707"
+          ]
+        },
+        {
+          "name": "Mr. Deepak Dhanowa",
+          "detail": "Coach",
+          "phones": [
+            "0512-259-4714"
+          ]
+        }
+      ]
+    },
+    "aquatics": {
+      "about": [
+        "Swimming at the institute’s Olympic-size pool, which is open to students and campus residents."
+      ],
+      "activities": [],
+      "facts": [
+        [
+          "Where",
+          "Swimming pool"
+        ],
+        [
+          "When",
+          "Hours are not published. Call the pool."
+        ],
+        [
+          "Joining",
+          "At the registration desk. See [sports facilities](/services/sports-facilities)."
+        ]
+      ],
+      "contacts": [
+        {
+          "name": "Swimming pool",
+          "phones": [
+            "0512-259-4662"
+          ]
+        },
+        {
+          "name": "Mr. Vivek Rao Vadi",
+          "detail": "Swimming coach",
+          "phones": [
+            "0512-259-2007"
+          ]
+        }
+      ]
+    },
+    "badminton": {
+      "about": [
+        "There are five wooden indoor courts, three in the New SAC and two in the Old SAC. Nearly every hall also has an outdoor court.",
+        "You can borrow rackets, shuttles and non-marking shoes with your ID card. In 2019 the girls’ team won silver at the Inter-IIT meet and gold at Udghosh, where the boys’ team won silver."
+      ],
+      "activities": [
+        "Warm-up runs, stroke practice and matches",
+        "Inter-IIT and inter-college competitions"
+      ],
+      "facts": [
+        [
+          "Where",
+          "New SAC and Old SAC"
+        ],
+        [
+          "When",
+          "Monday to Saturday, 6 to 10 AM and 3:30 to 9:30 PM. Sunday, 6 to 10 AM and 5 to 9 PM."
+        ],
+        [
+          "Who can join",
+          "Open to all"
+        ]
+      ],
+      "contacts": [
+        {
+          "name": "Mr. Alok Kumar Yadav",
+          "detail": "Coach",
+          "phones": [
+            "0512-259-4547"
+          ]
+        }
+      ]
+    },
+    "basketball": {
+      "about": [
+        "Three central courts are in the main sports field, and some halls have their own.",
+        "The boys’ team won silver at the 2018 Inter-IIT meet and at Udghosh in 2019. The girls’ team came fourth at the 2019 Inter-IIT meet."
+      ],
+      "activities": [
+        "Practice",
+        "Matches on and off campus"
+      ],
+      "facts": [
+        [
+          "Where",
+          "Central courts, Main Sports Stadium"
+        ],
+        [
+          "When",
+          "Mornings and evenings"
+        ],
+        [
+          "Who can join",
+          "Free for all students and campus residents"
+        ]
+      ],
+      "contacts": [
+        {
+          "name": "Mr. Pradeep Kumar Mishra",
+          "detail": "Coach",
+          "phones": [
+            "0512-259-4706"
+          ]
+        }
+      ]
+    },
+    "cricket": {
+      "about": [
+        "Four teams play here: one of students, two of staff and one of faculty."
+      ],
+      "activities": [
+        "Practice",
+        "Matches at the ACES Ground"
+      ],
+      "facts": [
+        [
+          "Where",
+          "ACES Ground"
+        ],
+        [
+          "When",
+          "Daily, 6:30 to 10:30 AM and 2:30 to 6:30 PM, or until the light goes. Match days differ."
+        ]
+      ],
+      "contacts": [
+        {
+          "name": "Mr. Pankaj Pandey",
+          "detail": "Coach",
+          "phones": [
+            "0512-259-4708"
+          ]
+        },
+        {
+          "name": "ACES Ground",
+          "phones": [
+            "0512-259-8565"
+          ]
+        }
+      ]
+    },
+    "football": {
+      "about": [
+        "The council runs the Institute Football League every year. Almost all the boys’ halls have their own teams."
+      ],
+      "activities": [
+        "Institute Football League",
+        "Practice and matches"
+      ],
+      "facts": [
+        [
+          "Where",
+          "Floodlit field in front of the New Students’ Activity Centre"
+        ],
+        [
+          "When",
+          "Monday to Saturday, 6 to 10 AM and 4 to 9 PM. Sunday, 6:30 to 10:30 AM and 5 to 9 PM."
+        ]
+      ],
+      "contacts": [
+        {
+          "name": "Mr. Sunil Kumar",
+          "detail": "Coach",
+          "phones": [
+            "0512-259-4540"
+          ]
+        }
+      ]
+    },
+    "hockey": {
+      "about": [
+        "Hockey is played on a floodlit ground. New players can borrow sticks, shin pads and balls from the Physical Education Section."
+      ],
+      "activities": [
+        "Practice",
+        "Friendly matches",
+        "Inter-IIT tournaments"
+      ],
+      "facts": [
+        [
+          "Where",
+          "Hockey and football ground"
+        ],
+        [
+          "When",
+          "Monday to Saturday, 6 to 10 AM and 4 to 9 PM. Sunday, 6:30 to 10:30 AM and 5 to 9 PM."
+        ],
+        [
+          "Who can join",
+          "Everybody, from students to campus children"
+        ]
+      ],
+      "contacts": [
+        {
+          "name": "Hockey and football ground",
+          "phones": [
+            "0512-259-4541"
+          ]
+        }
+      ]
+    },
+    "lawn-tennis": {
+      "about": [
+        "There are six floodlit synthetic courts between Halls 1 and 5. You can borrow balls and non-marking shoes with your ID card.",
+        "Coaches work with players at every level, from beginners up."
+      ],
+      "activities": [
+        "Practice",
+        "Coaching"
+      ],
+      "facts": [
+        [
+          "Where",
+          "Tennis courts, between Halls 1 and 5"
+        ],
+        [
+          "When",
+          "Monday to Saturday, 6 to 10 AM and 3:30 to 9:30 PM. Sunday, 6 to 10 AM and 5 to 9 PM."
+        ]
+      ],
+      "contacts": [
+        {
+          "name": "Tennis courts",
+          "phones": [
+            "0512-259-4712"
+          ]
+        }
+      ]
+    },
+    "table-tennis": {
+      "about": [
+        "Tables are in the New SAC, the table tennis hall at the New Sports Complex and most halls of residence. Campus children get coaching too."
+      ],
+      "activities": [
+        "Practice",
+        "Coaching for campus children, Monday to Friday, 3 to 4:30 PM"
+      ],
+      "facts": [
+        [
+          "Where",
+          "New SAC, New Sports Complex and most halls"
+        ],
+        [
+          "When",
+          "Monday to Saturday, 6 to 10 AM and 3:30 to 9:30 PM. Sunday, 6 to 10 AM and 5 to 9 PM."
+        ],
+        [
+          "Who can join",
+          "Free for all"
+        ]
+      ],
+      "contacts": [
+        {
+          "name": "Mr. Anmol Deep Chandra",
+          "detail": "Instructor",
+          "phones": [
+            "0512-679-4541"
+          ]
+        }
+      ]
+    },
+    "volleyball": {
+      "about": [
+        "Three central courts are near the Old Sports Complex, and most halls have one of their own."
+      ],
+      "activities": [
+        "Regular practice and friendly matches",
+        "Tournaments and campus leagues"
+      ],
+      "facts": [
+        [
+          "Where",
+          "Central courts, near the Old Sports Complex"
+        ],
+        [
+          "When",
+          "Morning to evening. Match times are sent by email."
+        ]
+      ],
+      "contacts": [
+        {
+          "name": "Mr. Amit Doharey",
+          "detail": "Coach",
+          "phones": [
+            "0512-259-4530"
+          ]
+        }
+      ]
+    },
+    "weightlifting": {
+      "about": [
+        "There are weight rooms in two gymnasiums, one at the New Sports Complex and one at the Old.",
+        "In 2019 the team came first at Udghosh and fourth at the Inter-IIT meet. It was also runner-up at Spardha, IIT BHU."
+      ],
+      "activities": [
+        "Strength training",
+        "Competitions"
+      ],
+      "facts": [
+        [
+          "Where",
+          "Gyms at the New and Old Sports Complexes"
+        ],
+        [
+          "Gym fees",
+          "See [sports facilities](/services/sports-facilities)."
+        ]
+      ],
+      "contacts": [
+        {
+          "name": "Mr. Kuldeep Sharma",
+          "detail": "Coach",
+          "phones": [
+            "0512-259-4299"
+          ]
+        }
+      ]
+    },
+    "squash-club": {
+      "about": [
+        "There are four squash courts, two in the New Sports Complex and two in the Old. The club welcomes both beginners and experienced players."
+      ],
+      "activities": [
+        "Practice and friendly matches",
+        "Lessons with the coach, for a monthly fee"
+      ],
+      "facts": [
+        [
+          "Where",
+          "New and Old Sports Complexes"
+        ],
+        [
+          "When",
+          "Monday to Saturday, 6 to 10 AM and 3:30 to 9:30 PM. Sunday, 6 to 10 AM and 5 to 9 PM."
+        ]
+      ],
+      "contacts": [
+        {
+          "name": "Mr. Ansh Gupta",
+          "detail": "Coach, at the New Sports Complex",
+          "phones": [
+            "0512-259-4541"
+          ]
+        }
+      ]
+    },
+    "chess-club": {
+      "about": [
+        "The club wants more people on campus to play chess, so beginners are as welcome as strong players.",
+        "Members play blitz, bullet, rapid and long games, and senior students lead the training."
+      ],
+      "activities": [
+        "Training in openings, endgames and tactics",
+        "Puzzle sessions",
+        "Workshops with rated players",
+        "Freshers’, anti-chess and puzzle tournaments",
+        "Selection for the Inter-IIT meet and Udghosh"
+      ],
+      "facts": [
+        [
+          "Where",
+          "Old Sports Complex"
+        ],
+        [
+          "When",
+          "Announced to members by email"
+        ],
+        [
+          "Who can join",
+          "Anyone who wants to get better at chess"
+        ]
+      ],
+      "contacts": []
+    },
+    "card-and-board-games-club": {
+      "about": [
+        "Each week the club picks one game, shows how it works and teaches it to newcomers. Othello and Scotland Yard are among them."
+      ],
+      "activities": [
+        "A weekly game night"
+      ],
+      "facts": [
+        [
+          "Where",
+          "Games & Sports Council room, New Students’ Activity Centre"
+        ],
+        [
+          "When",
+          "Mondays, from 8 PM"
+        ],
+        [
+          "Who can join",
+          "Everybody. Entry is free."
+        ]
+      ],
+      "contacts": []
+    },
+    "boxing-club": {
+      "about": [
+        "Boxing here is as much about focus as strength. Members train on the heavy bag and in structured workouts, and no experience is needed."
+      ],
+      "activities": [
+        "Bag work",
+        "Structured workouts"
+      ],
+      "facts": [
+        [
+          "Where",
+          "Old Sports Complex"
+        ],
+        [
+          "When",
+          "Announced to members by email"
+        ],
+        [
+          "Who can join",
+          "Free for all"
+        ]
+      ],
+      "contacts": []
+    },
+    "skating-club": {
+      "about": [
+        "The club has three sides: roller hockey, skateboarding and speed skating. Newcomers are welcome."
+      ],
+      "activities": [
+        "Roller hockey matches",
+        "Skateboarding",
+        "Speed skating and friendly races",
+        "Summer and winter workshops for campus school pupils"
+      ],
+      "facts": [
+        [
+          "Where",
+          "Skating rink, Old Sports Complex"
+        ]
+      ],
+      "contacts": []
+    },
+    "taekwondo-club": {
+      "about": [
+        "The club teaches self-defence and keeps members fit. Training covers stretching, kicks, attack, defence and taegeuk patterns, with belt tests to mark progress.",
+        "It also prepares members for Josh and for district, state and national championships."
+      ],
+      "activities": [
+        "Regular training",
+        "Self-defence workshops",
+        "Summer and winter camps",
+        "Belt tests"
+      ],
+      "facts": [
+        [
+          "Where",
+          "Taekwondo arena, Main Sports Stadium"
+        ],
+        [
+          "When",
+          "Monday to Saturday, 6:30 to 8 PM"
+        ],
+        [
+          "Who can join",
+          "Students and campus residents"
+        ]
+      ],
+      "contacts": [
+        {
+          "name": "Mr. Balram Singh Yadav",
+          "detail": "Instructor, fifth-dan black belt",
+          "phones": [
+            "0512-259-4714"
+          ]
+        }
+      ]
+    },
+    "shooting-club": {
+      "about": [
+        "The club teaches target shooting with care for safety. Everyone takes safety training before they shoot."
+      ],
+      "activities": [
+        "Workshops on pistol, rifle and shotgun shooting",
+        "Indoor and outdoor sessions"
+      ],
+      "facts": [
+        [
+          "Where",
+          "Sent to members by email before each event"
+        ],
+        [
+          "When",
+          "Announced to members by email"
+        ],
+        [
+          "Who can join",
+          "Anyone aged 13 or over"
+        ]
+      ],
+      "contacts": []
+    },
+    "joggers-club": {
+      "about": [
+        "Easy running, done together, to build a daily habit and take the edge off a busy week."
+      ],
+      "activities": [
+        "Jogging sessions",
+        "Cycling trips to nearby places"
+      ],
+      "facts": [
+        [
+          "When",
+          "Announced to members by email"
+        ]
+      ],
+      "contacts": []
+    },
+    "adventures-club": {
+      "about": [
+        "The club takes members outdoors through the year, on trips led by trained instructors."
+      ],
+      "activities": [
+        "Trekking and camping",
+        "Rock climbing",
+        "River rafting",
+        "Mountain and long-distance cycling",
+        "Paragliding"
+      ],
+      "facts": [
+        [
+          "When",
+          "Announced to members by email"
+        ],
+        [
+          "Who can join",
+          "Anyone who first completes the 40-day conditioning camp"
+        ]
+      ],
+      "contacts": []
+    },
+    "rock-climbing": {
+      "about": [
+        "Climbers of every level train on the campus wall, from beginners to experienced. Slots and how to join are on the group’s own website."
+      ],
+      "activities": [
+        "Workshops on safety, knots, belaying and technique",
+        "Practice on the climbing wall"
+      ],
+      "facts": [
+        [
+          "Where",
+          "Climbing wall, New Sports Complex"
+        ]
+      ],
+      "contacts": [
+        {
+          "name": "Mr. Pushpendra Singh",
+          "detail": "Climbing instructor, at the New Sports Complex",
+          "phones": [
+            "0512-259-4541"
+          ]
+        }
+      ]
+    }
+  }
+}

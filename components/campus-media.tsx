@@ -1,6 +1,6 @@
 import Image from "next/image";
 
-const tones = ["#226073", "#a04428", "#346753", "#815d25", "#5d4a82", "#2f5d8c"];
+const tones = ["#006747", "#005432", "#01533b", "#00755a", "#466069", "#6a4d36"];
 
 export function toneFor(text: string) {
   let hash = 0;
@@ -8,9 +8,9 @@ export function toneFor(text: string) {
   return tones[hash % tones.length];
 }
 
-/** Fills its parent. Photographs are cropped; logos are contained over a blurred copy of themselves. */
-export function CampusMedia({ src, alt = "", fit = "cover", sizes, priority = false, label }: {
-  src?: string; alt?: string; fit?: "cover" | "contain"; sizes: string; priority?: boolean; label?: string;
+/** Fills its parent. Photographs are cropped around `focus` (a CSS object-position); logos are contained over a blurred copy of themselves. */
+export function CampusMedia({ src, alt = "", fit = "cover", focus, sizes, priority = false, label }: {
+  src?: string; alt?: string; fit?: "cover" | "contain"; focus?: string; sizes: string; priority?: boolean; label?: string;
 }) {
   if (!src) {
     return <div className="campus-placeholder" style={{ "--tone": toneFor(label ?? "campus") } as React.CSSProperties} role="img" aria-label={alt || label}>
@@ -23,7 +23,7 @@ export function CampusMedia({ src, alt = "", fit = "cover", sizes, priority = fa
       <Image className="campus-media-logo" src={src} alt={alt} fill sizes={sizes} priority={priority} />
     </div>;
   }
-  return <Image className="campus-media-cover" src={src} alt={alt} fill sizes={sizes} priority={priority} />;
+  return <Image className="campus-media-cover" src={src} alt={alt} fill sizes={sizes} priority={priority} style={focus ? { objectPosition: focus } : undefined} />;
 }
 
 const statusTones: Record<string, string> = {

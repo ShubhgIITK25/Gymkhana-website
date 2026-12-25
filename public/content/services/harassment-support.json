@@ -1,0 +1,111 @@
+{
+  "short": "Harassment",
+  "title": "Sexual harassment: help and complaints",
+  "description": "The Gender Cell can listen, advise and support you. The Internal Complaints Committee (ICC) takes formal complaints. Both keep what you say confidential.",
+  "checked": "25 December 2026",
+  "source": "the Gender Cell and Internal Complaints Committee pages",
+  "alert": {
+    "text": "If you are in danger now, call the security control room.",
+    "phones": [
+      "0512-259-7999",
+      "0512-679-7999"
+    ]
+  },
+  "sections": [
+    {
+      "id": "contacts",
+      "heading": "Who to contact",
+      "contacts": [
+        {
+          "name": "Internal Complaints Committee",
+          "detail": "Prof. Devlina Chatterjee, Chairperson. For formal complaints.",
+          "phones": ["0512-259-6960"],
+          "emails": ["icc@iitk.ac.in"]
+        },
+        {
+          "name": "Gender Cell",
+          "detail": "Prof. Priyanka V. Bagade, Chairperson. For advice, support or an appointment with a specialised counsellor.",
+          "phones": ["0512-259-2206"],
+          "emails": ["pbagade@iitk.ac.in"]
+        }
+      ]
+    },
+    {
+      "id": "who",
+      "heading": "Who can complain",
+      "list": [
+        "Any student, of any age or gender",
+        "Any woman who works at IIT Kanpur, lives on campus or is visiting it"
+      ]
+    },
+    {
+      "id": "do",
+      "heading": "If you are harassed",
+      "list": [
+        "It is not your fault.",
+        "If you feel safe doing so, tell the person clearly that their behaviour is not welcome.",
+        "Do not wait for it to stop on its own.",
+        "Write down dates, times, places, what happened and who saw it.",
+        "Contact any member of the Gender Cell or the ICC.",
+        "If you see it happen to someone else, report it."
+      ]
+    },
+    {
+      "id": "what",
+      "heading": "What counts as sexual harassment",
+      "list": [
+        "Unwelcome physical contact or advances",
+        "Asking for sexual favours",
+        "Sexual remarks",
+        "Showing pornography",
+        "Any other unwelcome sexual conduct, in words, gestures or actions"
+      ],
+      "note": "It is also harassment to promise or threaten something at work or study in return, or to make a place hostile. A late report is still valid, and so is one about someone you know."
+    },
+    {
+      "id": "process",
+      "heading": "What happens after a complaint",
+      "steps": [
+        "You complain in person, by phone, by email or on paper.",
+        "The ICC acknowledges it and explains the steps and timing.",
+        "It hears both sides, looks at the evidence and speaks to witnesses.",
+        "In the meantime it can recommend protection, such as no contact between the two people."
+      ],
+      "note": "Student cases follow the IIT Kanpur rules of 2017. Others follow the national law of 2013 on harassment at the workplace."
+    },
+    {
+      "id": "members",
+      "heading": "Gender Cell members",
+      "table": {
+        "columns": [
+          "Member",
+          "Phone",
+          "Email"
+        ],
+        "rows": [
+          [
+            "Prof. Urbi Chatterjee",
+            "0512-259-2211",
+            "urbic@iitk.ac.in"
+          ],
+          [
+            "Prof. Jishnu Bhattacharya",
+            "0512-259-7684",
+            "jishnu@iitk.ac.in"
+          ],
+          [
+            "Prof. Vaibhav Arghode",
+            "0512-259-6294",
+            "varghode@iitk.ac.in"
+          ],
+          [
+            "Pragati Indoria",
+            "0512-259-7223",
+            "pragati@iitk.ac.in"
+          ]
+        ]
+      },
+      "note": "There are also three student nominees: Manan Jain (mananjain24@iitk.ac.in), Akshada Bhagwat (bamanoj24@iitk.ac.in) and Ajish C. Sajayan (ajisha23@iitk.ac.in)."
+    }
+  ]
+}

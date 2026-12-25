@@ -9,7 +9,7 @@ export function Avatar({ id, name, image, shape = "square", sizes = "(max-width:
   return <span className="avatar" data-shape={shape} data-placeholder={src ? undefined : ""}>
     {src
       ? <Image src={src} alt={name} fill sizes={sizes} />
-      : <svg viewBox="0 0 100 100" role="img" aria-label={`No photo yet for ${name}`}>
+      : <svg viewBox="0 0 100 100" preserveAspectRatio="xMidYMax slice" role="img" aria-label={`No photo yet for ${name}`}>
           <rect width="100" height="100" fill="currentColor" opacity=".14" />
           <circle cx="50" cy="38" r="17" fill="currentColor" opacity=".5" />
           <path d="M16 100c0-23 15-38 34-38s34 15 34 38z" fill="currentColor" opacity=".5" />

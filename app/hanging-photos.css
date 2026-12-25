@@ -1,0 +1,66 @@
+/* "Life at IITK": prints tied to a red string with red thread. Each has a photograph on both sides and spins on its thread to show the next.
+   Everything is measured in shares of the row, so the string always dips exactly where a print hangs. */
+.hm .hp { --red: #c1271d; --red-light: #ee8172; --line: 2.6rem; --drop: 3rem; }
+/* Narrow screens slide the string sideways; the row never gets smaller than it can be read */
+.hm .hp-scroll { margin-inline: calc(var(--pad) * -1); padding: .5rem var(--pad) 3.25rem; overflow-x: auto; overflow-y: hidden; scrollbar-width: none; overscroll-behavior-x: contain; scroll-snap-type: x proximity; scroll-padding-inline: var(--pad); }
+.hm .hp-scroll::-webkit-scrollbar { display: none; }
+.hm .hp-row { position: relative; inline-size: max(100%, 58rem); }
+
+.hm .hp-string { position: absolute; inset: 0 0 auto; inline-size: 100%; block-size: var(--line); overflow: visible; pointer-events: none; }
+.hm .hp :is(.hp-string, .hp-bow) path { fill: none; stroke: var(--red); stroke-linecap: round; stroke-linejoin: round; }
+.hm .hp-string path { stroke-width: 4px; vector-effect: non-scaling-stroke; }
+.hm .hp-string path.hp-twist { stroke: var(--red-light); stroke-width: 1.5px; stroke-dasharray: 5px 6px; }
+
+.hm .hp ul { display: flex; align-items: flex-start; justify-content: space-between; margin: 0; padding: 0; list-style: none; }
+.hm .hp li { --dip: .62; flex: none; inline-size: 27.4%; margin: 0; perspective: 1500px; scroll-snap-align: start; }
+.hm .hp li[data-shape="tall"] { inline-size: 17.8%; }
+.hm .hp li:nth-child(1) { --dip: .62; --drop: 4.6rem; --tilt: -1.6deg; }
+.hm .hp li:nth-child(2) { --dip: .88; --drop: 1.7rem; --tilt: 1.3deg; }
+.hm .hp li:nth-child(3) { --dip: .8; --drop: 5.4rem; --tilt: 1deg; }
+.hm .hp li:nth-child(4) { --dip: .48; --drop: 2.6rem; --tilt: -1.9deg; }
+
+/* The thread and its print swing together from the knot on the string */
+.hm .hp-swing { display: block; padding-block-start: calc(var(--line) + var(--drop)); transform-origin: 50% calc(var(--line) * var(--dip)); transform-style: preserve-3d; }
+.hm .hp-swing[data-swing="a"] { animation: hp-swing-a 2.6s both; }
+.hm .hp-swing[data-swing="b"] { animation: hp-swing-b 2.6s both; }
+@keyframes hp-swing-a { 0% { rotate: 0deg; } 18% { rotate: 2.2deg; } 40% { rotate: -1.5deg; } 62% { rotate: .8deg; } 82% { rotate: -.3deg; } 100% { rotate: 0deg; } }
+@keyframes hp-swing-b { 0% { rotate: 0deg; } 18% { rotate: -2.2deg; } 40% { rotate: 1.5deg; } 62% { rotate: -.8deg; } 82% { rotate: .3deg; } 100% { rotate: 0deg; } }
+.hm .hp-thread { position: absolute; inset-inline-start: calc(50% - 1.5px); inset-block-start: calc(var(--line) * var(--dip)); inline-size: 3px; block-size: calc(var(--line) * (1 - var(--dip)) + var(--drop) + .25rem); background: repeating-linear-gradient(155deg, var(--red) 0 3px, var(--red-light) 3px 4.5px); }
+/* The knot on the string */
+.hm .hp-thread::before { content: ""; position: absolute; inset: -.42rem auto auto 50%; inline-size: .8rem; block-size: .72rem; translate: -50% 0; border-radius: 45%; background: repeating-linear-gradient(100deg, var(--red) 0 3px, #97180f 3px 4px); box-shadow: 0 1px 2px #3a0a0a59; }
+
+.hm .hp-print { position: relative; display: block; inline-size: 100%; padding: 0; border: 0; background: none; color: #1d1611; text-align: center; cursor: pointer; transform-style: preserve-3d; transform-origin: 50% 0; transform: rotateZ(var(--tilt)) rotateY(calc(var(--turn) * 180deg));
+  transition: transform 1900ms cubic-bezier(.3, 1.25, .45, 1);
+  /* A spin that runs past and rocks back, the way a print does on a thread */
+  transition-timing-function: linear(0, .012 4%, .06 9%, .3 20%, .68 32%, .95 41%, 1.045 47%, 1.075 52%, 1.05 59%, .995 68%, .975 75%, .985 84%, 1.002 93%, 1); }
+.hm .hp-face { display: block; padding: .55rem .55rem 0; border-radius: .2rem; background: #fffdf7; box-shadow: 0 1px 2px #3a1a0a33, 0 1.1rem 1.8rem -.5rem #3a1a0a59; backface-visibility: hidden; }
+.hm .hp-face[data-side="back"] { position: absolute; inset: 0; transform: rotateY(180deg); }
+.hm .hp-photo { position: relative; display: block; aspect-ratio: 3 / 2; overflow: hidden; background: #d9c6b2; }
+.hm .hp li[data-shape="tall"] .hp-photo { aspect-ratio: 3 / 4; }
+.hm .hp-photo img { object-fit: cover; }
+.hm .hp-caption { display: grid; place-items: center; block-size: 3.5rem; }
+.hm .hp-caption b { font: 400 clamp(1.1rem, 1.55vw, 1.6rem)/1.15 "Cedarville Cursive", cursive; -webkit-text-stroke: .026em currentColor; white-space: nowrap; }
+.hm .hp-bow { position: absolute; z-index: 1; inset: -.95rem auto auto 50%; inline-size: 4.5rem; block-size: 2.875rem; translate: -50% 0; overflow: visible; filter: drop-shadow(0 2px 1px #3a0a0a40); }
+.hm .hp-bow path { stroke-width: 3.4; }
+.hm .hp-bow path.hp-twist { stroke: var(--red-light); stroke-width: 1.1; stroke-dasharray: 3 3.500; }
+.hm .hp-bow ellipse { fill: var(--red); stroke: #97180f; stroke-width: 1; }
+
+.hm .hp-print:hover { text-decoration: none; }
+.hm .hp-print:hover .hp-face { box-shadow: 0 1px 2px #3a1a0a33, 0 1.5rem 2.4rem -.5rem #3a1a0a73; }
+.hm .hp-print:focus-visible { outline: none; }
+.hm .hp-print:focus-visible .hp-face { outline: 3px solid var(--brick); outline-offset: 4px; }
+
+.hm .hp-foot { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.75rem; }
+.hm .hp-foot p { flex: 1 1 16rem; color: var(--soft); }
+.hm .hp-foot a { font-weight: 650; text-decoration: underline; text-underline-offset: .22em; }
+.hm .hp-pause { display: inline-flex; align-items: center; gap: .55rem; min-block-size: 2.75rem; padding: .5rem 1.1rem .5rem .9rem; border: 1px solid #1d161155; border-radius: .45rem; background: none; color: inherit; font: inherit; font-weight: 650; cursor: pointer; transition: background-color 180ms, border-color 180ms; }
+.hm .hp-pause:hover { border-color: var(--brick); background: var(--tint); }
+.hm .hp-pause svg { inline-size: 1.05rem; block-size: 1.05rem; fill: currentColor; }
+
+/* Tablets: wide enough that the third print is cut off, which shows there is more to slide to */
+@media (min-width: 621px) and (max-width: 1000px) { .hm .hp-row { inline-size: 66rem; } }
+@media (max-width: 620px) { .hm .hp-foot p { flex-basis: 100%; } }
+@media (prefers-reduced-motion: reduce) {
+  .hm .hp-swing[data-swing] { animation: none; }
+  .hm .hp-print { transition: none; }
+}

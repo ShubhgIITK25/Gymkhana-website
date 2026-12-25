@@ -2,12 +2,13 @@
 
 import { useId, useState } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import { CampusMedia, StatusBadge, toneFor } from "@/components/campus-media";
 import { ArrowIcon, CalendarIcon, ExternalIcon, PinIcon, SearchIcon } from "@/components/icons";
 
 export type CampusEntry = {
   id: string; title: string; category: string; description: string;
-  status: string; date?: string; venue?: string; image?: string; imageAlt?: string; imageFit?: "cover" | "contain";
+  status: string; date?: string; venue?: string; image?: string; imageAlt?: string; imageFit?: "cover" | "contain"; focus?: string;
   logo?: string; logoBg?: string; credit?: string; creditHref?: string;
   href: string; linkLabel: string; source: string; sourceLabel: string;
 };
@@ -17,7 +18,9 @@ type Kind = "cards" | "events" | "feature";
 const isExternal = (href: string) => /^https?:/.test(href);
 
 function Cta({ item }: { item: CampusEntry }) {
-  return <a className="campus-action" href={item.href} {...(isExternal(item.href) ? { rel: "noopener noreferrer" } : {})}>{item.linkLabel}{isExternal(item.href) ? <ExternalIcon /> : <ArrowIcon />}</a>;
+  return isExternal(item.href)
+    ? <a className="campus-action" href={item.href} rel="noopener noreferrer">{item.linkLabel}<ExternalIcon /></a>
+    : <Link className="campus-action" href={item.href}>{item.linkLabel}<ArrowIcon /></Link>;
 }
 
 function Meta({ item }: { item: CampusEntry }) {
@@ -30,7 +33,7 @@ function Meta({ item }: { item: CampusEntry }) {
 
 function Entry({ item, kind, index }: { item: CampusEntry; kind: Kind; index: number }) {
   const sizes = kind === "cards" ? "(max-width: 760px) 90vw, (max-width: 1100px) 45vw, 30vw" : kind === "events" ? "(max-width: 760px) 90vw, 280px" : "(max-width: 900px) 90vw, 560px";
-  const media = <div className="campus-card-image"><CampusMedia src={item.image} alt={item.imageAlt ?? item.title} fit={item.imageFit} sizes={sizes} label={item.title} />
+  const media = <div className="campus-card-image"><CampusMedia src={item.image} alt={item.imageAlt ?? item.title} fit={item.imageFit} focus={item.focus} sizes={sizes} label={item.title} />
     {item.logo && <span className="campus-fest-logo" style={{ background: item.logoBg }}><Image src={item.logo} alt={`${item.title} logo`} width={160} height={160} sizes="96px" /></span>}
   </div>;
   const head = <div className="campus-card-meta"><span className="campus-category">{item.category}</span><StatusBadge status={item.status} /></div>;

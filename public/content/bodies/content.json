@@ -14,7 +14,7 @@
    "slug": "snt",
    "name": "Science & Technology Council",
    "short": "Science & Technology",
-   "tone": "#226073",
+   "tone": "#79c8f4",
    "site": "https://sntiitk.com/",
    "siteLabel": "Council website",
    "description": "Home of the institute's science and technology clubs, societies, teams and wings, from robotics and electronics to consulting and motorsports.",
@@ -25,7 +25,7 @@
    "slug": "anc",
    "name": "Academics & Career Council",
    "short": "Academics & Career",
-   "tone": "#815d25",
+   "tone": "#eac66f",
    "site": "https://www.anciitk.in/",
    "siteLabel": "Council website",
    "description": "Looks after academics and careers through four wings: UG academics, research, international relations and career development.",
@@ -36,8 +36,8 @@
    "slug": "mnc",
    "name": "Media & Cultural Council",
    "short": "Media & Culture",
-   "tone": "#a04428",
-   "site": "https://students.iitk.ac.in/mnc/",
+   "tone": "#ee946d",
+   "site": "",
    "siteLabel": "Council website",
    "description": "Runs music, dance, theatre, film, photography, art, literature, debate and quizzing through its clubs and societies.",
    "source": "https://iitk.ac.in/students-gymkhana"
@@ -47,8 +47,8 @@
    "slug": "gns",
    "name": "Games & Sports Council",
    "short": "Games & Sports",
-   "tone": "#346753",
-   "site": "https://students.iitk.ac.in/sports/",
+   "tone": "#8dd5a4",
+   "site": "",
    "siteLabel": "Council website",
    "description": "The voice of the campus sports community. It manages sporting events on campus and the teams and clubs behind them.",
    "source": "https://iitk.ac.in/students-gymkhana"
@@ -61,7 +61,7 @@
    "name": "Community Welfare Cell",
    "short": "CWC",
    "description": "A Gymkhana body for the whole campus community: students, faculty, staff, workers and their families. It also aims to take up the institute’s responsibilities towards the city of Kanpur.",
-   "site": "https://www.iitk.ac.in/cwc/",
+   "site": null,
    "email": "cwc_sg@iitk.ac.in",
    "wings": [
     {
@@ -108,7 +108,7 @@
     {
      "name": "Prayas",
      "text": "Gives education to marginalised children.",
-     "href": "https://students.iitk.ac.in/prayas/about.html",
+     "href": null,
      "slug": "prayas",
      "email": "",
      "about": [
@@ -123,17 +123,8 @@
       "Annual Day, festival celebrations and an annual picnic",
       "Volunteer intake drives"
      ],
-     "links": [
-      {
-       "label": "Institute page",
-       "url": "https://iitk.ac.in/dora/prayas"
-      }
-     ],
+     "links": [],
      "sources": [
-      {
-       "label": "Institute page on Prayas",
-       "url": "https://iitk.ac.in/dora/prayas"
-      },
       {
        "label": "Careers360, 2023",
        "url": "https://news.careers360.com/iit-kanpur-students-prayas-children-physics-chemistry-maths-coaching-scholarships-jee-main-nest"
@@ -143,7 +134,7 @@
     {
      "name": "Raktarpan",
      "text": "A youth-run effort that connects voluntary blood donors with people who need blood. It began as an NSS IIT Kanpur project.",
-     "href": "https://students.iitk.ac.in/raktarpan/",
+     "href": null,
      "slug": "raktarpan",
      "email": "",
      "about": [
@@ -203,27 +194,24 @@
     {
      "name": "Vivekananda Samiti",
      "text": "Turns Swami Vivekananda’s teachings into practical activity and social service.",
-     "href": "https://www.iitk.ac.in/vs/",
+     "href": null,
      "slug": "vivekananda-samiti",
-     "email": "",
+     "email": "vsamiti@iitk.ac.in",
      "about": [
       "Vivekananda Samiti puts Swami Vivekananda’s teachings into practice through activities for the IIT Kanpur community and social service.",
-      "It describes itself as one of the oldest clubs under the Students’ Gymkhana."
+      "It describes itself as one of the oldest clubs under the Students’ Gymkhana, active for more than 48 years."
      ],
      "activities": [
       "Cloth and blanket donation",
       "Health camps",
       "Lectures, talks and workshops",
       "VYLC, an annual convention for Vivekananda’s birth anniversary",
-      "Weekly meditation classes"
+      "Weekly meditation classes and discussions",
+      "Vedanta and Sanskrit classes"
      ],
      "links": [
       {
-       "label": "Contact page",
-       "url": "https://iitk.ac.in/vs/contact"
-      },
-      {
-       "label": "Newer website",
+       "label": "Website",
        "url": "https://vs-iitk.netlify.app/"
       }
      ],
@@ -268,7 +256,7 @@
    "name": "Outreach Cell",
    "short": "Outreach",
    "description": "Works with the Dean of Resources and Alumni on student–alumni relations, on sharing the institute’s achievements and on outreach programmes. Its three wings are Alumni, Creative and Campus.",
-   "site": "https://students.iitk.ac.in/outreach-cell",
+   "site": null,
    "wings": [
     {
      "name": "Alumni",
@@ -369,7 +357,7 @@
    "type": "club",
    "description": "The aeromodelling club.",
    "placement": "listed",
-   "href": "https://iitk.ac.in/aero-modelling-club",
+   "href": "",
    "ownPage": true,
    "source": "https://iitk.ac.in/aero-modelling-club"
   },
@@ -381,7 +369,7 @@
    "type": "club",
    "description": "For students curious about the universe and celestial objects.",
    "placement": "listed",
-   "href": "https://iitk.ac.in/astronomy-club",
+   "href": "",
    "ownPage": true,
    "source": "https://iitk.ac.in/astronomy-club"
   },
@@ -393,7 +381,7 @@
    "type": "club",
    "description": "Hobby club for electronics, driven by innovation and imagination.",
    "placement": "listed",
-   "href": "https://iitk.ac.in/electronics-club",
+   "href": "",
    "ownPage": true,
    "source": "https://iitk.ac.in/electronics-club"
   },
@@ -429,7 +417,7 @@
    "type": "club",
    "description": "Hobby club for building robots.",
    "placement": "listed",
-   "href": "https://iitk.ac.in/robotics-club",
+   "href": "",
    "ownPage": true,
    "source": "https://iitk.ac.in/robotics-club"
   },
@@ -657,7 +645,7 @@
    "type": "club",
    "description": "A club of the Media & Culture Council.",
    "placement": "listed",
-   "href": "https://students.iitk.ac.in/mnc/",
+   "href": "",
    "ownPage": false,
    "source": "https://students.iitk.ac.in/mnc/"
   },
@@ -669,7 +657,7 @@
    "type": "club",
    "description": "The campus dance club, also known as K-OS.",
    "placement": "listed",
-   "href": "https://iitk.ac.in/dance-club-also-known-as-k-os",
+   "href": "",
    "ownPage": true,
    "source": "https://iitk.ac.in/dance-club-also-known-as-k-os"
   },
@@ -681,7 +669,7 @@
    "type": "club",
    "description": "A club of the Media & Culture Council.",
    "placement": "listed",
-   "href": "https://students.iitk.ac.in/mnc/",
+   "href": "",
    "ownPage": false,
    "source": "https://students.iitk.ac.in/mnc/"
   },
@@ -693,7 +681,7 @@
    "type": "club",
    "description": "The campus theatre club.",
    "placement": "listed",
-   "href": "https://iitk.ac.in/dramatics-club",
+   "href": "",
    "ownPage": true,
    "source": "https://iitk.ac.in/dramatics-club"
   },
@@ -705,7 +693,7 @@
    "type": "club",
    "description": "The campus fine arts club.",
    "placement": "listed",
-   "href": "https://iitk.ac.in/fine-arts-club",
+   "href": "",
    "ownPage": true,
    "source": "https://iitk.ac.in/fine-arts-club"
   },
@@ -717,7 +705,7 @@
    "type": "club",
    "description": "Covers home movie-making, video editing, ads and trailers.",
    "placement": "listed",
-   "href": "https://iitk.ac.in/cultural-societies-film-club",
+   "href": "",
    "ownPage": true,
    "source": "https://iitk.ac.in/cultural-societies-film-club"
   },
@@ -729,7 +717,7 @@
    "type": "club",
    "description": "A club of the Media & Culture Council.",
    "placement": "listed",
-   "href": "https://students.iitk.ac.in/mnc/",
+   "href": "",
    "ownPage": false,
    "source": "https://students.iitk.ac.in/mnc/"
   },
@@ -741,7 +729,7 @@
    "type": "club",
    "description": "A club of the Media & Culture Council.",
    "placement": "listed",
-   "href": "https://students.iitk.ac.in/mnc/",
+   "href": "",
    "ownPage": false,
    "source": "https://students.iitk.ac.in/mnc/"
   },
@@ -753,7 +741,7 @@
    "type": "club",
    "description": "A place for students to jam, learn and make music of different kinds.",
    "placement": "listed",
-   "href": "https://iitk.ac.in/cultural-societies-music-club",
+   "href": "",
    "ownPage": true,
    "source": "https://iitk.ac.in/cultural-societies-music-club"
   },
@@ -765,7 +753,7 @@
    "type": "club",
    "description": "A club of the Media & Culture Council.",
    "placement": "listed",
-   "href": "https://students.iitk.ac.in/mnc/",
+   "href": "",
    "ownPage": false,
    "source": "https://students.iitk.ac.in/mnc/"
   },
@@ -777,7 +765,7 @@
    "type": "club",
    "description": "An intellectual hub for quizzing on campus.",
    "placement": "listed",
-   "href": "https://iitk.ac.in/quiz-club",
+   "href": "",
    "ownPage": true,
    "source": "https://iitk.ac.in/quiz-club"
   },
@@ -789,7 +777,7 @@
    "type": "society",
    "description": "A society of the Media & Culture Council.",
    "placement": "listed",
-   "href": "https://students.iitk.ac.in/mnc/",
+   "href": "",
    "ownPage": false,
    "source": "https://students.iitk.ac.in/mnc/"
   },
@@ -801,7 +789,7 @@
    "type": "society",
    "description": "A society of the Media & Culture Council.",
    "placement": "listed",
-   "href": "https://students.iitk.ac.in/mnc/",
+   "href": "",
    "ownPage": false,
    "source": "https://students.iitk.ac.in/mnc/"
   },
@@ -813,7 +801,7 @@
    "type": "society",
    "description": "A society for students who love English literature.",
    "placement": "listed",
-   "href": "https://iitk.ac.in/english-literary-society",
+   "href": "",
    "ownPage": true,
    "source": "https://iitk.ac.in/english-literary-society"
   },
@@ -825,7 +813,7 @@
    "type": "society",
    "description": "A society of the Media & Culture Council.",
    "placement": "listed",
-   "href": "https://students.iitk.ac.in/mnc/",
+   "href": "",
    "ownPage": false,
    "source": "https://students.iitk.ac.in/mnc/"
   },
@@ -837,7 +825,7 @@
    "type": "team",
    "description": "Track and field, road running, cross-country and race walking, run by the Games & Sports Council.",
    "placement": "listed",
-   "href": "https://iitk.ac.in/athletics",
+   "href": "",
    "source": "https://iitk.ac.in/athletics",
    "ownPage": true
   },
@@ -849,7 +837,7 @@
    "type": "team",
    "description": "Swimming at the Olympic-size pool open to students and campus residents.",
    "placement": "inferred",
-   "href": "https://iitk.ac.in/pes/sports",
+   "href": "",
    "source": "https://iitk.ac.in/pes/sports",
    "note": "Placed under Games & Sports because the institute lists it among its sports clubs. The council’s own page was not available to confirm.",
    "ownPage": true
@@ -862,7 +850,7 @@
    "type": "team",
    "description": "Five courts in the old and new SAC. Open to all. The page records girls’ and boys’ team medals in 2019 at Udghosh, Sportech and Inter IIT.",
    "placement": "listed",
-   "href": "https://iitk.ac.in/badminton",
+   "href": "",
    "source": "https://iitk.ac.in/badminton",
    "ownPage": true
   },
@@ -874,7 +862,7 @@
    "type": "team",
    "description": "The campus basketball team and courts.",
    "placement": "inferred",
-   "href": "https://iitk.ac.in/basketball",
+   "href": "",
    "source": "https://iitk.ac.in/basketball",
    "note": "Placed under Games & Sports because the institute lists it among its sports clubs. The council’s own page was not available to confirm.",
    "ownPage": true
@@ -887,7 +875,7 @@
    "type": "team",
    "description": "Four cricket teams: a students’ team, two staff teams and a faculty team.",
    "placement": "inferred",
-   "href": "https://iitk.ac.in/cricket",
+   "href": "",
    "source": "https://iitk.ac.in/cricket",
    "note": "Placed under Games & Sports because the institute lists it among its sports clubs. The council’s own page was not available to confirm.",
    "ownPage": true
@@ -900,7 +888,7 @@
    "type": "team",
    "description": "Floodlit field near the new Student Activity Centre. The sports council runs the Institute Football League each year.",
    "placement": "listed",
-   "href": "https://iitk.ac.in/football-soccer",
+   "href": "",
    "source": "https://iitk.ac.in/football-soccer",
    "ownPage": true
   },
@@ -912,7 +900,7 @@
    "type": "team",
    "description": "Floodlit ground, equipment issued by the Physical Education section, and participation in inter-IIT tournaments.",
    "placement": "inferred",
-   "href": "https://iitk.ac.in/hockey",
+   "href": "",
    "source": "https://iitk.ac.in/hockey",
    "note": "Placed under Games & Sports because the institute lists it among its sports clubs. The council’s own page was not available to confirm.",
    "ownPage": true
@@ -925,7 +913,7 @@
    "type": "team",
    "description": "Six synthetic courts between Halls 1 and 5.",
    "placement": "inferred",
-   "href": "https://iitk.ac.in/lawn-tennis",
+   "href": "",
    "source": "https://iitk.ac.in/lawn-tennis",
    "note": "Placed under Games & Sports because the institute lists it among its sports clubs. The council’s own page was not available to confirm.",
    "ownPage": true
@@ -938,7 +926,7 @@
    "type": "team",
    "description": "Free for all. Tables at the New SAC and in most halls, with coaching for campus children on weekdays.",
    "placement": "inferred",
-   "href": "https://iitk.ac.in/table-tennis",
+   "href": "",
    "source": "https://iitk.ac.in/table-tennis",
    "note": "Placed under Games & Sports because the institute lists it among its sports clubs. The council’s own page was not available to confirm.",
    "ownPage": true
@@ -951,7 +939,7 @@
    "type": "team",
    "description": "Well-kept courts and an active campus scene.",
    "placement": "inferred",
-   "href": "https://iitk.ac.in/volleyball",
+   "href": "",
    "source": "https://iitk.ac.in/volleyball",
    "note": "Placed under Games & Sports because the institute lists it among its sports clubs. The council’s own page was not available to confirm.",
    "ownPage": true
@@ -964,7 +952,7 @@
    "type": "club",
    "description": "Strength training and weightlifting on campus.",
    "placement": "inferred",
-   "href": "https://iitk.ac.in/weightlifting",
+   "href": "",
    "source": "https://iitk.ac.in/weightlifting",
    "note": "Placed under Games & Sports because the institute lists it among its sports clubs. The council’s own page was not available to confirm.",
    "ownPage": true
@@ -977,7 +965,7 @@
    "type": "club",
    "description": "Welcomes skilled players and beginners alike.",
    "placement": "inferred",
-   "href": "https://iitk.ac.in/squash-club",
+   "href": "",
    "source": "https://iitk.ac.in/squash-club",
    "note": "Placed under Games & Sports because the institute lists it among its sports clubs. The council’s own page was not available to confirm.",
    "ownPage": true
@@ -990,7 +978,7 @@
    "type": "club",
    "description": "Popularises chess on campus with fresher’s, anti-chess and puzzle events, and selection rounds for Inter IIT and Udghosh.",
    "placement": "inferred",
-   "href": "https://iitk.ac.in/chess-club",
+   "href": "",
    "source": "https://iitk.ac.in/chess-club",
    "note": "Placed under Games & Sports because the institute lists it among its sports clubs. The council’s own page was not available to confirm.",
    "ownPage": true
@@ -1003,7 +991,7 @@
    "type": "club",
    "description": "Meets every Monday evening in the council room at the New SAC to showcase one game. Free entry.",
    "placement": "inferred",
-   "href": "https://iitk.ac.in/card-and-board-games-club",
+   "href": "",
    "source": "https://iitk.ac.in/card-and-board-games-club",
    "note": "Placed under Games & Sports because the institute lists it among its sports clubs. The council’s own page was not available to confirm.",
    "ownPage": true
@@ -1016,7 +1004,7 @@
    "type": "club",
    "description": "Training at the Old Sports Complex, free for all.",
    "placement": "inferred",
-   "href": "https://iitk.ac.in/boxing-club",
+   "href": "",
    "source": "https://iitk.ac.in/boxing-club",
    "note": "Placed under Games & Sports because the institute lists it among its sports clubs. The council’s own page was not available to confirm.",
    "ownPage": true
@@ -1029,7 +1017,7 @@
    "type": "club",
    "description": "Roller hockey, skateboarding and speed skating, plus workshops for campus-school children.",
    "placement": "inferred",
-   "href": "https://iitk.ac.in/skating-club",
+   "href": "",
    "source": "https://iitk.ac.in/skating-club",
    "note": "Placed under Games & Sports because the institute lists it among its sports clubs. The council’s own page was not available to confirm.",
    "ownPage": true
@@ -1042,7 +1030,7 @@
    "type": "club",
    "description": "An initiative to revive traditional martial arts.",
    "placement": "listed",
-   "href": "https://iitk.ac.in/taekwondo-club",
+   "href": "",
    "source": "https://www.iitk.ac.in/gymkhana/councils.html",
    "note": "An older institute page lists a Taekwondo club under the Games council.",
    "ownPage": true
@@ -1055,7 +1043,7 @@
    "type": "club",
    "description": "Sport shooting and skill practice.",
    "placement": "inferred",
-   "href": "https://iitk.ac.in/shooting-club",
+   "href": "",
    "source": "https://iitk.ac.in/shooting-club",
    "note": "Placed under Games & Sports because the institute lists it among its sports clubs. The council’s own page was not available to confirm.",
    "ownPage": true
@@ -1068,7 +1056,7 @@
    "type": "hobby-group",
    "description": "A running community that promotes fitness, wellness and togetherness.",
    "placement": "inferred",
-   "href": "https://iitk.ac.in/joggers-club",
+   "href": "",
    "source": "https://iitk.ac.in/joggers-club",
    "note": "Placed under Games & Sports because the institute lists it among its sports clubs. The council’s own page was not available to confirm.",
    "ownPage": true
@@ -1081,7 +1069,7 @@
    "type": "hobby-group",
    "description": "A group for the adventurous in the campus community.",
    "placement": "inferred",
-   "href": "https://iitk.ac.in/adventures-club1",
+   "href": "",
    "source": "https://iitk.ac.in/adventures-club1",
    "note": "Placed under Games & Sports because the institute lists it among its sports clubs. The council’s own page was not available to confirm.",
    "ownPage": true
@@ -1094,7 +1082,7 @@
    "type": "hobby-group",
    "description": "A community of students who share a passion for vertical exploration.",
    "placement": "inferred",
-   "href": "https://iitk.ac.in/rock-climbing",
+   "href": "",
    "source": "https://iitk.ac.in/rock-climbing",
    "note": "Placed under Games & Sports because the institute lists it among its sports clubs. The council’s own page was not available to confirm.",
    "ownPage": true

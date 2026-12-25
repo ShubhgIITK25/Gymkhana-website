@@ -1,0 +1,138 @@
+{
+  "short": "Medical insurance",
+  "title": "Student medical insurance",
+  "description": "Every registered regular student is covered for hospital treatment anywhere in India. The insurer is New India Assurance; Medi Assist handles the claims.",
+  "checked": "25 December 2026",
+  "source": "the Dean of Student Affairs pages (insurance notes of November 2025 and the office order of 26 November 2026)",
+  "alert": {
+    "text": "Going into hospital? Tell Medi Assist and the Health Centre within 24 hours, or the claim can fail.",
+    "phones": [
+      "1800-419-9493",
+      "0512-259-7777"
+    ]
+  },
+  "sections": [
+    {
+      "id": "cover",
+      "heading": "What you are covered for",
+      "list": [
+        "Basic cover of ₹1,00,000 a year for each student",
+        "A shared reserve of up to ₹1,00,000 more, if the bill goes over and funds are available",
+        "Doctor’s fees, medicines and tests during a hospital stay",
+        "Medical costs from 30 days before to 60 days after the stay, claimed with the main bill"
+      ],
+      "note": "These terms come from the notes for the 2025–26 policy, the latest the institute has published. Confirm the current figures with the Health Centre."
+    },
+    {
+      "id": "start",
+      "heading": "When cover starts in January 2027",
+      "table": {
+        "columns": [
+          "You pay the full fee",
+          "Cover starts"
+        ],
+        "rows": [
+          [
+            "By 8 January 2027 (new students)",
+            "9 January 2027"
+          ],
+          [
+            "9 to 11 January 2027",
+            "13 January 2027"
+          ],
+          [
+            "From 12 January 2027",
+            "Two weeks after you hand in your fee receipt at the DoSA office"
+          ]
+        ]
+      },
+      "note": "Until cover starts, you and your family pay any medical bills. If a bank loan pays your fee, email the bank’s advice note to receipts@iitk.ac.in, then take the fee receipt to the DoSA office."
+    },
+    {
+      "id": "admission",
+      "heading": "Before you are admitted",
+      "steps": [
+        "On campus, get a referral from the Health Centre first.",
+        "In an emergency, go straight to the hospital and get the referral within 24 hours.",
+        "Away from campus, go to a hospital there. Send your doctor’s advice to the Health Centre within 3 days, and before you are discharged.",
+        "Carry your insurance card, student ID and a government ID.",
+        "Choose a network hospital if you can, so that the insurer pays it directly."
+      ],
+      "note": "Before you leave a Kanpur hospital, tell the Health Centre and follow its advice on travelling back."
+    },
+    {
+      "id": "claim",
+      "heading": "Claiming money back",
+      "steps": [
+        "Collect every original bill, report, receipt and the discharge summary.",
+        "Have the hospital and doctor verify them, and fill in claim form parts A and B.",
+        "Hand everything in at the insurance desk in the Health Centre within 30 days of discharge. Late claims are not paid."
+      ],
+      "note": "With cashless treatment, final approval usually takes 6 to 8 hours after the hospital sends its last bill, so plan for a wait."
+    },
+    {
+      "id": "not-covered",
+      "heading": "What is not covered",
+      "list": [
+        "Stays shorter than 24 hours, except listed day-care procedures",
+        "Treatment that could have been given without admission",
+        "Surgery under local anaesthesia",
+        "Hospital stays caused by alcohol, drugs or self-inflicted injury, and pregnancy",
+        "Medico-legal fees, and bed charges above the limit"
+      ]
+    },
+    {
+      "id": "more",
+      "heading": "If the bill will cross ₹1,00,000",
+      "text": ["Write to the President, Students’ Gymkhana, and copy in the offices below. Once the President approves, the DoSA office asks the insurer to release the extra amount. In an emergency, write to the offices directly."],
+      "contacts": [
+        {
+          "name": "President, Students’ Gymkhana",
+          "emails": ["presidentsg@iitk.ac.in"]
+        },
+        {
+          "name": "Copy to",
+          "emails": [
+            "dosa@iitk.ac.in",
+            "adha@iitk.ac.in",
+            "med@iitk.ac.in",
+            "hcrecep@iitk.ac.in",
+            "hmo_med@iitk.ac.in"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "help",
+      "heading": "Get help",
+      "contacts": [
+        {
+          "name": "Insurance desk",
+          "detail": "Medi Assist’s representative, Shailendra Srivastava, is at the Health Centre on Tuesday and Friday, 3 to 5 PM.",
+          "phones": ["8382991757"],
+          "emails": ["shailendra.s@mediassist.in"]
+        },
+        {
+          "name": "Medi Assist helpline",
+          "detail": "Toll free, 24 hours. On WhatsApp, send “Hi” to 70266 69449.",
+          "phones": [
+            "1800-419-9493",
+            "1800-180-1444"
+          ]
+        },
+        {
+          "name": "DoSA insurance desk",
+          "phones": ["0512-679-6899"],
+          "emails": [
+            "med@iitk.ac.in",
+            "hmo_med@iitk.ac.in"
+          ]
+        },
+        {
+          "name": "Your insurance card",
+          "detail": "Use the Medi Assist app, or ask at Health Centre reception at any hour."
+        }
+      ]
+    }
+  ]
+}

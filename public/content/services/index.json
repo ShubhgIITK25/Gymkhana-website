@@ -1,0 +1,129 @@
+{
+  "title": "Campus services",
+  "description": "Help, offices and everyday services at IIT Kanpur, in one place.",
+  "groups": [
+    {
+      "id": "health",
+      "title": "Health",
+      "text": "Doctors, counselling and hospital cover.",
+      "pages": [
+        {
+          "slug": "wellbeing",
+          "text": "Free, confidential counselling, and who to call at night."
+        },
+        {
+          "slug": "health-centre",
+          "text": "OPD timings, visiting specialists and the ambulance."
+        },
+        {
+          "slug": "medical-insurance",
+          "text": "What is covered, and how to claim."
+        }
+      ]
+    },
+    {
+      "id": "safety",
+      "title": "Safety and complaints",
+      "text": "Who to call, and how to report something.",
+      "pages": [
+        {
+          "slug": "campus-security",
+          "text": "Emergency numbers and the rules for guests and vehicles."
+        },
+        {
+          "slug": "harassment-support",
+          "text": "The Gender Cell and the Internal Complaints Committee."
+        },
+        {
+          "slug": "anti-ragging",
+          "text": "How to report ragging, and who sits on the committee."
+        },
+        {
+          "slug": "caste-discrimination",
+          "text": "How to complain to the Liaison Officer."
+        },
+        {
+          "slug": "ombudsperson",
+          "text": "When a complaint is not settled, or you want to appeal."
+        }
+      ]
+    },
+    {
+      "id": "study",
+      "title": "Studying and settling in",
+      "text": "Your first weeks, and the services you use every day.",
+      "pages": [
+        {
+          "slug": "new-students",
+          "text": "Reporting day, documents, travel and fees."
+        },
+        {
+          "slug": "campus-facilities",
+          "text": "Halls, mess, places to eat, sport and shops."
+        },
+        {
+          "slug": "academic-affairs",
+          "text": "Key dates and holidays for 2027, and who to write to."
+        },
+        {
+          "slug": "library",
+          "text": "Opening hours, borrowing and journals from off campus."
+        },
+        {
+          "slug": "computer-centre",
+          "text": "Wi-Fi, email, VPN and who to call when it breaks."
+        },
+        {
+          "slug": "webmail",
+          "text": "Open your mail, set it up on a phone and get help."
+        },
+        {
+          "slug": "pingala",
+          "text": "What the portal is for, and how to sign in."
+        },
+        {
+          "slug": "sports-facilities",
+          "text": "Opening hours, gym fees, coaching and how to register."
+        }
+      ]
+    },
+    {
+      "id": "office",
+      "title": "Student affairs office",
+      "text": "Desks, wardens and forms.",
+      "pages": [
+        {
+          "slug": "student-affairs",
+          "text": "Fees, refunds, scholarships, rooms and certificates."
+        },
+        {
+          "slug": "council-of-wardens",
+          "text": "Wardens and hall offices, hall by hall."
+        },
+        {
+          "slug": "gymkhana-forms",
+          "text": "Event approval, bookings and payments, as PDFs."
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "title": "Community and the institute",
+      "text": "Volunteering, outreach and IIT Kanpur itself.",
+      "pages": [
+        {
+          "slug": "nss",
+          "text": "Volunteering through the National Service Scheme."
+        },
+        {
+          "slug": "shiksha-sopan",
+          "text": "Science teaching for children from low-income families."
+        },
+        {
+          "slug": "iit-kanpur",
+          "text": "A short introduction, and how to contact the institute."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "short": "Ombudsperson",
+  "title": "Ombudsperson and appeals",
+  "description": "Where to turn when a complaint has not been settled, or when you want a suspension looked at again.",
+  "checked": "25 December 2026",
+  "source": "the Dean of Student Affairs pages and a Senate paper of 28 September 2018",
+  "sections": [
+    {
+      "id": "panel",
+      "heading": "Students’ ombudsperson panel",
+      "table": {
+        "columns": [
+          "Member",
+          "Role"
+        ],
+        "rows": [
+          [
+            "Prof. Sanjeev Sanghi, IIT Delhi",
+            "Chairperson"
+          ],
+          [
+            "Dr. Richa Verma, Government Leather Institute, Kanpur",
+            "Member"
+          ],
+          [
+            "Liaison Officer, Cell for SC/ST/OBC/PWD, IIT Kanpur",
+            "Secretary"
+          ]
+        ]
+      },
+      "text": ["The panel is mostly from outside IIT Kanpur. The Secretary is on campus, so start there."],
+      "contacts": [
+        {
+          "name": "Secretary to the panel",
+          "detail": "Liaison Officer",
+          "phones": ["0512-259-6223"],
+          "emails": ["liaison_cell@iitk.ac.in"]
+        }
+      ]
+    },
+    {
+      "id": "appeal",
+      "heading": "Appealing a suspension or termination",
+      "text": ["This applies to disciplinary action on non-academic grounds. Appeals about ICC cases follow a different process."],
+      "steps": [
+        "Address your appeal to the Chairman of the Senate. Hand it in at the Directorate, with a copy to the Dean of Academic Affairs.",
+        "A committee is set up within two weeks.",
+        "It reports within two months of receiving the appeal.",
+        "The Senate makes the final decision."
+      ],
+      "note": "The committee looks for new facts that would have changed the original decision, so put those first."
+    },
+    {
+      "id": "committee",
+      "heading": "Who is on the appeals committee",
+      "table": {
+        "columns": [
+          "Member",
+          "Role"
+        ],
+        "rows": [
+          [
+            "Dean of Academic Affairs",
+            "Convener"
+          ],
+          [
+            "Chairperson, Council of Wardens",
+            "Member"
+          ],
+          [
+            "President, Students’ Gymkhana",
+            "Member"
+          ],
+          [
+            "Warden in-charge concerned",
+            "Member"
+          ],
+          [
+            "Head of the department concerned",
+            "Member"
+          ],
+          [
+            "A representative of the academic Senate",
+            "Member"
+          ]
+        ]
+      },
+      "note": "Anyone involved in the case, or who is a witness or complainant, steps aside."
+    }
+  ]
+}

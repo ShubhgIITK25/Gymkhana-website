@@ -1,0 +1,98 @@
+{
+  "short": "NSS",
+  "title": "National Service Scheme (NSS)",
+  "description": "Students who volunteer for community service and science outreach around Kanpur.",
+  "checked": "25 December 2026",
+  "source": "the NSS IIT Kanpur pages",
+  "sections": [
+    {
+      "id": "join",
+      "heading": "Get involved",
+      "text": ["To volunteer, or to ask what is planned this semester, write to the NSS team."],
+      "contacts": [
+        {
+          "name": "NSS IIT Kanpur",
+          "emails": ["nss@iitk.ac.in"]
+        }
+      ]
+    },
+    {
+      "id": "vigyan-mela",
+      "heading": "Vigyan Mela 2024",
+      "image": {
+        "src": "/content/images/events/vigyan-mela-2024.webp",
+        "alt": "School students and a volunteer holding a long pole during an experiment at Vigyan Mela 2024",
+        "width": 1200,
+        "height": 675,
+        "credit": "NSS IIT Kanpur"
+      },
+      "text": [
+        "On 15 February 2024, students from local schools came to Sopan Ashram to try experiments and see demonstrations that explain everyday science.",
+        "NSS volunteers ran the activities. The visitors also met Dr. H. C. Verma, whose physics books are known to students across India."
+      ]
+    },
+    {
+      "id": "activities",
+      "heading": "Other work",
+      "table": {
+        "columns": [
+          "Activity",
+          "When",
+          "What volunteers did"
+        ],
+        "rows": [
+          [
+            "CPR session",
+            "October 2024",
+            "Learned life-saving first aid at the Health Centre."
+          ],
+          [
+            "Gram Sabha visit",
+            "October 2024",
+            "Attended the village council at Haluwapur and heard its plans for the year."
+          ],
+          [
+            "Cleanliness poster drive",
+            "September 2024",
+            "Made posters about waste and cleanliness on campus."
+          ],
+          [
+            "My Bharat mentorship",
+            "September 2024",
+            "Met faculty and experts to talk about enterprise and new ideas."
+          ],
+          [
+            "Universal Human Values workshops",
+            "2024–25",
+            "Joined discussions on trust, relationships and values."
+          ],
+          [
+            "Voting awareness",
+            "March 2024",
+            "Used skits and poems to encourage first-time voters."
+          ],
+          [
+            "Health Centre support",
+            "September–November 2023",
+            "32 volunteers helped with registration and patient care."
+          ],
+          [
+            "Shivani Centre support",
+            "September–November 2023",
+            "26 volunteers helped with language, studies and health education."
+          ],
+          [
+            "Lecture translation",
+            "From September 2023",
+            "Translated Prof. M. K. Harbola’s Hindi physics lectures."
+          ],
+          [
+            "Waste segregation drive",
+            "Autumn 2023",
+            "Ran surveys and taught people on campus to sort waste."
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "short": "IIT Kanpur",
+  "title": "About IIT Kanpur",
+  "description": "The Indian Institute of Technology Kanpur was set up by the Government of India in 1959.",
+  "image": "/content/images/gallery/campus-library-tricolour.webp",
+  "imageAlt": "The P. K. Kelkar Library lit in red, white, green and blue at night, reflected in the pool",
+  "checked": "25 December 2026",
+  "source": "the institute’s overview and contact pages",
+  "sections": [
+    {
+      "id": "facts",
+      "heading": "At a glance",
+      "facts": [
+        [
+          "Founded",
+          "1959"
+        ],
+        [
+          "Campus",
+          "1,055 acres. Nearly all students live on campus."
+        ],
+        [
+          "Faculty",
+          "570, and 58 visiting faculty"
+        ],
+        [
+          "Publications",
+          "More than 2,000 in 2023"
+        ],
+        [
+          "Motto",
+          "Tamaso mā jyotirgamaya: lead me from darkness to light"
+        ]
+      ]
+    },
+    {
+      "id": "history",
+      "heading": "The early years",
+      "text": ["From 1962 to 1972, nine universities in the United States helped to build the institute through the Kanpur Indo-American Programme."]
+    },
+    {
+      "id": "aims",
+      "heading": "What it aims to do",
+      "list": [
+        "Give students a creative and lively place to learn",
+        "Do research that helps the country",
+        "Connect universities, industry and society",
+        "Develop leaders with a sense of duty",
+        "Teach values and ethics alongside science"
+      ]
+    },
+    {
+      "id": "contacts",
+      "heading": "Contact and address",
+      "text": ["Indian Institute of Technology Kanpur, Kalyanpur, Kanpur, Uttar Pradesh 208016"],
+      "contacts": [
+        {
+          "name": "Institute enquiries",
+          "phones": ["0512-259-0151"]
+        }
+      ],
+      "links": [
+        {
+          "title": "Getting here",
+          "text": "By train, metro, air and road.",
+          "href": "/services/new-students#reach",
+          "label": "Directions"
+        },
+        {
+          "title": "Emergency numbers",
+          "text": "Security, Health Centre, fire and police.",
+          "href": "/services/campus-security",
+          "label": "See numbers"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+/* Search results (components/site-search.tsx) */
+.search-page { max-width: 56rem; }
+.search-page .site-search-form { margin-top: 0; border-bottom: 2px solid var(--green); }
+.search-page .site-search-form svg { width: 1.6rem; height: 1.6rem; }
+.search-count { margin-block: 1.5rem .75rem; color: var(--slate); }
+.search-results { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--c-line); }
+.search-results a { position: relative; display: grid; gap: .2rem; padding: 1.1rem 2.5rem 1.1rem 0; border-bottom: 1px solid var(--c-line); }
+.search-results a::after { content: ""; position: absolute; top: 50%; right: .25rem; width: 1.4rem; height: 1.4rem; translate: 0 -50%; background: var(--teal); mask: var(--chevrons) center / contain no-repeat; transition: transform .3s ease; }
+.search-results a:hover::after { transform: translateX(.25rem); }
+.search-results a:hover b { text-decoration: underline; text-underline-offset: .2em; }
+.search-results b { color: var(--evergreen); font: 600 1.5rem/1.2 var(--display); }
+.search-results small { color: var(--slate); font-size: .8rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.search-results span { color: var(--slate); }

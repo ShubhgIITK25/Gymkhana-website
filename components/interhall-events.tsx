@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { useRef, useState, type CSSProperties, type PointerEvent } from "react";
 import { ArrowIcon } from "@/components/icons";
@@ -37,6 +38,7 @@ function ContestCard({ event, full }: { event: Contest; full: boolean }) {
     <div className="ih-tilt">
       <div className="ih-card">
         <button ref={front} type="button" className="ih-face ih-front" inert={flipped} onClick={() => flip(true)}>
+          {event.image && <span className="ih-photo"><Image src={event.image} alt="" fill sizes="(max-width: 1000px) 26rem, 32vw" style={{ objectPosition: event.focus }} /></span>}
           <b>{event.name}</b><span className="ih-field">{event.field}</span><span>{event.text}</span>
           <em>Flip for details<ArrowIcon /></em>
         </button>

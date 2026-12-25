@@ -1,31 +1,39 @@
 import events from "@/content/events/content.json";
 
-export const navigation = [
+type NavLink = readonly [label: string, href: string];
+export type NavGroup = { label: string; links: readonly NavLink[] };
+
+/** The menu, after the single "About" link. */
+export const navigation: readonly NavGroup[] = [
   { label: "Governance", links: [
-    ["About Gymkhana", "/about"], ["Students’ Senate", "/senate"],
-    ["COSHA", "/cosha"], ["President’s Office", "/presidents-office"],
-    ["Office Bearers", "/office-bearers"], ["Faculty Advisors & Administration", "/administration"],
+    ["Students’ Senate", "/senate"], ["CoSHA", "/cosha"], ["President’s Office", "/presidents-office"],
+    ["Leadership", "/office-bearers"], ["Administration", "/administration"], ["Rulebooks", "/constitution"],
   ] },
-  { label: "Bodies", links: [
-    ["All Councils", "/councils"], ["Science & Technology", "/snt"],
-    ["Academics & Career", "/anc"], ["Media & Culture", "/mnc"],
-    ["Games & Sports", "/gns"], ["Independent Cells", "/cells"], ["Clubs & Teams", "/clubs"],
+  { label: "Councils & Clubs", links: [
+    ["Councils", "/councils"], ["Cells", "/cells"], ["Clubs Directory", "/clubs"],
   ] },
   { label: "Campus Life", links: [
-    ["Events", "/events"], ["Fests & Flagships", "/fests"],
-    ["Initiatives", "/initiatives"], ["Student Guide", "/guide"], ["Gallery", "/gallery"],
-  ] },
-  { label: "Hall of Fame", links: [
-    ["Awards & Honours", "/hall-of-fame/awards"], ["Inter-IIT Achievements", "/hall-of-fame/inter-iit"],
-    ["General Championship", "/hall-of-fame/general-championship"],
+    ["Events", "/events"], ["Fests & Flagships", "/fests"], ["Initiatives", "/initiatives"],
+    ["Hall of Fame", "/hall-of-fame"], ["Student Guide", "/guide"], ["Gallery", "/gallery"],
   ] },
   { label: "Support & Contact", links: [
-    ["Start Here", "/contact#start-here"], ["Grievances & Feedback", "/grievances"], ["Student Resources", "/guide"],
-    ["Counselling Service ↗", "https://www.iitk.ac.in/counsel/"], ["Contact & Helplines", "/contact"], ["Web Team", "/webteam"],
-    ["IIT Kanpur ↗", "https://www.iitk.ac.in/"],
+    ["Grievances & Feedback", "/grievances"], ["Contact & Helplines", "/contact"],
+    ["Campus Services", "/services"], ["Counselling & Wellbeing", "/services/wellbeing"],
   ] },
-] as const;
+];
 
+export const popularSearches: readonly NavLink[] = [
+  ["Clubs Directory", "/clubs"], ["Student Guide", "/guide"], ["Students’ Senate", "/senate"],
+  ["Leadership", "/office-bearers"], ["Fests & Flagships", "/fests"], ["Grievances & Feedback", "/grievances"],
+];
+
+/** The Gymkhana's own pages elsewhere. */
+export const socials = {
+  instagram: "https://www.instagram.com/studentsgymkhana_iitk/",
+  linkedin: "https://www.linkedin.com/company/students-gymkhana-iit-kanpur/",
+} as const;
+
+/** Used by the earlier home page's notice strip (components/home-interactions.tsx). */
 export const announcements = events.items.slice(0, 3).map(item => ({
   date: item.status.toUpperCase(),
   text: `${item.title} · ${item.date}`,

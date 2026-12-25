@@ -21,30 +21,6 @@
 .hm .hm-more { display: inline-block; margin-top: 2rem; font-weight: 600; text-decoration: underline; text-underline-offset: .22em; text-decoration-thickness: .08em; }
 .hm .hm-ext { width: .8em; height: .8em; margin-left: .35em; vertical-align: -.05em; }
 
-/* Opening */
-.hm .hm-open {
-  --on: #1a1a1a; box-sizing: border-box; min-height: min(100svh, 62vw); padding: clamp(1.5rem, 3vw, 3rem) var(--pad) clamp(1.5rem, 3vw, 3rem);
-  display: grid; gap: clamp(.9rem, 1.8vw, 2rem) clamp(1rem, 2.4vw, 3rem); align-items: center;
-  grid-template-columns: minmax(0, 3.2fr) minmax(13rem, 1.15fr); grid-template-rows: auto 1fr;
-  grid-template-areas: "title since" "work side"; position: relative;
-  background: var(--peach); color: var(--on);
-}
-.hm .hm-open > * { min-inline-size: 0; }
-.hm .hm-title { grid-area: title; font-size: clamp(2.6rem, 8.2vw, 9.5rem); font-weight: 610; line-height: 1; }
-.hm .hm-open-work { grid-area: work; display: grid; grid-template-columns: minmax(0, 1fr); container-type: inline-size; place-items: center; padding-block: 1.5vw; }
-.hm .hm-print { grid-area: 1 / 1; inline-size: auto; block-size: auto; max-inline-size: 72%; max-block-size: min(50svh, 32vw); object-fit: cover; border: .5rem solid #fff8ee; box-shadow: 0 1.2rem 2.4rem #3a1a0a40; transition: transform 420ms cubic-bezier(.23, 1, .32, 1); }
-.hm .hm-print[data-slot="0"] { z-index: 2; }
-.hm .hm-print[data-slot="1"] { transform: translate(-16cqi, -6%) rotate(-11deg) scale(.82); }
-.hm .hm-print[data-slot="2"] { transform: translate(16cqi, -6%) rotate(11deg) scale(.82); }
-.hm .hm-open-side { grid-area: side; display: flex; flex-direction: column; gap: 1.1rem; align-self: end; }
-.hm .hm-context { font-size: clamp(1.05rem, 1.35vw, 1.5rem); line-height: 1.35; max-inline-size: 28ch; }
-.hm .hm-caption { font-size: .95rem; line-height: 1.4; min-block-size: 4.2em; }
-.hm .hm-caption a { text-decoration: underline; text-underline-offset: .2em; }
-.hm .hm-button { align-self: flex-start; display: inline-block; padding: .8em 1.4em; border-radius: .5em; background: var(--brick); color: #fff8ee; font-weight: 600; font-size: 1.15rem; line-height: 1.25; transition: transform 230ms cubic-bezier(.23, 1, .32, 1); }
-.hm .hm-button:hover { text-decoration: none; transform: scale(1.03); }
-.hm .hm-button:active { transform: scale(.97); transition-duration: 90ms; }
-.hm .hm-open :is(a, button):focus-visible { outline-color: #1a1a1a; }
-
 /* A quiet notice between the opening and the rest of campus life. */
 .hm .hm-announcement { display: flex; align-items: center; gap: clamp(.8rem, 2vw, 2rem); padding: .9rem var(--pad); background: var(--night); color: var(--night-ink); font-size: .95rem; line-height: 1.4; overflow-x: auto; }
 .hm .hm-announcement-label { flex: none; color: var(--peach); font-size: .72rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
@@ -96,51 +72,16 @@
 .hm .hm-sample { margin-top: 1.5rem; font-size: .9rem; color: var(--soft); }
 .hm .hm-president .hm-more { margin-top: .75rem; }
 
-/* First weeks */
-.hm .hm-first { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: clamp(2rem, 6vw, 8rem); align-items: start; }
-.hm .hm-first-head { position: sticky; top: 6rem; }
-.hm .hm-first-head p { margin-top: 1rem; color: var(--soft); }
-.hm .hm-first ol { display: grid; gap: clamp(2rem, 4vw, 3.5rem); }
-.hm .hm-first li p { margin-top: .6rem; color: var(--soft); max-inline-size: 56ch; }
-.hm .hm-first li a { display: inline-block; margin-top: .9rem; font-weight: 600; text-decoration: underline; text-underline-offset: .22em; }
-
-/* Give */
-.hm .hm-give { background: var(--peach); color: #1a1a1a; }
-.hm .hm-give-head { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: 2rem; align-items: end; margin-bottom: clamp(2rem, 5vw, 4.5rem); }
-.hm .hm-give ul { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(1.25rem, 2.5vw, 3rem); }
-.hm .hm-give li span { display: block; margin-bottom: .75rem; font-weight: 600; font-size: .95rem; }
-.hm .hm-give li h3 { font-size: clamp(1.6rem, 2.6vw, 2.6rem); margin-bottom: .75rem; overflow-wrap: anywhere; }
-.hm .hm-give li p { max-inline-size: 36ch; }
-.hm .hm-give :is(a, .hm-more):focus-visible { outline-color: #1a1a1a; }
-
 /* Gallery */
 .hm .hm-gallery-head { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: 2rem; align-items: end; margin-bottom: clamp(2rem, 4vw, 3.5rem); }
 .hm .hm-gallery-head p { color: var(--soft); max-inline-size: 36ch; }
-.hm .hm-everyday { margin-top: clamp(2.5rem, 5vw, 4.5rem); }
-.hm .hm-everyday h3 { font-size: 1.35rem; font-family: var(--text); font-stretch: 100%; font-weight: 650; letter-spacing: 0; margin-bottom: 1rem; }
-.hm .hm-everyday ul { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; }
-.hm .hm-everyday a { display: grid; grid-template-columns: 1.6rem 1fr auto; gap: .8rem; align-items: center; padding: 1rem 1.1rem; background: var(--tint); border-radius: .5rem; line-height: 1.25; }
-.hm .hm-everyday svg:first-child { inline-size: 1.4rem; block-size: 1.4rem; }
-.hm .hm-everyday b { display: block; }
-.hm .hm-everyday span { color: var(--soft); font-size: .95rem; }
 
 /* Keep older shared footer legible inside the new wrapper */
 .hm .skip-link:focus-visible { outline-color: #fff; }
 
-@media (max-width: 1100px) {
-  .hm .hm-give ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .hm .hm-everyday ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-}
 @media (max-width: 900px) {
-  .hm .hm-open { min-height: auto; padding-top: 1.5rem; grid-template-columns: minmax(0, 1fr); grid-template-rows: none; grid-template-areas: "title" "since" "side" "work"; }
-  .hm .hm-title { font-size: clamp(2.3rem, 12.6vw, 6rem); }
-  .hm .hm-open-side { align-self: start; }
-  .hm .hm-context { max-inline-size: 36ch; }
-  .hm .hm-open-work { padding-block: 2.5rem 1.5rem; }
-  .hm .hm-print { max-inline-size: 70%; max-block-size: 40svh; }
-        .hm .hm-first, .hm .hm-president { grid-template-columns: minmax(0, 1fr); }
-  .hm .hm-first-head { position: static; }
-  .hm :is(.hm-programme-head, .hm-bodies-head, .hm-fests-head, .hm-give-head, .hm-gallery-head) { grid-template-columns: minmax(0, 1fr); align-items: start; }
+        .hm .hm-president { grid-template-columns: minmax(0, 1fr); }
+  .hm :is(.hm-programme-head, .hm-bodies-head, .hm-fests-head, .hm-gallery-head) { grid-template-columns: minmax(0, 1fr); align-items: start; }
   .hm .hm-programme li a { grid-template-columns: minmax(0, 1fr); gap: .35rem; }
   .hm .hm-meta { text-align: start; }
   .hm .hm-bodies { padding-bottom: 0; }
@@ -148,70 +89,9 @@
   .hm .hm-mark { aspect-ratio: 4 / 3; }
   .hm .hm-president img, .hm .hm-president .avatar { max-inline-size: 14rem; justify-self: start; }
 }
-@media (max-width: 560px) {
-  .hm .hm-give ul, .hm .hm-everyday ul { grid-template-columns: minmax(0, 1fr); }
-}
-@media (prefers-reduced-motion: reduce) {
-  .hm .hm-print, .hm .hm-bodies li, .hm .hm-button { transition: none !important; }
-}
-
-/* Since 1962, top right of the opening: the spiral turns slowly beside the year */
-.hm .hm-since { grid-area: since; align-self: start; display: flex; align-items: center; gap: clamp(.6rem, 1.2vw, 1.25rem); animation: hm-rise 700ms cubic-bezier(.22, 1, .36, 1) 200ms both; }
-.hm .hm-since-logo { inline-size: clamp(6rem, min(10vw, 18svh), 11rem); block-size: auto; animation: hm-turn 40s linear infinite; }
-.hm .hm-since > span { display: grid; }
-.hm .hm-since-word { font: italic 400 clamp(1.5rem, 2.4vw, 2.5rem)/1 var(--serif); }
-.hm .hm-since b { font: 610 clamp(2.75rem, min(5vw, 9svh), 5.5rem)/.95 var(--display); font-stretch: 78%; }
-@keyframes hm-turn { to { transform: rotate(360deg); } }
-@keyframes hm-rise { from { opacity: 0; transform: translateY(1rem); } }
-
-/* "Explore more": a drawn ring and a falling arrow on the peach, no box */
-.hm .hm-more-btn { position: absolute; left: var(--pad); bottom: clamp(1rem, 2vw, 1.75rem); z-index: 3; display: inline-flex; align-items: center; gap: .85rem; color: #1a1a1a; font-weight: 650; font-size: 1.05rem; opacity: 0; visibility: hidden; transition: opacity 400ms, visibility 0s 400ms; }
-.hm .hm-more-btn[data-show] { opacity: 1; visibility: visible; transition-delay: 0s; }
-.hm .hm-more-btn:hover { text-decoration: none; }
-.hm .hm-more-ring { position: relative; display: grid; place-items: center; inline-size: 3.4rem; block-size: 3.4rem; border-radius: 50%; isolation: isolate; }
-.hm .hm-more-ring svg { inline-size: 100%; block-size: 100%; overflow: visible; transition: color 300ms; }
-.hm .hm-more-ring::before { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: 50%; background: var(--brick); transform: scale(0); transition: transform 380ms cubic-bezier(.22, 1, .36, 1); }
-.hm .hm-more-ring::after { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: 50%; border: 1.5px solid #1a1a1a; opacity: 0; }
-.hm .hm-ring-line { stroke-dasharray: 100; stroke-dashoffset: 100; }
-.hm .hm-more-label { position: relative; overflow: hidden; padding-block: .15rem; }
-.hm .hm-more-label::after { content: ""; position: absolute; inset: auto 0 0; block-size: 2px; background: currentColor; transform: scaleX(0); transform-origin: left; transition: transform 400ms cubic-bezier(.22, 1, .36, 1); }
-.hm .hm-more-btn:hover .hm-more-label::after, .hm .hm-more-btn:focus-visible .hm-more-label::after { transform: scaleX(1); }
-.hm .hm-more-btn:hover .hm-more-ring::before, .hm .hm-more-btn:focus-visible .hm-more-ring::before { transform: scale(1); }
-.hm .hm-more-btn:hover .hm-more-ring svg, .hm .hm-more-btn:focus-visible .hm-more-ring svg { color: #fff8ee; }
-.hm .hm-more-btn[data-show] .hm-ring-line { animation: hm-draw 1100ms cubic-bezier(.65, 0, .35, 1) forwards; }
-.hm .hm-more-btn[data-show] .hm-arrow { animation: hm-fall 2s cubic-bezier(.65, 0, .35, 1) 1.2s infinite; }
-.hm .hm-more-btn[data-show] .hm-more-ring::after { animation: hm-ripple 2.6s ease-out 1.2s infinite; }
-.hm .hm-more-btn[data-show] .hm-more-label { animation: hm-label 800ms cubic-bezier(.22, 1, .36, 1) 300ms both; }
-@keyframes hm-draw { to { stroke-dashoffset: 0; } }
-@keyframes hm-fall { 0% { transform: translateY(-4px); opacity: 0; } 25% { opacity: 1; } 65% { transform: translateY(4px); opacity: 1; } 100% { transform: translateY(8px); opacity: 0; } }
-@keyframes hm-ripple { 0% { transform: scale(1); opacity: .45; } 100% { transform: scale(1.6); opacity: 0; } }
-@keyframes hm-label { from { opacity: 0; transform: translateX(-.75rem); } }
-@media (max-width: 900px) { .hm .hm-more-btn { position: static; margin: .5rem 0 0; opacity: 1; visibility: visible; } .hm .hm-more-btn:not([data-show]) { display: none; } }
-@media (prefers-reduced-motion: reduce) {
-  .hm .hm-since, .hm .hm-since-logo, .hm .hm-more-btn *, .hm .hm-more-btn { animation: none !important; transition: none !important; }
-  .hm .hm-ring-line { stroke-dashoffset: 0 !important; }
-}
-@media (min-width: 901px) { .hm .hm-open { padding-bottom: 5.5rem; } }
-
-/* Desktop: the whole opening fits one screen */
-@media (min-width: 901px) {
-  .hm .hm-open { height: 100svh; min-height: 34rem; padding-top: clamp(1.25rem, 3.5svh, 2.5rem); padding-bottom: clamp(4.25rem, 9svh, 5.5rem); grid-template-rows: auto minmax(0, 1fr); box-sizing: border-box; }
-  .hm .hm-title { font-size: clamp(2.2rem, min(5.4vw, 11.5svh), 5.75rem); }
-  .hm .hm-open-work { min-height: 0; padding-block: 0; }
-  .hm .hm-print { max-block-size: min(46svh, 28vw); }
-}
-
-/* Title size */
-.hm .hm-open { --t: clamp(2.4rem, min(6.2vw, 12.5svh), 6.75rem); }
-.hm .hm-title { align-self: start; font-size: var(--t); }
-@media (min-width: 901px) { .hm .hm-title { font-size: var(--t); } }
 
 /* Photo slider before "Start here" */
 .hm .hm-feature { padding-bottom: 0; }
-.hm .hm-slider-host { background: transparent; font-family: var(--text); --edge: 0px; }
-.hm .hm-slider-host .gslider { margin-bottom: 0; }
-.hm .hm-links { padding-top: 0; }
-.hm .hm-links .hm-everyday { margin-top: 0; }
 
 /* Festivals inside the dark block */
 .hm .hm-programme.hm-fests .hm-fests-head p, .hm .hm-programme.hm-fests li p:not(.hm-fest-date) { color: #cdb9a4; }
@@ -221,13 +101,14 @@
 
 /* Less vertical space on the home page, and a shorter festivals block */
 .hm .hm-sec { padding-block: clamp(2.5rem, 5.5vw, 5.25rem); }
-.hm .hm-programme-head, .hm .hm-bodies-head, .hm .hm-fests-head, .hm .hm-give-head, .hm .hm-gallery-head { margin-bottom: clamp(1.25rem, 3vw, 2.5rem); }
+.hm .hm-programme-head, .hm .hm-bodies-head, .hm .hm-fests-head, .hm .hm-gallery-head { margin-bottom: clamp(1.25rem, 3vw, 2.5rem); }
 .hm .hm-bodies { padding-bottom: 0; }
 .hm .hm-fests .hm-mark { aspect-ratio: 10 / 7; margin-bottom: .9rem; }
 .hm .hm-fests ul { gap: clamp(1rem, 2.4vw, 2.5rem); }
 .hm .hm-fests li:nth-child(n) { margin-top: 0; }
 .hm .hm-programme.hm-fests { padding-block: clamp(2rem, 4vw, 3.5rem); }
 .hm .hm-fests li a { margin-top: .6rem; }
-.hm .hm-first-head { top: 5rem; }
 
 .hm .hm-bodies .cb-list { margin-inline: calc(var(--pad) * -1); }
+/* Both on the same background, so one gap is enough */
+.hm .hm-gallery + .hm-bodies { padding-block-start: clamp(.5rem, 1.5vw, 1.5rem); }

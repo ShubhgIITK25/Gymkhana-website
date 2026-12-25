@@ -1,69 +1,144 @@
 {
- "_help": "Photos for the slider at the top of the home page. Change image, title, category, credit and alt. Add up to 8. Set \"imageFit\": \"contain\" for logos. The gallery page has its own list in gallery/content.json.",
+ "_help": "The hanging photographs under \"Life at IITK\" on the home page. Four prints hang from the string: two wide, two tall. Each spins to show the next photograph in the list with the same \"shape\" (\"wide\" or \"tall\"), so keep at least four of each. Keep \"title\" under about 22 letters, or it will not fit the print. \"credit\" is a record of who took a photograph; the site does not show it. \"focus\" (for example \"50% 80%\") chooses which part of a cropped photograph stays in view. The gallery page has its own list in gallery/content.json.",
  "items": [
   {
    "id": "campus-kelkar-library",
    "title": "P. K. Kelkar Library",
-   "category": "Campus",
-   "credit": "",
+   "shape": "wide",
    "image": "/content/images/gallery/campus-kelkar-library.webp",
    "alt": "A geometric sculpture on the lawn in front of the red-brick P. K. Kelkar Library"
   },
   {
-   "id": "antaragni-dance",
-   "title": "The cultural stage",
-   "category": "Festivals",
-   "credit": "Vineethkuruvath · CC BY-SA 3.0",
-   "image": "/content/images/gallery/antaragni-dance.jpg",
-   "alt": "A classical dancer balancing on a stage platform while two dancers perform behind him"
+   "id": "campus-open-air-theatre",
+   "title": "Open Air Theatre",
+   "shape": "wide",
+   "image": "/content/images/gallery/campus-open-air-theatre.webp",
+   "alt": "Curved stone seating facing a covered stage with a painted front, under an evening sky"
+  },
+  {
+   "id": "techkriti-stage",
+   "title": "Evening show",
+   "shape": "wide",
+   "image": "/content/images/gallery/techkriti-stage.jpg",
+   "alt": "A guitarist seen from behind in warm stage light with a music stand beside him",
+   "credit": "Qwsxza123890 · CC BY-SA 4.0"
   },
   {
    "id": "campus-hall-2",
    "title": "Peacocks of Hall 2",
-   "category": "Campus",
-   "credit": "Vaibhav.jndl · CC BY-SA 4.0",
+   "shape": "wide",
    "image": "/content/images/gallery/campus-hall-2.jpg",
-   "alt": "Two peacocks on a green lawn in front of a red-brick hall of residence"
+   "alt": "Two peacocks on a green lawn in front of a red-brick hall of residence",
+   "credit": "Vaibhav.jndl · CC BY-SA 4.0",
+   "focus": "50% 62%"
+  },
+  {
+   "id": "campus-sac-dusk",
+   "title": "Activity Centre, dusk",
+   "shape": "wide",
+   "image": "/content/images/gallery/campus-sac-dusk.webp",
+   "alt": "The lit sign of the Students’ Activity Centre at dusk, with its tower behind and motorbikes parked in front",
+   "focus": "50% 60%"
+  },
+  {
+   "id": "campus-kadim-diwan",
+   "title": "Flower beds",
+   "shape": "wide",
+   "image": "/content/images/gallery/campus-kadim-diwan.webp",
+   "alt": "A stepped, tiled fountain between beds of yellow, white and red flowers in front of the H. R. Kadim Diwan Building"
+  },
+  {
+   "id": "antaragni-floor-art",
+   "title": "Colour on the floor",
+   "shape": "wide",
+   "image": "/content/images/gallery/antaragni-floor-art.jpg",
+   "alt": "A large painted face on a floor with an artist at work beside it",
+   "credit": "Vineethkuruvath · CC BY-SA 3.0"
   },
   {
    "id": "techkriti-aeromodelling",
    "title": "Take-off",
-   "category": "Festivals",
-   "credit": "Qwsxza123890 · CC BY-SA 4.0",
+   "shape": "wide",
    "image": "/content/images/gallery/techkriti-aeromodelling.jpg",
-   "alt": "A participant holding a model aeroplane overhead on a green field while a teammate holds the remote controller"
+   "alt": "A participant holding a model aeroplane overhead on a green field while a teammate holds the remote controller",
+   "credit": "Qwsxza123890 · CC BY-SA 4.0"
   },
   {
-   "id": "halls",
-   "title": "A home on campus",
-   "category": "Campus",
-   "credit": "IIT Kanpur · Campus life",
-   "image": "/content/images/gallery/halls.jpg",
-   "alt": "A hall of residence at IIT Kanpur, built in red brick with green balconies"
+   "id": "campus-lecture-complex",
+   "title": "Between lectures",
+   "shape": "wide",
+   "image": "/content/images/gallery/campus-lecture-complex.webp",
+   "alt": "Rows of parked bicycles along the path to the Lecture Hall Complex",
+   "focus": "50% 90%"
   },
   {
-   "id": "techkriti-robotics",
-   "title": "Robots at work",
-   "category": "Festivals",
-   "credit": "Qwsxza123890 · CC BY-SA 4.0",
-   "image": "/content/images/gallery/techkriti-robotics.jpg",
-   "alt": "A small wheeled robot crossing a wooden ramp over water while a hand steadies it"
+   "id": "campus-from-above",
+   "title": "From above",
+   "shape": "wide",
+   "image": "/content/images/gallery/campus-from-above.webp",
+   "alt": "Red-brick buildings, lawns and trees on campus seen from above, with a playing field behind"
   },
   {
-   "id": "sports",
-   "title": "Room to move",
-   "category": "Sports",
-   "credit": "IIT Kanpur · Campus life",
-   "image": "/content/images/gallery/sports.jpg",
-   "alt": "Players in a muddy football match on a campus ground"
+   "id": "campus-sac-tower",
+   "title": "Tower in bloom",
+   "shape": "tall",
+   "image": "/content/images/gallery/campus-sac-tower.webp",
+   "alt": "The Students’ Activity Centre tower framed by red gulmohar and yellow amaltas flowers"
   },
   {
-   "id": "campus-computer-centre",
-   "title": "Bougainvillea season",
-   "category": "Campus",
-   "credit": "Dr Vinamra · CC BY-SA 4.0",
-   "image": "/content/images/gallery/campus-computer-centre.jpg",
-   "alt": "Pink bougainvillea flowers in front of the red-brick Computer Centre"
+   "id": "campus-red-building",
+   "title": "Passing by",
+   "shape": "tall",
+   "image": "/content/images/gallery/campus-red-building.webp",
+   "alt": "A red-brick campus building with a cyclist and motorcyclists passing in front",
+   "focus": "50% 80%"
+  },
+  {
+   "id": "campus-library-tricolour",
+   "title": "Library, lit up",
+   "shape": "tall",
+   "image": "/content/images/gallery/campus-library-tricolour.webp",
+   "alt": "The P. K. Kelkar Library lit in red, white, green and blue at night, reflected in the pool",
+   "focus": "50% 40%"
+  },
+  {
+   "id": "sports-pool-night",
+   "title": "Pool at night",
+   "shape": "tall",
+   "image": "/content/images/gallery/sports-pool-night.webp",
+   "alt": "A swimming pool at night with floodlights and a line of coloured flags reflected in the water",
+   "focus": "50% 45%"
+  },
+  {
+   "id": "campus-fire-stairs",
+   "title": "Flight after flight",
+   "shape": "tall",
+   "image": "/content/images/gallery/campus-fire-stairs.webp",
+   "alt": "An outdoor staircase zigzagging up an orange building under a clear blue sky"
+  },
+  {
+   "id": "campus-stairwell",
+   "title": "Stairwell",
+   "shape": "tall",
+   "image": "/content/images/gallery/campus-stairwell.webp",
+   "alt": "A spiral staircase rising between brick walls at night, with students standing at its foot",
+   "focus": "50% 80%"
+  },
+  {
+   "id": "campus-sandstone",
+   "title": "Red and blue",
+   "shape": "tall",
+   "image": "/content/images/gallery/campus-sandstone.webp",
+   "alt": "The corner of a building with red stone upper floors and a glass ground floor, seen from below",
+   "focus": "50% 30%"
+  },
+  {
+   "id": "campus-evening-sky",
+   "title": "Evening sky",
+   "shape": "tall",
+   "image": "/content/images/gallery/campus-evening-sky.webp",
+   "alt": "A dark building outlined against a pink and orange sunset",
+   "focus": "60% 55%"
   }
  ]
 }

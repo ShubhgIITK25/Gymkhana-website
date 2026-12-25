@@ -9,8 +9,8 @@
    "category": "Culture",
    "status": "Annual festival",
    "description": "Music, dance, theatre and literary expression come together at IIT Kanpur\u2019s cultural festival. Explore the official edition for performances, competitions and festival memories.",
-   "image": "/content/images/gallery/antaragni-dance.jpg",
-   "imageAlt": "A classical dancer performing on the Antaragni stage",
+   "image": "/content/images/gallery/antaragni-concert.jpg",
+   "imageAlt": "A night concert at Antaragni, with a large crowd in front of a floodlit stage",
    "date": "2026 edition: 29 October \u2013 1 November (past)",
    "href": "https://antaragni.in/",
    "linkLabel": "Discover Antaragni",
@@ -19,7 +19,7 @@
    "logo": "/content/images/logos/antaragni.svg",
    "logoBg": "#f7ede1",
    "credit": "Vineethkuruvath \u00b7 CC BY-SA 3.0",
-   "creditHref": "https://commons.wikimedia.org/wiki/File:Indian_IITK.JPG"
+   "creditHref": "https://commons.wikimedia.org/wiki/File:POTF_IITK.JPG"
   },
   {
    "id": "techkriti",
@@ -27,8 +27,8 @@
    "category": "Technology",
    "status": "Annual festival",
    "description": "A meeting place for technical ideas and entrepreneurship: competitions, hackathons, workshops and conversations with people building what comes next.",
-   "image": "/content/images/gallery/techkriti-aeromodelling.jpg",
-   "imageAlt": "A participant holding a model aeroplane overhead at Techkriti",
+   "image": "/content/images/gallery/techkriti-junkyard-wars.jpg",
+   "imageAlt": "A student riding a homemade motorised tricycle past tyres at Techkriti while a crowd watches",
    "date": "2027 edition announced; consult organizer for dates",
    "href": "https://techkriti.org/",
    "linkLabel": "Discover Techkriti",
@@ -36,8 +36,8 @@
    "sourceLabel": "Techkriti organizers",
    "logo": "/content/images/logos/techkriti.svg",
    "logoBg": "#14213d",
-   "credit": "Qwsxza123890 \u00b7 CC BY-SA 4.0",
-   "creditHref": "https://commons.wikimedia.org/wiki/File:Take_Off_Techkriti.JPG"
+   "credit": "Techkriti organisers \u00b7 CC BY-SA 3.0",
+   "creditHref": "https://commons.wikimedia.org/wiki/File:Junkyard_Wars.jpg"
   },
   {
    "id": "udghosh",
@@ -48,8 +48,8 @@
    "image": "/content/images/gallery/sports.jpg",
    "imageAlt": "Players in a football match on a campus ground",
    "date": "Next edition dates not verified",
-   "href": "https://iitk.ac.in/students-gymkhana",
-   "linkLabel": "View the institute\u2019s festival guide",
+   "href": "https://udghosh.org.in/",
+   "linkLabel": "Discover Udghosh",
    "source": "https://spo.iitk.ac.in/about",
    "sourceLabel": "IITK Students\u2019 Placement Office",
    "logo": "/content/images/logos/udghosh.png",

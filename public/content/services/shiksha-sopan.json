@@ -1,0 +1,60 @@
+{
+  "short": "Shiksha Sopan",
+  "title": "Shiksha Sopan",
+  "description": "A registered NGO based at IIT Kanpur that teaches science to children from low-income families, mostly in Classes 6 to 12.",
+  "checked": "25 December 2026",
+  "source": "the Dean of Resources and Alumni page on Shiksha Sopan",
+  "sections": [
+    {
+      "id": "what",
+      "heading": "What it does",
+      "text": ["Its three ideas are education, values and self-reliance. It teaches in Hindi, so that every child can follow."],
+      "list": [
+        "Works with government schools in Kanpur Nagar, Kanpur Dehat, Fatehpur, Orai, Kannauj and nearby districts",
+        "Improves school laboratories and teaches by experiment",
+        "Holds regular science and mathematics classes",
+        "Trains teachers through its First Sunday Club"
+      ]
+    },
+    {
+      "id": "reach",
+      "heading": "In numbers",
+      "list": [
+        "Nearly 10,000 students reached in two years",
+        "More than 150 teachers reached in the same time"
+      ]
+    },
+    {
+      "id": "vigyanalaya",
+      "heading": "Vigyanalaya, the science lab",
+      "text": [
+        "This laboratory at Opportunity School, on campus, opened on 20 April 2024. It was a project of Prof. H. C. Verma and the late Prof. Sameer Khandekar.",
+        "Children from Class 5 upwards use it to test food for nutrients, separate materials, measure heat, and find acids and bases with natural indicators."
+      ]
+    },
+    {
+      "id": "year",
+      "heading": "Some highlights of 2024",
+      "list": [
+        "Vigyateet, a summer camp of science experiments, in May and June",
+        "A national workshop for physics teachers",
+        "Science shows in Varanasi and in schools around Kanpur",
+        "NAEST, a national test of experimental skill, in September",
+        "Coaching for the JAM and NGPE science exams"
+      ]
+    },
+    {
+      "id": "help",
+      "heading": "Teach or help",
+      "text": ["Student volunteers also teach children on campus through Prayas."],
+      "links": [
+        {
+          "title": "Prayas",
+          "text": "Free teaching for children in and around campus.",
+          "href": "/cells/cwc/prayas",
+          "label": "About Prayas"
+        }
+      ]
+    }
+  ]
+}

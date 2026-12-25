@@ -1,0 +1,100 @@
+{
+  "short": "Computer Centre",
+  "title": "Wi-Fi, email and computing",
+  "description": "How to get online, use your institute email and connect from outside campus. The Computer Centre is open 24 hours a day, all year.",
+  "checked": "25 December 2026",
+  "source": "the Computer Centre pages",
+  "sections": [
+    {
+      "id": "wifi",
+      "heading": "Wi-Fi",
+      "list": [
+        "Connect to “iitk-sec”. For faster 5 GHz only, use “iitk-sec(Highspeed-5GHz)”.",
+        "Sign in with your Single Sign-On (SSO) username and password.",
+        "At another university with eduroam, sign in there with your IITK ID and password."
+      ]
+    },
+    {
+      "id": "guest",
+      "heading": "Guest Wi-Fi",
+      "steps": [
+        "Connect to “iitk-guest”.",
+        "Open a browser and go to any website. A login page appears.",
+        "Register with your mobile number to get a one-time password by SMS.",
+        "Enter it, and keep the tab open."
+      ],
+      "note": "One password works for ten days, on up to three devices."
+    },
+    {
+      "id": "lan",
+      "heading": "Wired internet in your room",
+      "steps": [
+        "Look up the IP address for your room on the Computer Centre’s hostel IP list, or ask the network group.",
+        "Enter that address in your computer’s network settings.",
+        "If it does not work, check with your neighbours. If the whole block is down, the switch has failed.",
+        "Report the fault to the network group with your room and mobile number."
+      ]
+    },
+    {
+      "id": "vpn",
+      "heading": "From outside campus",
+      "text": [
+        "Use the institute’s VPN to reach the campus network and the library’s journals. It runs on the FortiClient app, for Windows, Linux, Mac and Android. The network group can help you set it up."
+      ]
+    },
+    {
+      "id": "email",
+      "heading": "Institute email",
+      "list": [
+        "Your address ends in @iitk.ac.in and comes with your account.",
+        "Students get 5 GB of space. If you go over, you lose access until it is sorted out.",
+        "You can send up to 25 MB and receive up to 16 MB in one email.",
+        "Deleted mail can be recovered if you ask within two weeks."
+      ],
+      "links": [
+        {
+          "title": "Institute email and webmail",
+          "text": "Addresses to sign in at, phone setup and two-factor sign-in.",
+          "href": "/services/webmail",
+          "label": "Set up your mail"
+        }
+      ]
+    },
+    {
+      "id": "help",
+      "heading": "Get help",
+      "contacts": [
+        {
+          "name": "Network group",
+          "detail": "9 AM to 5 PM on working days, with limited help at other times. You can also log a complaint in Pingala.",
+          "phones": [
+            "0512-259-7371",
+            "0512-259-6643"
+          ]
+        },
+        {
+          "name": "Email problems",
+          "phones": [
+            "0512-259-6050"
+          ],
+          "emails": [
+            "mailhelp@iitk.ac.in"
+          ]
+        },
+        {
+          "name": "Recovering deleted mail",
+          "phones": [
+            "0512-259-7446"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rules",
+      "heading": "Fair use",
+      "text": [
+        "The network is open for study and research, with a firewall between campus and the internet. Some sites, including pornography, are blocked. Misusing the computing facilities can lead to disciplinary action."
+      ]
+    }
+  ]
+}
