@@ -8,18 +8,17 @@
 .rules-text { max-inline-size: 130ch; line-height: 1.65; overflow-wrap: break-word; }
 .rules-text p { margin: 0 0 .75rem; }
 .rules-anchor, .rules-list li { scroll-margin-top: 6rem; }
-.rules-text h2 { font-size: clamp(1.5rem, 2.6vw, 2.2rem); line-height: 1.15; margin: 3rem 0 1rem; }
+.rules-text h2 { margin: 3rem 0 1rem; }
 .rules-text > .rules-anchor:first-child > h2 { margin-top: 0; }
-.rules-text h2 small { display: block; font: 600 1rem/1.6 var(--text); color: var(--c-muted); }
-.rules-text h3 { font-size: 1.2rem; margin: 1.75rem 0 .6rem; }
+.rules-text h2 small { display: block; color: var(--c-muted); }
+.rules-text h3 { margin: 1.75rem 0 .6rem; }
 .rules-clause[data-level="1"], .rules-clause[data-level="2"], .rules-clause[data-level="3"] { position: relative; padding-inline-start: 2.25rem; }
 .rules-clause > span { position: absolute; inset-inline-start: 0; }
 .rules-clause[data-level="2"] { margin-inline-start: 2.25rem; }
 .rules-clause[data-level="3"] { margin-inline-start: 2.25rem; }
 .rules-list { margin: 1.5rem 0 0; padding: 0; list-style: none; }
 .rules-list li { display: grid; grid-template-columns: 2.75rem minmax(0, 1fr); padding-top: .9rem; border-top: 1px solid var(--c-line); }
-.rules-list li > span { font-weight: 650; }
-.rules-source { margin-top: 3rem !important; color: var(--c-muted); font-size: .95rem; }
+.rules-source { margin-top: 3rem !important; color: var(--c-muted); }
 .rules-source a { text-decoration: underline; text-underline-offset: .2em; }
 @media (max-width: 900px) { .rules-layout { grid-template-columns: minmax(0, 1fr); } .rules-contents { position: static; } .rules-contents ul { max-block-size: 16rem; } }
 /* Documents converted from PDF */
@@ -28,8 +27,10 @@
 .doc-clause[data-level="1"] { margin-inline-start: 2rem; }
 .doc-clause[data-level="2"] { margin-inline-start: 4rem; }
 .doc-clause[data-level="3"] { margin-inline-start: 6rem; }
-.doc-note { color: var(--c-muted); font-size: .85rem; }
-.doc-pre { margin: 0 0 1rem; padding: .75rem 1rem; overflow-x: auto; border: 1px solid var(--c-line); border-radius: .4rem; font: .8rem/1.6 ui-monospace, monospace; }
+.doc-note { color: var(--c-muted); }
+.doc-pre { margin: 0 0 1rem; padding: .75rem 1rem; overflow-x: auto; border: 1px solid var(--c-line); border-radius: .4rem; }
+.doc-pre p { position: relative; margin: 0; block-size: 1.6em; }
+.doc-pre span { position: absolute; white-space: pre; }
 @media (max-width: 600px) { .doc-clause[data-level="2"], .doc-clause[data-level="3"] { margin-inline-start: 2rem; } }
 
 /* Printing, also used to make the PDFs in public/documents */

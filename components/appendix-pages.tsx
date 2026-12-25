@@ -66,6 +66,13 @@ export function AppendixTwoPage() {
 type Block = { t: string; x: string; m?: string; l?: number; n?: string[]; b?: string[] };
 type Section = { id: string; label: string; blocks: Block[] };
 
+/** A table that the PDF lines up with spaces. Each piece of text starts at the column it has there, so the site's own font can be used. */
+function Aligned({ text }: { text: string }) {
+  return <div className="doc-pre" tabIndex={0}>{text.split("\n").map((line, row) => <p key={row} style={{ minInlineSize: `${line.trimEnd().length * .6}em` }}>
+    {[...line.matchAll(/\S+(?: \S+)*/g)].map(piece => <span key={piece.index} style={{ insetInlineStart: `${piece.index * .6}em` }}>{piece[0]}{" "}</span>)}
+  </p>)}</div>;
+}
+
 /** Puts the parts that are bold in the source (the constitution marks amendments this way) back in bold. */
 function withBold(text: string, parts: string[] = []) {
   const out: React.ReactNode[] = [];
@@ -89,7 +96,7 @@ function DocumentPage({ page, pdf, title, description, about, sections }: {
       {section.blocks.map((block, index) => <Fragment key={index}>
         {block.n?.map((note, n) => <p key={n} className="doc-note">{note}</p>)}
         {block.t === "h" ? (index === 0 ? <h2>{block.x}</h2> : <h3>{block.x}</h3>)
-          : block.t === "pre" ? <pre className="doc-pre" tabIndex={0}>{block.x}</pre>
+          : block.t === "pre" ? <Aligned text={block.x} />
             : <p className="doc-clause" data-level={block.l ?? 0} data-marker={block.m ? "" : undefined}>{block.m && <span>{block.m} </span>}{withBold(block.x, block.b)}</p>}
       </Fragment>)}
     </div>)}
