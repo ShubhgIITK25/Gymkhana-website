@@ -57,7 +57,7 @@
 
 /* ───────── Tab bar ───────── */
 .campus-tabs-wrap { position: sticky; top: 62px; z-index: 3; border-block: 1px solid var(--c-line); background: color-mix(in srgb, var(--c-bg) 90%, transparent); backdrop-filter: blur(14px); }
-nav.campus-tabs { position: static; inset: auto; z-index: auto; display: flex; justify-content: flex-start; align-items: center; gap: 6px; max-width: 1560px; margin: 0 auto; padding: 10px var(--edge); overflow-x: auto; transform: none; visibility: visible; background: transparent; box-shadow: none; backdrop-filter: none; font-weight: normal; scrollbar-width: none; }
+nav.campus-tabs { position: static; inset: auto; z-index: auto; display: flex; justify-content: flex-start; align-items: center; gap: 6px; max-width: 1920px; margin: 0 auto; padding: 10px var(--edge); overflow-x: auto; transform: none; visibility: visible; background: transparent; box-shadow: none; backdrop-filter: none; font-weight: normal; scrollbar-width: none; }
 nav.campus-tabs::-webkit-scrollbar { display: none; }
 .campus-tabs a { display: inline-flex; align-items: center; gap: 8px; padding: 9px 16px; border-radius: 999px; color: var(--c-muted); font-size: 14px; font-weight: 600; white-space: nowrap; transition: background-color .2s, color .2s; }
 .campus-tabs a { box-shadow: none; }
@@ -65,7 +65,7 @@ nav.campus-tabs::-webkit-scrollbar { display: none; }
 .campus-tabs a[aria-current="page"] { background: var(--c-deep); color: var(--c-deep-ink); }
 
 /* ───────── Body & section titles ───────── */
-.campus-body { max-width: 1560px; margin-inline: auto; padding: 56px var(--edge) 96px; }
+.campus-body { max-width: 1920px; margin-inline: auto; padding: 56px var(--edge) 96px; }
 .campus-section-title { margin-bottom: 28px; scroll-margin-top: 140px; }
 .campus-section-title h2, .campus-feature-band h2 { margin-top: 10px; font-size: clamp(34px, 3.6vw, 52px); line-height: 1.06; }
 .campus-section-title p { margin-top: 14px; max-width: 70ch; color: var(--c-muted); font-size: 17px; }
@@ -269,7 +269,7 @@ nav.campus-tabs::-webkit-scrollbar { display: none; }
 
 /* ───────── Site footer (home + campus pages) ───────── */
 .site-footer { padding: clamp(48px, 6vw, 80px) var(--edge) 28px; background: #0c2421; color: #e9efe9; }
-.site-footer-grid { display: grid; grid-template-columns: 1.6fr repeat(3, 1fr); gap: 40px; max-width: 1560px; margin: 0 auto; }
+.site-footer-grid { display: grid; grid-template-columns: 1.6fr repeat(3, 1fr); gap: 40px; max-width: 1920px; margin: 0 auto; }
 .site-footer-brand { display: inline-flex; align-items: center; gap: 14px; font: 400 30px/1 var(--serif); }
 .site-footer-brand svg { width: 46px; color: #ffd59c; }
 .site-footer-brand small { display: block; margin: 6px 0 0; padding: 0; border: 0; font: 700 10px var(--sans); letter-spacing: .25em; text-transform: uppercase; color: #b9c9c4; }
@@ -282,7 +282,7 @@ nav.campus-tabs::-webkit-scrollbar { display: none; }
 .site-footer-col a:hover { padding-left: 4px; }
 /* The global nav rules style every <nav>; neutralise them inside the footer. */
 nav.site-footer-col { position: static; display: block; transform: none; visibility: visible; background: none; box-shadow: none; padding: 0; backdrop-filter: none; font-weight: normal; }
-.site-footer-bar { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; max-width: 1560px; margin: 44px auto 0; padding-top: 22px; border-top: 1px solid #ffffff2e; color: #b9c9c4; font-size: 13px; }
+.site-footer-bar { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; max-width: 1920px; margin: 44px auto 0; padding-top: 22px; border-top: 1px solid #ffffff2e; color: #b9c9c4; font-size: 13px; }
 .site-footer-bar small { display: block; margin: 0; padding: 0; border: 0; font-size: 13px; color: inherit; }
 .site-footer-bar a { color: #d6e1dc; font-weight: 600; }
 

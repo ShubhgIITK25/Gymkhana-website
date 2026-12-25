@@ -5,7 +5,7 @@
   --c-shadow: 0 1px 2px #3a1a0a14, 0 12px 28px -14px #3a1a0a30;
   --display: "Anybody", system-ui, sans-serif; --text: "Familjen Grotesk", system-ui, sans-serif;
   --campus-peach: #e99b69;
-  --edge: clamp(1.25rem, 5.2vw, 6rem);
+  --edge: var(--gutter);
   font-family: var(--text); font-size: clamp(1rem, .95rem + .25vw, 1.15rem);
 }
 

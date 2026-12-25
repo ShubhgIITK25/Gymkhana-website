@@ -1,11 +1,11 @@
 /* Constitution appendices */
-.rules-layout { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 8fr); gap: clamp(2rem, 5vw, 5rem); align-items: start; }
+.rules-layout { display: grid; grid-template-columns: minmax(14rem, 19rem) minmax(0, 1fr); gap: clamp(2rem, 4vw, 4rem); align-items: start; }
 .rules-contents { position: sticky; top: 6rem; display: grid; gap: 1.5rem; justify-items: start; }
 .rules-contents .campus-button { margin-top: 0; }
 .rules-contents ul { display: grid; gap: .75rem; margin: 0; padding: 0; list-style: none; max-block-size: calc(100vh - 14rem); overflow-y: auto; }
 .rules-contents li a { color: var(--c-muted); }
 .rules-contents li a:hover { color: var(--c-text); text-decoration: underline; }
-.rules-text { max-inline-size: 72ch; line-height: 1.65; overflow-wrap: break-word; }
+.rules-text { max-inline-size: 130ch; line-height: 1.65; overflow-wrap: break-word; }
 .rules-text p { margin: 0 0 .75rem; }
 .rules-anchor, .rules-list li { scroll-margin-top: 6rem; }
 .rules-text h2 { font-size: clamp(1.5rem, 2.6vw, 2.2rem); line-height: 1.15; margin: 3rem 0 1rem; }
