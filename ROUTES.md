@@ -14,6 +14,10 @@ Campus Life includes searchable events at `/events`, festival profiles at `/fest
 - `/archive` — Past Office Bearers Archive
 - `/elections` — Elections
 - `/constitution` — Constitution
+- `/constitution/full-text` — Gymkhana Constitution
+- `/constitution/statutes` — Statutes of the Institute
+- `/constitution/ordinances` — Ordinances
+- `/constitution/senate-manual` — Senate Manual
 - `/constitution/appendix-1` — Senate Rules and Procedures
 - `/constitution/appendix-2` — Financial Rules and Procedures
 - `/administration` — Faculty Advisors & Administration

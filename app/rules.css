@@ -2,7 +2,7 @@
 .rules-layout { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 8fr); gap: clamp(2rem, 5vw, 5rem); align-items: start; }
 .rules-contents { position: sticky; top: 6rem; display: grid; gap: 1.5rem; justify-items: start; }
 .rules-contents .campus-button { margin-top: 0; }
-.rules-contents ul { display: grid; gap: .75rem; margin: 0; padding: 0; list-style: none; }
+.rules-contents ul { display: grid; gap: .75rem; margin: 0; padding: 0; list-style: none; max-block-size: calc(100vh - 14rem); overflow-y: auto; }
 .rules-contents li a { color: var(--c-muted); }
 .rules-contents li a:hover { color: var(--c-text); text-decoration: underline; }
 .rules-text { max-inline-size: 72ch; line-height: 1.65; overflow-wrap: break-word; }
@@ -21,7 +21,16 @@
 .rules-list li > span { font-weight: 650; }
 .rules-source { margin-top: 3rem !important; color: var(--c-muted); font-size: .95rem; }
 .rules-source a { text-decoration: underline; text-underline-offset: .2em; }
-@media (max-width: 900px) { .rules-layout { grid-template-columns: minmax(0, 1fr); } .rules-contents { position: static; } }
+@media (max-width: 900px) { .rules-layout { grid-template-columns: minmax(0, 1fr); } .rules-contents { position: static; } .rules-contents ul { max-block-size: 16rem; } }
+/* Documents converted from PDF */
+.doc-clause[data-marker] { position: relative; padding-inline-start: 3.25rem; }
+.doc-clause[data-marker] > span { position: absolute; inset-inline-start: 0; }
+.doc-clause[data-level="1"] { margin-inline-start: 2rem; }
+.doc-clause[data-level="2"] { margin-inline-start: 4rem; }
+.doc-clause[data-level="3"] { margin-inline-start: 6rem; }
+.doc-note { color: var(--c-muted); font-size: .85rem; }
+.doc-pre { margin: 0 0 1rem; padding: .75rem 1rem; overflow-x: auto; border: 1px solid var(--c-line); border-radius: .4rem; font: .8rem/1.6 ui-monospace, monospace; }
+@media (max-width: 600px) { .doc-clause[data-level="2"], .doc-clause[data-level="3"] { margin-inline-start: 2rem; } }
 
 /* Printing, also used to make the PDFs in public/documents */
 @media print {

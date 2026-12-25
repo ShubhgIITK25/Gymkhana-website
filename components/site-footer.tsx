@@ -2,7 +2,7 @@ import Link from "next/link";
 
 const columns = [
   { title: "Campus life", links: [["Events", "/events"], ["Fests & flagships", "/fests"], ["Initiatives", "/initiatives"], ["Student guide", "/guide"], ["Gallery", "/gallery"]] },
-  { title: "The Gymkhana", links: [["About", "/about"], ["Councils", "/councils"], ["Students’ Senate", "/senate"], ["Office bearers", "/office-bearers"], ["Constitution", "/constitution"]] },
+  { title: "The Gymkhana", links: [["About", "/about"], ["Councils", "/councils"], ["Students’ Senate", "/senate"], ["Office bearers", "/office-bearers"], ["Rulebooks", "/constitution"]] },
   { title: "Support", links: [["Grievances & feedback", "/grievances"], ["Contact & helplines", "/contact"], ["Web team", "/webteam"]] },
 ] as const;
 

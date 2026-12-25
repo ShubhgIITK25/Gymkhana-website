@@ -106,7 +106,7 @@
       {
         "title": "Constitution of the Students’ Gymkhana",
         "text": "The constitution itself.",
-        "href": "https://www.iitk.ac.in/gymkhana/constitution1.html"
+        "href": "/constitution/full-text"
       },
       {
         "title": "Appendix I: Rules and Procedures of the Students’ Senate",
@@ -120,18 +120,18 @@
       },
       {
         "title": "Statutes of the Institute",
-        "text": "PDF, from the DoSA page.",
-        "href": "https://www.iitk.ac.in/new/data/statutes.pdf"
+        "text": "The Institute’s statutes and their schedules.",
+        "href": "/constitution/statutes"
       },
       {
         "title": "Ordinances",
-        "text": "PDF, from the DoSA page.",
-        "href": "https://www.iitk.ac.in/new/data/ordinances_03.pdf"
+        "text": "Ordinances on academics, students and halls.",
+        "href": "/constitution/ordinances"
       },
       {
         "title": "Senate Manual (Institute Senate)",
-        "text": "PDF from the Dean of Academic Affairs. This is the Institute’s academic Senate, not the Students’ Senate.",
-        "href": "https://www.iitk.ac.in/doaa/data/Senate-Manual.pdf"
+        "text": "Bye-laws and ordinances. This is the Institute’s academic Senate, not the Students’ Senate.",
+        "href": "/constitution/senate-manual"
       }
     ],
     "forms": [
@@ -377,5 +377,26 @@
         "source": "https://iitk.ac.in/badminton"
       }
     ]
-  }
+  },
+  "cosha": {
+    "role": "COSHA supervises and coordinates matters of common interest to all halls of residence.",
+    "source": "https://www.iitk.ac.in/dosa/corrected_CONSTITUTION.pdf",
+    "sourceLabel": "Gymkhana constitution, section 4.08"
+  },
+  "hallsOfResidence": [
+    "Hall 1",
+    "Hall 2",
+    "Hall 3",
+    "Hall 4",
+    "Hall 5",
+    "Hall 6",
+    "Hall 7",
+    "Hall 8",
+    "Hall 9",
+    "Hall 10",
+    "Hall 11",
+    "Hall 12",
+    "Hall 13",
+    "Hall 14"
+  ]
 }

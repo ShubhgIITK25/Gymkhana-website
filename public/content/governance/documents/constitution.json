@@ -1,0 +1,1220 @@
+{
+ "sections": [
+  {
+   "id": "preamble",
+   "label": "Preamble",
+   "blocks": [
+    {
+     "t": "h",
+     "x": "PREAMBLE"
+    },
+    {
+     "t": "p",
+     "x": "For the purpose of"
+    },
+    {
+     "t": "p",
+     "x": "Fostering a corporate life based on equality of status and sound moral judgement;"
+    },
+    {
+     "t": "p",
+     "x": "Developing all round extra-curricular activities to supplement education; and"
+    },
+    {
+     "t": "p",
+     "x": "Advancing the general welfare of our fellow students;"
+    },
+    {
+     "t": "p",
+     "x": "We, the students of Indian Institute of Technology Kanpur resolve to constitute a self governing democratic organization called Students’ Gymkhana and do hereby adopt this Constitution."
+    }
+   ]
+  },
+  {
+   "id": "chapter-i-membership-and-advisory-body",
+   "label": "Chapter I: Membership and advisory body",
+   "blocks": [
+    {
+     "t": "h",
+     "x": "CHAPTER I"
+    },
+    {
+     "t": "h",
+     "x": "MEMBERSHIP AND ADVISORY BODY"
+    },
+    {
+     "t": "p",
+     "x": "All registered students of the Institute shall be members of the Gymkhana and shall constitute its general body.",
+     "m": "1.01"
+    },
+    {
+     "t": "p",
+     "x": "The Director of the Institute shall be the Patron of the Gymkhana.",
+     "m": "1.02"
+    },
+    {
+     "t": "p",
+     "x": "The Patron, from a panel of names suggested by the Students’ Senate, shall appoint the Chief Counsellor, the Games Counsellor, the Cultural Counsellor, the Films Counsellor, the Science & Technology Counsellor and Treasurer of the Gymkhana.",
+     "m": "1.03"
+    },
+    {
+     "t": "p",
+     "x": "The Counsellors shall advise the respective wings of the Gymkhana.",
+     "m": "1.04"
+    },
+    {
+     "t": "p",
+     "x": "All Counsellors, other than the Chief Counsellor, shall be subordinate to the Chief Counsellor in all decision-making powers.",
+     "m": "1.05"
+    }
+   ]
+  },
+  {
+   "id": "chapter-ii-organization-and-organization",
+   "label": "Chapter II: Organization and organizational principles",
+   "blocks": [
+    {
+     "t": "h",
+     "x": "CHAPTER II ORGANIZATION AND ORGANIZATIONAL PRINCIPLES"
+    },
+    {
+     "t": "p",
+     "x": "The Gymkhana shall function through the Students’ Senate and its five Central Executive wings, namely the Presidential Council, the Games Council, the Cultural Council, the Films Council and the Science and Technology Council.",
+     "m": "2.01"
+    },
+    {
+     "t": "p",
+     "x": "The Students’ Senate (hereafter referred to as the Senate) shall be the Central Representative, Legislative and Supervisory body of the students. It shall",
+     "m": "2.02"
+    },
+    {
+     "t": "p",
+     "x": "serve as the main forum of expression of student opinion.",
+     "m": "a."
+    },
+    {
+     "t": "p",
+     "x": "be in continuous touch with the general body, consult the students and act as a feedback system.",
+     "m": "b."
+    },
+    {
+     "t": "p",
+     "x": "act as the central policy making body.",
+     "m": "c."
+    },
+    {
+     "t": "p",
+     "x": "guide and check the functioning of the executive wings of the Gymkhana.",
+     "m": "d."
+    },
+    {
+     "t": "p",
+     "x": "However, it should not interfere in matters of minor importance in order that the free functioning of the executive wings within the general policy framework defined by the Senate is not affected."
+    },
+    {
+     "t": "p",
+     "x": "The Senate shall comprise of:",
+     "m": "2.03"
+    },
+    {
+     "t": "p",
+     "x": "The executives, namely the President, the General Secretary Games, the General Secretary Cultural, the General Secretary Films and the General Secretary Science & Technology;",
+     "m": "a."
+    },
+    {
+     "t": "p",
+     "x": "Senators representing every undergraduate batch/year, 2-Yr. M.Sc. and post-graduate students and Girls Hostel representative (in case no Senator has been otherwise elected from Girls Hostel).",
+     "m": "b."
+    },
+    {
+     "t": "p",
+     "x": "The President, shall be the Chief executives of the Gymkhana. He shall be the Chairman of the Presidential Council and shall supervise and coordinate the general affairs of the general body.",
+     "m": "2.04"
+    },
+    {
+     "t": "p",
+     "x": "The General Secretary Games, shall be the Chairman of the Games Council and shall supervise and coordinate all activities of Games and Sports.",
+     "m": "2.05"
+    },
+    {
+     "t": "p",
+     "x": "The General Secretary Cultural, shall be the Chairman of the Cultural Council and shall supervise and coordinate all Cultural activities.",
+     "m": "2.06"
+    },
+    {
+     "t": "p",
+     "x": "The General Secretary Films, shall be the Chairman of the Films Council and shall supervise and coordinate all cultural activities.",
+     "m": "2.07"
+    },
+    {
+     "t": "p",
+     "x": "The General Secretary Science & Technology shall be the Chairman of the Science & Technology Council and shall supervise and coordinate all scientific and technological activities.",
+     "m": "2.08"
+    },
+    {
+     "t": "p",
+     "x": "The Senate meetings shall be convened and presided over by the convener of the Senate. He shall direct the appropriate persons for the successful implementation of the decisions of the Senate of the Students’ Gymkhana.",
+     "m": "2.09"
+    },
+    {
+     "t": "p",
+     "x": "The Parliamentarian of the Senate shall advise the Senate on Constitutional and procedural matters. His interpretation, on the floor of the Senate of the constitution and the rules and procedure shall be final.",
+     "m": "2.10"
+    },
+    {
+     "t": "p",
+     "x": "In all the decision making bodies of the Gymkhana, at all levels, the organizational principles shall be democratic.",
+     "m": "2.11"
+    },
+    {
+     "t": "p",
+     "x": "2.12"
+    },
+    {
+     "t": "p",
+     "x": "In matters of general interest of the students, the executive councils/committees of the Gymkhana shall be subordinate to the Students’ Senate, and there Students’ Senate shall be subordinate to the General body.",
+     "m": "a."
+    },
+    {
+     "t": "p",
+     "x": "The general interest of the students shall be placed above the interest of any individual student.",
+     "m": "b."
+    },
+    {
+     "t": "p",
+     "x": "Majority decisions shall be binding on all. Persons holding different views, shall have the right to committee and report directly to all higher bodies upto and including the general body (as in 2.11) but the decisions taken shall be executed until and unless the higher bodies undo them.",
+     "m": "2.13"
+    },
+    {
+     "t": "p",
+     "x": "The President or Convener shall refer the matter to the general body if so requested by at least 1/3rd of the total strength of Senate.",
+     "m": "2.14"
+    },
+    {
+     "t": "p",
+     "x": "In case where some decision of the Senate has been passed with a large majority and substantial minority, (more than 1/3rd of the Senators present voted against it) the President or the Convener of the Senate may refer the matter to the general body. The Senate in such an event shall not be able to table a no confidence motion against him.",
+     "m": "2.15"
+    },
+    {
+     "t": "p",
+     "x": "The President as the Chief Executive of the Gymkhana shall have the power to requisition a meeting of any executive council or senate standing or sub-committees. He can attend meetings of all councils/committees of the senate except the Finance Committee, the rules of Procedures Committee and the Steering Committee; as a full-fledged member and over-rule any decisions taken by them. In the event of the President doing so, he shall be obliged, if requested by the concerned body, to requisition a meeting of the Senate and place his decision before it.",
+     "m": "2.16"
+    },
+    {
+     "t": "p",
+     "x": "The Convener of the Senate may requisition and attend as full-fledged member meetings of all the standing and ad-hoc committees of the Senate.",
+     "m": "2.17"
+    },
+    {
+     "t": "p",
+     "x": "During summer and winter vacations, when many of the Senators are not present, the vacation senate (consisting of all Senators present in Campus) shall normally discuss matters of urgent importance. Other matters if discussed shall require endorsement by the full Senate when it meets next.",
+     "m": "2.18"
+    },
+    {
+     "t": "p",
+     "x": "In the handing over session which shall be jointly attended by the members of both the outgoing and incoming senate as full-fledged members, the President and General Secretaries for Games, Cultural, Films, Science & Technology and the Convener of the outgoing Senate shall handover the charge to the same of the next senate respectively in writing under the supervision of the Convener of the new Senate. The annual Gymkhana report, which shall consist of reports of all executives and committees, shall be presented in writing before the House for comments.",
+     "m": "2.19"
+    },
+    {
+     "t": "p",
+     "x": "2.20"
+    },
+    {
+     "t": "p",
+     "x": "Every Senator is expected to intimate to the Convener the reasons for his inability to attend meeting and take permission prior to the meeting for absenting himself. If a senator is absent without permission from two consecutive or non-consecutive senate meetings, the convener shall issue a warning to that senator. Thereafter, if a senator is absent without prior permission from two more meetings, he shall cease to be a senator. A Senate entering the meeting twenty minutes after it is called to order by the convener shall be considered to be absent for the purpose of his article.",
+     "m": "a."
+    },
+    {
+     "t": "p",
+     "x": "Every Executive should intimate the Convener the reasons for his inability to attend the meeting and should take a prior permission for his absence in the meeting. If an Executive is absent without prior permission for two consecutive or non-consecutive senate meetings the Convener shall issue a show cause notice to the concerned executive. Thereafter if an executive fails to provide a satisfactory explanation or is absent without prior permission, warning shall be issued by the Convener. As a result of unsatisfactory explanation to the senate (according to the 2/3rd of the total house) or further absence without prior permission, he shall cease to hold his post. An executive entering the meeting twenty minutes after the convener calls it to order shall be considered to be absent for the purpose of this article",
+     "m": "b.",
+     "b": [
+      "An executive",
+      "entering the meeting twenty minutes after the convener calls it to",
+      "order shall be considered to be absent for the purpose of this",
+      "article"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chapter-iii-elections",
+   "label": "Chapter III: Elections",
+   "blocks": [
+    {
+     "t": "h",
+     "x": "CHAPTER III"
+    },
+    {
+     "t": "h",
+     "x": "ELECTIONS"
+    },
+    {
+     "t": "p",
+     "x": "Elections shall be conducted by the Chief Election Officer to be appointed by the Senate. He shall propose the names of members of the Election Council for ratification by the Senate.",
+     "m": "3.01"
+    },
+    {
+     "t": "p",
+     "x": "Annual Gymkhana Election shall normally be held around 20th of January every year. However, under exceptional situations, annual elections can be postponed for a maximum period of one month.",
+     "m": "3.02"
+    },
+    {
+     "t": "p",
+     "x": "The President and General Secretaries of Games, Cultural, Films and Science & Technology respectively shall be elected from the General Body on the basis of one single transferable preferential voting system i.e. if there are n candidates, votes shall be required to give (n-1) preferences.",
+     "m": "3.03"
+    },
+    {
+     "t": "p",
+     "x": "Counting shall be done in successive round. In the first round first preference votes only shall be counted and the candidate with the least first preference votes shall be declared unsuccessful. In the next round, second performance votes of the un-successful candidates shall be added to the first preference count of continuing candidates and again the candidate with the lowest tally shall be declared unsuccessful. This procedure shall be repeated until all but one candidate, who shall be declared successful, secures 50 percent of the total valid votes cast."
+    },
+    {
+     "t": "p",
+     "x": "a. Senators who shall continue till the senate hands over charge, shall be elected from the students of:",
+     "m": "3.04"
+    },
+    {
+     "t": "p",
+     "x": "Each UG Year other than the final year.",
+     "m": "i.",
+     "l": 1
+    },
+    {
+     "t": "p",
+     "x": "ii. M.Tech.+ M.B.A. + Other Equivalent Masters programs",
+     "l": 1,
+     "b": [
+      "+ M.B.A. + Other Equivalent Masters programs"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Students other than those in the final semester.",
+     "l": 2
+    },
+    {
+     "t": "p",
+     "x": "iii. Ph.D. students",
+     "l": 1
+    },
+    {
+     "t": "p",
+     "x": "2 Yr. M.Sc. students.",
+     "m": "iv.",
+     "l": 1
+    },
+    {
+     "t": "p",
+     "x": "Senators who shall officiate till July only, shall be elected from the Students of",
+     "m": "b."
+    },
+    {
+     "t": "p",
+     "x": "Final Year of UG vi. Final Semester of M.Tech. + M.B.A.+ Other Equivalent",
+     "m": "v.",
+     "l": 1,
+     "b": [
+      "+ M.B.A.+ Other Equivalent"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Masters Programs.",
+     "l": 2,
+     "b": [
+      "Masters Programs."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A bi-election will take place for a Senator from the outgoing batch of UG in August.",
+     "b": [
+      "A bi-election will take place for a Senator from the outgoing batch of UG",
+      "in August."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The number of senators in each group shall be at the rate of one senator over eighty (hundred) students approximated to the nearest non-zero integer.",
+     "b": [
+      "(hundred)"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Mid-term elections shall be held in the month of August for Senators from the",
+     "m": "3.05"
+    },
+    {
+     "t": "p",
+     "x": "First year UG ii. First Semester M.Tech.+ M.B.A. + Other Equivalent Masters programs",
+     "m": "i.",
+     "b": [
+      "+ M.B.A. + Other Equivalent Masters",
+      "programs"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The ratio of Senators to each group will remain as in Article 3.04"
+    },
+    {
+     "t": "p",
+     "x": "Senators shall be elected on the basis of a preferential voting system. Each voter shall have three preferences to be cast in favour of different candidates, the preference vote carrying 5 points the second preference vote carrying 3 points and the third preference vote 1 point.",
+     "m": "3.06"
+    },
+    {
+     "t": "p",
+     "x": "Senators for each class will be declared elected in the following way. The names of Senators will be listed according to first preference points. If the requisite number of candidates got more than 340 first preference points. The requisite number of candidates in order points obtained will be elected. If otherwise, those getting above 340 points will be elected and the rest will be listed again according to first and second preference points and candidates getting above 500 points will be considered for election in order of points obtained. If the requisite number of candidates are still not elected the rest of the senators will be elected on the basis of combined first, second and third preference points.",
+     "m": "3.07",
+     "b": [
+      "340",
+      "340",
+      "500"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The Convener and the Parliamentarian of the Senate will be elected from among the non-executive members of the Senate through an interactive process, wherein, in successive round of voting the candidate with least number of votes, shall be eliminated until",
+     "m": "3.08"
+    },
+    {
+     "t": "p",
+     "x": "Either a candidate gets more than 50 percent votes of those present and voting and is declared elected: or",
+     "m": "a."
+    },
+    {
+     "t": "p",
+     "x": "All, but one candidate who shall be declared elected, gets eliminated.",
+     "m": "b."
+    },
+    {
+     "t": "p",
+     "x": "The convener and parliamentarian of outgoing senate will conduct the election for convener of new senate.",
+     "l": 1,
+     "b": [
+      "The convener and parliamentarian of outgoing senate will conduct",
+      "the election for convener of new senate."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "a. For the post of all Gymkhana Executives, the candidate should have a guaranteed stay in the institute (going by registration record) from the date of election to March 1 of the following year. However, under exceptional circumstances, the senate may relax the criteria",
+     "m": "3.09",
+     "b": [
+      "For the post of all Gymkhana Executives, the candidate should",
+      "have a guaranteed stay in the institute (going by registration",
+      "record) from the date of election to March 1 of the following year.",
+      "However, under exceptional circumstances, the senate may relax",
+      "the criteria"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "For the Senate posts of Convener, Students’ Senate, Parliamentarian and Convener, Finance Committee, the candidates contesting should have a guaranteed stay in the Senate from the date of election to December 1 of that year.",
+     "m": "b."
+    },
+    {
+     "t": "p",
+     "x": "A Student who has been placed on Academic Probation or warning by the SUGC shall not be allowed to stand for any elected post of the Gymkhana.",
+     "m": "c.",
+     "b": [
+      "or warning"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "If a person holding and elected/nominated post of the Gymkhana is put under academic probation or warning during his tenure he will cease to be a Gymkhana representative. Fresh elections will be held thereafter in accordance with article 3.10 of the constitution.",
+     "m": "d.",
+     "b": [
+      "or warning"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "In case any post of Students’ Senate falls vacant in the middle of the Senate’s term, by-elections will be called by the Senate for the post.",
+     "m": "3.10"
+    },
+    {
+     "t": "p",
+     "x": "Norms and modalities regarding the elections are to be fixed by the Elections Council, which can be challenged only in the Senate.",
+     "m": "3.11"
+    },
+    {
+     "t": "p",
+     "x": "In case, no senator is elected from GH, the GH representative election should be held just after/ or during the general election and the same election council should conduct it.",
+     "m": "3.12",
+     "b": [
+      "3.12 In case, no senator is elected from GH, the GH representative election",
+      "should be held just after/ or during the general election and the same",
+      "election council should conduct it."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Charge shall be handed over to the next senate around 1st March. However, under exceptional circumstances, it can be postponed for a period of two weeks.",
+     "m": "3.13",
+     "b": [
+      "3.13 Charge shall be handed over to the next senate around 1",
+      "st",
+      "March.",
+      "However, under exceptional circumstances, it can be postponed for a",
+      "period of two weeks."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chapter-iv-standing-committees-of-the-st",
+   "label": "Chapter IV: Standing committees of the Students’ Senate",
+   "blocks": [
+    {
+     "t": "h",
+     "x": "CHAPTER IV"
+    },
+    {
+     "t": "h",
+     "x": "STANDING COMMITTEES OF THE STUDENTS’ SENATE"
+    },
+    {
+     "t": "p",
+     "x": "The Senate shall discharge its responsibilities mainly through itself and its Standing Committees. Selected discussions (e.g. finance, academics, hostel affairs of common interests) may be undertaken by the committees, though they may look into other issues and problems as and when directed by the Senate.",
+     "m": "4.01"
+    },
+    {
+     "t": "p",
+     "x": "The Senate shall have the following standing committees:",
+     "m": "4.02"
+    },
+    {
+     "t": "p",
+     "x": "The Emergency Committee",
+     "m": "a."
+    },
+    {
+     "t": "p",
+     "x": "The Finance Committee",
+     "m": "b."
+    },
+    {
+     "t": "p",
+     "x": "The Steering Committee",
+     "m": "c."
+    },
+    {
+     "t": "p",
+     "x": "The Rules and Procedures Committee",
+     "m": "d."
+    },
+    {
+     "t": "p",
+     "x": "The Nominations Committee",
+     "m": "e."
+    },
+    {
+     "t": "p",
+     "x": "The Committee of Students for Hostel Affairs (COSHA)",
+     "m": "f."
+    },
+    {
+     "t": "p",
+     "x": "The Undergraduate Students’ Academic Affairs Committee (UGSAAC)",
+     "m": "g."
+    },
+    {
+     "t": "p",
+     "x": "The Postgraduate Students’ Academic Affairs Committee (PGSAAC)",
+     "m": "h."
+    },
+    {
+     "t": "p",
+     "x": "The Students’ Placement Council",
+     "m": "i.",
+     "b": [
+      "The Students’ Placement Council"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Emergency Committee (EC)",
+     "m": "4.03"
+    },
+    {
+     "t": "p",
+     "x": "The Primary aim of the Emergency Committee is to represent the Senate in urgent situations since the Senate meetings cannot be called at a very short notice.",
+     "m": "a."
+    },
+    {
+     "t": "p",
+     "x": "The Emergency Committee shall consist of the President, Convener of the Senate, one Senator from every undergraduate year/batch, three Senators from Postgraduate students, one Senator from 2-yr. M.Sc. and the Senator/representative from Girls Hostel.",
+     "m": "b."
+    },
+    {
+     "t": "p",
+     "x": "The President shall be the ex-officio Chairman of the Emergency Committee.",
+     "m": "c."
+    },
+    {
+     "t": "p",
+     "x": "In case an emergency arises, the President shall requisition a meeting of the Senate without delay from the Convener of the Senate. If it is possible to convene the meeting of the senate within the desired time the emergency meeting shall be discussed by the full Senate, otherwise the Emergency Committee shall carry on with the matter till the Senate meets next.",
+     "m": "d."
+    },
+    {
+     "t": "p",
+     "x": "Emergency Committee motions shall require the support of at least half of its total strength.",
+     "m": "e."
+    },
+    {
+     "t": "p",
+     "x": "Finance Committee (FC)",
+     "m": "4.04"
+    },
+    {
+     "t": "p",
+     "x": "The Primary aim of the Finance Committee is to manage the finances of the Students’ Gymkhana, and it shall control and supervise the expenditures incurred by the executive wings of the Gymkhana. It shall report to the Senate of Finances and Accounts periodically, as prescribed by the Senate.",
+     "m": "a."
+    },
+    {
+     "t": "p",
+     "x": "It consist of three members including its Convener, who shall be elected by the Senate.",
+     "m": "b.",
+     "b": [
+      "three"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Steering Committee",
+     "m": "4.05"
+    },
+    {
+     "t": "p",
+     "x": "The Steering Committee shall coordinate and assist the Convener in steering senate session’s meetings. It shall be responsible for publishing minutes of the Senate sessions/meetings.",
+     "m": "a."
+    },
+    {
+     "t": "p",
+     "x": "It shall consist of the Convener of the Senate, who shall be its ex-officio convener, and one UG Senator and one PG Senator.",
+     "m": "b."
+    },
+    {
+     "t": "p",
+     "x": "Rules and Procedures Committee",
+     "m": "4.06"
+    },
+    {
+     "t": "p",
+     "x": "The Rules of Procedures Committee shall be responsible for interpretting and updating the Gymkhana Constitution and Rules of Procedures of the Senate as and when required.",
+     "m": "a."
+    },
+    {
+     "t": "p",
+     "x": "It shall consist of the Parliamentarian, elected by the Senate from among Senators, and one UG senator and one PG senator",
+     "m": "b.",
+     "b": [
+      "It shall consist of the Parliamentarian, elected by the Senate from",
+      "among Senators, and one UG senator and one PG senator"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The Parliamentarian shall be the ex-officio Convener of the Rules of Procedures Committee.",
+     "m": "c."
+    },
+    {
+     "t": "p",
+     "x": "Nominations Committee (NC)",
+     "m": "4.07"
+    },
+    {
+     "t": "p",
+     "x": "The Nominations Committee shall nominate students’ representatives to the various institute bodies. It can call for an explanation, in case the nominee (s) is (are) not found suitable for the assigned task. All its nominations/actions are to be ratified by the Senate.",
+     "m": "a."
+    },
+    {
+     "t": "p",
+     "x": "It shall consist of the President, the Convener, one PG Senator and one UG Senator.",
+     "m": "b."
+    },
+    {
+     "t": "p",
+     "x": "The President shall be the ex-officio Convener of the Nominations Committee.",
+     "m": "c."
+    },
+    {
+     "t": "p",
+     "x": "The Committee of Students for Hostel Affairs (COSHA)",
+     "m": "4.08"
+    },
+    {
+     "t": "p",
+     "x": "The COSHA shall supervise and coordinate matters of common interest to all halls of residence.",
+     "m": "a."
+    },
+    {
+     "t": "p",
+     "x": "It shall consist of the President, the In-charge, Hostel Affairs, one SBRA Representative, Hall Presidents, and Mess Secretaries of every Hall of Residence and two Senators as Senate nominees.",
+     "m": "b.",
+     "b": [
+      "one",
+      "SBRA Representative"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The Incharge, Hostel Affairs shall be the Convener of the COSHA. The meetings of the COSHA shall be chaired by the President.",
+     "m": "c."
+    },
+    {
+     "t": "p",
+     "x": "The Undergraduate Students’ Academic Affairs Committee (UGSAAC).",
+     "m": "4.09"
+    },
+    {
+     "t": "p",
+     "x": "UGSAAC shall advise and assist the Senate in all matters concerning the Undergraduate academic programme.",
+     "m": "a."
+    },
+    {
+     "t": "p",
+     "x": "It shall consist of four student members of the Senate Undergraduate Committee (SUGC), both the student members of the Departmental Undergraduate Committee (DUGC) of each department, two under graduate senators as senate nominees (only professional year students) and the two student members of EPC. The President and Convener Students’ Senate, shall be ex-officio members.",
+     "m": "b."
+    },
+    {
+     "t": "p",
+     "x": "UGSAAC shall elect its Convener from among its members.",
+     "m": "c."
+    },
+    {
+     "t": "p",
+     "x": "The Postgraduate Students’ Academic Affairs Committee (PGSAAC)",
+     "m": "4.10"
+    },
+    {
+     "t": "p",
+     "x": "The PGSAAC shall advise and assist the Senate in all matters and concerning the Postgraduate academic programme.",
+     "m": "a."
+    },
+    {
+     "t": "p",
+     "x": "It shall consist of four student members of the Senate Post Graduate Committee (SPGC), both the student members of the departmental Post Graduate Committee (DPGC) of each department, two Postgraduate Senators as senate nominees, and the two student members of the EPC. The President and Convener Students’ Senate shall be ex-officio members.",
+     "m": "b."
+    },
+    {
+     "t": "p",
+     "x": "PGSAAC shall elect its own Convener from among its members.",
+     "m": "c."
+    },
+    {
+     "t": "p",
+     "x": "Students’ Placement Council (SPC)",
+     "m": "4.11",
+     "b": [
+      "Students’ Placement Council (SPC)"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The primary aim of Students’ Placement Council is to express the students’ opinion regarding placements and it will act as the students’ central advisory body for the SPO.",
+     "m": "a.",
+     "b": [
+      "a. The primary aim of Students’ Placement Council is to express the",
+      "students’ opinion regarding placements and it will act as the",
+      "students’ central advisory body for the SPO."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "It shall consist of two placement secretaries, one convener and one procedural in charge elected from among the members of SPC and one placement coordinator for each category.",
+     "m": "b.",
+     "b": [
+      "b. It shall consist of two placement secretaries, one convener and",
+      "one procedural in charge elected from among the members of SPC",
+      "and one placement coordinator for each category."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "It shall have its own constitution to follow",
+     "m": "c.",
+     "b": [
+      "It shall have its own constitution to follow"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chapter-v-organization-of-councils",
+   "label": "Chapter V: Organization of councils",
+   "blocks": [
+    {
+     "t": "h",
+     "x": "CHAPTER V"
+    },
+    {
+     "t": "h",
+     "x": "ORGANIZATION OF COUNCILS"
+    },
+    {
+     "t": "p",
+     "x": "The President and the General Secretaries of Games, Cultural, Films and Science & Technology shall propose for ratification by the Senate, the names of students to be appointed in their respective positions as Secretaries/Coordinators/Captains etc. as members of their respective councils.",
+     "m": "5.01"
+    },
+    {
+     "t": "p",
+     "x": "If the Senate feels that any person proposed as a member of a council, is not capable enough, it may reject the proposed name and demand alternative names to be proposed.",
+     "m": "5.02"
+    },
+    {
+     "t": "p",
+     "x": "A maximum number of 5 members of any council can be members of the Senate at the same time.",
+     "m": "5.03"
+    },
+    {
+     "t": "p",
+     "x": "Presidential Council",
+     "m": "5.04"
+    },
+    {
+     "t": "p",
+     "x": "The aim of the Presidential Council shall be to help the President in discharging his duties and any other duty assigned by the Senate.",
+     "m": "a."
+    },
+    {
+     "t": "p",
+     "x": "The President shall be the Chairman of the Council and shall supervise the council’s activities.",
+     "m": "b."
+    },
+    {
+     "t": "p",
+     "x": "Finance Convener shall be ex-officio member of the Council.",
+     "m": "c.",
+     "b": [
+      "Finance Convener"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Games Council",
+     "m": "5.05"
+    },
+    {
+     "t": "p",
+     "x": "The aim of the Games Council is to organize and promote all extra-curricular activities in the field of games and any other duties assigned by the Senate.",
+     "m": "a."
+    },
+    {
+     "t": "p",
+     "x": "The General Secretary Games shall be the Chairman of the Council and shall supervise and coordinate all its activities.",
+     "m": "b."
+    },
+    {
+     "t": "p",
+     "x": "The Council shall consist of the General Secretary Games, the President or his nominee, Secretaries and Captains appointed for various Games and Sports, Finance Convener (ex-officio) and one more member of the finance Committee(ex-officio), one nominee of the HEC of each Hall of Residence and one representative from students residing in Married Student Quarters.",
+     "m": "c.",
+     "b": [
+      "Finance Convener (ex-officio) and one",
+      "more member of the finance Committee(ex-officio)"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The General Secretary Games shall propose the names of students as captains and secretaries for various games activities to be ratified by the Senate.",
+     "m": "d."
+    },
+    {
+     "t": "p",
+     "x": "The Secretaries shall be responsible for the organizational part of the work, especially the off-field activities whereas the captains shall be responsible for on-field activities.",
+     "m": "e."
+    },
+    {
+     "t": "p",
+     "x": "Cultural Council",
+     "m": "5.06"
+    },
+    {
+     "t": "p",
+     "x": "The aim of the Cultural Council is to organize and promote all cultural extra-curricular activities and any other duty assigned by the Senate.",
+     "m": "a."
+    },
+    {
+     "t": "p",
+     "x": "The General Secretary Cultural shall be the Chairman of the Council and shall supervise and coordinate all cultural activities.",
+     "m": "b."
+    },
+    {
+     "t": "p",
+     "x": "The Council shall consist of the General Secretary Cultural, the President or his nominee, Coordinators and Secretaries for different areas of Cultural activity, Finance Convener (ex-officio) and one more member of the Finance Committee (ex-officio), and one nominee of the HEC of each Hall of Residence.",
+     "m": "c.",
+     "b": [
+      "Finance Convener (ex-officio) and one",
+      "more member of the Finance Committee (ex-officio)"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The coordinators shall be responsible for the organization of all cultural programmes whereas the secretaries shall promote club activities.",
+     "m": "d."
+    },
+    {
+     "t": "p",
+     "x": "Films Council",
+     "m": "5.07"
+    },
+    {
+     "t": "p",
+     "x": "The aim of the Films Council is to organize and promote all Cinematic activities on behalf of the Students’ Gymkhana and any other duty assigned by the Senate.",
+     "m": "a."
+    },
+    {
+     "t": "p",
+     "x": "The general Secretary Films shall be the Chairman of the ‘Films Council and shall supervise and coordinate all its activities.",
+     "m": "b."
+    },
+    {
+     "t": "p",
+     "x": "The Council shall consist of the General Secretary Films, the President or his nominee, secretaries for various activities, Finance Convener (ex-officio) and one more member of the Finance Committee (ex-officio), one representative from each Hall of Residence and one representative from the students, residing in Married Students Quarters.",
+     "m": "c.",
+     "b": [
+      "Finance Convener",
+      "(ex-officio) and one more member of the Finance Committee (ex-",
+      "officio)"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Science and Technology Council",
+     "m": "5.08"
+    },
+    {
+     "t": "p",
+     "x": "The aim of the Science and Technology Council is to organize and promote all scientific and technological activities and any other duty assigned by the senate.",
+     "m": "a."
+    },
+    {
+     "t": "p",
+     "x": "The General Secretary Science and Technology shall be the Chairman of the Council and shall supervise and coordinate all its activities.",
+     "m": "b."
+    },
+    {
+     "t": "p",
+     "x": "The Council shall consist of the General Secretary, Science and Technology, the President or his nominee, coordinators and secretaries of various activities, Finance Convener (ex-officio) and one more member of the Finance Committee (ex-officio), and one nominee of HEC of each hall of residence.",
+     "m": "c.",
+     "b": [
+      "Finance Convener (ex-officio) and one more",
+      "member of the Finance Committee (ex-officio)"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The coordinator shall be responsible for the organization and shall promote club activities.",
+     "m": "d."
+    }
+   ]
+  },
+  {
+   "id": "chapter-vi-finance",
+   "label": "Chapter VI: Finance",
+   "blocks": [
+    {
+     "t": "h",
+     "x": "CHAPTER VI"
+    },
+    {
+     "t": "h",
+     "x": "FINANCE"
+    },
+    {
+     "t": "h",
+     "x": "INCOME"
+    },
+    {
+     "t": "p",
+     "x": "The total funds of the Students Gymkhana shall comprise of:",
+     "m": "6.01"
+    },
+    {
+     "t": "p",
+     "x": "Contributions made by the Students as annual Gymkhana fees.",
+     "m": "a."
+    },
+    {
+     "t": "p",
+     "x": "Regular contribution made by the Institute.",
+     "m": "b."
+    },
+    {
+     "t": "p",
+     "x": "Funds from other sources such as membership fees for club, sale of tickets for professional programmes, sponsorship, ad-hoc contribution from the institute etc.",
+     "m": "c."
+    },
+    {
+     "t": "p",
+     "x": "The total funds available under (a) and (b) of 6.01 will be determined by every Senate as per the Budget scheme in effect at the time of adoption of this constitution as per the decision in the BOG meeting held on October 1978.",
+     "m": "6.02"
+    },
+    {
+     "t": "p",
+     "x": "All fees payable by the Students in respect of the Gymkhana shall be collected centrally by the Cashier of the Institute and deposited into the branch of the State Bank of India in a separate account to be opened in the name of the Chief Counsellor of the Gymkhana. Intimation regarding the amount credited to the Bank Account shall be sent by the Institute Cashier to the Treasurer of the Gymkhana. A formal receipt of the money as and when transferred to the Gymkhana Bank Account shall be looked for from the Chief Counsellor of the Gymkhana.",
+     "m": "6.03"
+    },
+    {
+     "t": "p",
+     "x": "Similarly the Institute contribution payable to the Gymkhana fund shall also be credited to the bank account under intimation to the Treasurer of the Gymkhana.",
+     "m": "6.04"
+    },
+    {
+     "t": "p",
+     "x": "Finance Committee will finalize the budget on the recommendation and requirements of various councils and will present to the Senate for ratification.",
+     "m": "6.05",
+     "b": [
+      "6.05 Finance Committee will finalize the budget on the recommendation and",
+      "requirements of various councils and will present to the Senate for",
+      "ratification."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "In the budgets presented by the councils, separate heads are to be made for various club activities, other major expenses and estimates of miscellaneous expenses.",
+     "m": "6.06",
+     "b": [
+      "6.06 In the budgets presented by the councils, separate heads are to be",
+      "made for various club activities, other major expenses and estimates of",
+      "miscellaneous expenses."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "If the Senate advises some changes in the budget of any council, the corresponding executive should meet his council members to modify the budget proposal, which he will put to the Senate for ratification.",
+     "m": "6.07"
+    },
+    {
+     "t": "p",
+     "x": "Estimated income from all sources should be shown in the budget.",
+     "m": "6.08",
+     "b": [
+      "6.08 Estimated income from all sources should be shown in the budget."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The Senate will make all the final adjustment to the budget.",
+     "m": "6.09"
+    },
+    {
+     "t": "p",
+     "x": "Only the Senate will pass the Annual Budget.",
+     "m": "6.10"
+    },
+    {
+     "t": "p",
+     "x": "Normally not even intra-committee budget heads shall be allowed to be exceeded. However, if reallocation of funds is essential the executive concerned will obtain the permission of the Finance Committee and notify the Senate to the effect.",
+     "m": "6.11"
+    },
+    {
+     "t": "p",
+     "x": "The FC may also recommend adhoc financial measures consistent with the existing framework, which will require a simple majority for sanction and will be presented for approval as \"resolutions\".",
+     "m": "6.12",
+     "b": [
+      "6.12 The FC may also recommend adhoc financial measures consistent with",
+      "the existing framework, which will require a simple majority for",
+      "sanction and will be presented for approval as \"resolutions\"."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The FC will submit regular reports (at least one in three months) on the status of the Gymkhana Finances at the moment.",
+     "m": "6.13",
+     "b": [
+      "6.13 The FC will submit regular reports (at least one in three months) on the",
+      "status of the Gymkhana Finances at the moment."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Advances, Purchases, Expenditure",
+     "m": "6.14"
+    },
+    {
+     "t": "p",
+     "x": "The guiding spirit in the expenditure of Gymkhana shall be economy at all stages and in all possible ways."
+    },
+    {
+     "t": "p",
+     "x": "Advances will be given to the President and the General Secretaries of the Cultural, Games, Films and Science and Technology Councils, (that is the five executives) or to any person they authorize, in writing, to do so against their name. All advances shall stand due against the names of the concerned executives unless and until satisfactorily accounted for in accordance with all the rules in force.",
+     "m": "6.15"
+    },
+    {
+     "t": "p",
+     "x": "Accounts for any expenditure should be submitted as early as possible after the amount has been withdrawn. If more than one advance or a large sum is pending, a further advance should only be sanctioned with the written consent of the convener of the Finance Committee.",
+     "m": "6.16"
+    },
+    {
+     "t": "p",
+     "x": "Payments and Accounts",
+     "m": "6.17"
+    },
+    {
+     "t": "p",
+     "x": "Payment for any bill will be made only after the same has been verified for payment by the concerned executive. However, no bill/voucher will be accepted as valid and adjusted for unless scrutinized and accepted as proper, as per rules laid down by the Students’ Senate and by the Finance Committee."
+    },
+    {
+     "t": "p",
+     "x": "Withdrawals from the bank account will be made by cheques signed by the Chief Counsellor and Treasurer.",
+     "m": "6.18"
+    },
+    {
+     "t": "p",
+     "x": "Accounts for all expenditure made from the Gymkhana Funds will be maintained by the DOSA Office.",
+     "m": "6.19"
+    },
+    {
+     "t": "p",
+     "x": "Disciplinary Action:",
+     "m": "6.20"
+    },
+    {
+     "t": "p",
+     "x": "The Senate shall take disciplinary action against any person(s) against whom a case of gross financial mis-management /mal-appropriation has been reported and accepted as true after the concerned person(s) has (have) been given adequate opportunity to defend himself (themselves). The decision shall be referred to the Chief Counsellor for implementation."
+    },
+    {
+     "t": "p",
+     "x": "Proceedings initiated by one senate and not completed during its terms will be continued by the next senate, possibly after re-appraisal of the issue as a result of which the new senate may:",
+     "m": "6.21"
+    },
+    {
+     "t": "p",
+     "x": "Extend time limit for clearance of outstanding amounts",
+     "m": "a."
+    },
+    {
+     "t": "p",
+     "x": "Mitigate punishment",
+     "m": "b."
+    },
+    {
+     "t": "p",
+     "x": "Enhance punishment",
+     "m": "c."
+    },
+    {
+     "t": "p",
+     "x": "The reasons for the above must be made known publicly (i.e. new facts etc.) as per Article 6.20."
+    },
+    {
+     "t": "p",
+     "x": "However, if the Finance Committee of a particular year fails to point out cases of gross financial mis-management/mal-appropriation of funds which are subsequently discovered by the succeeding Finance Committee, then disciplinary action will be initiated against the Finance Committee members also (as per article 6.18).",
+     "m": "6.22"
+    },
+    {
+     "t": "p",
+     "x": "Annual Report",
+     "m": "6.23"
+    },
+    {
+     "t": "p",
+     "x": "The Finance Committee will present its final report before the joint session of the senate. This report must include:"
+    },
+    {
+     "t": "p",
+     "x": "A balance sheet (of income/expenditure)",
+     "m": "a."
+    },
+    {
+     "t": "p",
+     "x": "Any exceptional expenditure",
+     "m": "b."
+    },
+    {
+     "t": "p",
+     "x": "Recommended action",
+     "m": "c."
+    },
+    {
+     "t": "p",
+     "x": "Written annual report of the treasurer, checked by the audit board, should be circulated to the students.",
+     "m": "6.24"
+    }
+   ]
+  },
+  {
+   "id": "chapter-vii-bylaws",
+   "label": "Chapter VII: Bylaws",
+   "blocks": [
+    {
+     "t": "h",
+     "x": "CHAPTER VII"
+    },
+    {
+     "t": "h",
+     "x": "BYLAWS"
+    },
+    {
+     "t": "p",
+     "x": "Amendment of articles of the constitution shall require the support of at least 2/3 of the total strength of the Senate.",
+     "m": "7.01"
+    },
+    {
+     "t": "p",
+     "x": "Amendment of Rules and Procedures of the Senate shall require the support of at least ½ of the total strength of the Senate.",
+     "m": "7.02"
+    },
+    {
+     "t": "p",
+     "x": "The Senate can remove any executive from office by passing a no-confidence motion supported by at least 2/3 of its total strength.",
+     "m": "7.03"
+    },
+    {
+     "t": "p",
+     "x": "The Senate can remove the Convener of the Senate, the Parliamentarian and the Convener/Members of various Councils/Committees by passing a non-confidence motion supported by at least ½ of its total strength.",
+     "m": "7.04"
+    },
+    {
+     "t": "p",
+     "x": "Any executive, senate functionary or member of councils/committees can be censured for his action with the support of at least ½ of the total strength of the Senate.",
+     "m": "7.05"
+    },
+    {
+     "t": "p",
+     "x": "The President shall call and chair general body meetings. He shall be obliged to call a general body meeting if requisitioned by the Convener of the Senate or at least 1/3 of the total strength of the Senate or at least ¼ of the total strength of the general body.",
+     "m": "7.06"
+    },
+    {
+     "t": "p",
+     "x": "a. The Convener of the Senate shall be obliged to call a meeting of the Senate within 48 hours if requisitioned by the President or by at least 1/3 of the total strength of the Senate.",
+     "m": "7.07"
+    },
+    {
+     "t": "p",
+     "x": "In case a meeting of the Senate is requisitioned with a public notice under Article 7.07 (a) to take a no-confidence motion against the Convener, the Convener must have the issue discussed and voted upon by the Senate within 48 hours. Failing this ½ or more than ½ of the total strength of the Senate may be a public notice remove the Convener and appoint a new Convener.",
+     "m": "b."
+    },
+    {
+     "t": "p",
+     "x": "The Chairman/Convener of any Council/standing or adhoc committee of the Senate shall be obliged to call a meeting of the same if requisitioned by at least 1/3 of its total strength.",
+     "m": "7.08"
+    },
+    {
+     "t": "p",
+     "x": "For general students opinion on a particular issue, the Senate may go for referendum. All referendums shall be conducted by a referendum in-charge to be appointed by the Senate.",
+     "m": "7.09"
+    },
+    {
+     "t": "p",
+     "x": "Not withstanding any other provisions for a referendum existing in the Constitution, referendum to impeach an executive can be held only if",
+     "m": "7.10"
+    },
+    {
+     "t": "p",
+     "x": "½ or more of the total strength of the senate votes in favour of this, or",
+     "m": "a."
+    },
+    {
+     "t": "p",
+     "x": "1/3 or more of the total strength of the general body shall be required for impeachment.",
+     "m": "b."
+    }
+   ]
+  }
+ ]
+}

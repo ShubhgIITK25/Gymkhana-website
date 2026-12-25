@@ -17,7 +17,7 @@ const isExternal = (href: string) => /^https?:/.test(href);
 const govTabs = [
   { label: "About", href: "/about" }, { label: "Students’ Senate", href: "/senate" }, { label: "COSHA", href: "/cosha" },
   { label: "President’s Office", href: "/presidents-office" }, { label: "Office bearers", href: "/office-bearers" },
-  { label: "Administration", href: "/administration" }, { label: "Constitution", href: "/constitution" }, { label: "Elections", href: "/elections" },
+  { label: "Administration", href: "/administration" }, { label: "Rulebooks", href: "/constitution" }, { label: "Elections", href: "/elections" },
 ] as const;
 const supportTabs = [{ label: "Contact & helplines", href: "/contact" }, { label: "Grievances", href: "/grievances" }] as const;
 const hallTabs = [{ label: "Overview", href: "/hall-of-fame" }, { label: "Awards & honours", href: "/hall-of-fame/awards" }, { label: "Inter-IIT", href: "/hall-of-fame/inter-iit" }, { label: "General Championship", href: "/hall-of-fame/general-championship" }] as const;
@@ -43,7 +43,7 @@ export function GovernanceHub() {
       { title: "About the Gymkhana", text: "What it is, when it began and how it is organised.", href: "/about", label: "Read more" },
       { title: "Students’ Senate", text: "The legislative and advisory body.", href: "/senate", label: "Read more" },
       { title: "Office bearers", text: "The President, the Senate chairperson, General Secretaries, conveners and senators.", href: "/office-bearers", label: "See the list" },
-      { title: "Constitution and rules", text: "The constitution, its appendices and the forms the Gymkhana uses.", href: "/constitution", label: "Open documents" },
+      { title: "Rulebooks", text: "The constitution, its appendices and the forms the Gymkhana uses.", href: "/constitution", label: "Open rulebooks" },
       { title: "Faculty and administration", text: "The Dean of Student Affairs office and its contacts.", href: "/administration", label: "See contacts" },
       { title: "Elections", text: "What we know about how the Gymkhana elects its leaders.", href: "/elections", label: "Read more" },
     ]} />
@@ -80,11 +80,19 @@ export function SenatePage() {
 export function CoshaPage() {
   const convener = leadersOfBody("cosha");
   return <BodiesShell title="COSHA" description="COSHA is listed under Hall Management on the Dean of Student Affairs page." tabs={govTabs} current="/cosha" crumbs={govCrumbs("COSHA")}>
-    {convener.map(person => <div key={person.id} className="info-president">
+    {convener.map(person => <div key={person.id} className="info-president info-convener">
       <Avatar id={person.id} name={person.name} shape="portrait" sizes="(max-width: 900px) 50vw, 20rem" />
-      <div><p className="info-name">{person.name}</p><p className="bodies-source">{person.title}, {person.unit}</p></div>
+      <div><p className="info-name">{person.name}</p><p className="bodies-source">{person.title}, {person.unit}</p>
+        <p className="info-role">{gov.cosha.role}</p>
+        <p className="bodies-source"><Ext href={gov.cosha.source}>{gov.cosha.sourceLabel}</Ext></p></div>
     </div>)}
-    <LinkCards items={[{ title: "COSHA on the student site", text: "The page the DoSA site links to.", href: "http://students.iitk.ac.in/ss/home/cosha-2/", label: "Open COSHA page" }, { title: "Hall management at DoSA", text: "Hall affairs, wardens and the Council of Wardens.", href: "https://www.iitk.ac.in/dosa/", label: "Open DoSA page" }]} />
+    <div className="bodies-more senator-groups">
+      <section className="senator-group" aria-labelledby="cosha-halls">
+        <h3 id="cosha-halls">Halls of residence<small>{gov.hallsOfResidence.length}</small></h3>
+        <ul>{gov.hallsOfResidence.map(hall => <li key={hall}>{hall}</li>)}</ul>
+      </section>
+    </div>
+    <div className="bodies-more"><LinkCards items={[{ title: "COSHA on the student site", text: "The page the DoSA site links to.", href: "http://students.iitk.ac.in/ss/home/cosha-2/", label: "Open COSHA page" }, { title: "Hall management at DoSA", text: "Hall affairs, wardens and the Council of Wardens.", href: "https://www.iitk.ac.in/dosa/", label: "Open DoSA page" }]} /></div>
   </BodiesShell>;
 }
 
@@ -123,18 +131,18 @@ export function ElectionsPage() {
       <div className="info-lead"><h2>Who runs them</h2></div>
       <div className="bodies-detail-copy"><p>{commission.description}</p><p><Link className="campus-button" href={`/cells/${commission.slug}`}>About the Election Commission</Link></p></div>
     </div>
-    <LinkCards items={[{ title: "The constitution", text: "The rules the elections follow.", href: "/constitution", label: "Open documents" }, { title: "Office bearers", text: "Who holds office now, as listed by the institute.", href: "/office-bearers", label: "See the list" }]} />
+    <LinkCards items={[{ title: "The constitution", text: "The rules the elections follow.", href: "/constitution", label: "Open rulebooks" }, { title: "Office bearers", text: "Who holds office now, as listed by the institute.", href: "/office-bearers", label: "See the list" }]} />
   </BodiesShell>;
 }
 
 export function ConstitutionPage() {
   const c = gov.constitution;
-  return <BodiesShell title="Constitution and rules" description="The documents that set out how the Gymkhana and the Institute’s rules work." tabs={govTabs} current="/constitution" crumbs={govCrumbs("Constitution")}>
+  return <BodiesShell title="Rulebooks" description="The documents that set out how the Gymkhana and the Institute’s rules work." tabs={govTabs} current="/constitution" crumbs={govCrumbs("Rulebooks")}>
     <div className="bodies-detail">
       <div className="info-lead"><h2>The preamble</h2></div>
       <div className="bodies-detail-copy"><blockquote className="info-quote">“{c.preamble}”</blockquote></div>
     </div>
-    <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Documents" description="The two appendices can be read here. The other documents open on the institute’s own site." /><LinkCards items={c.documents.map(doc => ({ ...doc, label: "Open document" }))} /></div>
+    <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Read online" description="Read any of them here, or download the PDF." /><LinkCards items={c.documents.map(doc => ({ ...doc, label: "Read" }))} /></div>
     <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Gymkhana forms" description="DoSA publishes these forms for the Gymkhana and the festivals." />
       <ul className="info-chips">{c.formNames.map(name => <li key={name}>{name}</li>)}</ul><p><a className="campus-button" href={c.formsIndex} rel="noopener noreferrer">Open the forms page<ExternalIcon /></a></p></div>
   </BodiesShell>;

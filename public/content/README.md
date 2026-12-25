@@ -17,6 +17,8 @@ public/content/
     brand/       the IIT Kanpur seal used in the navbar
 ```
 
+The full text of the constitution, statutes, ordinances and Senate Manual is in `governance/documents/`, converted from the PDFs in `public/documents/`. Replacing a PDF does not update its page text; the matching JSON has to be converted again.
+
 ## Change a name, number or email
 Open the JSON file, find the entry, edit the text, save. Examples:
 - The homepage notices: `home/announcement.json` → replace the sample entries with announcements, each with `text`, `linkLabel` and `href`. Keep each text short enough for one line. An empty `items` list hides the notice.
