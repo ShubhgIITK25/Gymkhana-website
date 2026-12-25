@@ -1,14 +1,13 @@
 /* Council blocks (home page, /councils and "Other councils"): a clear photograph above, the council's colour below, its logo
    where they meet. A block widens on hover while its content keeps a fixed width, so nothing re-wraps. */
-.cb-list { --cpad: clamp(1.25rem, 2.4vw, 2.75rem); --n: 4; --photo: clamp(13rem, 20.5vw, 26rem); --seal: clamp(4.75rem, 6.4vw, 7rem); display: flex; container-type: inline-size; margin: 0; padding: 0; list-style: none; }
-.cb-item { position: relative; flex: 1 1 0; display: flex; flex-direction: column; min-inline-size: 0; overflow: hidden; isolation: isolate; background: var(--tone); color: #fff; transition: flex-grow 480ms cubic-bezier(.23, 1, .32, 1); }
+.cb-list { border-radius: 10px; overflow: hidden; --cpad: clamp(1.25rem, 2.4vw, 2.75rem); --n: 4; --photo: clamp(13rem, 20.5vw, 26rem); --seal: clamp(4.75rem, 6.4vw, 7rem); display: flex; container-type: inline-size; margin: 0; padding: 0; list-style: none; }
+.cb-item { position: relative; flex: 1 1 0; display: flex; flex-direction: column; min-inline-size: 0; overflow: hidden; isolation: isolate; border-bottom: 6px solid var(--tone); background: var(--evergreen); color: #fff; transition: flex-grow 480ms cubic-bezier(.23, 1, .32, 1); }
 .cb-item:is(:hover, :focus-within) { flex-grow: 1.7; }
 .cb-window { position: relative; flex: none; display: block; block-size: var(--photo); overflow: hidden; }
 .cb-photo { object-fit: cover; transition: transform 900ms cubic-bezier(.23, 1, .32, 1); }
 .cb-item:is(:hover, :focus-within) .cb-photo { transform: scale(1.06); }
 
-.cb-item a { box-sizing: border-box; flex: 1; display: flex; flex-direction: column; gap: .9rem; padding: 0 var(--cpad) calc(var(--cpad) * .9); color: #fff;
-  background: repeating-radial-gradient(circle at 100% 100%, #0000 0 2.1rem, #ffffff17 2.1rem calc(2.1rem + 1.5px)); }
+.cb-item a { box-sizing: border-box; flex: 1; display: flex; flex-direction: column; gap: .9rem; padding: 0 var(--cpad) calc(var(--cpad) * .9); color: #fff; }
 .cb-item a:hover { text-decoration: none; }
 .cb-item a > * { flex: none; inline-size: calc(100cqw / (var(--n) + .7) - 2 * var(--cpad)); }
 /* The whole block is the link */
@@ -19,7 +18,7 @@
 .cb-item a > .cb-seal { position: relative; z-index: 1; display: grid; place-items: center; inline-size: var(--seal); margin-block-start: calc(var(--seal) * -.55); aspect-ratio: 1; border-radius: 50%; background: #fff; box-shadow: 0 0 0 .3rem var(--tone), 0 .5rem 1.2rem #0003; transition: transform 480ms cubic-bezier(.23, 1, .32, 1); }
 .cb-seal img { inline-size: 62%; block-size: 62%; object-fit: contain; }
 .cb-item:is(:hover, :focus-within) .cb-seal { transform: rotate(-8deg) scale(1.06); }
-.cb-title { font: 610 clamp(2rem, 3.5vw, 3.6rem)/1 var(--display); font-stretch: 78%; text-wrap: balance; overflow-wrap: normal; hyphens: none; }
+.cb-title { text-transform: uppercase; font: 600 clamp(1.9rem, 2.6vw, 2.6rem)/1 var(--display); text-wrap: balance; overflow-wrap: normal; hyphens: none; }
 .cb-desc { min-block-size: 5.2rem; color: #fff; font-size: 1.05rem; }
 
 .cb-item em { display: block; inline-size: auto; margin-block-start: auto; padding-block-start: .5rem; font-style: normal; font-weight: 650; text-decoration: underline; text-underline-offset: .22em; }

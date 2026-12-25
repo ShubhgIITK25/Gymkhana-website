@@ -72,6 +72,18 @@
         {
           "slug": "computer-centre",
           "text": "Wi-Fi, email, VPN and who to call when it breaks."
+        },
+        {
+          "slug": "webmail",
+          "text": "Open your mail, set it up on a phone and get help."
+        },
+        {
+          "slug": "pingala",
+          "text": "What the portal is for, and how to sign in."
+        },
+        {
+          "slug": "sports-facilities",
+          "text": "Opening hours, gym fees, coaching and how to register."
         }
       ]
     },

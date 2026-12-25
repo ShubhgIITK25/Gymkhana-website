@@ -37,7 +37,7 @@
   @page { size: A4; margin: 18mm 16mm; }
   .bodies-page:has(.rules-layout) { background: #fff; color: #000; }
   .bodies-page:has(.rules-layout) :is(header, footer, .campus-hero > :not(.campus-hero-copy), .skip-link, .rules-contents, .rules-source a[href="/constitution"]),
-  .bodies-page:has(.rules-layout) .campus-main > :not(.campus-hero, .campus-body), body:has(.rules-layout) :is(nextjs-portal, .site-nav) { display: none !important; }
+  .bodies-page:has(.rules-layout) .campus-main > :not(.campus-hero, .campus-body), body:has(.rules-layout) nextjs-portal { display: none !important; }
   .bodies-page:has(.rules-layout) :is(.campus-main, .campus-hero, .campus-hero-copy, .campus-body) { display: block; margin: 0; padding: 0; min-height: 0; background: none; max-width: none; }
   .bodies-page:has(.rules-layout) .campus-hero-copy h1 { font-size: 22pt; margin: 0 0 4pt; color: #000; }
   .bodies-page:has(.rules-layout) .campus-hero-copy p { margin: 0 0 18pt; }

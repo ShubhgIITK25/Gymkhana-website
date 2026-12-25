@@ -31,7 +31,7 @@ nav.svc-contents:first-child { margin-top: 0; }
 .svc-list li::marker { color: var(--c-accent); }
 .svc-steps { counter-reset: svc-step; list-style: none; gap: 1rem; }
 .svc-steps li { display: grid; grid-template-columns: 2.25rem minmax(0, 1fr); align-items: baseline; counter-increment: svc-step; }
-.svc-steps li::before { content: counter(svc-step); font: 610 1.75rem/1 var(--display); font-stretch: 78%; color: var(--c-accent); }
+.svc-steps li::before { content: counter(svc-step); font: 600 1.75rem/1 var(--display); color: var(--c-accent); }
 
 .svc-table { inline-size: 100%; border-collapse: collapse; text-align: start; font-variant-numeric: tabular-nums; }
 .svc-table :is(th, td) { padding: .8rem 1.25rem .8rem 0; border-bottom: 1px solid var(--c-line); text-align: start; vertical-align: top; overflow-wrap: break-word; }
@@ -49,7 +49,7 @@ nav.svc-contents:first-child { margin-top: 0; }
 .svc-rows { display: grid; margin: 0; padding: 0; list-style: none; }
 .svc-rows a, .bodies-detail-copy .svc-rows a:not(.campus-button) { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr) auto; align-items: baseline; gap: .25rem 1.5rem; padding: 1.1rem 0; border-bottom: 1px solid var(--c-line); text-decoration: none; }
 .svc-rows li:first-child a { border-top: 1px solid var(--c-line); }
-.svc-rows b { font: 610 1.6rem/1.1 var(--display); font-stretch: 78%; color: var(--c-text); }
+.svc-rows b { font: 600 1.6rem/1.1 var(--display); color: var(--c-text); }
 .svc-rows span { color: var(--c-muted); }
 .svc-rows em { display: inline-flex; align-items: center; gap: .3em; font-style: normal; font-weight: 650; color: var(--c-accent); }
 .svc-rows em svg { inline-size: 1.15em; block-size: 1.15em; }

@@ -38,7 +38,9 @@
     {
       "id": "vpn",
       "heading": "From outside campus",
-      "text": ["Use the institute’s VPN to reach the campus network and the library’s journals. It runs on the FortiClient app, for Windows, Linux, Mac and Android. The network group can help you set it up."]
+      "text": [
+        "Use the institute’s VPN to reach the campus network and the library’s journals. It runs on the FortiClient app, for Windows, Linux, Mac and Android. The network group can help you set it up."
+      ]
     },
     {
       "id": "email",
@@ -48,6 +50,14 @@
         "Students get 5 GB of space. If you go over, you lose access until it is sorted out.",
         "You can send up to 25 MB and receive up to 16 MB in one email.",
         "Deleted mail can be recovered if you ask within two weeks."
+      ],
+      "links": [
+        {
+          "title": "Institute email and webmail",
+          "text": "Addresses to sign in at, phone setup and two-factor sign-in.",
+          "href": "/services/webmail",
+          "label": "Set up your mail"
+        }
       ]
     },
     {
@@ -64,19 +74,27 @@
         },
         {
           "name": "Email problems",
-          "phones": ["0512-259-6050"],
-          "emails": ["mailhelp@iitk.ac.in"]
+          "phones": [
+            "0512-259-6050"
+          ],
+          "emails": [
+            "mailhelp@iitk.ac.in"
+          ]
         },
         {
           "name": "Recovering deleted mail",
-          "phones": ["0512-259-7446"]
+          "phones": [
+            "0512-259-7446"
+          ]
         }
       ]
     },
     {
       "id": "rules",
       "heading": "Fair use",
-      "text": ["The network is open for study and research, with a firewall between campus and the internet. Some sites, including pornography, are blocked. Misusing the computing facilities can lead to disciplinary action."]
+      "text": [
+        "The network is open for study and research, with a firewall between campus and the internet. Some sites, including pornography, are blocked. Misusing the computing facilities can lead to disciplinary action."
+      ]
     }
   ]
 }

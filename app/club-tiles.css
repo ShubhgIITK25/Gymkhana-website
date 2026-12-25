@@ -2,45 +2,45 @@
 .bodies-group.tile-section { margin-top: clamp(3rem, 6vw, 5rem); }
 .bodies-group.tile-section:first-of-type { margin-top: 2rem; }
 .tiles-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 1.5rem; margin-block-end: 1.5rem; }
-.tiles-head h2 { margin: 0; font: 610 clamp(2.3rem, 4.8vw, 4rem)/.95 var(--display); font-stretch: 78%; letter-spacing: -.01em; text-wrap: balance; }
-.tiles-head h2 a { color: var(--tone); background: linear-gradient(currentColor, currentColor) 0 100% / 0 .09em no-repeat; transition: background-size 320ms cubic-bezier(.2, .7, .2, 1); }
+.tiles-head h2 { margin: 0; padding-left: .9rem; border-left: 6px solid var(--tone); text-transform: uppercase; font: 600 clamp(2rem, 3.4vw, 3rem)/.95 var(--display); text-wrap: balance; }
+.tiles-head h2 a { color: var(--c-deep); background: linear-gradient(currentColor, currentColor) 0 100% / 0 .09em no-repeat; transition: background-size 320ms cubic-bezier(.2, .7, .2, 1); }
 .tiles-head h2 a:is(:hover, :focus-visible) { background-size: 100% .09em; }
 
 .tiles-head p { display: flex; align-items: baseline; gap: .4rem; margin: 0; color: var(--c-muted); font: 500 1rem/1 var(--text); white-space: nowrap; }
-.tiles-head p b { color: var(--c-text); font: 610 clamp(2.3rem, 4.8vw, 4rem)/.9 var(--display); font-stretch: 78%; font-variant-numeric: tabular-nums; }
+.tiles-head p b { color: var(--c-text); font: 600 clamp(2rem, 3.4vw, 3rem)/.9 var(--display); font-variant-numeric: tabular-nums; }
 
 .tile-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(15.5rem, 1fr)); gap: 1.5rem 1.25rem; margin: 0; padding: 0; list-style: none; }
 .tile-item { min-inline-size: 0; }
 
 .tile { --open: 0; --e: cubic-bezier(.2, .7, .2, 1); --paper: var(--c-surface); --cut: 63%;
-  position: relative; display: block; isolation: isolate; block-size: 23rem; overflow: hidden; border: 1px solid var(--c-line); border-radius: 1.1rem; background: var(--paper); color: var(--c-text); text-align: center;
+  position: relative; display: block; isolation: isolate; block-size: 23rem; overflow: hidden; border: 1px solid var(--c-line); border-radius: 10px; background: var(--paper); color: var(--c-text); text-align: center;
   transition: transform 420ms var(--e), box-shadow 420ms var(--e); }
-.tile:is(:hover, :focus-visible) { --open: 1; transform: translateY(-.4rem); box-shadow: 0 1.8rem 2.2rem -1.5rem color-mix(in srgb, var(--tone) 75%, #000); }
-.tile:focus-visible { outline: 3px solid var(--tone); outline-offset: 4px; }
+.tile:is(:hover, :focus-visible) { --open: 1; transform: translateY(-.4rem); box-shadow: 0 1.8rem 2.2rem -1.5rem color-mix(in srgb, var(--c-deep) 75%, #000); }
+.tile:focus-visible { outline: 3px solid var(--c-deep); outline-offset: 4px; }
 @media (hover: none) { .tile { --open: 1; } }
 /* The inner hairline frame, as on the deck cards */
-.tile::after { content: ""; position: absolute; inset: .55rem; z-index: 2; border: 1px solid currentColor; border-radius: .7rem; opacity: .16; pointer-events: none; transition: color 300ms; color: color-mix(in srgb, var(--c-text), #fff calc(var(--open) * 100%)); }
+.tile::after { content: ""; position: absolute; inset: .55rem; z-index: 2; border: 1px solid currentColor; border-radius: 6px; opacity: .16; pointer-events: none; transition: color 300ms; color: color-mix(in srgb, var(--c-text), #fff calc(var(--open) * 100%)); }
 
 /* Plate: a block of council colour with ripple rings that echo the dial. It rises to cover the whole card. */
-.tile-plate { position: absolute; inset: 0; z-index: -1; background: var(--tone);
+.tile-plate { position: absolute; inset: 0; z-index: -1; border-top: 5px solid var(--tone); background: var(--c-deep);
   clip-path: inset(0 0 calc((1 - var(--open)) * var(--cut)) 0); transition: clip-path 560ms var(--e); }
 /* Ripple rings, centred on the medal and carried up with it when the plate opens */
 .tile-plate::before { content: ""; position: absolute; inset-inline-start: 50%; inset-block-start: 8.625rem; inline-size: 46rem; block-size: 46rem; margin: -23rem 0 0 -23rem; border-radius: 50%;
-  background: repeating-radial-gradient(circle, #fff0 0 1.15rem, #ffffff1f 1.15rem calc(1.15rem + 1px));
+  background: repeating-radial-gradient(circle, #fff0 0 1.15rem, #ffffff17 1.15rem calc(1.15rem + 1px));
   transform: translateY(calc(var(--open) * -1.55rem)); transition: transform 560ms var(--e); }
 .tile-top { position: absolute; inset: 1.25rem 1.4rem auto; z-index: 1; color: #fff; font: 600 .9rem/1.2 var(--text); letter-spacing: .02em; }
 
 .tile-emblem { position: absolute; inset-block-start: 5rem; inset-inline-start: 50%; z-index: 1; transform: translate(-50%, calc(var(--open) * -1.55rem)) scale(calc(1 - var(--open) * .24)); transition: transform 560ms var(--e); }
-.tile .emblem[data-size] { --emblem: 7.25rem; --ground: color-mix(in srgb, var(--paper), var(--tone) calc(var(--open) * 100%)); border-radius: 50%; background: var(--ground); box-shadow: 0 0 0 .5rem var(--ground);
-  color: color-mix(in srgb, var(--tone), #fff calc(var(--open) * 100%)); transition: background-color 400ms, box-shadow 400ms, color 400ms; }
+.tile .emblem[data-size] { --emblem: 7.25rem; --ground: color-mix(in srgb, var(--paper), var(--c-deep) calc(var(--open) * 100%)); border-radius: 50%; background: var(--ground); box-shadow: 0 0 0 .5rem var(--ground);
+  color: color-mix(in srgb, var(--c-deep), #fff calc(var(--open) * 100%)); transition: background-color 400ms, box-shadow 400ms, color 400ms; }
 /* margin: the site-wide "icon inside a link" rule would otherwise push this ring sideways, off the logo */
 .tile .tile-emblem .emblem-dial { position: absolute; inset: 0; margin: 0; place-self: start; inline-size: 100%; block-size: 100%; fill: none; stroke: currentColor; transition: transform 900ms var(--e); }
 .tile:is(:hover, :focus-visible) .emblem-dial { transform: rotate(30deg); }
 @media (hover: none) { .tile .emblem-dial { transform: rotate(30deg); } }
-.tile .emblem[data-monogram] .emblem-disc { background: var(--paper); color: var(--tone); }
-.tile .emblem[data-monogram] .emblem-disc::after { box-shadow: inset 0 0 0 1.5px var(--tone); }
+.tile .emblem[data-monogram] .emblem-disc { background: var(--paper); color: var(--c-deep); }
+.tile .emblem[data-monogram] .emblem-disc::after { box-shadow: inset 0 0 0 1.5px var(--c-deep); }
 
-.tile-name { position: absolute; inset: 13.7rem 1.4rem auto; z-index: 1; font: 610 1.85rem/1.02 var(--display); font-stretch: 78%; letter-spacing: -.005em; text-wrap: balance; overflow-wrap: anywhere;
+.tile-name { position: absolute; inset: 13.7rem 1.4rem auto; z-index: 1; font: 600 1.85rem/1.02 var(--display); text-wrap: balance; overflow-wrap: anywhere;
   color: color-mix(in srgb, var(--c-text), #fff calc(var(--open) * 100%)); transform: translateY(calc(var(--open) * -3.4rem)); transition: transform 560ms var(--e), color 320ms; }
 .tile-name[data-long] { font-size: 1.5rem; }
 .tile-text { position: absolute; inset: 14.35rem 1.5rem auto; z-index: 1; display: -webkit-box; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 3; color: #fff; font: 400 .98rem/1.4 var(--text);

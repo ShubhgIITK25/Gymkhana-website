@@ -20,8 +20,8 @@ export function ClubCard({ club, serial, identity, active, flipped, frontRef, ba
   const links = [
     ["Website", identity?.website], ["Instagram", identity?.instagram], ["GitHub", identity?.github],
     ["Contact", identity?.email && `mailto:${identity.email}`],
-    // Clubs with no site of their own still get one outside link, named for where it goes.
-    [club.ownPage === false ? "Council website" : "Institute page", identity?.website ? undefined : club.href],
+    // Clubs with no site of their own get their council's, where it has one.
+    ["Council website", identity?.website ? undefined : club.href],
   ].filter((link): link is [string, string] => Boolean(link[1]));
 
   return <div className="card-turn" data-flipped={flipped}>

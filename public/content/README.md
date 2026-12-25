@@ -4,7 +4,7 @@ Everything you edit lives here. JSON files hold the words, names and contacts. `
 
 ```
 public/content/
-  home/          home page: opening.json (the captioned prints that move along the string at the top), slider.json (the photographs hanging on red string), notices, president's quote
+  home/          home page: content.json holds the overview, council cards, filmstrip, videos, president's message and puzzle photographs
   councils/      the four councils shown on cards
   bodies/        councils (full), cells, and every club, society, hobby group, team and wing
   governance/    people.json (office holders and senators), DoSA and DOAA officials, archive, constitution links, awards
@@ -23,13 +23,17 @@ The full text of the constitution, statutes, ordinances and Senate Manual is in 
 
 ## Change a name, number or email
 Open the JSON file, find the entry, edit the text, save. Examples:
-- The homepage notices: `home/announcement.json` → replace the sample entries with announcements, each with `text`, `linkLabel` and `href`. Keep each text short enough for one line. An empty `items` list hides the notice.
+- The home page: `home/content.json`. `videos` takes a YouTube id, a title and a stand-in photograph. `presidentQuote`, `presidentLetter` and `presidentNote` are the president's message; when the real words arrive, replace the first two and set `presidentNote` to an empty string. In `overview`, `**word**` is bold and `*word*` is italic. Events and initiatives on the home page come from their own folders.
+- A council's colour: `tone` in `bodies/content.json` and `councils/content.json`. It is a thin accent on dark green, so keep it light.
 - A new President, General Secretary, convener or Senate officer: `governance/people.json` → `officers` → the entry with that `id` (for example `"id": "president"`). Change `name`. Keep the `id`. Each entry's `group` decides where it is listed (office bearers page); `council` puts a General Secretary on that council's page; `body: "cosha"` puts a convener on the COSHA page.
 - A senator: `governance/people.json` → `senators`. Each has a `batch` that matches a batch `id` in `batches`; the Senate page groups and filters by it. To add a senator, copy an entry, give it a new unique `id` and set `name` and `batch`. To add a batch, add it to `batches` (its `filter` is the year tab it appears under).
 - The `source` and `term` in the same file say which document the list comes from. Update them when a new list is supplied.
 - A DoSA phone number: `governance/content.json` → `administration.people`.
 - An emergency number: `support/content.json` → `emergency` or `support`.
-- A club: `bodies/content.json` → `clubs`. Set `"placement": "listed"` once the council confirms it.
+- A club: `bodies/content.json` → `clubs`. Set `"placement": "listed"` once the council confirms it. What it does, where it meets and who to ask are in `bodies/club-details.json`.
+
+## No links to iitk.ac.in
+The site does not link to IIT Kanpur’s website. When readers need something from there, put it on a page here (usually a Campus services page) and link to that. `source` fields may hold an iitk.ac.in address: they record where the facts came from and are not shown as links.
 
 Keep the quotes, commas and brackets exactly as they are. If the site shows an error after an edit, you have most likely lost a comma or a quote.
 

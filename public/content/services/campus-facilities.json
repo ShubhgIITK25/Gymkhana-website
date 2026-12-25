@@ -10,7 +10,9 @@
     {
       "id": "halls",
       "heading": "Halls of residence",
-      "text": ["Almost every student lives on campus. Halls have furnished rooms, internet, a mess, a canteen and shops for stationery and photocopies."],
+      "text": [
+        "Almost every student lives on campus. Halls have furnished rooms, internet, a mess, a canteen and shops for stationery and photocopies."
+      ],
       "links": [
         {
           "title": "Council of Wardens",
@@ -29,7 +31,9 @@
     {
       "id": "mess",
       "heading": "Mess food",
-      "text": ["Each hall runs its own mess, with regional and other dishes on the menu. If you have an allergy or a special diet, tell your hall’s mess."]
+      "text": [
+        "Each hall runs its own mess, with regional and other dishes on the menu. If you have an allergy or a special diet, tell your hall’s mess."
+      ]
     },
     {
       "id": "eat",
@@ -46,8 +50,16 @@
     {
       "id": "sport",
       "heading": "Sport",
-      "text": ["The campus has a gymnasium, cricket and football grounds, tennis and basketball courts and a swimming pool."],
+      "text": [
+        "The campus has a gymnasium, cricket and football grounds, tennis and basketball courts and a swimming pool."
+      ],
       "links": [
+        {
+          "title": "Sports facilities",
+          "text": "Opening hours, gym fees and coaching.",
+          "href": "/services/sports-facilities",
+          "label": "See hours"
+        },
         {
           "title": "Games & Sports Council",
           "text": "Teams, clubs and practice.",
@@ -59,7 +71,9 @@
     {
       "id": "shops",
       "heading": "Shops",
-      "text": ["There are two shopping complexes, old and new, with groceries, stationery, toiletries and cycle shops. The campus also has banks and a post office."]
+      "text": [
+        "There are two shopping complexes, old and new, with groceries, stationery, toiletries and cycle shops. The campus also has banks and a post office."
+      ]
     },
     {
       "id": "health",

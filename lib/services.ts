@@ -15,8 +15,11 @@ import medicalInsurance from "@/content/services/medical-insurance.json";
 import newStudents from "@/content/services/new-students.json";
 import nss from "@/content/services/nss.json";
 import ombudsperson from "@/content/services/ombudsperson.json";
+import pingala from "@/content/services/pingala.json";
 import shikshaSopan from "@/content/services/shiksha-sopan.json";
+import sportsFacilities from "@/content/services/sports-facilities.json";
 import studentAffairs from "@/content/services/student-affairs.json";
+import webmail from "@/content/services/webmail.json";
 import wellbeing from "@/content/services/wellbeing.json";
 
 export type ServiceContact = { name: string; detail?: string; phones?: string[]; emails?: string[] };
@@ -49,7 +52,8 @@ const pages: Record<string, unknown> = {
   "academic-affairs": academicAffairs, "anti-ragging": antiRagging, "campus-facilities": campusFacilities, "campus-security": campusSecurity,
   "caste-discrimination": casteDiscrimination, "computer-centre": computerCentre, "council-of-wardens": councilOfWardens, "gymkhana-forms": gymkhanaForms,
   "harassment-support": harassmentSupport, "health-centre": healthCentre, "iit-kanpur": iitKanpur, library, "medical-insurance": medicalInsurance,
-  "new-students": newStudents, nss, ombudsperson, "shiksha-sopan": shikshaSopan, "student-affairs": studentAffairs, wellbeing,
+  "new-students": newStudents, nss, ombudsperson, pingala, "shiksha-sopan": shikshaSopan,
+  "sports-facilities": sportsFacilities, "student-affairs": studentAffairs, webmail, wellbeing,
 };
 
 export const servicesIndex = index;

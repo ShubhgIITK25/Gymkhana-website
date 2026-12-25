@@ -1,17 +1,16 @@
-/* Club card deck (S&T, MnC, AnC, GnS). Colours and type come from the Campus Life theme in campus2.css. */
+/* Club card deck (S&T, MnC, AnC, GnS). Colours and type come from campus2.css. */
 .deck {
-  /* Front card: S&T keeps the shared peach, toned councils use their own colour. */
-  --card: var(--campus-peach); --card-ink: #1a1a1a;
+  /* Front card: evergreen, with the council's colour along its top edge. */
+  --card: var(--evergreen); --card-ink: #fff;
   --accent: var(--c-accent); --ink: var(--c-text); --muted: var(--c-muted); --line: var(--c-line);
   --surface: var(--c-surface); --raised: var(--c-surface);
-  --card-shadow: 0 1px 0 #ffffff1f inset, 0 2px 4px #0003, 0 28px 44px -22px #3a1a0a80;
-  --r-card: 18px; --r-control: .4rem;
+  --card-shadow: 0 1px 0 #ffffff1f inset, 0 2px 4px #0003, 0 28px 44px -22px #002f2280;
+  --r-card: 10px; --r-control: .4rem;
   --t-xs: .95rem; --t-sm: 1rem; --t-md: 1.05rem;
   --ease: cubic-bezier(.2, .7, .2, 1); --fast: 140ms; --base: 260ms; --slow: 520ms;
   --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 1.1 -.32'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E");
 }
 
-[data-toned] .deck { --card: var(--tone); --card-ink: #fff; }
 .deck ul { margin: 0; padding: 0; list-style: none; }
 .deck-tip { text-align: center; color: var(--muted); font-size: .9rem; }
 
@@ -26,7 +25,7 @@
 .emblem-disc img { width: 100%; height: 100%; object-fit: contain; }
 .emblem[data-monogram] .emblem-disc { background: transparent; }
 .emblem[data-monogram] .emblem-disc::after { box-shadow: inset 0 0 0 1.5px currentColor; }
-.emblem-disc > span { font: 610 calc(var(--emblem) * .36)/1 var(--display); font-stretch: 78%; letter-spacing: -.03em; }
+.emblem-disc > span { font: 600 calc(var(--emblem) * .36)/1 var(--display); }
 .emblem-disc > span[data-length="1"] { font-size: calc(var(--emblem) * .5); }
 .emblem-disc > span[data-length="3"] { font-size: calc(var(--emblem) * .3); }
 .emblem:has(.emblem-dial) .emblem-disc { width: 78%; height: 78%; }
@@ -69,7 +68,7 @@
 .card-face::before { content: ""; position: absolute; inset: 0; border-radius: inherit; background: var(--grain); opacity: .1; pointer-events: none; } /* no blend mode here: Firefox then stops hiding the side facing away */
 .card-face::after { content: ""; position: absolute; inset: var(--frame); border: 1px solid currentColor; border-radius: calc(var(--r-card) - var(--frame) + 2px); opacity: .2; pointer-events: none; }
 .card-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; width: 100%; font: 500 var(--t-xs)/1.2 var(--text); }
-.card-name { font: 610 2.125rem/1 var(--display); font-stretch: 78%; letter-spacing: -.005em; text-wrap: balance; overflow-wrap: break-word; }
+.card-name { font: 600 2.125rem/1 var(--display); text-wrap: balance; overflow-wrap: break-word; }
 .card-name[data-long] { font-size: 1.5rem; line-height: 1.06; }
 
 .card-front { align-items: center; color: var(--muted); }
@@ -80,13 +79,13 @@
 .card-hint svg { width: 1rem; height: 1rem; }
 
 /* Front card: solid council colour with matte grain, a lit top edge and a sheen under the pointer */
-[data-distance="0"] .card-front { background: var(--card); color: var(--card-ink); border-color: color-mix(in srgb, var(--card) 78%, #000); }
+[data-distance="0"] .card-front { box-shadow: inset 0 7px 0 var(--tone, var(--gold)), var(--card-shadow); background: var(--card); color: var(--card-ink); border-color: color-mix(in srgb, var(--card) 78%, #000); }
 [data-distance="0"] .card-front .card-name { color: inherit; }
 [data-distance="0"] .card-front::before { opacity: .26;
-  background: radial-gradient(18rem circle at calc(50% + var(--tilt-x, 0) * 100%) calc(50% + var(--tilt-y, 0) * 100%), #fff, transparent 70%), linear-gradient(#fff6, transparent 32%, #0003), var(--grain);
+  background: radial-gradient(18rem circle at calc(50% + var(--tilt-x, 0) * 100%) calc(50% + var(--tilt-y, 0) * 100%), #fff, transparent 70%), linear-gradient(#ffffff1f, transparent 32%, #0003), var(--grain);
  }
 [data-distance="0"] .card-front::after { opacity: .38; }
-[data-distance="0"]:not([data-tilting]) .card-front::before { background: linear-gradient(#fff6, transparent 32%, #0003), var(--grain); }
+[data-distance="0"]:not([data-tilting]) .card-front::before { background: linear-gradient(#ffffff1f, transparent 32%, #0003), var(--grain); }
 [data-distance="0"] .emblem-dial { transform: rotate(30deg); }
 .deck-slot:not([data-distance="0"]) .card-front:hover { border-color: var(--accent); color: var(--accent); }
 

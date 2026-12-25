@@ -229,8 +229,8 @@ export function GrievancesPage() {
 
 export function LoginPage() {
   return <BodiesShell title="Student login" description="This site has no sign-in yet, so there is nothing to log in to here." tabs={[]} crumbs={[{ label: "Home", href: "/" }, { label: "Student login" }]}>
-    <CampusSectionTitle eyebrow="" title="Where to sign in" description="Pingala, the academic portal, is at pingala.iitk.ac.in. Type the address yourself, and never enter your institute password on a page you reached from a message." />
-    <LinkCards items={[{ title: "Webmail", text: "Institute email.", href: "https://webmail.iitk.ac.in/", label: "Open Webmail" }, { title: "Academics", text: "Key dates, and which desk to write to.", href: "/services/academic-affairs", label: "See dates and desks" }, { title: "Library", text: "Opening hours, borrowing and renewals.", href: "/services/library", label: "Use the library" }, { title: "Wi-Fi and accounts", text: "Get connected, or get help when it fails.", href: "/services/computer-centre", label: "Get connected" }]} />
+    <CampusSectionTitle eyebrow="" title="Where to sign in" description="Each page below gives the address to type. Never enter your institute password on a page you reached from a message." />
+    <LinkCards items={[{ title: "Webmail", text: "Where to sign in, and how to set it up on a phone.", href: "/services/webmail", label: "Open your mail" }, { title: "Pingala", text: "Leave, refunds, dues and your personal details.", href: "/services/pingala", label: "How to sign in" }, { title: "Academics", text: "Key dates, and which desk to write to.", href: "/services/academic-affairs", label: "See dates and desks" }, { title: "Library", text: "Opening hours, borrowing and renewals.", href: "/services/library", label: "Use the library" }, { title: "Wi-Fi and accounts", text: "Get connected, or get help when it fails.", href: "/services/computer-centre", label: "Get connected" }]} />
   </BodiesShell>;
 }
 

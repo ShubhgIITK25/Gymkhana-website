@@ -1,8 +1,8 @@
 import Link from "next/link";
-import { Navigation } from "@/components/home-interactions";
-import { HeroArt, type HeroMotif } from "@/components/hero-art";
+import { PageBanner, type Stat } from "@/components/page-banner";
 import { SectionTabs } from "@/components/section-tabs";
 import { SiteFooter } from "@/components/site-footer";
+import { SiteHeader } from "@/components/site-header";
 import { ArrowIcon, CalendarIcon, CompassIcon, HeartIcon, ImageIcon, SparkIcon } from "@/components/icons";
 
 const pages = [
@@ -13,12 +13,9 @@ const pages = [
   { label: "Gallery", href: "/gallery", Icon: ImageIcon, blurb: "Campus life through the lens." },
 ] as const;
 
-/** Each campus-life page has its own shape of photograph window. */
-const heroMotifs: Record<string, HeroMotif> = { "/events": "ticket", "/fests": "leaf", "/initiatives": "stack", "/guide": "circle", "/gallery": "film" };
+export type CampusStat = Stat;
 
-export type CampusStat = { value: string | number; label: string };
-
-export function CampusShell({ title, eyebrow, description, image, imageAlt, imageFit = "cover", current, stats, cta, children }: {
+export function CampusShell({ title, description, image, imageAlt, imageFit = "cover", current, stats, cta, children }: {
   title: string; eyebrow: string; description: string; image: string; imageAlt: string; imageFit?: "cover" | "contain";
   current: string; stats?: CampusStat[]; cta?: { label: string; href: string }; children: React.ReactNode;
 }) {
@@ -26,22 +23,14 @@ export function CampusShell({ title, eyebrow, description, image, imageAlt, imag
   const more = [1, 2].map(step => pages[(index + step) % pages.length]);
   return <div className="campus-page" id="top">
     <a href="#campus-content" className="skip-link">Skip to content</a>
-    <Navigation />
+    <SiteHeader />
     <main id="campus-content" className="campus-main">
-      <div className="campus-hero">
-        <div className="campus-hero-copy">
-          <span className="campus-eyebrow">{eyebrow}</span>
-          <h1>{title}</h1><p>{description}</p>
-          {cta && <a className="campus-button" href={cta.href}>{cta.label}<ArrowIcon /></a>}
-          {stats && <dl className="campus-stats">{stats.map(stat => <div key={stat.label}><dt>{stat.label}</dt><dd>{stat.value}</dd></div>)}</dl>}
-        </div>
-        <HeroArt image={image} alt={imageAlt} fit={imageFit} motif={heroMotifs[current] ?? "arch"} />
-      </div>
+      <PageBanner title={title} description={description} image={image} imageAlt={imageAlt} fit={imageFit} stats={stats} cta={cta} />
       <SectionTabs label="Campus life pages" current={current} items={pages.map(({ label, href, Icon }) => ({ label, href, icon: <Icon /> }))} />
       <div className="campus-body">
         {children}
         <aside className="campus-more" aria-label="Keep exploring">
-          <div className="campus-section-title"><span className="campus-eyebrow">Keep exploring</span><h2>More from campus life</h2></div>
+          <div className="campus-section-title"><h2>More from campus life</h2></div>
           <div className="campus-more-grid">{more.map(({ label, href, Icon, blurb }) => <Link key={href} href={href}><Icon /><span><b>{label}</b>{blurb}</span><ArrowIcon /></Link>)}</div>
         </aside>
       </div>

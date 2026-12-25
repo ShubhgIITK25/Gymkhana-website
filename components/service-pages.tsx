@@ -12,7 +12,7 @@ function Phones({ phones }: { phones: readonly string[] }) {
   return <span className="info-numbers">{phones.map(phone => <a key={phone} href={telHref(phone)}>{phone}</a>)}</span>;
 }
 
-function Contacts({ items }: { items: readonly ServiceContact[] }) {
+export function Contacts({ items }: { items: readonly ServiceContact[] }) {
   return <ul className="info-contacts svc-contacts">{items.map(item => <li key={item.name}><b>{item.name}</b>
     {item.detail && <span>{item.detail}</span>}
     {item.phones && <Phones phones={item.phones} />}
