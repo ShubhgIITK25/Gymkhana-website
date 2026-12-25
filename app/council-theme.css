@@ -14,17 +14,17 @@
 .cth-fest-logo img { display: block; inline-size: 100%; block-size: 100%; object-fit: contain; }
 .cth-fest-copy { display: flex; flex-direction: column; justify-content: center; gap: .9rem; padding: clamp(1.75rem, 4vw, 3.5rem); }
 .cth-fest-copy > p { max-inline-size: 46ch; color: #ffffffe6; line-height: 1.65; }
-.cth-fest-copy > p:first-child { color: var(--tone); font-weight: 600; }
-.campus-main .cth-fest-copy h2 { color: #fff; font-size: clamp(2.6rem, 5vw, 4.2rem); line-height: 1; }
-.cth-fest-copy .cth-fest-date { color: #fff; font-weight: 600; }
+.cth-fest-copy > p:first-child { color: var(--tone); }
+.campus-main .cth-fest-copy h2 { color: #fff; }
+.cth-fest-copy .cth-fest-date { color: #fff; }
 .cth-fest-copy .campus-button { margin-top: .6rem; background: var(--gold); color: var(--evergreen); }
 
 /* Photographs of the council */
 .cth-pictures { margin-top: clamp(3rem, 6vw, 5rem); }
 .cth-pictures-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; margin-block-end: 1.25rem; }
-.cth-pictures-head h2 { position: relative; padding-top: 1rem; text-transform: uppercase; }
+.cth-pictures-head h2 { position: relative; padding-top: 1rem; }
 .cth-pictures-head h2::before { content: ""; position: absolute; top: 0; left: 0; width: 3.5rem; height: .5rem; color: var(--hatch-ink, var(--green)); background: var(--hatch); }
-.cth-pictures-head a { color: var(--c-accent); font-weight: 600; text-decoration: underline 2px var(--teal); text-underline-offset: .22em; }
+.cth-pictures-head a { color: var(--c-accent); text-decoration: underline 2px var(--teal); text-underline-offset: .22em; }
 .cth-pictures ul { display: grid; grid-template-columns: 1.5fr 1fr; grid-auto-rows: 15rem; gap: 1rem; margin: 0; padding: 0; list-style: none; }
 .cth-pictures ul[data-count="2"] { grid-template-columns: 1fr 1fr; grid-auto-rows: 22rem; }
 .cth-pictures li { position: relative; overflow: hidden; border-radius: 10px; background: var(--c-deep); }
@@ -32,7 +32,7 @@
 .cth-pictures li > img { object-fit: cover; transition: transform 700ms cubic-bezier(.2, .7, .2, 1); }
 .cth-pictures li:hover > img { transform: scale(1.05); }
 .cth-pictures li::after { content: ""; position: absolute; inset: auto 0 0; block-size: 6rem; background: linear-gradient(transparent, #06180ffa); pointer-events: none; }
-.cth-caption { position: absolute; inset: auto 1.1rem 1rem; z-index: 1; color: #fff; font: 600 1.5rem/1 var(--display); }
+.cth-caption { position: absolute; inset: auto 1.1rem 1rem; z-index: 1; color: #fff; }
 
 @media (max-width: 900px) {
   .cth-fest { grid-template-columns: 1fr; }

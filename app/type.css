@@ -1,0 +1,60 @@
+/* Type for the inner pages: the same fonts, sizes and weights as the home page (original.css), role for role.
+   This is the only file that sets them, so to change a role, change it here. Weights are 400, 600 and 700 only. */
+
+/* Page title, as "Students' Gymkhana" on the home page */
+.campus-main .campus-hero h1 { font: 600 calc(clamp(2.25rem, 4.6vw, 4rem) + .25rem)/1.08 var(--display); letter-spacing: -.025em; }
+
+/* Section headings, as "Overview" and "Councils" */
+.campus-main :is(.campus-section-title h2, .campus-feature-band h2, .tiles-head h2, .cth-pictures-head h2, .campus-spotlight-copy h2, .campus-feature-body h3, .cth-fest-copy h2, .ih-front b) { font: 600 clamp(2.4rem, 4.1vw, 3.25rem)/1.2 var(--display); text-transform: uppercase; }
+
+/* Headings inside a section, as the title of an open menu */
+.campus-main :is(.info-lead h2, .bodies-detail-copy h2, .rules-text h2, .campus-support h2, .bodies-group-head h2, .campus-lightbox-copy h2) { font: 600 clamp(1.8rem, 2.9vw, 2.25rem)/1.2 var(--display); text-transform: uppercase; }
+
+/* Small headings, as "Connect with us" */
+.campus-main :is(.position-title, .senator-group h3, .rules-text h3, .ih-back h3, .campus-empty h3) { font: 600 calc(1.25rem + 3px)/1.2 var(--display); text-transform: uppercase; }
+
+/* Names on picture cards, as the council cards */
+.campus-main :is(.cb-title, .card-name, .tile-name, .gslide-label b, .gslider-caption b, .cth-caption, .campus-photo-caption b, .ih-pools b) { font: 600 clamp(1.45rem, 2vw, 1.8rem)/1.05 var(--display); text-transform: uppercase; }
+.campus-main :is(.card-name, .tile-name)[data-long], .campus-main .card-title .card-name { font-size: 1.3rem; }
+
+/* Card and list titles, and people's names, as the initiative cards */
+.campus-main :is(.campus-card h3, .campus-event h3, .campus-tip-grid h3, .campus-steps h3, .campus-checklist summary, .campus-more-grid b, .bodies-card b, .bodies-cells b, .info-people b, .info-name, .info-contacts b, .info-numbers a, .person-card h3, .svc-rows b, .svc-faqs summary, .search-results b) { font: 600 1.25rem/1.5 var(--sans); }
+
+/* Small titles, as the names in the events list */
+.campus-main :is(.info-rows b, .award-list b, .bodies-facts dd, .svc-facts dd, .svc-table tbody th, .rules-list li > span, .campus-support-links b, .campus-note span, .campus-meta b, .cth-fest-date, .deck-controls b, .bodies-group-head span) { font-weight: 600; font-size: 1rem; }
+
+/* Labels, as "President's Office" on the initiative cards */
+.campus-main :is(.campus-eyebrow, .campus-category, .campus-photo-caption small, .search-results small, .tile-top, .card-row, .bodies-card-meta, .cth-fest-copy > p:first-child, .ih-field, .svc-contents p) { font: 600 1rem/1.5 var(--display); letter-spacing: var(--letter-spacing-wider); text-transform: uppercase; }
+
+/* Figures, as the count strip */
+.campus-main :is(.campus-stats dd, .tiles-head p b, .gslider-count b, .svc-steps li::before, .campus-index) { font: 700 clamp(1.9rem, 2.8vw, 2.6rem)/1.05 var(--display); }
+.campus-main .svc-steps li::before { font-size: 1.75rem; }
+.campus-main .campus-index { font-size: 3.5rem; }
+.campus-main .campus-stats dt { font-weight: 600; }
+
+/* Quotes, as the president's message */
+.campus-main :is(.info-quote, .info-president blockquote p:first-child) { font: 400 clamp(1.5rem, 2.2vw, 1.75rem)/1.38 var(--quote); }
+
+/* Text */
+.campus-main { font: 400 1rem/1.65 var(--sans); }
+.campus-main :is(.campus-hero-copy > p, .campus-section-title p, .campus-spotlight-copy > p, .campus-feature-body > p, .cth-fest-copy > p:not(:first-child), .svc-alert p, .info-role) { font-size: 1.125rem; }
+.campus-main :is(.campus-meta, .campus-result-count, .campus-search label, .campus-select label, .campus-note small, .campus-source, .campus-stats dt, .campus-lightbox-top, .campus-lightbox-copy > a, .bodies-card small, .bodies-note, .bodies-source, .bodies-facts dt, .info-contacts small, .person-card-note, .senator-group h3 small, .medal-list small, .gslide-label small, .gslider-caption span, .gslider-count, .svc-table thead th, .deck-tip, .card-tags li, .card-return, .tile-cue, .tile-note, .rules-source, .rules-text h2 small, .doc-note, .doc-pre) { font-family: var(--sans); font-size: var(--font-size-sm); letter-spacing: 0; text-transform: none; }
+.campus-main :is(.campus-search label, .campus-select label, .svc-table thead th) { font-weight: 600; }
+.campus-main :is(.senator-group h3 small, .rules-text h2 small) { font-weight: 400; line-height: 1.5; }
+
+/* Links that lead on, tabs and filters, as the menu bar */
+.campus-main :is(.campus-tabs a, .campus-filters button, .campus-action, .campus-step-body a, .campus-result-count button, .bodies-cells em, .svc-rows em, .svc-contents a, .cb-item em, .cth-pictures-head a, .tile-go, .card-links a, .ih-face em, .ih-back a, .ih-back button, .campus-empty button, .campus-lightbox button, .campus-lightbox-controls a) { font-family: var(--sans); font-size: 1rem; font-weight: 600; font-style: normal; }
+.campus-main .campus-result-count button { font-size: inherit; }
+
+/* Buttons, as "Watch More Videos" */
+.campus-main .campus-button { font: 600 var(--font-size-sm)/1.4 var(--sans); letter-spacing: var(--letter-spacing-wide); }
+
+/* Search boxes and lists to choose from, as the search in the menu */
+.campus-main :is(input, select, select option) { font: 400 1rem/1.5 var(--sans); }
+
+/* Badges and counters, as the puzzle's buttons */
+.campus-main :is(.campus-status, .campus-filters button small) { font: 700 .8125rem/1.6 var(--sans); }
+.campus-main :is(.campus-tip-grid li > span, .campus-steps li > span, .campus-step-number) { font: 700 1rem/1 var(--sans); }
+
+/* Bold text is 700 in a sentence, as in the home page's overview */
+.campus-main :is(strong:not(.card-name), .search-count b) { font-weight: 700; }

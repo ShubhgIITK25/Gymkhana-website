@@ -17,7 +17,7 @@ function ActionLink({ action, ghost = false }: { action: Action; ghost?: boolean
 }
 
 /** Shown behind pages that have no photograph of their own. */
-const fallback = { src: "/content/images/home/hero.webp", focus: "50% 60%" };
+const fallback = { src: "/content/images/original/Home.webp", focus: "50% 60%" };
 
 /**
  * The photo banner at the top of every inner page. A council's pages use the council's photograph

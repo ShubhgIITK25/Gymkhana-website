@@ -9,8 +9,7 @@
 
 /* Label tab at the foot of the front print */
 .gslide-label { position: absolute; inset: auto auto 0 0; z-index: 2; display: grid; gap: .2rem; max-inline-size: 78%; padding: .8rem 1.3rem .85rem 1.1rem; border-top-right-radius: .9rem; background: #fff; color: #303434; text-align: left; animation: gslide-label 600ms 200ms cubic-bezier(.22, 1, .36, 1) both; }
-.gslide-label b { font: 600 clamp(1.4rem, 2.4vw, 2.1rem)/1.05 var(--display); }
-.gslide-label small { color: #466069; font-size: .85rem; line-height: 1.3; }
+.gslide-label small { color: #466069; }
 @keyframes gslide-label { from { transform: translateY(100%); opacity: 0; } }
 
 .gslider-arrow { inline-size: 3.25rem; block-size: 3.25rem; margin-top: -1.625rem; background: var(--sl-back); color: var(--sl-on); box-shadow: 0 .5rem 1.1rem #002f2259; }
@@ -18,8 +17,8 @@
 
 /* Progress: one segment per photograph; the current one fills over the autoplay time */
 .gslider-progress { display: flex; align-items: center; justify-content: center; gap: 1.1rem; margin-top: 1.75rem; }
-.gslider-count { color: var(--c-muted); font-size: .95rem; font-variant-numeric: tabular-nums; }
-.gslider-count b { color: var(--c-text); font: 600 1.6rem/1 var(--display); }
+.gslider-count { color: var(--c-muted); font-variant-numeric: tabular-nums; }
+.gslider-count b { color: var(--c-text); }
 .gslider-progress [role="group"] { display: flex; gap: .4rem; inline-size: min(26rem, 62vw); }
 .gslider-progress button { flex: 1 1 0; display: flex; align-items: center; block-size: 1.6rem; padding: 0; border: 0; background: none; cursor: pointer; }
 .gslider-progress i { position: relative; display: block; inline-size: 100%; block-size: .28rem; overflow: hidden; border-radius: 999px; background: var(--c-line); }
@@ -37,6 +36,5 @@
   .gslide[data-place="0"] .gslide-frame { box-shadow: .6rem .6rem 0 var(--sl-back), 0 1rem 2rem #002f2240; }
   .gslider-arrow { inline-size: 2.75rem; block-size: 2.75rem; margin-top: -1.375rem; }
   .gslide-label { padding: .5rem .9rem .55rem .75rem; max-inline-size: 70%; }
-  .gslide-label b { font-size: 1.15rem; }
   .gslide-label small { display: none; }
 }
