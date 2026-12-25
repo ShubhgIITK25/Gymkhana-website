@@ -3,20 +3,8 @@ import Link from "next/link";
 import { LinkSpan } from "@/components/original-link-span";
 import { asset } from "@/lib/original-assets";
 
-export type HomeEvent = { id: string; month: string; day: string; title: string; venue: string; date: string };
-export type HomeInitiative = { id: string; owner: string; title: string; summary: string; image: string; alt: string };
-type Props = {
-  stats: readonly { value: string | number; label: readonly [string, string] }[]; events: readonly HomeEvent[]; initiatives: readonly HomeInitiative[];
-  president: { name: string; role: string; note: string }; portrait: string | null;
-};
-
-const escapeHtml = (text: string) => text.replace(/[&<>"]/g, char => `&#${char.charCodeAt(0)};`);
-
-/**
- * The home page's sections, converted by script from usf_homepage.html so that they stay identical to it. Only the facts
- * come from this site: the figures, events, initiatives and the president's name. Its movement is in lib/original-scripts.js.
- */
-export function OriginalHome({ stats, events, initiatives, president, portrait }: Props) {
+/** The reference homepage copy, using the repository's routes and local image assets. */
+export function OriginalHome() {
   return <div id="content" className="page" role="main">
 <div id="hero" className="hero">
 <div id="hero-content" className="hero__content container px-4">
@@ -30,7 +18,10 @@ export function OriginalHome({ stats, events, initiatives, president, portrait }
 </div>
 <div className="audience-gateway">
 <ul className="stat-group" role="list" aria-label="Gymkhana at a glance">
-{stats.map(({ value, label }) => <li key={label[0]} className="stat"><span className="stat__value">{value}</span><span className="stat__text">{label[0]}<br />{label[1]}</span></li>)}
+<li className="stat"><span className="stat__value">9,500+</span><span className="stat__text">Students<br />Represented</span></li>
+<li className="stat"><span className="stat__value">15</span><span className="stat__text">Residence<br />Halls</span></li>
+<li className="stat"><span className="stat__value">5</span><span className="stat__text">Executive<br />Councils</span></li>
+<li className="stat"><span className="stat__value">1962</span><span className="stat__text">Year<br />Established</span></li>
 </ul>
 </div>
 <div className="section section--white" id="test-1">
@@ -165,15 +156,34 @@ export function OriginalHome({ stats, events, initiatives, president, portrait }
 <h2 className="section__heading" id="events-title">Events</h2>
 </div>
 <ul className="events-panel__list">
-{events.map(item => <li key={item.id} className="events-panel__event">
-<span className="events-panel__date"><span className="events-panel__month">{item.month}</span>{" "}<span className="events-panel__day">{item.day}</span></span>
+<li className="events-panel__event">
+<span className="events-panel__date"><span className="events-panel__month">Dec</span>{" "}<span className="events-panel__day">21</span></span>
 <div>
-<h3 className="events-panel__name">{item.title}</h3>
-<p className="events-panel__meta">
-<span><svg aria-hidden="true"><use href="#events-icon-location" /></svg>{item.venue}</span>{" "}<span><svg aria-hidden="true"><use href="#events-icon-clock" /></svg>{item.date}</span>
-</p>
+<h3 className="events-panel__name">Antaragni Winter Unplugged Night</h3>
+<p className="events-panel__meta"><span><svg aria-hidden="true"><use href="#events-icon-location" /></svg>Open Air Theatre (OAT)</span><span><svg aria-hidden="true"><use href="#events-icon-clock" /></svg>6:30 PM onwards</span></p>
 </div>
-</li>)}
+</li>
+<li className="events-panel__event">
+<span className="events-panel__date"><span className="events-panel__month">Jan</span>{" "}<span className="events-panel__day">06</span></span>
+<div>
+<h3 className="events-panel__name">Inter-IIT Tech Meet Showcase &amp; Demo Day</h3>
+<p className="events-panel__meta"><span><svg aria-hidden="true"><use href="#events-icon-location" /></svg>Lecture Hall Complex (LHC)</span><span><svg aria-hidden="true"><use href="#events-icon-clock" /></svg>10:00 AM – 5:30 PM</span></p>
+</div>
+</li>
+<li className="events-panel__event">
+<span className="events-panel__date"><span className="events-panel__month">Jan</span>{" "}<span className="events-panel__day">12</span></span>
+<div>
+<h3 className="events-panel__name">General Championship Athletics Trials</h3>
+<p className="events-panel__meta"><span><svg aria-hidden="true"><use href="#events-icon-location" /></svg>Main Sports Stadium</span><span><svg aria-hidden="true"><use href="#events-icon-clock" /></svg>4:00 PM – 7:30 PM</span></p>
+</div>
+</li>
+<li className="events-panel__event">
+<span className="events-panel__date"><span className="events-panel__month">Jan</span>{" "}<span className="events-panel__day">18</span></span>
+<div>
+<h3 className="events-panel__name">Undergraduate Research &amp; Internship Conclave</h3>
+<p className="events-panel__meta"><span><svg aria-hidden="true"><use href="#events-icon-location" /></svg>Outreach Auditorium</span><span><svg aria-hidden="true"><use href="#events-icon-clock" /></svg>9:30 AM – 4:30 PM</span></p>
+</div>
+</li>
 </ul>
 <div className="events-panel__footer">
 <LinkSpan href="/events">More Events</LinkSpan>{" "}<span role="link" aria-disabled="true">Gymkhana Calendar</span>{" "}<span role="link" aria-disabled="true">Submit an Event</span>
@@ -189,19 +199,46 @@ export function OriginalHome({ stats, events, initiatives, president, portrait }
 </div>
 <div className="initiatives__strip">
 <ul className="initiatives__grid" id="initiatives-cards">
-{initiatives.map(item => <li key={item.id} className="initiatives__card">
-<div className="initiatives__image">
-<img className="initiatives__photo" src={asset(item.image)} alt={item.alt} loading="lazy" />
-</div>
+<li className="initiatives__card">
+<div className="initiatives__image"><img className="initiatives__photo" src={asset("tower.jpg")} alt="The SAC Tower lit against a dark sky" loading="lazy" /></div>
 <div className="initiatives__content">
-<span className="initiatives__owner">{item.owner}</span>
-<h3 className="initiatives__title" id={`initiative-${item.id}`}>{item.title}</h3>
-<p className="initiatives__summary">{item.summary}</p>
+<span className="initiatives__owner">President&#x27;s Office</span>
+<h3 className="initiatives__title" id="initiative-shuttle">Campus E-Rickshaw &amp; Cycle-Sharing Rollout</h3>
+<p className="initiatives__summary">Expanding electric shuttle routes and introducing shared cycles for quick last-mile trips across campus, with proposed stops near residence halls, the Lecture Hall Complex, and the New Core Labs.</p>
 </div>
-<button className="initiatives__open" type="button" aria-haspopup="dialog" aria-labelledby={`initiative-${item.id}`}></button>
-<template dangerouslySetInnerHTML={{ __html: `<p>${escapeHtml(item.summary)}</p>` }} />
-</li>)}
-
+<button className="initiatives__open" type="button" aria-haspopup="dialog" aria-labelledby="initiative-shuttle"></button>
+<template dangerouslySetInnerHTML={{ __html: "<p>The President's Office is rolling out an expanded fleet of electric shuttles along high-traffic academic and residential corridors, reducing wait times between halls, the Lecture Hall Complex, and the New Core Labs.</p><p>Alongside the shuttle upgrade, a campus-wide cycle-sharing pilot will introduce docking stations near major hostels and academic blocks with simple student ID checkouts and routine maintenance managed by the Gymkhana.</p>" }} />
+</li>
+<li className="initiatives__card">
+<div className="initiatives__image"><img className="initiatives__photo" src={asset("ANCUG.jpg")} alt="Students working around a table" loading="lazy" /></div>
+<div className="initiatives__content">
+<span className="initiatives__owner">Students&#x27; Senate</span>
+<h3 className="initiatives__title" id="initiative-senate">Open Senate Minutes &amp; Gymkhana Portal</h3>
+<p className="initiatives__summary">Centralising Senate resolutions, council budgets, and hall updates in one searchable public archive where students can find approved meeting minutes and track what happens after a motion passes.</p>
+</div>
+<button className="initiatives__open" type="button" aria-haspopup="dialog" aria-labelledby="initiative-senate"></button>
+<template dangerouslySetInnerHTML={{ __html: "<p>Every Students' Senate meeting generates resolutions, budget allocations, and policy updates that affect campus life. Historically, these documents have been scattered across mailing lists and drives.</p><p>The new Open Portal consolidates approved minutes, council expenditure summaries, and status trackers for passed motions so any student can search and follow decisions transparently.</p>" }} />
+</li>
+<li className="initiatives__card">
+<div className="initiatives__image"><img className="initiatives__photo" src={asset("Home.webp")} alt="Trees and landscaped grounds at IIT Kanpur" loading="lazy" /></div>
+<div className="initiatives__content">
+<span className="initiatives__owner">Sustainability Cell</span>
+<h3 className="initiatives__title" id="initiative-audit">Campus Water &amp; Waste Sorting Audit</h3>
+<p className="initiatives__summary">Pairing regular drinking water checks across residence halls with better waste sorting. The plan includes hall-level water reports, colour-coded bins, and checks on how waste is collected.</p>
+</div>
+<button className="initiatives__open" type="button" aria-haspopup="dialog" aria-labelledby="initiative-audit"></button>
+<template dangerouslySetInnerHTML={{ __html: "<p>In coordination with hall representatives and campus maintenance teams, the Sustainability Cell is conducting quarterly drinking water quality tests across all hostel water coolers and publishing hall-wise reports.</p><p>The initiative also replaces damaged bins with colour-coded segregation units in hostel wings and messes, supported by waste-collection audits to ensure sorted streams stay separated downstream.</p>" }} />
+</li>
+<li className="initiatives__card">
+<div className="initiatives__image"><img className="initiatives__photo" src={asset("ANCPG.jpg")} alt="People working together in a campus lab" loading="lazy" /></div>
+<div className="initiatives__content">
+<span className="initiatives__owner">Academics &amp; Career Council</span>
+<h3 className="initiatives__title" id="initiative-mentoring">Peer Mentoring &amp; Study Circles</h3>
+<p className="initiatives__summary">Weekly study circles pair first-year students with senior mentors. The groups would meet before midterms to work through practice problems, share study routines, and find tutoring and library resources.</p>
+</div>
+<button className="initiatives__open" type="button" aria-haspopup="dialog" aria-labelledby="initiative-mentoring"></button>
+<template dangerouslySetInnerHTML={{ __html: "<p>The programme would pair first-year students with senior mentors for weekly study sessions and practical advice on settling into campus life.</p><p>Small groups would meet before midterms to work through practice problems, share study routines, and help students find tutoring and library resources.</p>" }} />
+</li>
 </ul>
 <div className="initiatives__controls">
 <button className="initiatives__control" type="button" data-initiative-step="-1" aria-controls="initiatives-cards" aria-label="Scroll initiatives left" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6" fill="none" stroke="currentColor" strokeWidth="2" /></svg></button>
@@ -294,8 +331,8 @@ export function OriginalHome({ stats, events, initiatives, president, portrait }
 </svg>
 <div className="president__portrait">
 <div className="president__portrait-frame">
-{portrait && <img src={portrait} alt={president.name} loading="lazy" width={400} height={500} />}
-<svg viewBox="0 0 400 480" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustrative portrait" {...{ hidden: Boolean(portrait) }}>
+<img src={asset("president-portrait.jpg")} alt="Illustrative portrait for the president’s message" loading="lazy" width={400} height={500} />
+<svg viewBox="0 0 400 480" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustrative portrait" {...{ hidden: true }}>
 <defs>
 <linearGradient id="president-portrait-gradient" x2="1" y2="1">
 <stop stopColor="#e8dfc8" />
@@ -319,8 +356,8 @@ export function OriginalHome({ stats, events, initiatives, president, portrait }
 <path id="president-signature" d="M4 31C9 19 14 7 18 6C21 5 20 15 14 19C10 21 15 24 21 27C26 29 31 23 35 19C38 16 40 24 44 24C48 24 52 14 55 12C57 11 55 24 59 24C63 24 67 18 71 19C75 20 75 25 80 24C86 23 93 12 97 9C99 7 95 25 99 25C103 25 108 17 113 18C117 19 118 24 123 23C129 22 136 16 144 17C151 18 158 16 164 14" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" />
 </svg>
 <div className="president__attribution">
-<p className="president__name">{president.name}</p>
-<p className="president__role">{president.role}</p>
+<p className="president__name">Rohan Kulkarni</p>
+<p className="president__role">President, Students&#x27; Gymkhana (2026–27)</p>
 </div>
 </div>
 </article>
@@ -330,7 +367,7 @@ export function OriginalHome({ stats, events, initiatives, president, portrait }
 <div className="president__letter-header">
 <div>
 <h3 className="president__letter-title" id="president-letter-title">Message from the President</h3>
-<time className="president__letter-date">{president.note}</time>
+<time className="president__letter-date" dateTime="2026-09-17">Thursday, September 17, 2026</time>
 </div>
 <form method="dialog">
 <button className="president__close" type="submit" aria-label="Close letter" data-autofocus="">
@@ -340,14 +377,14 @@ export function OriginalHome({ stats, events, initiatives, president, portrait }
 </div>
 <div className="president__letter-body">
 <p className="president__salutation">Dear Students and Alumni,</p>
-<p>Welcome to a new term at IIT Kanpur. To every incoming student stepping onto the campus for the first time, the Students&apos; Gymkhana is your home beyond the lecture halls—a space built by students, for students, where curiosity turns into craft across our four councils, technical teams, cultural societies, and sports arenas.</p>
+<p>Welcome to a new term at IIT Kanpur. To every incoming student stepping onto the campus for the first time, the Students&apos; Gymkhana is your home beyond the lecture halls—a space built by students, for students, where curiosity turns into craft across our five councils, technical teams, cultural societies, and sports arenas.</p>
 <p>The Gymkhana works best when every student knows where decisions are made and how to bring a new idea to the floor of the Senate. Whether you want to propose a policy change, start a new hobby group, or simply understand how student resources are allocated, Senate sessions and council meetings remain open to you. Walk into New SAC, speak with your Senators, and hold us to the standards this campus deserves.</p>
 <p>To our alumni across the world: the traditions of our halls, festivals, and clubs endure because of the foundation you laid. Our doors at New SAC are always open whenever you return to Kanpur—we look forward to welcoming you back to share your journeys, mentor student initiatives, and keep the spirit of the Gymkhana alive for the batches to come.</p>
 <div className="president__signoff">
 <p><em>Warm regards,</em></p>
 <svg width={156} height={34} viewBox="0 0 168 38" fill="none" aria-hidden="true"><use href="#president-signature" /></svg>
-<p className="president__name">{president.name}</p>
-<p className="president__role">{president.role}</p>
+<p className="president__name">Rohan Kulkarni</p>
+<p className="president__role">President, Students&#x27; Gymkhana (2026–27)</p>
 </div>
 </div>
 </div>
