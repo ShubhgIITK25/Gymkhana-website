@@ -33,7 +33,11 @@ li[data-tilting] > .ih-tilt { transition-duration: 120ms; }
 li[data-tilting] .ih-face::before { opacity: .22; }
 .ih-front { cursor: pointer; transform: translateZ(1px); }
 .ih-front:hover { color: #fff8ee; }
-.ih-front > *, .ih-back > * { position: relative; }
+.ih-front > *, .ih-back > * { position: relative; z-index: 2; }
+/* The event's picture fills the top of the card and fades into the pool colour, above the light but below the words */
+.ih-front > .ih-photo { position: absolute; inset: 0 0 auto; z-index: 0; block-size: 58%; overflow: hidden; border-radius: 1.25rem 1.25rem 0 0; -webkit-mask: linear-gradient(#000 42%, #0000); mask: linear-gradient(#000 42%, #0000); }
+.ih-photo img { object-fit: cover; }
+.ih-face::before { z-index: 1; }
 .ih-front b { font: 610 clamp(2.75rem, 5.4vw, 5.5rem)/1 var(--display, system-ui); font-stretch: 78%; margin-top: auto; }
 .ih-field { font-weight: 650; font-size: 1.15rem; }
 .ih-back { transform: rotateY(180deg) translateZ(1px); }

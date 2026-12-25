@@ -34,11 +34,11 @@ function Frame({ page, pdf, title, description, note, contents, children }: {
 }
 
 /** The note under each appendix, which was copied from the old Gymkhana website. */
-const oldSite = (source: string) => <>Text copied as published on the <a href={source} rel="noopener noreferrer">old Gymkhana website</a>, including its spelling. Only the layout has changed.</>;
+const oldSite = <>Text copied as published on the old Gymkhana website, including its spelling. Only the layout has changed.</>;
 
 export function AppendixOnePage() {
   const { chapters } = appendices.appendixI;
-  return <Frame page="appendix-1" pdf="appendix-1" title="Appendix I: Senate rules" description="Rules and Procedures of the Students’ Senate." note={oldSite("https://www.iitk.ac.in/gymkhana/constitution%20APPENDIX1.html")}
+  return <Frame page="appendix-1" pdf="appendix-1" title="Appendix I: Senate rules" description="Rules and Procedures of the Students’ Senate." note={oldSite}
     contents={chapters.map(chapter => ({ id: slug(chapter.number), label: `${chapter.number}: ${chapter.title}` }))}>
     {chapters.map(chapter => <div key={chapter.number} id={slug(chapter.number)} className="rules-anchor">
       <h2><small>{chapter.number}</small>{chapter.title}</h2>
@@ -52,7 +52,7 @@ export function AppendixOnePage() {
 
 export function AppendixTwoPage() {
   const { intro, rules } = appendices.appendixII;
-  return <Frame page="appendix-2" pdf="appendix-2" title="Appendix II: Financial rules" description="Rules and Procedures regarding the financial affairs of the Gymkhana." note={oldSite("https://www.iitk.ac.in/gymkhana/constitution%20APPENDIX2.html")}
+  return <Frame page="appendix-2" pdf="appendix-2" title="Appendix II: Financial rules" description="Rules and Procedures regarding the financial affairs of the Gymkhana." note={oldSite}
     contents={[[1, 4, "Finance Committee"], [5, 8, "Money received"], [9, 14, "Budgets and accounts"], [15, 22, "Travel, commission and cash"], [23, 30, "Refreshments and meals"], [31, 41, "Records, objections and action"]].map(([from, to, label]) => ({ id: `rule-${from}`, label: `${from}–${to}: ${label}` }))}>
     <p>{intro}</p>
     <ol className="rules-list">{rules.map(rule => <li key={rule.number} id={`rule-${rule.number}`}>
@@ -80,11 +80,11 @@ function withBold(text: string, parts: string[] = []) {
   return out;
 }
 
-function DocumentPage({ page, pdf, title, description, source, about, sections }: {
-  page: string; pdf: string; title: string; description: string; source: string; about: string; sections: Section[];
+function DocumentPage({ page, pdf, title, description, about, sections }: {
+  page: string; pdf: string; title: string; description: string; about: string; sections: Section[];
 }) {
   return <Frame page={page} pdf={pdf} title={title} description={description} contents={sections}
-    note={<>Text converted from the <a href={source} rel="noopener noreferrer">PDF published by IIT Kanpur</a>. {about} The layout has changed, so check the PDF where exact wording or a table matters.</>}>
+    note={<>Text converted from the PDF published by IIT Kanpur, which you can download on this page. {about} The layout has changed, so check the PDF where exact wording or a table matters.</>}>
     {sections.map(section => <div key={section.id} id={section.id} className="rules-anchor">
       {section.blocks.map((block, index) => <Fragment key={index}>
         {block.n?.map((note, n) => <p key={n} className="doc-note">{note}</p>)}
@@ -98,20 +98,20 @@ function DocumentPage({ page, pdf, title, description, source, about, sections }
 
 export function FullTextPage() {
   return <DocumentPage page="full-text" pdf="constitution" title="Constitution" description="The Constitution of the Students’ Gymkhana, IIT Kanpur."
-    source="https://www.iitk.ac.in/dosa/corrected_CONSTITUTION.pdf" about="This copy dates from 2003; amendments made by the Students’ Senate in 2001–02 and 2002–03 are in bold. Its appendices have their own pages." sections={fullText.sections} />;
+    about="This copy dates from 2003; amendments made by the Students’ Senate in 2001–02 and 2002–03 are in bold. Its appendices have their own pages." sections={fullText.sections} />;
 }
 
 export function StatutesPage() {
   return <DocumentPage page="statutes" pdf="statutes" title="Statutes" description="The Statutes of the Indian Institute of Technology Kanpur, with their schedules."
-    source="https://www.iitk.ac.in/data/statutes.pdf" about="Amendment notes from the margin are shown in small print beside their clauses." sections={statutes.sections} />;
+    about="Amendment notes from the margin are shown in small print beside their clauses." sections={statutes.sections} />;
 }
 
 export function OrdinancesPage() {
   return <DocumentPage page="ordinances" pdf="ordinances" title="Ordinances" description="The Institute’s ordinances on academic programmes, students and halls of residence."
-    source="https://www.iitk.ac.in/data/ordinances_03.pdf" about="Amendment notes from the margin are shown in small print beside their clauses." sections={ordinances.sections} />;
+    about="Amendment notes from the margin are shown in small print beside their clauses." sections={ordinances.sections} />;
 }
 
 export function SenateManualPage() {
   return <DocumentPage page="senate-manual" pdf="senate-manual" title="Senate Manual (Institute Senate)" description="Bye-laws and ordinances of the Institute’s academic Senate. This is not the Students’ Senate."
-    source="https://www.iitk.ac.in/doaa/data/Senate-Manual.pdf" about="This copy is marked “as on September 2026”." sections={manual.sections} />;
+    about="This copy is marked “as on September 2026”." sections={manual.sections} />;
 }

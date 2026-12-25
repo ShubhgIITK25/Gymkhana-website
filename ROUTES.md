@@ -34,6 +34,7 @@ Campus Life includes searchable events at `/events`, festival profiles at `/fest
 - `/initiatives` — Gymkhana Initiatives
 - `/hall-of-fame` — Hall of Fame
 - `/gallery` — Gallery
+- `/services` — Campus services
 - `/grievances` — Grievances & Feedback
 - `/grievance` — Grievances & Feedback
 - `/contact` — Contact
@@ -41,6 +42,7 @@ Campus Life includes searchable events at `/events`, festival profiles at `/fest
 
 ## Nested pages
 
+- `/services/[slug]` (one page for each file in `content/services/`, such as `/services/wellbeing` and `/services/library`)
 - `/cells/[slug]`
 - `/cells/[slug]/[wing]` (wings of the Community Welfare Cell and the Outreach Cell)
 - `/snt/[slug]`, `/anc/[slug]`, `/mnc/[slug]`, `/gns/[slug]`

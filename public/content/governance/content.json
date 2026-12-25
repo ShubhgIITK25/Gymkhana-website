@@ -133,23 +133,6 @@
         "text": "Bye-laws and ordinances. This is the Institute’s academic Senate, not the Students’ Senate.",
         "href": "/constitution/senate-manual"
       }
-    ],
-    "forms": [
-      {
-        "title": "Event Approval Form",
-        "href": "https://www.iitk.ac.in/dosa/data/forms/students-gymkhana-forms/Event-Approval-Form-SG_FS-01.pdf"
-      }
-    ],
-    "formsIndex": "https://www.iitk.ac.in/dosa/students-gymkhana-forms",
-    "formNames": [
-      "Consumable and Contingency Advance",
-      "Disbursement of Honorarium",
-      "Event Approval Form",
-      "Festival Account Direct Payment Form",
-      "Lecture Hall Booking",
-      "Pronite Event OAT Booking",
-      "Settlement of Temporary Advance",
-      "SG Direct Payment Form"
     ]
   },
   "administration": {
@@ -161,7 +144,7 @@
         "email": "dosa@iitk.ac.in",
         "phone": "0512-679-7203",
         "id": "dosa-dean",
-        "website": "https://iitk.ac.in/pratik-sen"
+        "note": "Chemistry. Studies very fast light-driven processes and the chemistry of living things."
       },
       {
         "role": "Associate Dean, Student Activities",
@@ -169,7 +152,7 @@
         "email": "adsa@iitk.ac.in",
         "phone": "0512-679-6451",
         "id": "dosa-associate-dean-activities",
-        "website": "https://iitk.ac.in/che/dipinsp.htm"
+        "note": "Chemical Engineering. Studies thin films, droplets and the flow of fluids at surfaces."
       },
       {
         "role": "Associate Dean (Hall Affairs)",
@@ -177,7 +160,7 @@
         "email": "adha@iitk.ac.in",
         "phone": "0512-679-7779",
         "id": "dosa-associate-dean-halls",
-        "website": "https://iitk.ac.in/suman-saurabh"
+        "note": "Management Sciences. Works on corporate finance, asset pricing and behavioural finance."
       },
       {
         "role": "Deputy Registrar (Student Affairs)",
@@ -211,28 +194,40 @@
     "ombudsman": "The DoSA page lists a Students’ Ombudsman panel: Prof. Sanjeev Sanghi (IIT Delhi) as Chairperson, Dr. Richa Verma (Govt. Leather Institute Kanpur) as Member, and the Liaison Officer of the Cell for SC/ST/OBC/PWD as Secretary.",
     "docs": [
       {
-        "title": "Students’ Ombudsperson",
-        "href": "https://www.iitk.ac.in/dosa/data/Students-Ombudsperson.pdf"
-      },
-      {
-        "title": "Appeals Committee",
-        "href": "https://www.iitk.ac.in/dosa/data/Appeals-committe.pdf"
+        "title": "Ombudsperson and appeals",
+        "text": "Who is on each panel, and how to appeal a suspension.",
+        "href": "/services/ombudsperson",
+        "label": "Read more"
       },
       {
         "title": "Council of Wardens",
-        "href": "https://www.iitk.ac.in/dosa/data/councel-of-wardens-13-10-2026.pdf"
+        "text": "Wardens and hall offices, hall by hall.",
+        "href": "/services/council-of-wardens",
+        "label": "Find your warden"
       },
       {
-        "title": "Anti-Ragging Committee 2026",
-        "href": "https://www.iitk.ac.in/dosa/data/anti-ragging2026-14-07-26.pdf"
+        "title": "Anti-ragging",
+        "text": "How to report ragging, and the committee for 2026–27.",
+        "href": "/services/anti-ragging",
+        "label": "Read more"
       },
       {
-        "title": "Students’ Medical Insurance FAQ",
-        "href": "https://www.iitk.ac.in/dosa/data/Student_Medical_Insurance_FAQ-05-08-24.pdf"
+        "title": "Student medical insurance",
+        "text": "What is covered, and how to claim.",
+        "href": "/services/medical-insurance",
+        "label": "Read more"
       },
       {
-        "title": "DoSA office orders",
-        "href": "https://www.iitk.ac.in/new/office-orders-dosa-office"
+        "title": "Desks, certificates and office orders",
+        "text": "Fees, refunds, rooms, day scholar rules and recent orders.",
+        "href": "/services/student-affairs",
+        "label": "Find the right desk"
+      },
+      {
+        "title": "Gymkhana and festival forms",
+        "text": "Event approval, bookings and payments.",
+        "href": "/services/gymkhana-forms",
+        "label": "Get the forms"
       }
     ],
     "queries": [
@@ -264,19 +259,22 @@
     "queriesSource": "https://www.iitk.ac.in/dosa/contact-us",
     "doaa": {
       "source": "https://www.iitk.ac.in/doaa/",
-      "note": "The DOAA page lists these officeholders without a date. Add phone and email when confirmed.",
       "people": [
         {
           "id": "doaa-dean",
-          "website": "https://home.iitk.ac.in/~ashoke/",
           "role": "Dean, Academic Affairs",
-          "name": "Prof. Ashoke De"
+          "name": "Prof. Ashoke De",
+          "note": "Aerospace Engineering. Works on combustion, turbulence and high-speed flows.",
+          "email": "doaa@iitk.ac.in",
+          "phone": "0512-259-7674"
         },
         {
           "id": "doaa-associate-dean",
-          "website": "https://iitk.ac.in/abheejeet-mohapatra",
           "role": "Associate Dean, Academic Affairs",
-          "name": "Prof. Abheejeet Mohapatra"
+          "name": "Prof. Abheejeet Mohapatra",
+          "note": "Electrical Engineering. Works on power system security and renewable energy.",
+          "email": "adaa@iitk.ac.in",
+          "phone": "0512-259-6559"
         }
       ]
     }
@@ -286,82 +284,176 @@
       "source": "https://iitk.ac.in/pes/institute-blues-awardees",
       "note": "The institute’s list gives names and years only. It does not say which sport or what the award is for.",
       "awardees": [
-        [
-          "Ashish Milindd Ganvir",
-          2013
-        ],
-        [
-          "Brijesh Kumar Yadav",
-          2013
-        ],
-        [
-          "Veer Singh Meena",
-          2014
-        ],
-        [
-          "Namita Bhatia",
-          2014
-        ],
-        [
-          "Mohit Gupta",
-          2014
-        ],
-        [
-          "Parth Ranjan",
-          2014
-        ],
-        [
-          "Aaditya Ranade",
-          2015
-        ],
-        [
-          "Maitrey Verma",
-          2016
-        ],
-        [
-          "Mutyala Devi",
-          2016
-        ],
-        [
-          "Mendraguthi Surya Prakash",
-          2017
-        ],
-        [
-          "Anisha Thomas",
-          2017
-        ],
-        [
-          "Sagar Batra",
-          2018
-        ],
-        [
-          "Arshil Abbas Naqvi",
-          2019
-        ],
-        [
-          "N Ajay Chandra",
-          2020
-        ],
-        [
-          "Soumarup Bhattacharyya",
-          2021
-        ]
+        ["Ashish Milindd Ganvir", 2013],
+        ["Brijesh Kumar Yadav", 2013],
+        ["Veer Singh Meena", 2014],
+        ["Namita Bhatia", 2014],
+        ["Mohit Gupta", 2014],
+        ["Parth Ranjan", 2014],
+        ["Aaditya Ranade", 2015],
+        ["Maitrey Verma", 2016],
+        ["Mutyala Devi", 2016],
+        ["Mendraguthi Surya Prakash", 2017],
+        ["Anisha Thomas", 2017],
+        ["Sagar Batra", 2018],
+        ["Arshil Abbas Naqvi", 2019],
+        ["N Ajay Chandra", 2020],
+        ["Soumarup Bhattacharyya", 2021]
       ]
     },
-    "convocation": [
-      {
-        "title": "President’s Gold Medal",
-        "href": "https://www.iitk.ac.in/doaa/data/awards/PGM.pdf"
-      },
-      {
-        "title": "Director’s Gold Medal",
-        "href": "https://www.iitk.ac.in/doaa/data/awards/DGM.pdf"
-      }
-    ],
     "convocationSource": "https://www.iitk.ac.in/doaa/awards-medals",
     "honours": {
-      "title": "Student Awards & Honours",
-      "href": "https://www.iitk.ac.in/doaa/student-awards-honours"
+      "checked": "25 December 2026",
+      "source": "https://www.iitk.ac.in/doaa/student-awards-honours",
+      "items": [
+        {
+          "name": "Anandita Bajpai",
+          "programme": "PhD, Humanities and Social Sciences",
+          "award": "EFSLE Ecosophical Researcher’s Grant 2027",
+          "where": "",
+          "date": "Nov 2026"
+        },
+        {
+          "name": "Rohan Singh",
+          "programme": "PhD, Physics",
+          "award": "Best Poster Presentation",
+          "where": "Plasma turbulence conference, ICTS Bengaluru",
+          "date": "Nov 2026"
+        },
+        {
+          "name": "Souvik Das",
+          "programme": "PhD, Chemistry",
+          "award": "Best Poster",
+          "where": "SPSI-CAPCS 2026, CSIR-NCL and IISER Pune",
+          "date": "Nov 2026"
+        },
+        {
+          "name": "Nitin Sharma",
+          "programme": "PhD, Chemistry",
+          "award": "NOST-Anthem Biosciences Best Thesis Award 2026",
+          "where": "",
+          "date": "Nov 2026"
+        },
+        {
+          "name": "Pratyush Gupta",
+          "programme": "PhD, Civil Engineering",
+          "award": "Best Poster Presentation",
+          "where": "Conference on Water Sustainability, IIT Jodhpur",
+          "date": "Oct 2026"
+        },
+        {
+          "name": "Suraj Kumar",
+          "programme": "PhD, Cognitive Science",
+          "award": "Best Paper Presentation",
+          "where": "National symposium on psychology, University of Delhi",
+          "date": "Oct 2026"
+        },
+        {
+          "name": "Chaitanya Sagar",
+          "programme": "MDes, Design",
+          "award": "Best Poster",
+          "where": "India HCI 2026, IIT Hyderabad",
+          "date": "Oct 2026"
+        },
+        {
+          "name": "Shubhi Mishra",
+          "programme": "PhD, Chemistry",
+          "award": "Best Oral Presentation",
+          "where": "Conference on Sustainable Environment and Energy, NIT Allahabad",
+          "date": "Oct 2026"
+        },
+        {
+          "name": "Rakesh Maurya",
+          "programme": "PhD, Materials Science",
+          "award": "Best Poster Presentation",
+          "where": "Materials Science and Engineering Congress, Darmstadt, Germany",
+          "date": "Oct 2026"
+        },
+        {
+          "name": "Ayusie Goyal",
+          "programme": "PhD, Chemistry",
+          "award": "Best Poster",
+          "where": "ACS ES&T Workshop India, IIT Kanpur",
+          "date": "Oct 2026"
+        },
+        {
+          "name": "Praveen Kavuru",
+          "programme": "PhD, Chemical Engineering",
+          "award": "Best Poster",
+          "where": "Conference on Interfacial Phenomena in Droplets, IISc Bangalore",
+          "date": "Oct 2026"
+        },
+        {
+          "name": "Anindya Ganguly and Venkatesh Kumar",
+          "programme": "PhD, Computer Science",
+          "award": "Qualcomm Innovation Fellowship 2026",
+          "where": "For secure system design",
+          "date": "Oct 2026"
+        },
+        {
+          "name": "Manajit Mandal",
+          "programme": "FARE fellow, Chemistry",
+          "award": "Best Poster",
+          "where": "Chirality@TheNanoscale 2026, Lipari, Italy",
+          "date": "Sep 2026"
+        },
+        {
+          "name": "J. Manojkumar",
+          "programme": "PhD, Chemistry",
+          "award": "Emerging Researcher Award",
+          "where": "RSC India Sustainability Forum, Pune",
+          "date": "Sep 2026"
+        },
+        {
+          "name": "Shahid Majeed Dar",
+          "programme": "PhD, Economics",
+          "award": "Best Paper Award 2025",
+          "where": "Journal: Economic Analysis and Policy",
+          "date": "Aug 2026"
+        },
+        {
+          "name": "Bhavi Chaturvedi",
+          "programme": "MTech, Materials Science",
+          "award": "Pratibha-Eaton’s Excellence Award 2026",
+          "where": "For a plan to turn waste heat into power",
+          "date": "Aug 2026"
+        },
+        {
+          "name": "Richa Verma",
+          "programme": "PhD, Economics",
+          "award": "Best Paper",
+          "where": "ICEPAD 2026, BITS Pilani, Goa",
+          "date": "Jul 2026"
+        },
+        {
+          "name": "Kuldeep Chaudhary, Chirayush Mohanty, Abhinav Kumar Karn and Dilip Parmar",
+          "programme": "PhD, Electrical Engineering, Computer Science and Physics",
+          "award": "IndiaAI Research Fellowship",
+          "where": "",
+          "date": "Jul 2026"
+        },
+        {
+          "name": "Tamoghna Chattoraj",
+          "programme": "PhD, Physics",
+          "award": "Best Poster",
+          "where": "QMat 2026, JNU, New Delhi",
+          "date": "Jul 2026"
+        },
+        {
+          "name": "Apratim Shukla",
+          "programme": "PhD, Statistics and Data Science",
+          "award": "Best Poster",
+          "where": "ISBA World Meeting, Nagoya, Japan",
+          "date": "Jul 2026"
+        },
+        {
+          "name": "Jyoti Sharma",
+          "programme": "PhD, Sustainable Energy",
+          "award": "Best Paper",
+          "where": "SASEC 2026, South Africa",
+          "date": "Jul 2026"
+        }
+      ]
     },
     "badminton": [
       {
@@ -376,10 +468,113 @@
         "text": "Bronze at Sportech 2019.",
         "source": "https://iitk.ac.in/badminton"
       }
+    ],
+    "presidentsGoldMedal": [
+      ["Someshwar Jain", 2019],
+      ["Saksham Sharma", 2018],
+      ["Sansit Patnaik", 2017],
+      ["Ayush Sekhari", 2016],
+      ["Karan Singh", 2015],
+      ["Nitish Kumar Srivastava", 2014],
+      ["Shubham Tulsiani", 2013],
+      ["Shubhayu Chatterjee, Ankit Kumar and Ashish Gupta", 2012],
+      ["Mohit Mittal", 2011],
+      ["Nerella Tejaswi Venu Madhav", 2010],
+      ["Piyush Srivastava", 2009],
+      ["Anindya De", 2008],
+      ["Ravishankar Sundararaman", 2007],
+      ["Abhinav Agarwal and Subhojoy Gupta", 2006],
+      ["Madhur Tulsiani", 2005],
+      ["Yogeshwer Sharma", 2004],
+      ["Shaunak Sen", 2003],
+      ["Utkarsh Hriday Srivastava", 2002],
+      ["Sourav Chatterji", 2001],
+      ["Sumit Gulwani", 2000],
+      ["S. Viswanath", 1999],
+      ["Rupak Majumdar", 1998],
+      ["Sudipta Sengupta", 1997],
+      ["Anupam Gupta, Geeta Tarachandani and Saurabh Tripathi", 1996],
+      ["Shiraz Naval Minwalla, Gokul Rajaram and Sudipto Guha", 1995],
+      ["Arvind Rajaraman, Alok Agrawal, Amit Mehrotra, Khurram Sajid and Shaz Qadeer", 1994],
+      ["Garud N. R.", 1993],
+      ["Venkat Krishnamurthy", 1992],
+      ["Sudershan Chawathe", 1991],
+      ["V. Ramesh and Vivek Bhatt", 1990],
+      ["Vineet Gupta", 1989],
+      ["Ashish Gupta", 1988],
+      ["Rajiv S. Alur and Dinesh Chandra Verma", 1987],
+      ["Rajesh Kumar Pankaj", 1986],
+      ["Upmanyu Madhow and Mani Bhushan Srivastava", 1985],
+      ["Alok Tandon", 1984],
+      ["G. N. Srinivasa Prasanna", 1983],
+      ["Amod Arvind Ogale and Gopal Raghavan", 1982],
+      ["Sanjay Kasturia", 1981],
+      ["Sanjiva Keshav Lele", 1980],
+      ["Manvendra K. Dubey", 1979],
+      ["Pingali Keshav Kumar, Christopher J. J. Flores and Raghavendra Sahai", 1978],
+      ["Anurag Kumar", 1977],
+      ["Sanjay Kumar Bose and Suresh Kumar Lodha", 1976],
+      ["Sudhir Vyas", 1975],
+      ["Anupam Khanna", 1974],
+      ["Aditya Kumar Gupta", 1973],
+      ["Sudershan Kumar Gupta", 1972],
+      ["Dhiraj Kumar Sharma", 1971],
+      ["Prabhakar Goel and Sartaj Kumar Sahni", 1970],
+      ["Ashok Kumar Chandra", 1969],
+      ["Santosh Kumar Gupta", 1968],
+      ["Shashi Kumar Singhania", 1967],
+      ["Kul Bhushan Ohri", 1966],
+      ["Avadhesh Kumar Nigam", 1965]
+    ],
+    "directorsGoldMedal": [
+      ["Sunil Kumar Pandey", "Mathematics", 2019],
+      ["Anant Narayan Vats", "Computer Science", 2019],
+      ["Kanupriya Agarwal", "Mathematics", 2018],
+      ["Simrat Singh", "Electrical Engineering", 2018],
+      ["Novnit Kashyap", "Civil Engineering", 2017],
+      ["Pallav Goyal", "Mathematics", 2017],
+      ["Unnat Jain", "Electrical Engineering", 2016],
+      ["Shalini Gupta", "Chemistry", 2016],
+      ["Sarthak Chandra", "Physics", 2015],
+      ["Vatsal Sharan", "Electrical Engineering", 2014],
+      ["Shubham Tulsiani", "Computer Science", 2013],
+      ["Tej Pratap", "Electrical Engineering", 2012],
+      ["Pulkit Agrawal", "Electrical Engineering", 2011],
+      ["Paraj Titum", "Physics", 2010],
+      ["Subhonmesh Bose", "Electrical Engineering", 2009],
+      ["Ankit Mishra", "Electrical Engineering", 2008],
+      ["Aparna Singh", "Materials and Metallurgical Engineering", 2007],
+      ["Nidhi", "Electrical Engineering", 2006],
+      ["Madhur Tulsiani", "Computer Science", 2005],
+      ["Siddhartha Chaudhuri", "Computer Science", 2005],
+      ["Vaibhav Vaish", "Electrical Engineering", 2004],
+      ["Comandur Seshadhri", "Computer Science", 2003],
+      ["Preeti Chandra", "Chemical Engineering", 2002],
+      ["Mahim Mishra", "Computer Science", 2001],
+      ["Manish Goyal", "Electrical Engineering", 2000],
+      ["Ankur Prakash", "Electrical Engineering", 1999],
+      ["Atul Mathur", "Electrical Engineering", 1999],
+      ["Atmakuri Govindacharya Ramakrishna", "Civil Engineering", 1998],
+      ["Neelkanth Mishra", "Computer Science", 1997],
+      ["Suman Banerjee", "Computer Science", 1996],
+      ["Manish Kumar Govil", "Mechanical Engineering", 1995]
     ]
   },
   "cosha": {
+    "name": "Council of Students for Hostel Affairs",
     "role": "COSHA supervises and coordinates matters of common interest to all halls of residence.",
+    "members": [
+      "The President of the Students’ Gymkhana, who chairs the meetings",
+      "The In-charge, Hostel Affairs, who is the Convener",
+      "The Hall President and Mess Secretary of every hall",
+      "One representative of the Single Bedroom Apartments (SBRA)",
+      "Two senators, nominated by the Senate"
+    ],
+    "work": [
+      "It keeps its own constitution, as an appendix to the Gymkhana constitution.",
+      "The chairperson makes sure its decisions are carried out.",
+      "The Convener is elected from the senators who hold no executive post. They keep the records and speak for COSHA in the Senate."
+    ],
     "source": "https://www.iitk.ac.in/dosa/corrected_CONSTITUTION.pdf",
     "sourceLabel": "Gymkhana constitution, section 4.08"
   },

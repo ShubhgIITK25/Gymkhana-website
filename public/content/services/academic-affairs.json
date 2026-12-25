@@ -1,0 +1,307 @@
+{
+  "short": "Academics",
+  "title": "Academic Affairs",
+  "description": "Key dates for 2027, and who to write to about registration, leave, grades, theses and certificates.",
+  "image": "/content/images/gallery/campus-lecture-complex.webp",
+  "imageAlt": "Rows of parked bicycles along the path to the Lecture Hall Complex",
+  "checked": "25 December 2026",
+  "source": "the Dean of Academic Affairs pages, the 2027 academic calendar and the holiday list of 14 October 2026",
+  "sections": [
+    {
+      "id": "dates",
+      "heading": "Key dates for 2027",
+      "text": ["January to May is semester 2026-27-II. July to November is semester 2027-28-I."],
+      "table": {
+        "columns": [
+          "",
+          "January–May",
+          "Summer term",
+          "July–November"
+        ],
+        "rows": [
+          [
+            "Biometric registration and fees",
+            "4–8 January",
+            "18–24 May",
+            "New: 23–24 July. Continuing: 26–27 July"
+          ],
+          [
+            "Late registration, with a fine",
+            "9–11 January",
+            "24 May",
+            "31 July–10 August"
+          ],
+          [
+            "Classes begin",
+            "5 January",
+            "24 May",
+            "28 July"
+          ],
+          [
+            "Add or drop courses",
+            "5–10 January",
+            "25 May",
+            "2–9 August"
+          ],
+          [
+            "Mid-semester exams",
+            "22–27 February",
+            "14–15 June",
+            "13–19 September"
+          ],
+          [
+            "Last day to drop a course",
+            "19 March",
+            "25 June",
+            "11 October"
+          ],
+          [
+            "Mid-semester break",
+            "20–28 March",
+            "None",
+            "2–10 October"
+          ],
+          [
+            "Pre-registration",
+            "5–14 April",
+            "None",
+            "26 October–7 November"
+          ],
+          [
+            "Classes end",
+            "23 April",
+            "9 July",
+            "10 November"
+          ],
+          [
+            "End-semester exams",
+            "26 April–6 May",
+            "12–13 July",
+            "13–25 November"
+          ],
+          [
+            "Vacation",
+            "7 May–25 July",
+            "None",
+            "From 29 November"
+          ]
+        ]
+      },
+      "note": "Supplementary exams are on 31 May–1 June and 20–21 December. In the week of a Gymkhana holiday, Friday is off; classes on Saturday 6 February and Saturday 16 October follow the Friday timetable to make up for it. Saturday 13 March follows the Monday timetable."
+    },
+    {
+      "id": "holidays",
+      "heading": "Holidays in 2027",
+      "table": {
+        "columns": [
+          "Holiday",
+          "Date"
+        ],
+        "rows": [
+          [
+            "Republic Day",
+            "Tuesday 26 January"
+          ],
+          [
+            "Id-ul-Fitr",
+            "Wednesday 10 March"
+          ],
+          [
+            "Holi",
+            "Tuesday 23 March"
+          ],
+          [
+            "Good Friday",
+            "Friday 26 March"
+          ],
+          [
+            "Ram Navami",
+            "Thursday 15 April"
+          ],
+          [
+            "Mahavir Jayanti",
+            "Monday 19 April"
+          ],
+          [
+            "Id-ul-Zuha",
+            "Monday 17 May"
+          ],
+          [
+            "Buddha Purnima",
+            "Thursday 20 May"
+          ],
+          [
+            "Muharram",
+            "Wednesday 16 June"
+          ],
+          [
+            "Independence Day and Milad-un-Nabi",
+            "Sunday 15 August"
+          ],
+          [
+            "Janmashtami",
+            "Wednesday 25 August"
+          ],
+          [
+            "Gandhi Jayanti",
+            "Saturday 2 October"
+          ],
+          [
+            "Dussehra",
+            "Saturday 9 October"
+          ],
+          [
+            "Diwali",
+            "Friday 29 October"
+          ],
+          [
+            "Guru Nanak Jayanti",
+            "Sunday 14 November"
+          ],
+          [
+            "Christmas",
+            "Saturday 25 December"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "first",
+      "heading": "Where to start",
+      "text": [
+        "Ask your department office first, or your department’s DUGC or DPGC convener. If that does not settle it, write to the right desk below.",
+        "You can visit the DoAA office on working days from 3 to 5:30 PM. It is on level 4 of the Faculty Building Annexe."
+      ]
+    },
+    {
+      "id": "desks",
+      "heading": "Who to write to",
+      "table": {
+        "columns": [
+          "For",
+          "Email",
+          "Phone"
+        ],
+        "rows": [
+          [
+            "UG registration and SUGC matters",
+            "ug_office@iitk.ac.in",
+            "0512-259-7669"
+          ],
+          [
+            "PG registration, SPGC matters and academic leave",
+            "pgdesk@iitk.ac.in",
+            "0512-259-7199"
+          ],
+          [
+            "PG travel and anything else",
+            "pg_office@iitk.ac.in",
+            "0512-259-7950"
+          ],
+          [
+            "MTech theses",
+            "mtech_thesis@iitk.ac.in",
+            "0512-259-4877"
+          ],
+          [
+            "PhD theses",
+            "phd1@iitk.ac.in, phd2@iitk.ac.in or phd3@iitk.ac.in, depending on your department",
+            "0512-259-6120"
+          ],
+          [
+            "MSc and MSc-PhD",
+            "mscdesk@iitk.ac.in",
+            "0512-259-2414"
+          ],
+          [
+            "Course registration, timetables and feedback surveys",
+            "courses@iitk.ac.in",
+            "0512-259-7020"
+          ],
+          [
+            "Exam schedules and grades",
+            "oars@iitk.ac.in",
+            "0512-259-7020"
+          ],
+          [
+            "Leave in Pingala",
+            "pingala@iitk.ac.in",
+            "0512-259-6803"
+          ],
+          [
+            "Certificates and transcripts",
+            "certificate@iitk.ac.in",
+            "0512-259-7044"
+          ],
+          [
+            "No dues",
+            "nodues@iitk.ac.in",
+            "0512-259-7020"
+          ],
+          [
+            "Dual degree",
+            "dualdegree@iitk.ac.in",
+            "0512-259-6864"
+          ],
+          [
+            "Admission and withdrawal",
+            "admissiondesk@iitk.ac.in",
+            "0512-259-2403"
+          ],
+          [
+            "Plagiarism check for theses",
+            "ppd_doaa@iitk.ac.in",
+            "0512-259-2107"
+          ],
+          [
+            "Lecture hall bookings",
+            "lhc@iitk.ac.in",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "id": "people",
+      "heading": "Who runs it",
+      "contacts": [
+        {
+          "name": "Dean, Academic Affairs",
+          "detail": "Prof. Ashoke De. Puts the academic decisions of the Senate into practice.",
+          "phones": ["0512-259-7674"],
+          "emails": ["doaa@iitk.ac.in"]
+        },
+        {
+          "name": "Associate Dean, Academic Affairs",
+          "detail": "Prof. Abheejeet Mohapatra",
+          "phones": ["0512-259-6559"],
+          "emails": ["adaa@iitk.ac.in"]
+        },
+        {
+          "name": "Chairperson, SPGC",
+          "detail": "Prof. Arnab Samanta. The Senate Postgraduate Committee.",
+          "phones": ["0512-259-7952"],
+          "emails": ["spgc@iitk.ac.in"]
+        },
+        {
+          "name": "Chairperson, SUGC",
+          "detail": "Prof. Sagar Chakraborty. The Senate Undergraduate Committee.",
+          "phones": ["0512-259-7954"],
+          "emails": ["sugc@iitk.ac.in"]
+        }
+      ]
+    },
+    {
+      "id": "rules",
+      "heading": "The rules",
+      "links": [
+        {
+          "title": "Senate Manual and ordinances",
+          "text": "The institute’s academic rules, to read here.",
+          "href": "/constitution",
+          "label": "Open rulebooks"
+        }
+      ]
+    }
+  ]
+}

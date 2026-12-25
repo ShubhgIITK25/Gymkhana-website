@@ -4,16 +4,18 @@ Everything you edit lives here. JSON files hold the words, names and contacts. `
 
 ```
 public/content/
-  home/          home page text (president's quote)
+  home/          home page: opening.json (the captioned prints that move along the string at the top), slider.json (the photographs hanging on red string), notices, president's quote
   councils/      the four councils shown on cards
   bodies/        councils (full), cells, and every club, society, hobby group, team and wing
   governance/    people.json (office holders and senators), DoSA and DOAA officials, archive, constitution links, awards
   support/       emergency and support phone numbers and emails
   events/ fests/ initiatives/ guide/ gallery/   Campus Life pages
+  services/      one file for each Campus services page, plus index.json for the list
   images/
     people/      photos of people (see below)
     gallery/     festival and campus photographs
-    campus/      campus buildings
+    interhall/   pictures on the Takneek, Galaxy and Inferno cards
+    events/      photographs on the event cards (the Gymkhana Showcase one is a stand-in: the Y25 batch at orientation)
     brand/       the IIT Kanpur seal used in the navbar
 ```
 
@@ -30,6 +32,19 @@ Open the JSON file, find the entry, edit the text, save. Examples:
 - A club: `bodies/content.json` → `clubs`. Set `"placement": "listed"` once the council confirms it.
 
 Keep the quotes, commas and brackets exactly as they are. If the site shows an error after an edit, you have most likely lost a comma or a quote.
+
+## Update a Campus services page
+Each page at `/services/<name>` is one file, `services/<name>.json`. These pages hold information copied from IIT Kanpur's websites, so that readers do not have to leave this site.
+
+- Change the text, numbers or tables in that file, then set `checked` to today's date. The date is shown at the foot of the page.
+- A section can have any of: `text`, `image`, `facts`, `table`, `list`, `steps`, `files`, `faqs`, `contacts`, `links` and `note`. They always appear in that order.
+- Emails and numbers such as 0512-259-7777 become links by themselves. To link to a page here, write `[label](/services/library)`.
+- To add a page, create the file, add it to `pages` in `lib/services.ts`, and list it under a group in `services/index.json`.
+- Forms to download are in `public/documents/forms/`.
+
+Dates to recheck: the academic calendar and holidays (every December), insurance dates (January and July), new-student dates (June and December), and the anti-ragging committee (July). Timings for doctors change every few weeks.
+
+Leave out personal mobile numbers and home addresses, even where an institute PDF shows them.
 
 ## Add a person's photo
 1. Save the photo in `images/people/` and name it after the person's **`id`**: `president.jpg`, `dosa-dean.png`, `gs-snt.webp`. Accepted: jpg, jpeg, png, webp, avif, svg.
@@ -52,6 +67,11 @@ To use a file with a different name, set `"image": "/content/images/people/other
 
 ## Replace other pictures
 Swap the file in `images/` and keep its name, or change the path in the matching JSON (`gallery/content.json`, `fests/content.json` and so on). Paths start with `/content/images/`.
+
+Each photo in `gallery/content.json` can also have:
+- `"focus": "50% 80%"`: which part stays in view when the photo is cropped (across, then down). Leave it out to keep the centre.
+- `"tall": true`: gives a portrait photo a taller tile on the gallery page.
+- `"credit"` and `"source"`: the photographer’s name and a link. The site does not show them, but keep filling them in, so there is a record of who took each photograph and under which licence.
 
 ## Sources and gaps
 `bodies/RESEARCH.md` lists where each fact came from, which pages could not be reached and what was left out. Pages say "not available" wherever nothing was verified. Re-check phone numbers in `support/content.json` before publishing: institute pages sometimes disagree.

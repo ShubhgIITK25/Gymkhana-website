@@ -1,0 +1,565 @@
+{
+  "short": "Wardens",
+  "title": "Council of Wardens",
+  "description": "Each hall has a warden in-charge and up to two more wardens. Start with your hall office, then write to a warden.",
+  "checked": "25 December 2026",
+  "source": "the Dean of Student Affairs list dated 13 October 2026",
+  "sections": [
+    {
+      "id": "how",
+      "heading": "How to reach them",
+      "text": [
+        "These are office numbers. From a campus phone, dial only the last four digits. If a number does not connect with 0512-259, try 0512-679.",
+        "Some terms end during the year. If a warden has changed, your hall office will know."
+      ]
+    },
+    {
+      "id": "hall-1",
+      "heading": "Hall 1",
+      "table": {
+        "columns": [
+          "Warden",
+          "Department",
+          "Phone",
+          "Email"
+        ],
+        "rows": [
+          [
+            "Dr. Sivasurender Chandran, in charge",
+            "Physics",
+            "0512-259-2164",
+            "schandran@iitk.ac.in"
+          ],
+          [
+            "Dr. Indranil Chowdhury",
+            "Mathematics",
+            "0512-259-2371",
+            "indranil@iitk.ac.in"
+          ],
+          [
+            "Dr. Arunabh Meshram",
+            "Materials Science",
+            "0512-259-2268",
+            "arunabhm@iitk.ac.in"
+          ]
+        ]
+      },
+      "lead": {
+        "label": "Hall office",
+        "phones": ["0512-259-7451"]
+      }
+    },
+    {
+      "id": "hall-2",
+      "heading": "Hall 2",
+      "table": {
+        "columns": [
+          "Warden",
+          "Department",
+          "Phone",
+          "Email"
+        ],
+        "rows": [
+          [
+            "Dr. Alok Ranjan Verma, in charge",
+            "Electrical Engineering",
+            "0512-259-2097",
+            "arverma@iitk.ac.in"
+          ],
+          [
+            "Dr. Somnath Jha",
+            "Mathematics",
+            "0512-259-6916",
+            "jhasom@iitk.ac.in"
+          ],
+          [
+            "Dr. Niraj Mohan Chawake",
+            "Materials Science",
+            "0512-259-2181",
+            "nchawake@iitk.ac.in"
+          ]
+        ]
+      },
+      "lead": {
+        "label": "Hall office",
+        "phones": ["0512-259-4193"]
+      }
+    },
+    {
+      "id": "hall-3",
+      "heading": "Hall 3",
+      "table": {
+        "columns": [
+          "Warden",
+          "Department",
+          "Phone",
+          "Email"
+        ],
+        "rows": [
+          [
+            "Dr. Chunendra Kumar Sahu, in charge",
+            "Civil Engineering",
+            "0512-259-2198",
+            "cksahu@iitk.ac.in"
+          ],
+          [
+            "Dr. Vivek Kant",
+            "Design",
+            "0512-259-2402",
+            "vkant@iitk.ac.in"
+          ],
+          [
+            "Dr. Sarvesh Kumar Mishra",
+            "Mechanical Engineering",
+            "0512-259-2337",
+            "msarvesh@iitk.ac.in"
+          ]
+        ]
+      },
+      "lead": {
+        "label": "Hall office",
+        "phones": ["0512-259-4594"]
+      }
+    },
+    {
+      "id": "hall-4",
+      "heading": "Hall 4",
+      "table": {
+        "columns": [
+          "Warden",
+          "Department",
+          "Phone",
+          "Email"
+        ],
+        "rows": [
+          [
+            "Dr. Rama Rawat, in charge",
+            "Mathematics",
+            "0512-259-7466",
+            "rrawat@iitk.ac.in"
+          ],
+          [
+            "Dr. Mousami Prasad",
+            "Management Sciences",
+            "0512-259-2266",
+            "mousami@iitk.ac.in"
+          ],
+          [
+            "Dr. Vasudha Jain",
+            "Economic Sciences",
+            "0512-259-2293",
+            "vasudhaj@iitk.ac.in"
+          ]
+        ]
+      },
+      "lead": {
+        "label": "Hall office",
+        "phones": ["0512-259-4451"]
+      }
+    },
+    {
+      "id": "hall-5",
+      "heading": "Hall 5",
+      "table": {
+        "columns": [
+          "Warden",
+          "Department",
+          "Phone",
+          "Email"
+        ],
+        "rows": [
+          [
+            "Dr. Tufan Kumar Guha, in charge",
+            "Aerospace Engineering",
+            "0512-259-2352",
+            "tkguha@iitk.ac.in"
+          ],
+          [
+            "Dr. Rahul Sarkar",
+            "Materials Science",
+            "0512-259-2242",
+            "rsarkar@iitk.ac.in"
+          ],
+          [
+            "Dr. Aditya Vikram",
+            "Economic Sciences",
+            "0512-259-2311",
+            "vikrama@iitk.ac.in"
+          ]
+        ]
+      },
+      "lead": {
+        "label": "Hall office",
+        "phones": ["0512-259-4596"]
+      }
+    },
+    {
+      "id": "hall-6-and-gh-tower",
+      "heading": "Hall 6 and GH Tower",
+      "table": {
+        "columns": [
+          "Warden",
+          "Department",
+          "Phone",
+          "Email"
+        ],
+        "rows": [
+          [
+            "Dr. Deepika Swami, in charge",
+            "Sustainable Energy",
+            "0512-259-2270",
+            "dswami@iitk.ac.in"
+          ],
+          [
+            "Dr. Sourya Joyee De",
+            "Management Sciences",
+            "0512-259-2586",
+            "sourya@iitk.ac.in"
+          ],
+          [
+            "Dr. Malabika Koley",
+            "Economic Sciences",
+            "0512-259-2529",
+            "malabika@iitk.ac.in"
+          ]
+        ]
+      },
+      "lead": {
+        "label": "Hall office",
+        "phones": ["0512-259-5352"]
+      }
+    },
+    {
+      "id": "hall-7",
+      "heading": "Hall 7",
+      "table": {
+        "columns": [
+          "Warden",
+          "Department",
+          "Phone",
+          "Email"
+        ],
+        "rows": [
+          [
+            "Dr. Dipak Kumar Giri, in charge",
+            "Aerospace Engineering",
+            "0512-259-7107",
+            "dkgiri@iitk.ac.in"
+          ],
+          [
+            "Dr. Sanjiv Kumar",
+            "Economic Sciences",
+            "0512-259-2494",
+            "sanjiv@iitk.ac.in"
+          ],
+          [
+            "Dr. Thupstan Angchuk",
+            "Economic Sciences",
+            "0512-259-2434",
+            "thupstan@iitk.ac.in"
+          ]
+        ]
+      },
+      "lead": {
+        "label": "Hall office",
+        "phones": ["0512-259-4517"]
+      }
+    },
+    {
+      "id": "hall-8",
+      "heading": "Hall 8",
+      "table": {
+        "columns": [
+          "Warden",
+          "Department",
+          "Phone",
+          "Email"
+        ],
+        "rows": [
+          [
+            "Dr. Raghvendra Kumar Chaudhary, in charge",
+            "Electrical Engineering",
+            "0512-259-2306",
+            "raghvendra@iitk.ac.in"
+          ],
+          [
+            "Dr. Chanchal Sow",
+            "Physics",
+            "0512-259-4768",
+            "chanchal@iitk.ac.in"
+          ],
+          [
+            "Dr. Srinu Gangolu",
+            "Materials Science",
+            "0512-259-2317",
+            "srinu@iitk.ac.in"
+          ]
+        ]
+      },
+      "lead": {
+        "label": "Hall office",
+        "phones": ["0512-259-4805"]
+      }
+    },
+    {
+      "id": "hall-9",
+      "heading": "Hall 9",
+      "table": {
+        "columns": [
+          "Warden",
+          "Department",
+          "Phone",
+          "Email"
+        ],
+        "rows": [
+          [
+            "Dr. Dasari L. K. V. Prasad, in charge",
+            "Chemistry",
+            "0512-259-7295",
+            "dprasad@iitk.ac.in"
+          ],
+          [
+            "Dr. Dipayan Mukhurjee",
+            "Mechanical Engineering",
+            "0512-259-2553",
+            "dipayanm@iitk.ac.in"
+          ],
+          [
+            "Dr. Suvendu Naskar",
+            "Management Sciences",
+            "0512-259-2370",
+            "snaskar@iitk.ac.in"
+          ]
+        ]
+      },
+      "lead": {
+        "label": "Hall office",
+        "phones": ["0512-259-4503"]
+      }
+    },
+    {
+      "id": "hall-10",
+      "heading": "Hall 10",
+      "table": {
+        "columns": [
+          "Warden",
+          "Department",
+          "Phone",
+          "Email"
+        ],
+        "rows": [
+          [
+            "Dr. Abhilash Patel, in charge",
+            "Electrical Engineering",
+            "0512-259-2322",
+            "apatel@iitk.ac.in"
+          ],
+          [
+            "Dr. Saurabh Kumar Singh",
+            "Mathematics",
+            "0512-259-2136",
+            "saurabs@iitk.ac.in"
+          ],
+          [
+            "Dr. Jishnu Bhattacharya",
+            "Mechanical Engineering",
+            "0512-259-7684",
+            "jishnu@iitk.ac.in"
+          ]
+        ]
+      },
+      "lead": {
+        "label": "Hall office",
+        "phones": ["0512-259-5842"]
+      }
+    },
+    {
+      "id": "hall-11",
+      "heading": "Hall 11",
+      "table": {
+        "columns": [
+          "Warden",
+          "Department",
+          "Phone",
+          "Email"
+        ],
+        "rows": [
+          [
+            "Dr. Bidyut Sanki, in charge",
+            "Mathematics",
+            "0512-259-2085",
+            "bidyut@iitk.ac.in"
+          ],
+          [
+            "Dr. Shikhar Misra",
+            "Materials Science",
+            "0512-259-2257",
+            "shikharm@iitk.ac.in"
+          ],
+          [
+            "Dr. Dibakar Ghoshal",
+            "Earth Sciences",
+            "0512-259-6909",
+            "dghosal@iitk.ac.in"
+          ]
+        ]
+      },
+      "lead": {
+        "label": "Hall office",
+        "phones": ["0512-259-4142"]
+      }
+    },
+    {
+      "id": "hall-12",
+      "heading": "Hall 12",
+      "table": {
+        "columns": [
+          "Warden",
+          "Department",
+          "Phone",
+          "Email"
+        ],
+        "rows": [
+          [
+            "Dr. Prakash Chandra Mondal, in charge",
+            "Chemistry",
+            "0512-259-2074",
+            "pcmondal@iitk.ac.in"
+          ],
+          [
+            "Dr. Hemat Gehlot",
+            "Civil Engineering",
+            "0512-259-2238",
+            "hemantg@iitk.ac.in"
+          ],
+          [
+            "Dr. Jitender Kumar",
+            "Management Sciences",
+            "0512-259-2161",
+            "krjiten@iitk.ac.in"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hall-13",
+      "heading": "Hall 13",
+      "table": {
+        "columns": [
+          "Warden",
+          "Department",
+          "Phone",
+          "Email"
+        ],
+        "rows": [
+          [
+            "Dr. Anupam Banerjee, in charge",
+            "Earth Sciences",
+            "0512-259-2248",
+            "anupamb@iitk.ac.in"
+          ],
+          [
+            "Dr. Govindarao Boddepalli",
+            "Earth Sciences",
+            "0512-259-2285",
+            "bgovind@iitk.ac.in"
+          ],
+          [
+            "Dr. Abhijit G. R.",
+            "Civil Engineering",
+            "0512-259-2427",
+            "abhijith@iitk.ac.in"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hall-14",
+      "heading": "Hall 14",
+      "table": {
+        "columns": [
+          "Warden",
+          "Department",
+          "Phone",
+          "Email"
+        ],
+        "rows": [
+          [
+            "Dr. Vivek Verma, in charge",
+            "Materials Science",
+            "0512-259-6527",
+            "vverma@iitk.ac.in"
+          ],
+          [
+            "Dr. Piyush Kant",
+            "Electrical Engineering",
+            "0512-259-2308",
+            "piyushkant@iitk.ac.in"
+          ],
+          [
+            "Dr. Gururaj Mirle Vishwanath",
+            "Electrical Engineering",
+            "0512-259-7131",
+            "gururajmv@iitk.ac.in"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "girls-hall-1-gh1",
+      "heading": "Girls’ Hall 1 (GH1)",
+      "table": {
+        "columns": [
+          "Warden",
+          "Department",
+          "Phone",
+          "Email"
+        ],
+        "rows": [
+          [
+            "Dr. Ushasi Roy, in charge",
+            "Mechanical Engineering",
+            "0512-259-2245",
+            "ushasiroy@iitk.ac.in"
+          ],
+          [
+            "Dr. Anushmita Sahoo",
+            "Biological Sciences and Bioengineering",
+            "0512-259-2351",
+            "asahoo@iitk.ac.in"
+          ],
+          [
+            "Prof. Sruti Srinivasa Ragavan",
+            "Computer Science",
+            "0512-259-2231",
+            "srutis@iitk.ac.in"
+          ]
+        ]
+      },
+      "lead": {
+        "label": "Hall office",
+        "phones": ["0512-259-4100"]
+      }
+    },
+    {
+      "id": "single-bedroom-apartments-sbra",
+      "heading": "Single Bedroom Apartments (SBRA)",
+      "table": {
+        "columns": [
+          "Warden",
+          "Department",
+          "Phone",
+          "Email"
+        ],
+        "rows": [
+          [
+            "Dr. Suman Saurabh (officiating), in charge",
+            "Associate Dean, Hall Affairs",
+            "0512-259-2015",
+            "adha@iitk.ac.in"
+          ]
+        ]
+      }
+    }
+  ]
+}

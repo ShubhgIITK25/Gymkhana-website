@@ -1,31 +1,17 @@
 {
   "title": "A little more life in every frame.",
-  "description": "Campus and festival photographs. Most are openly licensed pictures from Wikimedia Commons, credited to their photographers and resized for the web; a few come from IIT Kanpur’s official pages. Explore a photograph, then visit its original collection.",
-  "verifiedOn": "2026-12-22",
+  "description": "Photographs of campus and its festivals. Pictures from Wikimedia Commons and the institute’s pages name their source; open one to see it.",
+  "verifiedOn": "2026-12-25",
   "items": [
     {
-      "id": "campus-auditorium",
-      "title": "Lecture Hall",
+      "id": "campus-open-air-theatre",
+      "title": "Open Air Theatre",
       "category": "Campus",
-      "image": "/content/images/gallery/campus-auditorium.webp",
-      "alt": "Students seated among rows of wooden seats in a tiered lecture hall",
-      "caption": "Students sit near the back of the lecture hall.",
+      "image": "/content/images/gallery/campus-open-air-theatre.webp",
+      "alt": "Curved stone seating facing a covered stage with a painted front, under an evening sky",
+      "caption": "The Open Air Theatre between shows, with the Students’ Activity Centre tower behind it.",
       "credit": "",
-      "source": "",
-      "album": "https://commons.wikimedia.org/wiki/Category:IIT_Kanpur",
-      "albumLabel": "More campus photographs"
-    },
-    {
-      "id": "techkriti-aeromodelling",
-      "title": "Take-off",
-      "category": "Festivals",
-      "image": "/content/images/gallery/techkriti-aeromodelling.jpg",
-      "alt": "A participant holding a model aeroplane overhead on a green field while a teammate holds the remote controller",
-      "caption": "Aeromodelling at Techkriti: a hand-launched model plane about to fly.",
-      "credit": "Qwsxza123890 · CC BY-SA 4.0 · Wikimedia Commons",
-      "source": "https://commons.wikimedia.org/wiki/File:Take_Off_Techkriti.JPG",
-      "album": "https://techkriti.org/",
-      "albumLabel": "Explore Techkriti"
+      "source": ""
     },
     {
       "id": "antaragni-dance",
@@ -40,6 +26,132 @@
       "albumLabel": "Explore Antaragni"
     },
     {
+      "id": "sports-floodlights",
+      "title": "Under the floodlights",
+      "category": "Sports",
+      "image": "/content/images/gallery/sports-floodlights.webp",
+      "focus": "50% 88%",
+      "alt": "A sports ground lit by floodlights under a deep red and blue evening sky",
+      "caption": "The sports ground after sunset, with the floodlights on.",
+      "credit": "",
+      "source": ""
+    },
+    {
+      "id": "techkriti-aeromodelling",
+      "title": "Take-off",
+      "category": "Festivals",
+      "image": "/content/images/gallery/techkriti-aeromodelling.jpg",
+      "alt": "A participant holding a model aeroplane overhead on a green field while a teammate holds the remote controller",
+      "caption": "Aeromodelling at Techkriti: a hand-launched model plane about to fly.",
+      "credit": "Qwsxza123890 · CC BY-SA 4.0 · Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Take_Off_Techkriti.JPG",
+      "album": "https://techkriti.org/",
+      "albumLabel": "Explore Techkriti"
+    },
+    {
+      "id": "campus-lecture-complex",
+      "title": "Between lectures",
+      "category": "Campus",
+      "image": "/content/images/gallery/campus-lecture-complex.webp",
+      "focus": "50% 90%",
+      "alt": "Rows of parked bicycles along the path to the Lecture Hall Complex",
+      "caption": "Bicycles outside the Lecture Hall Complex.",
+      "credit": "",
+      "source": ""
+    },
+    {
+      "id": "antaragni-concert",
+      "title": "Concert night",
+      "category": "Festivals",
+      "image": "/content/images/gallery/antaragni-concert.jpg",
+      "alt": "A night concert on a floodlit open-air stage in front of a large crowd",
+      "caption": "An evening concert at Antaragni, photographed at an earlier edition.",
+      "credit": "Vineethkuruvath · CC BY-SA 3.0 · Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:POTF_IITK.JPG",
+      "album": "https://antaragni.in/",
+      "albumLabel": "Explore Antaragni"
+    },
+    {
+      "id": "campus-kadim-diwan",
+      "title": "Fountain and flower beds",
+      "category": "Campus",
+      "image": "/content/images/gallery/campus-kadim-diwan.webp",
+      "alt": "A stepped, tiled fountain between beds of yellow, white and red flowers in front of the H. R. Kadim Diwan Building",
+      "caption": "The garden in front of the H. R. Kadim Diwan Building.",
+      "credit": "",
+      "source": ""
+    },
+    {
+      "id": "sports-pool",
+      "title": "Swimming pool, evening",
+      "category": "Sports",
+      "image": "/content/images/gallery/sports-pool.webp",
+      "focus": "50% 60%",
+      "alt": "A blue swimming pool with a lane rope and steel ladder, palm trees behind it at sunset",
+      "caption": "The swimming pool as the sun goes down.",
+      "credit": "",
+      "source": ""
+    },
+    {
+      "id": "campus-library-bridge",
+      "title": "Library, reflected",
+      "category": "Campus",
+      "image": "/content/images/gallery/campus-library-bridge.webp",
+      "tall": true,
+      "alt": "The red-brick P. K. Kelkar Library and its footbridge mirrored in the pool below",
+      "caption": "The footbridge at the P. K. Kelkar Library, doubled in the water.",
+      "credit": "",
+      "source": ""
+    },
+    {
+      "id": "techkriti-robogames",
+      "title": "Built by hand",
+      "category": "Festivals",
+      "image": "/content/images/gallery/techkriti-robogames.jpg",
+      "focus": "88% 6%",
+      "alt": "Students carrying a wire-and-board robot prototype at a robotics contest",
+      "caption": "Teams bring their machines to the Techkriti robotics games.",
+      "credit": "Techkriti organisers · CC BY-SA 3.0 · Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Robogames.jpg",
+      "album": "https://techkriti.org/",
+      "albumLabel": "Explore Techkriti"
+    },
+    {
+      "id": "campus-hall-11",
+      "title": "Hall XI in bloom",
+      "category": "Campus",
+      "image": "/content/images/gallery/campus-hall-11.webp",
+      "focus": "50% 85%",
+      "alt": "The entrance of Hall of Residence XI behind a lawn and beds of pink and purple flowers",
+      "caption": "The front lawn of Hall of Residence XI.",
+      "credit": "",
+      "source": ""
+    },
+    {
+      "id": "antaragni-stage",
+      "title": "On stage",
+      "category": "Festivals",
+      "image": "/content/images/gallery/antaragni-stage.jpg",
+      "focus": "50% 62%",
+      "alt": "Performers and hosts lined up on a stage under an Antaragni banner",
+      "caption": "A stage programme at Antaragni, photographed at an earlier edition.",
+      "credit": "Vineethkuruvath · CC BY-SA 3.0 · Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Mridaksh.jpg",
+      "album": "https://antaragni.in/",
+      "albumLabel": "Explore Antaragni"
+    },
+    {
+      "id": "campus-sac-tower",
+      "title": "Tower in bloom",
+      "category": "Campus",
+      "image": "/content/images/gallery/campus-sac-tower.webp",
+      "tall": true,
+      "alt": "The Students’ Activity Centre tower framed by red gulmohar and yellow amaltas flowers",
+      "caption": "The Students’ Activity Centre tower in flowering season.",
+      "credit": "",
+      "source": ""
+    },
+    {
       "id": "campus-hall-2",
       "title": "Peacocks of Hall 2",
       "category": "Campus",
@@ -48,6 +160,18 @@
       "caption": "Peacocks are regular visitors to the lawns outside the halls of residence.",
       "credit": "Vaibhav.jndl · CC BY-SA 4.0 · Wikimedia Commons",
       "source": "https://commons.wikimedia.org/wiki/File:Hall_2_IIT_Kanpur.jpg",
+      "album": "https://commons.wikimedia.org/wiki/Category:IIT_Kanpur",
+      "albumLabel": "More campus photographs"
+    },
+    {
+      "id": "campus-kelkar-library",
+      "title": "P. K. Kelkar Library",
+      "category": "Campus",
+      "image": "/content/images/gallery/campus-kelkar-library.webp",
+      "alt": "A geometric sculpture on the lawn in front of the red-brick P. K. Kelkar Library",
+      "caption": "The library and its fountains in the late afternoon light.",
+      "credit": "",
+      "source": "",
       "album": "https://commons.wikimedia.org/wiki/Category:IIT_Kanpur",
       "albumLabel": "More campus photographs"
     },
@@ -64,28 +188,26 @@
       "albumLabel": "Explore Techkriti"
     },
     {
-      "id": "antaragni-stage",
-      "title": "On stage",
-      "category": "Festivals",
-      "image": "/content/images/gallery/antaragni-stage.jpg",
-      "alt": "Performers and hosts lined up on a stage under an Antaragni banner",
-      "caption": "A stage programme at Antaragni, photographed at an earlier edition.",
-      "credit": "Vineethkuruvath · CC BY-SA 3.0 · Wikimedia Commons",
-      "source": "https://commons.wikimedia.org/wiki/File:Mridaksh.jpg",
-      "album": "https://antaragni.in/",
-      "albumLabel": "Explore Antaragni"
+      "id": "campus-stairwell",
+      "title": "Stairwell, after dark",
+      "category": "Campus",
+      "image": "/content/images/gallery/campus-stairwell.webp",
+      "tall": true,
+      "focus": "50% 80%",
+      "alt": "A spiral staircase rising between brick walls at night, with students standing at its foot",
+      "caption": "Students at the foot of a spiral staircase at night.",
+      "credit": "",
+      "source": ""
     },
     {
-      "id": "campus-kelkar-library",
-      "title": "P. K. Kelkar Library",
+      "id": "campus-sac-dusk",
+      "title": "Students’ Activity Centre",
       "category": "Campus",
-      "image": "/content/images/gallery/campus-kelkar-library.webp",
-      "alt": "A geometric sculpture on the lawn in front of the red-brick P. K. Kelkar Library",
-      "caption": "The library and its fountains in the late afternoon light.",
+      "image": "/content/images/gallery/campus-sac-dusk.webp",
+      "alt": "The lit sign of the Students’ Activity Centre at dusk, with its tower behind and motorbikes parked in front",
+      "caption": "The Students’ Activity Centre at dusk.",
       "credit": "",
-      "source": "",
-      "album": "https://commons.wikimedia.org/wiki/Category:IIT_Kanpur",
-      "albumLabel": "More campus photographs"
+      "source": ""
     },
     {
       "id": "techkriti-lecture",
@@ -100,40 +222,16 @@
       "albumLabel": "Explore Techkriti"
     },
     {
-      "id": "antaragni-concert",
-      "title": "Concert night",
-      "category": "Festivals",
-      "image": "/content/images/gallery/antaragni-concert.jpg",
-      "alt": "A night concert on a floodlit open-air stage in front of a large crowd",
-      "caption": "An evening concert at Antaragni, photographed at an earlier edition.",
-      "credit": "Vineethkuruvath · CC BY-SA 3.0 · Wikimedia Commons",
-      "source": "https://commons.wikimedia.org/wiki/File:POTF_IITK.JPG",
-      "album": "https://antaragni.in/",
-      "albumLabel": "Explore Antaragni"
-    },
-    {
-      "id": "techkriti-robogames",
-      "title": "Built by hand",
-      "category": "Festivals",
-      "image": "/content/images/gallery/techkriti-robogames.jpg",
-      "alt": "Students carrying a wire-and-board robot prototype at a robotics contest",
-      "caption": "Teams bring their machines to the Techkriti robotics games.",
-      "credit": "Techkriti organisers · CC BY-SA 3.0 · Wikimedia Commons",
-      "source": "https://commons.wikimedia.org/wiki/File:Robogames.jpg",
-      "album": "https://techkriti.org/",
-      "albumLabel": "Explore Techkriti"
-    },
-    {
-      "id": "campus-computer-centre",
-      "title": "Bougainvillea season",
+      "id": "campus-library-corner",
+      "title": "The library’s red corner",
       "category": "Campus",
-      "image": "/content/images/gallery/campus-computer-centre.jpg",
-      "alt": "Pink bougainvillea flowers in front of the red-brick Computer Centre",
-      "caption": "Flowers in front of the Computer Centre.",
-      "credit": "Dr Vinamra · CC BY-SA 4.0 · Wikimedia Commons",
-      "source": "https://commons.wikimedia.org/wiki/File:Computer_Center_at_IIT_Kanpur_India.jpg",
-      "album": "https://commons.wikimedia.org/wiki/Category:IIT_Kanpur",
-      "albumLabel": "More campus photographs"
+      "image": "/content/images/gallery/campus-library-corner.webp",
+      "tall": true,
+      "focus": "50% 47%",
+      "alt": "The brick upper floor of the P. K. Kelkar Library against a cloudy blue sky, two windows lit",
+      "caption": "The P. K. Kelkar Library as the evening lights come on.",
+      "credit": "",
+      "source": ""
     },
     {
       "id": "antaragni-floor-art",
@@ -148,6 +246,41 @@
       "albumLabel": "Explore Antaragni"
     },
     {
+      "id": "campus-auditorium",
+      "title": "Lecture Hall",
+      "category": "Campus",
+      "image": "/content/images/gallery/campus-auditorium.webp",
+      "alt": "Students seated among rows of wooden seats in a tiered lecture hall",
+      "caption": "Students sit near the back of the lecture hall.",
+      "credit": "",
+      "source": "",
+      "album": "https://commons.wikimedia.org/wiki/Category:IIT_Kanpur",
+      "albumLabel": "More campus photographs"
+    },
+    {
+      "id": "sports-pool-night",
+      "title": "Swimming pool, night",
+      "category": "Sports",
+      "image": "/content/images/gallery/sports-pool-night.webp",
+      "tall": true,
+      "focus": "50% 45%",
+      "alt": "A swimming pool at night with floodlights and a line of coloured flags reflected in the water",
+      "caption": "Floodlights over the swimming pool.",
+      "credit": "",
+      "source": ""
+    },
+    {
+      "id": "campus-cse",
+      "title": "Computer Science & Engineering",
+      "category": "Campus",
+      "image": "/content/images/gallery/campus-cse.webp",
+      "focus": "50% 58%",
+      "alt": "The entrance of the Department of Computer Science and Engineering, lined with pots of flowers",
+      "caption": "The entrance of the Department of Computer Science & Engineering.",
+      "credit": "",
+      "source": ""
+    },
+    {
       "id": "techkriti-stage",
       "title": "Evening show",
       "category": "Festivals",
@@ -160,16 +293,27 @@
       "albumLabel": "Explore Techkriti"
     },
     {
-      "id": "campus-library-reading",
-      "title": "Late reading",
+      "id": "campus-red-building",
+      "title": "Passing by",
       "category": "Campus",
-      "image": "/content/images/gallery/campus-library-reading.jpg",
-      "alt": "Students at long tables in the library reading hall under strip lights",
-      "caption": "Inside the library’s reading hall.",
-      "credit": "Lalujbad · CC BY-SA 3.0 · Wikimedia Commons",
-      "source": "https://commons.wikimedia.org/wiki/File:P.K.kelkar_library_from_inside.jpg",
-      "album": "https://commons.wikimedia.org/wiki/Category:IIT_Kanpur",
-      "albumLabel": "More campus photographs"
+      "image": "/content/images/gallery/campus-red-building.webp",
+      "tall": true,
+      "focus": "50% 80%",
+      "alt": "A red-brick campus building with a cyclist and motorcyclists passing in front",
+      "caption": "Cyclists and motorbikes pass a red-brick building.",
+      "credit": "",
+      "source": ""
+    },
+    {
+      "id": "campus-hall-3-gate",
+      "title": "At the hall gate",
+      "category": "Campus",
+      "image": "/content/images/gallery/campus-hall-3-gate.webp",
+      "focus": "50% 65%",
+      "alt": "People with bags and a suitcase at the blue gatehouse of Hall of Residence III, under tall trees",
+      "caption": "The gate of Hall of Residence III.",
+      "credit": "",
+      "source": ""
     },
     {
       "id": "techkriti-junkyard-wars",
@@ -184,28 +328,16 @@
       "albumLabel": "Explore Techkriti"
     },
     {
-      "id": "campus-gate",
-      "title": "The red-brick wall",
+      "id": "campus-library-tricolour",
+      "title": "Library, lit up",
       "category": "Campus",
-      "image": "/content/images/gallery/campus-gate.jpg",
-      "alt": "A red brick wall with the institute’s name in metal letters",
-      "caption": "The institute’s name on its brick boundary wall.",
-      "credit": "Ravi Dwivedi · CC BY-SA 4.0 · Wikimedia Commons",
-      "source": "https://commons.wikimedia.org/wiki/File:IIT_Kanpur_board.jpg",
-      "album": "https://commons.wikimedia.org/wiki/Category:IIT_Kanpur",
-      "albumLabel": "More campus photographs"
-    },
-    {
-      "id": "techkriti-tech-planet",
-      "title": "Tech Planet",
-      "category": "Festivals",
-      "image": "/content/images/gallery/techkriti-tech-planet.jpg",
-      "alt": "The welcome gate of the Tech Planet exhibition tent",
-      "caption": "The entrance to the Tech Planet exhibition at Techkriti.",
-      "credit": "Lalujbad · CC BY-SA 3.0 · Wikimedia Commons",
-      "source": "https://commons.wikimedia.org/wiki/File:Techkriti_at_iit_kanpur.jpg",
-      "album": "https://techkriti.org/",
-      "albumLabel": "Explore Techkriti"
+      "image": "/content/images/gallery/campus-library-tricolour.webp",
+      "tall": true,
+      "focus": "50% 40%",
+      "alt": "The P. K. Kelkar Library lit in red, white, green and blue at night, reflected in the pool",
+      "caption": "The P. K. Kelkar Library under coloured lights.",
+      "credit": "",
+      "source": ""
     },
     {
       "id": "campus-lecture-hall",
@@ -220,30 +352,6 @@
       "albumLabel": "More campus photographs"
     },
     {
-      "id": "campus-samtel",
-      "title": "Research on campus",
-      "category": "Campus",
-      "image": "/content/images/gallery/campus-samtel.jpg",
-      "alt": "A stone-clad research building with Hindi and English signage",
-      "caption": "The Samtel Research and Development building.",
-      "credit": "Johannes Bader · CC BY 2.0 · Wikimedia Commons",
-      "source": "https://commons.wikimedia.org/wiki/File:Samtel_Research_and_Development_Building,_at_IIT_Kanpur.jpg",
-      "album": "https://commons.wikimedia.org/wiki/Category:IIT_Kanpur",
-      "albumLabel": "More campus photographs"
-    },
-    {
-      "id": "halls",
-      "title": "A home on campus",
-      "category": "Campus",
-      "image": "/content/images/gallery/halls.jpg",
-      "alt": "Halls of residence photograph from IIT Kanpur’s campus-life page",
-      "caption": "Residential life, photographed for the institute’s campus-life guide.",
-      "source": "https://iitk.ac.in/student-campus-life",
-      "credit": "IIT Kanpur · Campus life",
-      "album": "https://www.iitk.ac.in/hall8/gallery.html",
-      "albumLabel": "Explore Hall VIII’s albums"
-    },
-    {
       "id": "sports",
       "title": "Room to move",
       "category": "Sports",
@@ -252,20 +360,94 @@
       "caption": "A view of campus sports and recreation from IIT Kanpur’s official guide.",
       "source": "https://iitk.ac.in/student-campus-life",
       "credit": "IIT Kanpur · Campus life",
-      "album": "https://iitk.ac.in/student-campus-life",
-      "albumLabel": "Explore campus life"
+      "album": "/services/campus-facilities",
+      "albumLabel": "See campus facilities"
     },
     {
-      "id": "prayas",
-      "title": "Learning, together",
-      "category": "Community",
-      "image": "/content/images/gallery/prayas.png",
-      "alt": "Prayas Annual Day celebration from the IITK DoRA website",
-      "caption": "An Annual Day celebration shared by Prayas through the institute’s alumni and resources office.",
-      "source": "https://www.iitk.ac.in/dora/prayas",
-      "credit": "IIT Kanpur · DoRA / Prayas",
-      "album": "https://www.iitk.ac.in/dora/prayas",
-      "albumLabel": "See more from Prayas"
+      "id": "campus-fire-stairs",
+      "title": "Flight after flight",
+      "category": "Campus",
+      "image": "/content/images/gallery/campus-fire-stairs.webp",
+      "tall": true,
+      "alt": "An outdoor staircase zigzagging up an orange building under a clear blue sky",
+      "caption": "An outdoor staircase climbing the side of a building.",
+      "credit": "",
+      "source": ""
+    },
+    {
+      "id": "campus-hall-13",
+      "title": "Hall 13 at dusk",
+      "category": "Campus",
+      "image": "/content/images/gallery/campus-hall-13.webp",
+      "focus": "60% 60%",
+      "alt": "Hall 13 with its windows lit across a dark lawn under a blue evening sky",
+      "caption": "Lights on in Hall 13.",
+      "credit": "",
+      "source": ""
+    },
+    {
+      "id": "campus-from-above",
+      "title": "Campus from above",
+      "category": "Campus",
+      "image": "/content/images/gallery/campus-from-above.webp",
+      "alt": "Red-brick buildings, lawns and trees on campus seen from above, with a playing field behind",
+      "caption": "Brick, lawns and trees from above.",
+      "credit": "",
+      "source": ""
+    },
+    {
+      "id": "campus-sandstone",
+      "title": "Red stone, blue sky",
+      "category": "Campus",
+      "image": "/content/images/gallery/campus-sandstone.webp",
+      "tall": true,
+      "focus": "50% 30%",
+      "alt": "The corner of a building with red stone upper floors and a glass ground floor, seen from below",
+      "caption": "A corner building in red stone and glass, seen from below.",
+      "credit": "",
+      "source": ""
+    },
+    {
+      "id": "campus-lecture-garden",
+      "title": "Clouds over the Lecture Hall Complex",
+      "category": "Campus",
+      "image": "/content/images/gallery/campus-lecture-garden.webp",
+      "alt": "Brick terraces and a paved path in front of the Lecture Hall Complex, with tall white clouds behind",
+      "caption": "The brick terraces in front of the Lecture Hall Complex.",
+      "credit": "",
+      "source": ""
+    },
+    {
+      "id": "campus-hindi-sign",
+      "title": "The name in Hindi",
+      "category": "Campus",
+      "image": "/content/images/gallery/campus-hindi-sign.webp",
+      "alt": "A triangular red sign with the name IIT Kanpur in raised Hindi letters",
+      "caption": "A sign with the institute’s name in Hindi.",
+      "credit": "",
+      "source": ""
+    },
+    {
+      "id": "campus-tree-road",
+      "title": "The road through the trees",
+      "category": "Campus",
+      "image": "/content/images/gallery/campus-tree-road.webp",
+      "focus": "50% 70%",
+      "alt": "A road running under a tunnel of dark trees towards a patch of light",
+      "caption": "A road under the trees.",
+      "credit": "",
+      "source": ""
+    },
+    {
+      "id": "campus-evening-sky",
+      "title": "Evening sky",
+      "category": "Campus",
+      "image": "/content/images/gallery/campus-evening-sky.webp",
+      "focus": "60% 55%",
+      "alt": "A dark building outlined against a pink and orange sunset",
+      "caption": "Sunset from a rooftop.",
+      "credit": "",
+      "source": ""
     }
   ]
 }

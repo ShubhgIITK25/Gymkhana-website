@@ -1,0 +1,316 @@
+{
+  "short": "Counselling",
+  "title": "Counselling and wellbeing",
+  "description": "The Center for Mental Health and Wellbeing (CMHW) offers free, confidential counselling to every student. You do not need to be in a crisis to go.",
+  "checked": "25 December 2026",
+  "source": "the Center for Mental Health and Wellbeing (CMHW) and Health Centre pages",
+  "alert": {
+    "text": "In an emergency, go to the Health Centre at any hour. An on-call counsellor can be reached from there.",
+    "phones": ["0512-259-7222"]
+  },
+  "sections": [
+    {
+      "id": "talk",
+      "heading": "Talk to someone",
+      "contacts": [
+        {
+          "name": "CMHW office",
+          "detail": "House No. 503, Type V. Monday to Friday, 10 AM to 9 PM. Walk in, call or write to book.",
+          "phones": ["0512-679-7784"],
+          "emails": [
+            "counselor@iitk.ac.in",
+            "helpdesk_cmhw@iitk.ac.in"
+          ]
+        },
+        {
+          "name": "YourDOST",
+          "detail": "Phone and online counselling, 24 hours a day, free. Sign up with your IITK email address.",
+          "phones": ["080-4681-0938"]
+        },
+        {
+          "name": "Tele-MANAS",
+          "detail": "The Government of India’s free helpline, 24 hours a day, in more than 20 languages.",
+          "phones": [
+            "14416",
+            "1800-891-4416"
+          ]
+        },
+        {
+          "name": "Student teams",
+          "detail": "For questions about campus life, mentors or the service itself.",
+          "emails": [
+            "ug_cmhw@iitk.ac.in",
+            "pg_cmhw@iitk.ac.in"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sessions",
+      "heading": "Kinds of session",
+      "table": {
+        "columns": [
+          "Session",
+          "How it works"
+        ],
+        "rows": [
+          [
+            "Regular counselling",
+            "One-to-one meetings over a period of time. You and the counsellor decide how often. Best for long-standing or recurring concerns."
+          ],
+          [
+            "Single session, in person",
+            "One meeting of 15 to 90 minutes about one clear concern. Book Monday to Thursday; held in office hours."
+          ],
+          [
+            "Single session, online",
+            "One meeting of at least 30 minutes on a secure platform. Book Monday to Thursday; held in office hours."
+          ],
+          [
+            "Walk-in",
+            "If you are in distress and want to talk sooner, come to the CMHW office during working hours."
+          ]
+        ]
+      },
+      "note": "You can book another single session after two weeks. Every session is free."
+    },
+    {
+      "id": "psychiatrist",
+      "heading": "Psychiatrists and the de-addiction clinic",
+      "text": ["Both are at the Health Centre, and both are confidential."],
+      "table": {
+        "columns": [
+          "Doctor",
+          "When"
+        ],
+        "rows": [
+          [
+            "Dr. Alok Bajpai",
+            "Tuesday and Thursday, 4 to 6 PM; Saturday, 3 to 6 PM"
+          ],
+          [
+            "Dr. Priyanka Singh",
+            "Every other Wednesday, around 6 PM"
+          ],
+          [
+            "Dr. Rohan Kumar",
+            "Every other Thursday, from 6 PM"
+          ],
+          [
+            "De-addiction clinic (Dr. Rohan Kumar)",
+            "Every other Thursday, 6 to 7 PM"
+          ]
+        ]
+      },
+      "note": "These timings change often, and recent Health Centre notices give different hours for some doctors. Call 0512-259-7777 before you go."
+    },
+    {
+      "id": "halls",
+      "heading": "Counsellors in your hall",
+      "text": ["A counsellor visits each hall once a month."],
+      "table": {
+        "columns": [
+          "Hall",
+          "Where",
+          "Day",
+          "Time"
+        ],
+        "rows": [
+          [
+            "Hall 1",
+            "Conference Room",
+            "1st Tuesday",
+            "6:30–7:30 PM"
+          ],
+          [
+            "Hall 2",
+            "Guest Room",
+            "1st Tuesday",
+            "7:30–8:30 PM"
+          ],
+          [
+            "Hall 3",
+            "Reading Room",
+            "2nd Tuesday",
+            "6:30–7:30 PM"
+          ],
+          [
+            "Hall 5",
+            "Ask the hall office",
+            "2nd Tuesday",
+            "7:30–8:30 PM"
+          ],
+          [
+            "Hall 6",
+            "Conference Room",
+            "3rd Tuesday",
+            "6:30–7:30 PM"
+          ],
+          [
+            "Hall 9",
+            "Conference Room",
+            "3rd Tuesday",
+            "7:30–8:30 PM"
+          ],
+          [
+            "Hall 12",
+            "Conference Room",
+            "4th Tuesday",
+            "6:30–7:30 PM"
+          ],
+          [
+            "Hall 13",
+            "Guest Room",
+            "4th Tuesday",
+            "7:30–8:30 PM"
+          ],
+          [
+            "Hall 7",
+            "Reading Room",
+            "1st Friday",
+            "6:30–7:30 PM"
+          ],
+          [
+            "Hall 8",
+            "Reading Room",
+            "1st Friday",
+            "7:30–8:30 PM"
+          ],
+          [
+            "Hall 10",
+            "Hall of Visitors",
+            "2nd Friday",
+            "6:30–7:30 PM"
+          ],
+          [
+            "Hall 11",
+            "Reading Room",
+            "2nd Friday",
+            "7:30–8:30 PM"
+          ],
+          [
+            "Hall 14",
+            "Study Room",
+            "3rd Friday",
+            "6:30–7:30 PM"
+          ],
+          [
+            "RA Tower",
+            "Ask the hall office",
+            "3rd Friday",
+            "7:30–8:30 PM"
+          ],
+          [
+            "Hall 4",
+            "Conference Room",
+            "4th Friday",
+            "6:30–7:30 PM"
+          ],
+          [
+            "GH",
+            "Conference Room (A113)",
+            "4th Friday",
+            "7:30–8:30 PM"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "mentors",
+      "heading": "Wellness mentors",
+      "text": ["Trained social workers are on hand for the halls from Monday to Saturday, 10 AM to 6 PM. They can listen, and connect you with CMHW."],
+      "table": {
+        "columns": [
+          "Mentor",
+          "Halls"
+        ],
+        "rows": [
+          [
+            "Jyotirmayee Sahu",
+            "GH1, 4, 6 and RA Tower"
+          ],
+          [
+            "Deepak Kumar",
+            "7, 8, 9, 10 and 11"
+          ],
+          [
+            "Satendra Singh",
+            "1, 3, 5 and 13"
+          ],
+          [
+            "Akshay Srivastava",
+            "2, 12, 14 and SIDBI"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "friend",
+      "heading": "Worried about a friend?",
+      "text": [
+        "Tell a counsellor by email. You can ask to stay anonymous. The team may then contact your friend and offer support.",
+        "If someone may be in danger now, do not wait for an email reply. Call the Health Centre or security."
+      ],
+      "contacts": [
+        {
+          "name": "Head-Clinical, CMHW",
+          "detail": "Dr. Alok Bajpai",
+          "emails": ["headclinical_cmhw@iitk.ac.in"]
+        },
+        {
+          "name": "Head-Admin, CMHW",
+          "detail": "Prof. Sudhanshu Shekhar Singh, WL303A",
+          "phones": ["0512-679-6908"],
+          "emails": ["headadmin_cmhw@iitk.ac.in"]
+        }
+      ]
+    },
+    {
+      "id": "fund",
+      "heading": "Students’ Benevolent Fund",
+      "text": ["A scholarship for students in financial difficulty who do not hold any other scholarship or fellowship."],
+      "list": [
+        "About ₹2,000 a month for nine months of the year, for up to three years",
+        "Open to undergraduate, MSc and dual degree students",
+        "You apply afresh each year; there is no fixed CPI cut-off",
+        "For 2026, applications opened on the student academic portal around 3 January",
+        "Keep ready: your Aadhaar and PAN, both parents’ PAN, and the family’s income certificate or tax returns (ITR and AIS)"
+      ]
+    },
+    {
+      "id": "study-help",
+      "heading": "Help with your studies",
+      "list": [
+        "Academic Mentors: senior students who help with specific courses and run remedial classes",
+        "Central Academic Directory: notes, past papers and books collected by the team",
+        "English Communication Classes: one-to-one sessions with a language instructor"
+      ]
+    },
+    {
+      "id": "questions",
+      "heading": "Common questions",
+      "faqs": [
+        {
+          "q": "Does it cost anything?",
+          "a": "No. It is free for registered students, employees and their registered dependants, and that includes seeing the psychiatrist."
+        },
+        {
+          "q": "Will it go on my record?",
+          "a": "No. Counselling does not appear on your academic or personal record. Counsellors keep brief notes for their own use, and destroy them after a time."
+        },
+        {
+          "q": "Who will know what I say?",
+          "a": "Only your counsellor. The exceptions are a serious risk to you or someone else, concerns about abuse, or when the law requires it. Where possible they will speak to you first."
+        },
+        {
+          "q": "What can I talk about?",
+          "a": "Anything that is bothering you: stress, studies, family, relationships, homesickness, loss, or settling in."
+        },
+        {
+          "q": "Can they help with online harassment?",
+          "a": "Yes. CMHW offers support to people dealing with cyberbullying and online harassment."
+        }
+      ]
+    }
+  ]
+}

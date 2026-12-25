@@ -1,0 +1,78 @@
+{
+ "_help": "The top of the home page: captioned prints that travel along a string. The first three show when the page opens; the rest come in from the right. Keep at least seven, or the string will show gaps on wide screens; nine is best. \"caption\" is the handwritten label (one or two short words). \"focus\" (for example \"50% 80%\") chooses which part of the photo stays in view. \"href\" is where the print leads.",
+ "text": "The student government of IIT Kanpur, home to its councils, festivals and clubs.",
+ "prints": [
+  {
+   "id": "library",
+   "caption": "Library",
+   "image": "/content/images/gallery/campus-library-bridge-wide.webp",
+   "focus": "50% 60%",
+   "alt": "A footbridge in front of the red-brick P. K. Kelkar Library, mirrored in the pool below",
+   "href": "/services/library"
+  },
+  {
+   "id": "halls",
+   "caption": "Halls",
+   "image": "/content/images/gallery/campus-hall-11.webp",
+   "focus": "50% 50%",
+   "alt": "The entrance of Hall of Residence XI behind a lawn and beds of pink and purple flowers",
+   "href": "/services/campus-facilities"
+  },
+  {
+   "id": "sports",
+   "caption": "Sports ground",
+   "image": "/content/images/gallery/sports-floodlights.webp",
+   "focus": "60% 70%",
+   "alt": "A sports ground lit by floodlights under a deep red and blue evening sky",
+   "href": "/gns"
+  },
+  {
+   "id": "lecture-hall",
+   "caption": "Lecture hall",
+   "image": "/content/images/gallery/campus-auditorium.webp",
+   "focus": "50% 60%",
+   "alt": "Students seated among rows of wooden seats in a tiered lecture hall",
+   "href": "/services/academic-affairs"
+  },
+  {
+   "id": "terraces",
+   "caption": "Brick terraces",
+   "image": "/content/images/gallery/campus-lecture-garden.webp",
+   "focus": "50% 60%",
+   "alt": "Brick terraces and a paved path in front of the Lecture Hall Complex, with tall white clouds behind",
+   "href": "/gallery"
+  },
+  {
+   "id": "pool",
+   "caption": "Swimming pool",
+   "image": "/content/images/gallery/sports-pool.webp",
+   "focus": "50% 60%",
+   "alt": "A blue swimming pool with a lane rope and steel ladder, palm trees behind it at sunset",
+   "href": "/gns"
+  },
+  {
+   "id": "hall-13",
+   "caption": "Hall 13",
+   "image": "/content/images/gallery/campus-hall-13.webp",
+   "focus": "62% 60%",
+   "alt": "Hall 13 with its windows lit across a dark lawn under a blue evening sky",
+   "href": "/services/council-of-wardens"
+  },
+  {
+   "id": "sign",
+   "caption": "IIT Kanpur",
+   "image": "/content/images/gallery/campus-hindi-sign.webp",
+   "focus": "50% 50%",
+   "alt": "A triangular red sign with the name IIT Kanpur in raised Hindi letters",
+   "href": "/services/iit-kanpur"
+  },
+  {
+   "id": "road",
+   "caption": "Under the trees",
+   "image": "/content/images/gallery/campus-tree-road.webp",
+   "focus": "50% 70%",
+   "alt": "A road running under a tunnel of dark trees towards a patch of light",
+   "href": "/gallery"
+  }
+ ]
+}

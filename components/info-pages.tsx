@@ -37,7 +37,7 @@ function People({ people }: { people: readonly { id?: string; name: string; role
 }
 
 export function GovernanceHub() {
-  return <BodiesShell title="How the Gymkhana is run" description="The students’ government, its Senate, its offices and the rules it follows." tabs={govTabs} crumbs={[{ label: "Home", href: "/" }, { label: "Governance" }]} image="/content/images/campus/kelkar-library.jpg" imageAlt="The P. K. Kelkar Library at IIT Kanpur">
+  return <BodiesShell title="How the Gymkhana is run" description="The students’ government, its Senate, its offices and the rules it follows." tabs={govTabs} crumbs={[{ label: "Home", href: "/" }, { label: "Governance" }]} image="/content/images/gallery/campus-red-building.webp" imageAlt="A red-brick campus building with a cyclist and motorcyclists passing in front">
     <CampusSectionTitle eyebrow="" title="Find an office or a document" />
     <LinkCards items={[
       { title: "About the Gymkhana", text: "What it is, when it began and how it is organised.", href: "/about", label: "Read more" },
@@ -79,20 +79,26 @@ export function SenatePage() {
 
 export function CoshaPage() {
   const convener = leadersOfBody("cosha");
-  return <BodiesShell title="COSHA" description="COSHA is listed under Hall Management on the Dean of Student Affairs page." tabs={govTabs} current="/cosha" crumbs={govCrumbs("COSHA")}>
+  return <BodiesShell title="COSHA" description={`The ${gov.cosha.name} looks after matters that concern every hall of residence.`} tabs={govTabs} current="/cosha" crumbs={govCrumbs("COSHA")}>
     {convener.map(person => <div key={person.id} className="info-president info-convener">
       <Avatar id={person.id} name={person.name} shape="portrait" sizes="(max-width: 900px) 50vw, 20rem" />
       <div><p className="info-name">{person.name}</p><p className="bodies-source">{person.title}, {person.unit}</p>
-        <p className="info-role">{gov.cosha.role}</p>
-        <p className="bodies-source"><Ext href={gov.cosha.source}>{gov.cosha.sourceLabel}</Ext></p></div>
+        <p className="info-role">{gov.cosha.role}</p></div>
     </div>)}
-    <div className="bodies-more senator-groups">
-      <section className="senator-group" aria-labelledby="cosha-halls">
-        <h3 id="cosha-halls">Halls of residence<small>{gov.hallsOfResidence.length}</small></h3>
-        <ul>{gov.hallsOfResidence.map(hall => <li key={hall}>{hall}</li>)}</ul>
-      </section>
+    <div className="svc-section bodies-detail">
+      <div className="info-lead"><h2>Who is on it</h2></div>
+      <div className="bodies-detail-copy"><ul className="svc-list">{gov.cosha.members.map(item => <li key={item}>{item}</li>)}</ul></div>
     </div>
-    <div className="bodies-more"><LinkCards items={[{ title: "COSHA on the student site", text: "The page the DoSA site links to.", href: "http://students.iitk.ac.in/ss/home/cosha-2/", label: "Open COSHA page" }, { title: "Hall management at DoSA", text: "Hall affairs, wardens and the Council of Wardens.", href: "https://www.iitk.ac.in/dosa/", label: "Open DoSA page" }]} /></div>
+    <div className="svc-section bodies-detail">
+      <div className="info-lead"><h2>How it works</h2></div>
+      <div className="bodies-detail-copy"><ul className="svc-list">{gov.cosha.work.map(item => <li key={item}>{item}</li>)}</ul></div>
+    </div>
+    <div className="svc-section bodies-detail">
+      <div className="info-lead"><h2>The halls</h2></div>
+      <div className="bodies-detail-copy"><ul className="info-chips">{gov.hallsOfResidence.map(hall => <li key={hall}>{hall}</li>)}</ul></div>
+    </div>
+    <div className="bodies-more"><LinkCards items={[{ title: "Council of Wardens", text: "The wardens and the hall office for each hall.", href: "/services/council-of-wardens", label: "Find your warden" }, { title: "Rooms, mess charges and refunds", text: "The Dean of Student Affairs desks that handle them.", href: "/services/student-affairs", label: "Find the right desk" }]} /></div>
+    <p className="bodies-source">From the <Link href="/constitution/full-text">Gymkhana constitution</Link>, section 4.08, and the Senate’s own COSHA page.</p>
   </BodiesShell>;
 }
 
@@ -143,8 +149,8 @@ export function ConstitutionPage() {
       <div className="bodies-detail-copy"><blockquote className="info-quote">“{c.preamble}”</blockquote></div>
     </div>
     <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Read online" description="Read any of them here, or download the PDF." /><LinkCards items={c.documents.map(doc => ({ ...doc, label: "Read" }))} /></div>
-    <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Gymkhana forms" description="DoSA publishes these forms for the Gymkhana and the festivals." />
-      <ul className="info-chips">{c.formNames.map(name => <li key={name}>{name}</li>)}</ul><p><a className="campus-button" href={c.formsIndex} rel="noopener noreferrer">Open the forms page<ExternalIcon /></a></p></div>
+    <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Gymkhana forms" description="Event approval, bookings and payments, for councils, clubs and festivals." />
+      <p><Link className="campus-button" href="/services/gymkhana-forms">See all the forms</Link></p></div>
   </BodiesShell>;
 }
 
@@ -156,7 +162,7 @@ export function AdministrationPage() {
     
     <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Academic affairs office" /><People people={a.doaa.people} /></div>
     <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Call the right desk" /><ul className="info-rows">{a.queries.map(row => <li key={row.topic}><span>{row.topic}</span><b>{row.phone}</b></li>)}</ul></div>
-    <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Ombudsperson, appeals and rules" /><p className="bodies-source">{a.ombudsman}</p><LinkCards items={a.docs.map(doc => ({ title: doc.title, text: "PDF or page on the institute’s site.", href: doc.href, label: "Open" }))} /></div>
+    <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Help from this office" /><LinkCards items={a.docs} /></div>
     
   </BodiesShell>;
 }
@@ -165,18 +171,22 @@ export function HallOfFamePage({ view }: { view: "hub" | "awards" | "inter-iit" 
   const h = gov.hall;
   const titles = { hub: "Hall of fame", awards: "Awards and honours", "inter-iit": "Inter-IIT achievements", general: "General Championship" } as const;
   const current = view === "hub" ? "/hall-of-fame" : view === "awards" ? "/hall-of-fame/awards" : view === "inter-iit" ? "/hall-of-fame/inter-iit" : "/hall-of-fame/general-championship";
-  const descriptions = { hub: "Students recognised for sport, study and service.", awards: "Awards the institute lists for students.", "inter-iit": "How IIT Kanpur’s teams have done at the Inter-IIT meets.", general: "The overall Inter-IIT sports title." } as const;
+  const descriptions = { hub: "Students recognised for sport, study and service.", awards: "Convocation gold medals since 1965, recent student awards and the Institute Blues.", "inter-iit": "How IIT Kanpur’s teams have done at the Inter-IIT meets.", general: "The overall Inter-IIT sports title." } as const;
   return <BodiesShell title={titles[view]} description={descriptions[view]} tabs={hallTabs} current={current} crumbs={[{ label: "Home", href: "/" }, { label: "Hall of fame", href: "/hall-of-fame" }, ...(view === "hub" ? [] : [{ label: titles[view] }])]}>
     {view === "hub" && <LinkCards items={[
-      { title: "Awards and honours", text: `Institute Blues awardees (${h.blues.awardees.length}) and the convocation medals.`, href: "/hall-of-fame/awards", label: "See awards" },
+      { title: "Awards and honours", text: "Convocation gold medals, recent student awards and the Institute Blues.", href: "/hall-of-fame/awards", label: "See awards" },
       { title: "Inter-IIT achievements", text: "Results we could confirm, with their sources.", href: "/hall-of-fame/inter-iit", label: "See results" },
       { title: "General Championship", text: "What we know and what is missing.", href: "/hall-of-fame/general-championship", label: "Read more" }]} />}
     {view === "awards" && <>
-      <CampusSectionTitle eyebrow="" title="Institute Blues awardees" />
-      <ul className="info-rows">{h.blues.awardees.map(([name, year]) => <li key={`${name}${year}`}><span>{name}</span><b>{year}</b></li>)}</ul>
-      
-      <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Convocation medals" description="Awarded to students at convocation. The institute publishes the lists as PDFs." /><LinkCards items={h.convocation.map(item => ({ title: item.title, text: "PDF from the Dean of Academic Affairs.", href: item.href, label: "Open list" }))} /></div>
-      <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Student awards and honours" /><LinkCards items={[{ title: h.honours.title, text: "The institute’s running list of student congratulations.", href: h.honours.href, label: "Open list" }]} /></div>
+      <CampusSectionTitle eyebrow="" title="Recent student awards" description="Prizes, fellowships and grants won since July 2026, newest first." />
+      <ul className="award-list">{h.honours.items.map(item => <li key={item.name + item.award + item.date}><div><b>{item.name}</b><span>{item.programme}</span></div><div><b>{item.award}</b>{item.where && <span>{item.where}</span>}</div><small>{item.date}</small></li>)}</ul>
+      <div className="bodies-more"><CampusSectionTitle eyebrow="" title="President’s Gold Medal" description="Awarded at convocation. The published list runs from 1965 to 2019." />
+        <ul className="info-rows medal-list">{h.presidentsGoldMedal.map(([name, year]) => <li key={year}><span>{name}</span><b>{year}</b></li>)}</ul></div>
+      <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Director’s Gold Medal" description="Awarded at convocation. The published list runs from 1995 to 2019." />
+        <ul className="info-rows medal-list">{h.directorsGoldMedal.map(([name, department, year]) => <li key={`${name}${year}`}><span>{name}<small>{department}</small></span><b>{year}</b></li>)}</ul></div>
+      <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Institute Blues awardees" />
+        <ul className="info-rows medal-list">{h.blues.awardees.map(([name, year]) => <li key={`${name}${year}`}><span>{name}</span><b>{year}</b></li>)}</ul></div>
+      <p className="bodies-source">From the Dean of Academic Affairs and Physical Education pages on the IIT Kanpur website, checked on {h.honours.checked}.</p>
     </>}
     {view === "inter-iit" && <>
       <CampusSectionTitle eyebrow="" title="Results we could confirm" />
@@ -185,11 +195,11 @@ export function HallOfFamePage({ view }: { view: "hub" | "awards" | "inter-iit" 
   </BodiesShell>;
 }
 
-function ContactList({ items }: { items: readonly { name: string; detail: string; numbers: readonly string[]; email?: string; note?: string; source: string }[] }) {
+function ContactList({ items }: { items: readonly { name: string; detail: string; numbers: readonly string[]; email?: string; note?: string; more: string }[] }) {
   return <ul className="info-contacts">{items.map(item => <li key={item.name}><b>{item.name}</b>{item.detail && <span>{item.detail}</span>}
     <span className="info-numbers">{item.numbers.map(number => <a key={number} href={tel(number)}>{number}</a>)}</span>
     {item.email && <a href={`mailto:${item.email}`}>{item.email}</a>}
-    <small><Ext href={item.source}>Source</Ext></small></li>)}</ul>;
+    <small><Link href={item.more}>More details<span className="sr-only"> about {item.name}</span></Link></small></li>)}</ul>;
 }
 
 export function ContactPage() {
@@ -197,15 +207,15 @@ export function ContactPage() {
     <CampusSectionTitle id="emergency" eyebrow="" title="Emergency" /><ContactList items={sup.emergency} />
     <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Support and offices" /><ContactList items={sup.support} /></div>
     <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Committees" />
-      <ul className="info-contacts">{sup.pending.map(item => <li key={item.name}><b>{item.name}</b><span>{item.text}</span><Ext href={item.href}>{item.label}</Ext></li>)}</ul></div>
+      <ul className="info-contacts">{sup.pending.map(item => <li key={item.name}><b>{item.name}</b><span>{item.text}</span><Link href={item.href}>{item.label}</Link></li>)}</ul></div>
     <div className="bodies-more"><CampusSectionTitle id="start-here" eyebrow="" title="Start here" />
       <LinkCards items={[
         { href: "/grievances", title: "Raise a concern", text: "Send feedback or a grievance to the Gymkhana." },
-        { href: "/guide", title: "Settle in", text: "Official resources for your first weeks." },
+        { href: "/guide", title: "Settle in", text: "What to sort out in your first weeks." },
         { href: "/events", title: "See what’s on", text: "Festivals and recurring activities, with their sources." },
         { href: "#emergency", title: "Find a person", text: "Contacts and helplines for students." },
       ]} /></div>
-    <p className="bodies-source">Looking for a DoSA desk by topic? See <Link href="/administration">administration</Link>.</p>
+    <p className="bodies-source">Looking for another office? See <Link href="/services">campus services</Link>.</p>
   </BodiesShell>;
 }
 
@@ -219,8 +229,8 @@ export function GrievancesPage() {
 
 export function LoginPage() {
   return <BodiesShell title="Student login" description="This site has no sign-in yet, so there is nothing to log in to here." tabs={[]} crumbs={[{ label: "Home", href: "/" }, { label: "Student login" }]}>
-    <CampusSectionTitle eyebrow="" title="Use the institute’s own portals" description="Never type your institute password into a page you reached from a message. Open these by hand." />
-    <LinkCards items={[{ title: "Webmail", text: "Institute email.", href: "https://webmail.iitk.ac.in/", label: "Open Webmail" }, { title: "Student portal", text: "Academic services.", href: "https://students.iitk.ac.in/", label: "Open the portal" }, { title: "P. K. Kelkar Library", text: "Catalogue and electronic resources.", href: "https://www.iitk.ac.in/pkklib/", label: "Open the library" }]} />
+    <CampusSectionTitle eyebrow="" title="Where to sign in" description="Pingala, the academic portal, is at pingala.iitk.ac.in. Type the address yourself, and never enter your institute password on a page you reached from a message." />
+    <LinkCards items={[{ title: "Webmail", text: "Institute email.", href: "https://webmail.iitk.ac.in/", label: "Open Webmail" }, { title: "Academics", text: "Key dates, and which desk to write to.", href: "/services/academic-affairs", label: "See dates and desks" }, { title: "Library", text: "Opening hours, borrowing and renewals.", href: "/services/library", label: "Use the library" }, { title: "Wi-Fi and accounts", text: "Get connected, or get help when it fails.", href: "/services/computer-centre", label: "Get connected" }]} />
   </BodiesShell>;
 }
 

@@ -27,7 +27,7 @@ export function CouncilPage({ slug }: { slug: string }) {
   const others = councils.filter(other => other.slug !== slug);
   const theme = themeFor(slug);
   const leaders = leadersOfCouncil(slug);
-  return <BodiesShell council={council} title={council.name} description={council.description} image={theme?.hero.src} imageAlt={theme?.hero.alt} stats={stats} cta={{ label: "See clubs and teams", href: "#clubs" }} cta2={{ label: "Council website", href: council.site, external: true }} crumbs={[{ label: "Home", href: "/" }, { label: "Councils", href: "/councils" }, { label: council.short }]}>
+  return <BodiesShell council={council} title={council.name} description={council.description} image={theme?.hero.src} imageAlt={theme?.hero.alt} imageFocus={theme?.hero.focus} stats={stats} cta={{ label: "See clubs and teams", href: "#clubs" }} cta2={{ label: "Council website", href: council.site, external: true }} crumbs={[{ label: "Home", href: "/" }, { label: "Councils", href: "/councils" }, { label: council.short }]}>
     {leaders.length > 0 && <div className="council-leaders"><CampusSectionTitle eyebrow="" title={leaders.length > 1 ? "General Secretaries" : "General Secretary"} />{leaders.map(person => <div key={person.id} className="info-president">
       <Avatar id={person.id} name={person.name} shape="portrait" sizes="(max-width: 900px) 50vw, 20rem" />
       <div><p className="info-name">{person.name}</p><p className="bodies-source">{person.title}, {person.unit}</p></div>
@@ -47,7 +47,7 @@ type Photo = NonNullable<ReturnType<typeof themeFor>>["hero"];
 function CouncilFest({ council, fest, photo }: { council: string; fest: NonNullable<Fest>; photo: Photo | null }) {
   return <section className="cth-fest" aria-labelledby="cth-fest-h" data-photo={photo ? "" : undefined}>
     <div className="cth-fest-media">
-      {photo && <Image src={photo.src} alt={photo.alt} fill sizes="(max-width: 900px) 92vw, 46vw" />}
+      {photo && <Image src={photo.src} alt={photo.alt} fill sizes="(max-width: 900px) 92vw, 46vw" style={{ objectPosition: photo.focus }} />}
       <span className="cth-fest-logo" style={{ background: fest.logoBg }}><Image src={fest.logo} alt={`${fest.title} logo`} width={200} height={200} sizes="120px" /></span>
     </div>
     <div className="cth-fest-copy">
@@ -65,7 +65,7 @@ function CouncilPictures({ council, photos }: { council: string; photos: Photo[]
   return <section className="cth-pictures" aria-labelledby="cth-pictures-h">
     <div className="cth-pictures-head"><h2 id="cth-pictures-h">{council} in pictures</h2><Link href="/gallery">Open the gallery</Link></div>
     <ul data-count={photos.length}>{photos.map(photo => <li key={photo.id}>
-      <Image src={photo.src} alt={photo.alt} fill sizes="(max-width: 900px) 92vw, 40vw" />
+      <Image src={photo.src} alt={photo.alt} fill sizes="(max-width: 900px) 92vw, 40vw" style={{ objectPosition: photo.focus }} />
       <span className="cth-caption">{photo.title}</span>
     </li>)}</ul>
   </section>;
@@ -165,20 +165,20 @@ export function WingPage({ cell: cellSlug, slug }: { cell: string; slug: string 
 }
 
 export function CellsIndex() {
-  return <BodiesShell motif="leaf" title="Independent cells" description="Cells work apart from the four councils on causes that cut across campus: welfare, enterprise, journalism, outreach, policy and elections." current="/cells" image="/content/images/campus/kelkar-library.jpg" imageAlt="The P. K. Kelkar Library at IIT Kanpur" stats={[{ value: cells.length, label: "Cells" }, { value: cells.find(c => c.slug === "cwc")!.wings.length, label: "CWC wings" }]}>
+  return <BodiesShell motif="leaf" title="Independent cells" description="Cells work apart from the four councils on causes that cut across campus: welfare, enterprise, journalism, outreach, policy and elections." current="/cells" image="/content/images/gallery/campus-from-above.webp" imageAlt="Red-brick buildings, lawns and trees on campus seen from above" stats={[{ value: cells.length, label: "Cells" }, { value: cells.find(c => c.slug === "cwc")!.wings.length, label: "CWC wings" }]}>
     <CampusSectionTitle eyebrow="" title="Six cells" />
     <ul className="bodies-cells">{cells.map(cell => <li key={cell.id}><Link href={`/cells/${cell.slug}`}><GroupLogo src={identityFor(cell.slug).logo} name={cell.name} /><b>{cell.name}</b><span>{cell.description}</span><em>{cell.wings.length ? `${cell.wings.length} wings` : "Read more"}</em></Link></li>)}</ul>
   </BodiesShell>;
 }
 
 export function ClubsIndex() {
-  return <BodiesShell motif="circle" title="Clubs, hobby groups, societies & teams" description="Every club, society, team and wing across the four councils. Pick one for its page." current="/clubs" image="/content/images/gallery/halls.jpg" imageAlt="A hall of residence at IIT Kanpur" stats={[{ value: bodies.clubs.length, label: "Groups listed" }, ...Object.keys(typeLabels).map(key => ({ value: bodies.clubs.filter(c => c.type === key).length, label: typePlurals[key] }))]}>
+  return <BodiesShell motif="circle" title="Clubs, hobby groups, societies & teams" description="Every club, society, team and wing across the four councils. Pick one for its page." current="/clubs" image="/content/images/gallery/campus-sac-dusk.webp" imageAlt="The lit sign and tower of the Students’ Activity Centre at dusk" stats={[{ value: bodies.clubs.length, label: "Groups listed" }, ...Object.keys(typeLabels).map(key => ({ value: bodies.clubs.filter(c => c.type === key).length, label: typePlurals[key] }))]}>
     <Suspense fallback={null}><ClubsDirectory logos={allLogos(bodies.clubs.map(c => c.slug))} /></Suspense>
   </BodiesShell>;
 }
 
 export function CouncilsIndex() {
-  return <BodiesShell motif="arch" title="Four councils run student activities" description="Each council looks after a part of student life and the clubs, societies and teams that belong to it." current="/councils" image="/content/images/campus/kelkar-library.jpg" imageAlt="The P. K. Kelkar Library at IIT Kanpur" stats={[{ value: councils.length, label: "Councils" }, { value: bodies.clubs.length, label: "Groups listed" }, { value: cells.length, label: "Cells" }]} cta={{ label: "Meet the councils", href: "#council-list" }}>
+  return <BodiesShell motif="arch" title="Four councils run student activities" description="Each council looks after a part of student life and the clubs, societies and teams that belong to it." current="/councils" image="/content/images/gallery/campus-sac-tower.webp" imageAlt="The Students’ Activity Centre tower framed by red and yellow flowers" stats={[{ value: councils.length, label: "Councils" }, { value: bodies.clubs.length, label: "Groups listed" }, { value: cells.length, label: "Cells" }]} cta={{ label: "Meet the councils", href: "#council-list" }}>
     <CampusSectionTitle id="council-list" eyebrow="" title="Pick a council" />
     <CouncilBlocks />
     <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Also at the Gymkhana" />

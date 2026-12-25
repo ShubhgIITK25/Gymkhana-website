@@ -4,28 +4,18 @@ import { Avatar } from "@/components/avatar";
 import { Navigation } from "@/components/home-interactions";
 import { Intro } from "@/components/intro";
 import { HomeOpening } from "@/components/home-opening";
-import { GallerySlider, type SliderPhoto } from "@/components/gallery-slider";
+import { HangingPhotos, type HangingPhoto } from "@/components/hanging-photos";
+import gallery from "@/content/gallery/content.json";
 import slider from "@/content/home/slider.json";
 import { SiteFooter } from "@/components/site-footer";
-import { ArrowIcon, BookIcon, ChatIcon, ExternalIcon, MailIcon, UsersIcon } from "@/components/icons";
+import { ExternalIcon } from "@/components/icons";
 import homeContent from "@/content/home/content.json";
 import governance from "@/content/governance/content.json";
 import { CouncilBlocks } from "@/components/council-blocks";
 
 import fests from "@/content/fests/content.json";
-import initiatives from "@/content/initiatives/content.json";
-import guide from "@/content/guide/content.json";
 import announcement from "@/content/home/announcement.json";
 import { AnnouncementStrip } from "@/components/announcement-strip";
-
-const everyday = [
-  { href: "https://webmail.iitk.ac.in/", title: "Webmail", text: "Institute email", Icon: MailIcon },
-  { href: "https://www.iitk.ac.in/pkklib/", title: "Library", text: "P. K. Kelkar Library", Icon: BookIcon },
-  { href: "https://www.iitk.ac.in/counsel/", title: "Counselling", text: "Student support", Icon: ChatIcon },
-  { href: "https://students.iitk.ac.in/", title: "Student portal", text: "Academic services", Icon: UsersIcon },
-];
-
-
 
 export default function Home() {
   return (<div className="hm">
@@ -39,8 +29,13 @@ export default function Home() {
 <AnnouncementStrip items={announcement.items} />
 
 <section id="hm-next" className="hm-sec hm-gallery" aria-labelledby="hm-gallery-h">
-<div className="hm-gallery-head"><h2 id="hm-gallery-h">Life at IITK</h2><p>Photographs of festivals, halls and playing fields.</p></div>
-<div className="campus-page hm-slider-host"><GallerySlider items={slider.items as SliderPhoto[]} label="Life at IITK photographs" /></div>
+<div className="hm-gallery-head"><h2 id="hm-gallery-h">Life at IITK</h2><p>Photographs of campus, its halls and its festivals.</p></div>
+<HangingPhotos items={slider.items as HangingPhoto[]} more={{ label: `See all ${gallery.items.length} photographs`, href: "/gallery" }} />
+</section>
+
+<section className="hm-sec hm-bodies" aria-labelledby="hm-bodies-h">
+<div className="hm-bodies-head"><h2 id="hm-bodies-h">Four councils run student activities</h2><p>Pick the one that matches what you like to do, then ask about its clubs and teams.</p></div>
+<CouncilBlocks />
 </section>
 
 <section className="hm-sec hm-programme hm-fests" aria-labelledby="hm-fests-h">
@@ -53,12 +48,6 @@ export default function Home() {
 </li>)}</ul>
 </section>
 
-<section className="hm-sec hm-bodies" aria-labelledby="hm-bodies-h">
-<div className="hm-bodies-head"><h2 id="hm-bodies-h">Four councils run student activities</h2><p>Pick the one that matches what you like to do, then ask about its clubs and teams.</p></div>
-<CouncilBlocks counts={false} />
-</section>
-
-
 <section className="hm-sec hm-president" aria-labelledby="hm-president-h">
 <Avatar id={homeContent.presidentId} name={homeContent.presidentName} shape="portrait" />
 <div><h2 id="hm-president-h">A message from the president</h2>
@@ -66,26 +55,7 @@ export default function Home() {
 <p className="hm-sample">Sample text. The president’s own words will replace it.</p>
 <Link className="hm-more" href="/presidents-office">Visit the President’s Office</Link></div>
 </section>
-
-<section className="hm-sec hm-first" aria-labelledby="hm-first-h">
-<div className="hm-first-head"><h2 id="hm-first-h">Your first weeks</h2><p>Four things to do before and after you arrive.</p></div>
-<ol>{guide.checklist.map(step => {
-  const external = step.href.startsWith("http");
-  return <li key={step.title}><h3>{step.title}</h3><p>{step.text}</p>
-  {external ? <a href={step.href} rel="noopener noreferrer">{step.label}<ExternalIcon className="hm-ext" /></a> : <Link href={step.href}>{step.label}</Link>}</li>;
-})}</ol>
-</section>
-
-<section className="hm-sec hm-give" aria-labelledby="hm-give-h">
-<div className="hm-give-head"><h2 id="hm-give-h">Give time, or ask for support</h2><p>Programmes run by students and by the institute.</p></div>
-<ul>{initiatives.items.map(item => <li key={item.id}><span>{item.status}</span><h3>{item.title}</h3><p>{item.description}</p></li>)}</ul>
-<Link className="hm-more" href="/initiatives">All initiatives and sources</Link>
-</section>
-
-<section className="hm-sec hm-links" aria-label="Everyday links">
-<div className="hm-everyday"><h3>Everyday links</h3><ul>{everyday.map(({ href, title, text, Icon }) => <li key={href}><a href={href} rel="noopener noreferrer"><Icon /><span><b>{title}</b>{text}</span><ExternalIcon className="hm-ext" /></a></li>)}</ul></div>
-</section>
 </main>
-<SiteFooter note={<>Demo theme · Sample president’s message · <a href="https://www.iitk.ac.in/data/media/service-library.jpg" rel="noopener noreferrer">Library photograph courtesy of IIT Kanpur</a></>} />
+<SiteFooter note={<>Demo theme · Sample president’s message</>} />
 </div>);
 }

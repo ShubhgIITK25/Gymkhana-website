@@ -21,8 +21,7 @@ export const navigation = [
   ] },
   { label: "Support & Contact", links: [
     ["Start Here", "/contact#start-here"], ["Grievances & Feedback", "/grievances"], ["Student Resources", "/guide"],
-    ["Counselling Service ↗", "https://www.iitk.ac.in/counsel/"], ["Contact & Helplines", "/contact"], ["Web Team", "/webteam"],
-    ["IIT Kanpur ↗", "https://www.iitk.ac.in/"],
+    ["Campus Services", "/services"], ["Counselling & Wellbeing", "/services/wellbeing"], ["Contact & Helplines", "/contact"], ["Web Team", "/webteam"],
   ] },
 ] as const;
 

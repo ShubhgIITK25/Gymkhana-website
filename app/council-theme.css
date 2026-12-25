@@ -11,8 +11,6 @@
 [data-council] .campus-button-ghost { background: transparent; color: #fff; box-shadow: inset 0 0 0 2px #fff; }
 [data-council] .campus-button-ghost:hover { background: #fff; color: var(--tone); }
 [data-council] .campus-hero-image { border-color: #fffaf2; background: #fffaf2; box-shadow: 0 1.4rem 2.6rem #00000059; }
-[data-council] .campus-hero-credit { color: #ffffffd9; }
-[data-council] .campus-hero-credit a { color: inherit; }
 
 /* The rest of the page */
 [data-council] .campus-section-title h2 { color: var(--tone-ink); }
@@ -35,8 +33,6 @@
 .cth-fest-copy h2 { margin: 0; color: #fff; font: 610 clamp(2.8rem, 6vw, 5.5rem)/.95 var(--display); font-stretch: 78%; letter-spacing: -.01em; }
 .cth-fest-copy .cth-fest-date { color: #fff; font-weight: 600; }
 .cth-fest-copy .campus-button { margin-top: .6rem; background: #fff; color: var(--tone); }
-.cth-credit { position: absolute; inset: auto .6rem .6rem auto; z-index: 2; max-inline-size: calc(100% - 1.2rem); padding: .2rem .5rem; border-radius: 3px; background: #1b130dd9; color: #f3e3d1; font-size: .72rem; line-height: 1.3; }
-.cth-credit a { color: inherit; text-decoration: underline; text-underline-offset: .2em; }
 
 /* Photographs of the council */
 .cth-pictures { margin-top: clamp(3rem, 6vw, 5rem); }
@@ -52,7 +48,6 @@
 /* A band of council colour slides up from the foot of each photo */
 .cth-pictures li::after { content: ""; position: absolute; inset: auto 0 0; block-size: 4.2rem; background: linear-gradient(transparent, color-mix(in srgb, var(--tone) 92%, #000)); pointer-events: none; }
 .cth-caption { position: absolute; inset: auto 1.1rem 1rem; z-index: 1; color: #fff; font: 610 1.6rem/1 var(--display); font-stretch: 78%; }
-.cth-pictures .cth-credit { inset: .6rem .6rem auto auto; }
 
 @media (max-width: 900px) {
   .cth-fest { grid-template-columns: 1fr; }

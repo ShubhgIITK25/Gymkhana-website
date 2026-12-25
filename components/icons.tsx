@@ -19,3 +19,4 @@ export const ChatIcon = (p: IconProps) => <svg {...base} {...p}><path d="M20 12a
 export const LifebuoyIcon = (p: IconProps) => <svg {...base} {...p}><circle cx="12" cy="12" r="9" /><circle cx="12" cy="12" r="3.6" /><path d="M5.6 5.6l3.8 3.8M14.6 14.6l3.8 3.8M18.4 5.6l-3.8 3.8M9.4 14.6l-3.8 3.8" /></svg>;
 export const UsersIcon = (p: IconProps) => <svg {...base} {...p}><circle cx="9" cy="9" r="3.2" /><path d="M3 19c.5-3.2 2.9-5 6-5s5.5 1.8 6 5M16 6.2a3.2 3.2 0 0 1 0 5.6M18 14.4c1.6.7 2.7 2.2 3 4.6" /></svg>;
 export const FlipIcon = (p: IconProps) => <svg {...base} {...p}><path d="M5 9.5A7.5 7.5 0 0 1 18.6 8M19 4v4.5h-4.5M19 14.5A7.5 7.5 0 0 1 5.4 16M5 20v-4.5h4.5" /></svg>;
+export const DownloadIcon = (p: IconProps) => <svg {...base} {...p}><path d="M12 4v11M7 10.5l5 5 5-5M5 20h14" /></svg>;

@@ -11,10 +11,10 @@ const external = (href: string) => /^https?:/.test(href);
 
 export default function Page() {
   const items = content.items as CampusEntry[];
-  return <CampusShell current="/guide" title={content.title} eyebrow="Your starting point at IITK" description={content.description} image="/content/images/gallery/halls.jpg" imageAlt="IIT Kanpur halls of residence" cta={{ label: "Start the checklist", href: "#first-steps" }}
-    stats={[{ value: content.checklist.length, label: "First steps" }, { value: items.length, label: "Official resources" }]}>
+  return <CampusShell current="/guide" title={content.title} eyebrow="Your starting point at IITK" description={content.description} image="/content/images/gallery/campus-hall-3-gate.webp" imageAlt="People with bags and a suitcase at the blue gatehouse of Hall of Residence III" cta={{ label: "Start the checklist", href: "#first-steps" }}
+    stats={[{ value: content.checklist.length, label: "First steps" }, { value: items.length, label: "Services covered" }]}>
     <div className="campus-guide-layout" id="first-steps">
-      <div className="campus-guide-intro"><CampusSectionTitle eyebrow="Settle in" title="Your first few steps" description="Keep the essentials close. Expand a step for the right official resource." /></div>
+      <div className="campus-guide-intro"><CampusSectionTitle eyebrow="Settle in" title="Your first few steps" description="Keep the essentials close. Expand a step to see where to go." /></div>
       <ol className="campus-checklist">{content.checklist.map((step, index) => <li key={step.title}><details open={index === 0}>
         <summary><span className="campus-step-number" aria-hidden="true">{index + 1}</span><span>{step.title}</span></summary>
         <div className="campus-step-body"><p>{step.text}</p>
@@ -25,8 +25,8 @@ export default function Page() {
     <CampusSectionTitle eyebrow="Keep these bookmarked" title="The right resource, in one place" />
     <CampusList items={items} searchLabel="Search student resources" />
     <div className="campus-support">
-      <div><LifebuoyIcon /><div><h2>Need support?</h2><p>Find current emergency contacts and support options directly on the institute’s official pages.</p></div></div>
-      <div className="campus-support-links"><a href="https://iitk.ac.in/hc/" rel="noopener noreferrer"><b>Health Centre</b><span>Healthcare services and contacts</span><ExternalIcon /></a><a href="https://iitk.ac.in/cmhw/pages/emergency" rel="noopener noreferrer"><b>Wellbeing emergency support</b><span>Counselling and crisis resources</span><ExternalIcon /></a><Link href="/grievances"><b><ChatIcon /> Talk to the Gymkhana</b><span>Share feedback or raise a concern</span><ArrowIcon /></Link></div>
+      <div><LifebuoyIcon /><div><h2>Need support?</h2><p>Doctors, counsellors and the Gymkhana can all help. In an emergency, call the Health Centre on 0512-259-7222.</p></div></div>
+      <div className="campus-support-links"><Link href="/services/health-centre"><b>Health Centre</b><span>Timings, doctors and the ambulance</span><ArrowIcon /></Link><Link href="/services/wellbeing"><b>Counselling and wellbeing</b><span>Free, confidential help</span><ArrowIcon /></Link><Link href="/grievances"><b><ChatIcon /> Talk to the Gymkhana</b><span>Share feedback or raise a concern</span><ArrowIcon /></Link></div>
     </div>
   </CampusShell>;
 }

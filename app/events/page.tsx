@@ -17,7 +17,7 @@ export default function Page() {
   const spotlight = items.find(item => item.status === "Announced");
   const listed = items.filter(item => item !== spotlight);
   const count = (status: string) => listed.filter(item => item.status === status).length;
-  return <CampusShell current="/events" title={content.title} eyebrow="Go where your interests take you" description={content.description} image="/content/images/gallery/antaragni.jpg" imageAlt="Antaragni festival artwork from IIT Kanpur" imageFit="contain" cta={{ label: "Browse the agenda", href: "#agenda" }}
+  return <CampusShell current="/events" title={content.title} eyebrow="Go where your interests take you" description={content.description} image="/content/images/gallery/campus-open-air-theatre.webp" imageAlt="Curved stone seating facing the covered stage of the Open Air Theatre" cta={{ label: "Browse the agenda", href: "#agenda" }}
     stats={[{ value: listed.length, label: "Listings" }, { value: count("Recurring"), label: "Recurring" }, { value: count("Past edition"), label: "Past editions" }]}>
     {spotlight && <article className="campus-spotlight" aria-labelledby="spotlight-title">
       <div className="campus-spotlight-media"><CampusMedia src={spotlight.image} alt={spotlight.imageAlt} fit={spotlight.imageFit} sizes="(max-width: 900px) 90vw, 40vw" label={spotlight.title} /></div>

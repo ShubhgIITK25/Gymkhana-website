@@ -1,5 +1,5 @@
 {
- "verifiedOn": "2026-12-21",
+ "verifiedOn": "2026-12-25",
  "emergency": [
   {
    "name": "Health Centre emergency (indoor)",
@@ -7,7 +7,8 @@
    "numbers": [
     "0512-259-7222"
    ],
-   "source": "https://iitk.ac.in/cmhw/pages/emergency"
+   "source": "https://iitk.ac.in/cmhw/pages/emergency",
+   "more": "/services/health-centre"
   },
   {
    "name": "Security control room",
@@ -17,7 +18,8 @@
     "0512-259-7994"
    ],
    "note": "One institute page lists the control room as 0512-679-7999. If the first number fails, try the other.",
-   "source": "https://www.iitk.ac.in/emergency-services"
+   "source": "https://www.iitk.ac.in/emergency-services",
+   "more": "/services/campus-security"
   },
   {
    "name": "Fire station",
@@ -25,7 +27,8 @@
    "numbers": [
     "0512-221-8999"
    ],
-   "source": "https://iitk.ac.in/cmhw/pages/emergency"
+   "source": "https://iitk.ac.in/cmhw/pages/emergency",
+   "more": "/services/campus-security"
   },
   {
    "name": "Police chowki, IITK",
@@ -33,7 +36,8 @@
    "numbers": [
     "0512-259-7309"
    ],
-   "source": "https://iitk.ac.in/cmhw/pages/emergency"
+   "source": "https://iitk.ac.in/cmhw/pages/emergency",
+   "more": "/services/campus-security"
   }
  ],
  "support": [
@@ -44,7 +48,8 @@
     "0512-259-7777",
     "0512-259-7666"
    ],
-   "source": "https://iitk.ac.in/cmhw/pages/emergency"
+   "source": "https://iitk.ac.in/cmhw/pages/emergency",
+   "more": "/services/health-centre"
   },
   {
    "name": "Center for Mental Health and Wellbeing (CMHW)",
@@ -54,7 +59,8 @@
    ],
    "email": "counselor@iitk.ac.in",
    "note": "One institute page lists the address as counsel@iitk.ac.in. UG and PG queries: ug_cmhw@iitk.ac.in and pg_cmhw@iitk.ac.in.",
-   "source": "https://iitk.ac.in/cmhw/"
+   "source": "https://iitk.ac.in/cmhw/",
+   "more": "/services/wellbeing"
   },
   {
    "name": "Dean of Student Affairs office",
@@ -64,16 +70,18 @@
    ],
    "email": "dosa@iitk.ac.in",
    "note": "Another institute page gives 0512-259-6312.",
-   "source": "https://www.iitk.ac.in/dosa/"
+   "source": "https://www.iitk.ac.in/dosa/",
+   "more": "/services/student-affairs"
   },
   {
    "name": "Liaison Cell for SC/ST/OBC/PWD/EWS",
-   "detail": "Complaints of caste discrimination can be filed on the institute’s online form.",
+   "detail": "Takes complaints of caste discrimination.",
    "numbers": [
     "0512-259-6223"
    ],
    "email": "liaison_cell@iitk.ac.in",
-   "source": "https://www.iitk.ac.in/complains-of-caste-discrimination"
+   "source": "https://www.iitk.ac.in/complains-of-caste-discrimination",
+   "more": "/services/caste-discrimination"
   },
   {
    "name": "Security officer",
@@ -81,7 +89,8 @@
    "numbers": [
     "0512-259-7444"
    ],
-   "source": "https://iitk.ac.in/security/contact-us"
+   "source": "https://iitk.ac.in/security/contact-us",
+   "more": "/services/campus-security"
   },
   {
    "name": "Institute enquiries",
@@ -89,47 +98,60 @@
    "numbers": [
     "0512-259-0151"
    ],
-   "source": "https://www.iitk.ac.in/"
+   "source": "https://www.iitk.ac.in/",
+   "more": "/services/iit-kanpur"
   }
  ],
  "pending": [
   {
-   "name": "Anti-ragging",
-   "text": "The institute publishes its Anti-Ragging Committee and squad as a PDF.",
-   "href": "https://iitk.ac.in/dosa/data/Anti-ragging-squad-2025-21-07-25.pdf",
-   "label": "Anti-Ragging Committee and squad (PDF)"
+   "name": "Anti-ragging Committee",
+   "text": "Report ragging to the committee, your warden or the national helpline, 1800-180-5522.",
+   "href": "/services/anti-ragging",
+   "label": "How to report ragging"
   },
   {
-   "name": "Internal Complaints Committee (Gender Cell)",
-   "text": "Contact details are on the institute’s page.",
-   "href": "https://www.iitk.ac.in/wc/internal-complaints-committee/",
-   "label": "Internal Complaints Committee page"
+   "name": "Internal Complaints Committee and Gender Cell",
+   "text": "For sexual harassment. What you tell them is kept confidential.",
+   "href": "/services/harassment-support",
+   "label": "Get help or complain"
   }
  ],
  "routes": [
   {
    "title": "Student affairs, hostels and fees",
    "text": "Write to the Dean of Student Affairs office, or call the DoSA desk for your topic.",
-   "href": "/administration",
-   "label": "DoSA contacts"
+   "href": "/services/student-affairs",
+   "label": "Find the right desk"
   },
   {
    "title": "Counselling and wellbeing",
    "text": "Contact CMHW, or go to the Health Centre in an emergency.",
-   "href": "/contact",
-   "label": "Support contacts"
+   "href": "/services/wellbeing",
+   "label": "Get support"
+  },
+  {
+   "title": "Sexual harassment",
+   "text": "The Gender Cell can advise you. The Internal Complaints Committee takes formal complaints.",
+   "href": "/services/harassment-support",
+   "label": "Get help or complain"
+  },
+  {
+   "title": "Ragging",
+   "text": "Anyone can report it, and your name is kept confidential.",
+   "href": "/services/anti-ragging",
+   "label": "How to report ragging"
   },
   {
    "title": "Caste discrimination",
-   "text": "File a complaint with the Liaison Cell on the institute’s online form.",
-   "href": "https://www.iitk.ac.in/complains-of-caste-discrimination",
-   "label": "Online complaint form"
+   "text": "Complain to the Liaison Officer in person, by phone or by email.",
+   "href": "/services/caste-discrimination",
+   "label": "How to complain"
   },
   {
    "title": "Unresolved or serious complaints",
-   "text": "The DoSA page lists a Students’ Ombudsperson and an Appeals Committee.",
-   "href": "https://www.iitk.ac.in/dosa/data/Students-Ombudsperson.pdf",
-   "label": "Students’ Ombudsperson (PDF)"
+   "text": "The Students’ Ombudsperson panel and the Appeals Committee can look at a case again.",
+   "href": "/services/ombudsperson",
+   "label": "How it works"
   },
   {
    "title": "Government public grievance",
