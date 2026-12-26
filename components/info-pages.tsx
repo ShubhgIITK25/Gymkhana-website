@@ -117,9 +117,10 @@ export function ConstitutionPage() {
 
 export function AdministrationPage() {
   const a = gov.administration;
-  return <BodiesShell title="Faculty advisors and administration" description="The Dean of Student Affairs office looks after student life, halls and the Gymkhana’s paperwork." crumbs={govCrumbs("Administration")} stats={[{ value: a.people.length, label: "Contacts listed" }]}>
-    <CampusSectionTitle eyebrow="" title="Student affairs office" />
-    <PersonGrid people={a.people} />
+  return <BodiesShell title="Faculty advisors and administration" description="The Dean of Student Affairs office looks after student life, halls and the Gymkhana’s paperwork." crumbs={govCrumbs("Administration")} stats={[{ value: a.people.length, label: "Student affairs contacts" }]}>
+    <CampusSectionTitle eyebrow="" title="Faculty advisors" description="Faculty advisors for the Gymkhana’s councils and cells." />
+    <PersonGrid people={a.facultyAdvisors} />
+    <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Student affairs office" /><PersonGrid people={a.people} /></div>
     
     <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Academic affairs office" /><People people={a.doaa.people} /></div>
     <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Call the right desk" /><ul className="info-rows">{a.queries.map(row => <li key={row.topic}><span>{row.topic}</span><b>{row.phone}</b></li>)}</ul></div>

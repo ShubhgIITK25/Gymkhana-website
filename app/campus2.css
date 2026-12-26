@@ -290,7 +290,7 @@ nav.campus-tabs { position: relative; }
 .cosha-hall p { margin: 0 0 1rem; }
 
 /* Individual halls */
-.hall-body { max-width: 1500px; margin-inline: auto; }
+.hall-body { max-width: 1680px; margin-inline: auto; padding-inline: clamp(1.25rem, 4vw, 4rem); }
 .hall-back { display: inline-block; font-weight: 600; margin-bottom: 2rem; }
 .hall-heading { max-width: 75ch; margin-bottom: clamp(3rem, 6vw, 5rem); }
 .campus-main .hall-heading h1 { margin: 0 0 1rem; font-family: var(--display); font-size: clamp(3rem, 6vw, 5.5rem); line-height: 1; }
@@ -299,14 +299,14 @@ nav.campus-tabs { position: relative; }
 .hall-nav { position: sticky; top: 2rem; display: grid; border-top: 2px solid var(--c-text); }
 .hall-nav p { font-weight: 700; margin: 1rem 0 .5rem; }
 .hall-nav a { padding: .8rem 0; border-bottom: 1px solid var(--c-line); }
-.hall-content { min-width: 0; max-width: 1000px; }
+.hall-content { min-width: 0; }
 .campus-main .hall-content .hall-section { margin: 0; padding: 0 0 3rem; }
 .campus-main .hall-content .hall-section + .hall-section { border-top: 1px solid var(--c-line); padding-top: 3rem; }
 .hall-section h2 { margin: 0 0 1rem; }
 .hall-section p { max-width: 70ch; line-height: 1.65; }
 .hall-section a { text-decoration: underline; text-underline-offset: .2em; }
-.hall-about { display: grid; grid-template-columns: 1fr minmax(220px, 38%); gap: 2rem; align-items: start; }
-.hall-photo { position: relative; min-height: 220px; overflow: hidden; }
+.hall-about--with-photo { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: clamp(2rem, 4vw, 4rem); align-items: start; }
+.hall-photo { position: relative; width: 100%; aspect-ratio: 16 / 10; overflow: hidden; }
 .hall-photo img { object-fit: cover; }
 .hall-people { margin-top: 1.5rem; border-top: 1px solid var(--c-line); }
 .hall-person { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; padding: 1rem 0; border-bottom: 1px solid var(--c-line); }
@@ -314,7 +314,7 @@ nav.campus-tabs { position: relative; }
 .hall-person span { color: var(--c-muted); }
 .hall-contact { margin-top: 1.5rem; }
 .hall-contact h3 { margin-bottom: .3rem; }
-@media (max-width: 750px) { .hall-layout, .hall-about, .hall-person { grid-template-columns: 1fr; } .hall-nav { position: static; } .hall-about { gap: 1rem; } .hall-heading { margin-bottom: 2rem; } }
+@media (max-width: 750px) { .hall-layout, .hall-about--with-photo, .hall-person { grid-template-columns: 1fr; } .hall-nav { position: static; } .hall-about--with-photo { gap: 1.5rem; } .hall-heading { margin-bottom: 2rem; } }
 
 /* Keep the committee easy to scan without pushing contacts down the page. */
 .hall-president { display: grid; gap: .25rem; padding: 1rem 0; border-block: 1px solid var(--c-line); }

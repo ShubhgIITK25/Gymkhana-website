@@ -60,6 +60,53 @@
     ]
   },
   "administration": {
+    "facultyAdvisors": [
+      {
+        "name": "Dr. Ushasi Roy",
+        "role": "Media and Cultural Council",
+        "email": "ushasiroy@iitk.ac.in"
+      },
+      {
+        "name": "Dr. Manjesh Kumar Singh",
+        "role": "Media and Cultural Council",
+        "email": "manjesh@iitk.ac.in"
+      },
+      {
+        "name": "Dr. Thiruvancheril G. Gopakumar",
+        "role": "Games and Sports Council",
+        "email": "gopan@iitk.ac.in"
+      },
+      {
+        "name": "Dr. Ark Verma",
+        "role": "Academic and Career Council",
+        "email": "arkverma@iitk.ac.in"
+      },
+      {
+        "name": "Dr. Shubham Sahay",
+        "role": "Science and Technology Council",
+        "email": "ssahay@iitk.ac.in"
+      },
+      {
+        "name": "Dr. Himanshu Yadav",
+        "role": "Public Policy and Opinion Cell",
+        "email": "himanshu@iitk.ac.in"
+      },
+      {
+        "name": "Dr. Ankush Sharma",
+        "role": "Entrepreneurship Cell",
+        "email": "ansharma@iitk.ac.in"
+      },
+      {
+        "name": "Dr. Amey Karkare",
+        "role": "Outreach Cell",
+        "email": "karkare@iitk.ac.in"
+      },
+      {
+        "name": "Dr. Rajesh Ranjan",
+        "role": "Community Welfare Cell",
+        "email": "rajeshr@iitk.ac.in"
+      }
+    ],
     "source": "https://www.iitk.ac.in/dosa/",
     "people": [
       {

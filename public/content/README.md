@@ -91,4 +91,4 @@ Each photo in `gallery/content.json` can also have:
 - Slugs are in `bodies/content.json` (the `slug` of each club, and of each cell).
 - Logos belong to the groups that made them.
 
-- Hall Executive Committees: `halls/hec.json` → update the term and each hall’s list of names, roles, email addresses and phone numbers. The hall keys match the IDs in `services/council-of-wardens.json`. Hall descriptions and photographs are currently configured in `lib/halls.ts`.
+- Hall Executive Committees: `halls/hec.json` → update the term and each hall’s list of names, roles, email addresses and phone numbers. The hall keys match the IDs in `services/council-of-wardens.json`. Hall descriptions and photographs are currently configured in `lib/halls.ts`. Add a photograph under `public/content/images/` and set the hall’s `image` and descriptive `imageAlt`; a description or website is optional. Landscape images around 1600 × 1000 pixels work well in the 16:10 photo area. Images are cropped to fill; use `imageFocus` (for example `"50% 65%"`) to keep the subject visible, then check desktop and mobile.
