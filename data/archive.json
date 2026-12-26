@@ -1,0 +1,141 @@
+{
+ "_help": "Past Presidents, Chairpersons of the Students’ Senate and General Secretaries, newest first. The current year is added by itself from the folder in use. At the end of a year, copy that year’s President, Chairperson and General Secretaries here. A term runs from March to the next February or March. Post titles are as they were at the time. \"source\" says where a year’s names come from.",
+ "years": [
+  {
+   "year": "2025–26",
+   "from": "the Science and Technology Council",
+   "source": "The Science and Technology Council’s own document",
+   "people": [
+    { "post": "General Secretary, Science & Technology", "name": "Tanush Goel" }
+   ]
+  },
+  {
+   "year": "2024–25",
+   "from": "IIT Kanpur’s Students’ Gymkhana page",
+   "source": "https://iitk.ac.in/students-gymkhana",
+   "note": "The institute’s page gives no year. It is placed here because the SnT Council’s document dates Hardik Agrawal’s term to 2024–25.",
+   "people": [
+    { "post": "President, Students’ Gymkhana", "name": "Dhruv Misra" },
+    { "post": "Chairperson, Students’ Senate", "name": "Siddhant Jakhotiya" },
+    { "post": "General Secretary, Academics & Career (UG)", "name": "Utkarsh Gupta" },
+    { "post": "General Secretary, Academics & Career (PG)", "name": "Yogesh Ram Gopal Singh" },
+    { "post": "General Secretary, Media & Culture", "name": "Lakshay Gupta" },
+    { "post": "General Secretary, Games & Sports", "name": "Vaibhav Kadiyan" },
+    { "post": "General Secretary, Science & Technology", "name": "Hardik Agrawal" }
+   ]
+  },
+  {
+   "year": "2022–23",
+   "from": "IIT Kanpur Annual Report 2022–23",
+   "source": "https://www.iitk.ac.in/data/Annual-Report-2022-23-25-01-24.pdf",
+   "people": [
+    { "post": "General Secretary, Academics & Career (UG)", "name": "Manit Ajmera" },
+    { "post": "General Secretary, Academics & Career (PG)", "name": "Shreyank Goel" }
+   ]
+  },
+  {
+   "year": "2013–14",
+   "from": "IIT Kanpur Annual Report 2012–13",
+   "source": "https://www.iitk.ac.in/dordoldn/data/Annual_Report/Annual_Report_2012-13.pdf",
+   "people": [
+    { "post": "President, Students’ Gymkhana", "name": "Himanshu Pandey" },
+    { "post": "Chairman, Students’ Senate", "name": "V Srinivasa" },
+    { "post": "General Secretary, Cultural", "name": "Rishav Garg" },
+    { "post": "General Secretary, Games", "name": "Anant G Mundra" },
+    { "post": "General Secretary, Films", "name": "Sohil Banshal" },
+    { "post": "General Secretary, Science & Technology", "name": "Rudra Pratap Singh" }
+   ]
+  },
+  {
+   "year": "2012–13",
+   "from": "IIT Kanpur Annual Report 2012–13",
+   "source": "https://www.iitk.ac.in/dordoldn/data/Annual_Report/Annual_Report_2012-13.pdf",
+   "people": [
+    { "post": "President, Students’ Gymkhana", "name": "Abhay Jain" },
+    { "post": "Chairman, Students’ Senate", "name": "Ankit Bhutani" },
+    { "post": "General Secretary, Cultural", "name": "Sonal Kumari" },
+    { "post": "General Secretary, Games", "name": "Yuvraj Dhillon" },
+    { "post": "General Secretary, Films", "name": "Yashovardhan Bhagat" },
+    { "post": "General Secretary, Science & Technology", "name": "Subhojit Ghosh" }
+   ]
+  },
+  {
+   "year": "2010–11",
+   "from": "IIT Kanpur Annual Report 2009–10",
+   "source": "https://www.iitk.ac.in/olddord/Annual%20Report%202009-2010.pdf",
+   "people": [
+    { "post": "President, Students’ Gymkhana", "name": "Vivek Agarwal" },
+    { "post": "Convener, Students’ Senate", "name": "C. Rahul" },
+    { "post": "General Secretary, Cultural", "name": "Rishi Raj Singh" },
+    { "post": "General Secretary, Games", "name": "Tarun Bhatia" },
+    { "post": "General Secretary, Films", "name": "Hemant Gupta" },
+    { "post": "General Secretary, Science & Technology", "name": "Pulkit Agrawal" }
+   ]
+  },
+  {
+   "year": "2009–10",
+   "from": "IIT Kanpur Annual Report 2009–10",
+   "source": "https://www.iitk.ac.in/olddord/Annual%20Report%202009-2010.pdf",
+   "people": [
+    { "post": "President, Students’ Gymkhana", "name": "Mohit Kumar Jolly" },
+    { "post": "President, Students’ Gymkhana", "name": "Adarsh Mishra" },
+    { "post": "Convener, Students’ Senate", "name": "Ashish Agarwal" },
+    { "post": "General Secretary, Cultural", "name": "Apoorva K Srivastava" },
+    { "post": "General Secretary, Games", "name": "Shilendra S Rajput" },
+    { "post": "General Secretary, Films", "name": "Naved Siddiqui" },
+    { "post": "General Secretary, Science & Technology", "name": "Puneet Singh Rathor" }
+   ]
+  },
+  {
+   "year": "2007–08",
+   "from": "IIT Kanpur Annual Report 2006–07",
+   "source": "https://www.iitk.ac.in/dord/data/Annual_Report/AnnualReport2006_07.pdf",
+   "people": [
+    { "post": "President, Students’ Gymkhana", "name": "Arvind Kothari" },
+    { "post": "Convener, Students’ Senate", "name": "Chirag Mittal" },
+    { "post": "General Secretary, Cultural", "name": "Sumeet Kale" },
+    { "post": "General Secretary, Games", "name": "Rohit Kumar Bishnoi" },
+    { "post": "General Secretary, Films", "name": "Vaibhav Singhal" },
+    { "post": "General Secretary, Science & Technology", "name": "K. Ashwin" }
+   ]
+  },
+  {
+   "year": "2006–07",
+   "from": "IIT Kanpur Annual Report 2006–07",
+   "source": "https://www.iitk.ac.in/dord/data/Annual_Report/AnnualReport2006_07.pdf",
+   "people": [
+    { "post": "President, Students’ Gymkhana", "name": "Anirudh Halalka" },
+    { "post": "Convener, Students’ Senate", "name": "Tony Jacob" },
+    { "post": "General Secretary, Cultural", "name": "Nishant Singh" },
+    { "post": "General Secretary, Games", "name": "Sandeep Shinde" },
+    { "post": "General Secretary, Films", "name": "Atul Kumar Ramuka" },
+    { "post": "General Secretary, Science & Technology", "name": "Saumya Jain" }
+   ]
+  },
+  {
+   "year": "2005–06",
+   "from": "IIT Kanpur Annual Report 2005–06",
+   "source": "https://www.iitk.ac.in/dord/data/Annual_Report/AnnualReport05_06.pdf",
+   "people": [
+    { "post": "President, Students’ Gymkhana", "name": "Neeraj Kumar" },
+    { "post": "Convener, Students’ Senate", "name": "Yashodhan Shevade" },
+    { "post": "General Secretary, Cultural", "name": "Vipin Pathak" },
+    { "post": "General Secretary, Games", "name": "Harendra Verma" },
+    { "post": "General Secretary, Films", "name": "Abhinav Biyani" },
+    { "post": "General Secretary, Science & Technology", "name": "Varun Garg" }
+   ]
+  },
+  {
+   "year": "2003–04",
+   "from": "the earlier Gymkhana website",
+   "source": "https://www.iitk.ac.in/gymkhana/",
+   "people": [
+    { "post": "President, Students’ Gymkhana", "name": "Sanchit Singhal" },
+    { "post": "General Secretary, Cultural", "name": "Shantanu" },
+    { "post": "General Secretary, Sports", "name": "Anurag Agrawal" },
+    { "post": "General Secretary, Science & Technology", "name": "Abhinav Prateek" },
+    { "post": "General Secretary, Films & Media", "name": "Rohit Singh" }
+   ]
+  }
+ ]
+}

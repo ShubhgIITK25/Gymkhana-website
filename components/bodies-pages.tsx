@@ -15,7 +15,9 @@ import { ExternalIcon } from "@/components/icons";
 import { themeFor } from "@/lib/council-themes";
 import { Avatar } from "@/components/avatar";
 import { detailsChecked, detailsFor } from "@/lib/club-details";
+import { councilCoordinators, groupPeople, headsOfCell, instituteSecretaries, managersOfWing, named, profiles, type Holder } from "@/lib/holders";
 import { leadersOfCouncil } from "@/lib/office-holders";
+import { PersonGrid } from "@/components/person-card";
 import { bodies, cells, cellBySlug, clubFor, clubPath, clubsOf, councilBySlug, councils, typeLabels, typePlurals, wingPath, type DeckItem } from "@/lib/bodies";
 
 
@@ -35,12 +37,20 @@ export function CouncilPage({ slug }: { slug: string }) {
       <Avatar id={person.id} name={person.name} shape="portrait" sizes="(max-width: 900px) 50vw, 20rem" />
       <div><p className="info-name">{person.name}</p><p className="bodies-source">{person.title}, {person.unit}</p></div>
     </div>)}</div>}
+    <Runners holders={named(instituteSecretaries(slug))} title="Institute Secretaries" />
+    <Runners holders={named(councilCoordinators(slug))} title="Council coordinators" />
     <CampusSectionTitle id="clubs" eyebrow="" title={list.length ? `${list.length} clubs, societies, teams and wings` : "Clubs and teams"} description={list.length ? undefined : `No club list for ${council.short} was available when this page was built.`} />
     {list.length > 0 ? <Suspense fallback={null}><ClubsDirectory lockCouncil={slug} logos={allLogos(list.map(c => c.slug))} identities={identitiesFor(list.map(c => c.slug))} /></Suspense> : <p className="bodies-empty-note">Ask the council’s General Secretary about its clubs.</p>}
     {theme?.fest && <CouncilFest council={council.short} fest={theme.fest} photo={theme.festPhoto} />}
     {theme && theme.pictures.length > 0 && <CouncilPictures council={council.short} photos={theme.pictures} />}
     <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Other councils" /><CouncilBlocks only={others.map(o => o.slug)} compact /></div>
   </BodiesShell>;
+}
+
+/** Who runs a club, cell or wing, from data/<year>/. Nothing shows until someone is listed there. */
+function Runners({ holders, title = "Who runs it" }: { holders: readonly Holder[]; title?: string }) {
+  return holders.length > 0 && <div className="bodies-more"><CampusSectionTitle eyebrow="" title={title} />
+    <PersonGrid people={holders.map(holder => ({ id: holder.id, name: holder.name, role: holder.post, email: holder.email, image: holder.image, links: profiles(holder) }))} /></div>;
 }
 
 type Fest = NonNullable<ReturnType<typeof themeFor>>["fest"];
@@ -108,6 +118,7 @@ export function ClubPage({ council: councilSlug, slug }: { council: string; slug
         {"note" in club && club.note && <p className="bodies-source">{club.note}</p>}
       </div>
     </div>
+    <Runners holders={groupPeople(councilSlug, slug)} />
     {related.length > 0 && <div className="bodies-more"><CampusSectionTitle eyebrow="" title={`More in ${council.short}`} /><ul className="bodies-grid">{related.map(item => <li key={item.id} style={{ "--tone": council.tone } as React.CSSProperties}><Link className="bodies-card" href={clubPath(item)}><span className="bodies-card-top"><GroupLogo src={identityFor(item.slug).logo} name={item.name} /><span className="bodies-card-meta"><span>{typeLabels[item.type]}</span></span></span><b>{item.name}</b></Link></li>)}</ul></div>}
   </BodiesShell>;
 }
@@ -144,6 +155,7 @@ export function CellPage({ slug }: { slug: string }) {
         {"email" in cell && cell.email && <div><dt>Email</dt><dd><a href={`mailto:${cell.email}`}>{cell.email}</a></dd></div>}
       </dl>
     </div>
+    <Runners holders={headsOfCell(cell.slug)} />
     {cell.wings.length > 0 && <div className="bodies-more">
       <CampusSectionTitle eyebrow="" title={`${cell.wings.length} wings`} />
       <div className="campus-list bodies-directory" data-carousel>
@@ -176,6 +188,7 @@ export function WingPage({ cell: cellSlug, slug }: { cell: string; slug: string 
         <p className="bodies-source">Sources: {wing.sources.map((source, index) => <span key={source.url}>{index > 0 && ", "}{onInstituteSite(source.url) ? source.label : <Ext href={source.url}>{source.label}</Ext>}</span>)}.</p>
       </div>
     </div>
+    <Runners holders={managersOfWing(cell.slug, wing.slug)} />
     <div className="bodies-more"><CampusSectionTitle eyebrow="" title={`Other ${cell.short} wings`} /><ul className="bodies-grid">{others.map(item => <li key={item.slug}><Link className="bodies-card" href={wingPath(cell.slug, item.slug)}><span className="bodies-card-top"><GroupLogo src={identityFor(item.slug).logo} name={item.name} /></span><b>{item.name}</b></Link></li>)}</ul></div>
   </BodiesShell>;
 }

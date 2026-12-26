@@ -1,20 +1,21 @@
 import { Avatar } from "@/components/avatar";
 
-export type Person = { id?: string; name: string; role: string; email?: string; phone?: string; note?: string };
+export type Person = { id?: string; image?: string; name: string; role: string; email?: string; phone?: string; note?: string; links?: readonly { label: string; href: string }[] };
 
 const tel = (value: string) => `tel:${value.replace(/[^\d+]/g, "")}`;
 
 /** The standard person card: photo (or avatar) on the left, details on the right. */
 export function PersonCard({ person }: { person: Person }) {
   return <article className="person-card">
-    <Avatar id={person.id ?? person.name} name={person.name} shape="card" sizes="112px" />
+    <Avatar id={person.id ?? person.name} name={person.name} image={person.image} shape="card" sizes="112px" />
     <div className="person-card-body">
       <h3>{person.name}</h3>
       <p className="person-card-role">{person.role}</p>
       {person.note && <p className="person-card-note">{person.note}</p>}
-      {(person.email || person.phone) && <p className="person-card-contact">
+      {(person.email || person.phone || (person.links?.length ?? 0) > 0) && <p className="person-card-contact">
         {person.email && <a href={`mailto:${person.email}`}>{person.email}</a>}
         {person.phone && <a href={tel(person.phone)}>{person.phone}</a>}
+        {person.links && person.links.length > 0 && <span className="person-card-links">{person.links.map(link => <a key={link.label} href={link.href} aria-label={`${link.label}, ${person.name} (opens another site)`} rel="noopener noreferrer">{link.label}</a>)}</span>}
       </p>}
     </div>
   </article>;

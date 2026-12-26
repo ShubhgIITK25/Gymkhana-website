@@ -1,8 +1,11 @@
 import type { Metadata } from "next";
-import { OfficeBearersPage } from "@/components/info-pages";
+import { LeadershipPage } from "@/components/leadership-page";
 
-export const metadata: Metadata = { title: "Office Bearers" };
+export const metadata: Metadata = {
+  title: "Leadership",
+  description: "Who leads the Students’ Gymkhana of IIT Kanpur this year: executives, Senate office bearers, conveners, cell heads and festival coordinators.",
+};
 
 export default function Page() {
-  return <OfficeBearersPage />;
+  return <LeadershipPage />;
 }

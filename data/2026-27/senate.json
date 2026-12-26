@@ -1,0 +1,306 @@
+{
+ "_help": "The Students’ Senate: office bearers, conveners of the standing councils, senators, and nominees to the Academic Senate and department committees. Nominees come from the published lists the Senate page links to. Fill in \"name\" when the post is decided; until then the Leadership page shows a placeholder card. \"image\" is only ever the path of a file, such as /content/images/people/full-name.jpg; never paste the picture itself (base64). Or save the photo as public/content/images/people/<id>.jpg and leave it empty. Use institute emails. Never add phone or roll numbers.",
+ "term": "2026-27",
+ "strength": 51,
+ "source": {
+  "title": "Draft Minutes of the 1st (Regular) Meeting of the Students’ Senate, 2026-27",
+  "held": "2026-08-08"
+ },
+ "officers": [
+  { "id": "senate-chairperson", "name": "Aarnav Gupta", "post": "Chairperson", "unit": "Students’ Senate", "image": "", "email": "aarnavg23@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+  { "id": "senate-parliamentarian", "name": "Daksh Nandan", "post": "Parliamentarian", "unit": "Students’ Senate", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" },
+  { "id": "senate-finance-convenor", "name": "Rajat", "post": "Finance Convenor", "unit": "Students’ Senate", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" },
+  { "id": "senate-chief-secretary", "name": "", "post": "Chief Secretary", "unit": "Students’ Senate", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" }
+ ],
+ "conveners": [
+  { "id": "cosha-convener", "name": "Avinav Alankar", "post": "Convener", "unit": "CoSHA", "body": "cosha", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" },
+  { "id": "cofa-convener", "name": "", "post": "Convener", "unit": "CoFA", "body": "cofa", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" },
+  { "id": "ugsac-convener", "name": "", "post": "Convener", "unit": "UG-SAC", "body": "ug-sac", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" },
+  { "id": "pgsac-convener", "name": "Aditi Saxena", "post": "Convener", "unit": "PG-SAC", "body": "pg-sac", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" },
+  { "id": "coca-convener", "name": "Khush Maheshwari", "post": "Convener", "unit": "CoCA", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" }
+ ],
+ "batches": [
+  {
+   "id": "phd-y25",
+   "programmes": [
+    "PhD"
+   ],
+   "filter": "Y25",
+   "label": "PhD Y25",
+   "full": "Senator PhD Y25 (including MSc-PhD Y23)"
+  },
+  {
+   "id": "phd-y24",
+   "programmes": [
+    "PhD"
+   ],
+   "filter": "Y24",
+   "label": "PhD Y24",
+   "full": "Senator PhD Y24 (including MSc-PhD Y22)"
+  },
+  {
+   "id": "phd-y23",
+   "programmes": [
+    "PhD"
+   ],
+   "filter": "Y23",
+   "label": "PhD Y23 and earlier",
+   "full": "Senator PhD Y23 and earlier batches (including MSc-PhD Y21)"
+  },
+  {
+   "id": "msr",
+   "programmes": [
+    "MSR"
+   ],
+   "filter": "MSR",
+   "label": "MSR",
+   "full": "Senator MSR"
+  },
+  {
+   "id": "msc-y25",
+   "programmes": [
+    "MSc"
+   ],
+   "filter": "Y25",
+   "label": "MSc Y25",
+   "full": "Senator MSc Y25 (including MSc-PhD Y25)"
+  },
+  {
+   "id": "two-year-y25",
+   "programmes": [
+    "MBA / MDes"
+   ],
+   "filter": "Y25",
+   "label": "MBA, MDes and other two-year programmes Y25",
+   "full": "Senator MBA, MDes and other two-year programmes Y25"
+  },
+  {
+   "id": "mtech-y25",
+   "programmes": [
+    "M.Tech"
+   ],
+   "filter": "Y25",
+   "label": "M.Tech (2 Year) Y25",
+   "full": "Senator M.Tech (2 Year) Y25"
+  },
+  {
+   "id": "mtech-y24",
+   "programmes": [
+    "M.Tech"
+   ],
+   "filter": "Y24",
+   "label": "M.Tech (2 Year) Y24",
+   "full": "Senator M.Tech (2 Year) Y24"
+  },
+  {
+   "id": "btbs-y25",
+   "programmes": [
+    "UG (BT/BS)"
+   ],
+   "filter": "Y25",
+   "label": "BT/BS Y25",
+   "full": "Senator BT/BS Y25"
+  },
+  {
+   "id": "btbs-y24",
+   "programmes": [
+    "UG (BT/BS)"
+   ],
+   "filter": "Y24",
+   "label": "BT/BS Y24",
+   "full": "Senator BT/BS Y24"
+  },
+  {
+   "id": "btbs-y23",
+   "programmes": [
+    "UG (BT/BS)"
+   ],
+   "filter": "Y23",
+   "label": "BT/BS Y23",
+   "full": "Senator BT/BS Y23"
+  },
+  {
+   "id": "btbs-y22",
+   "programmes": [
+    "UG (BT/BS)",
+    "M.Tech",
+    "MBA / MDes"
+   ],
+   "filter": "Y22",
+   "label": "BT/BS, Double Major, MT, MS, MBA, MDes Y22",
+   "full": "Senator BT/BS-Double Major/MT/MS/MBA/MDes Y22"
+  }
+ ],
+ "senators": [
+  { "id": "senator-sourov-paul", "name": "Sourov Paul", "batch": "phd-y25" },
+  { "id": "senator-srinjoy-sarkar", "name": "Srinjoy Sarkar", "batch": "phd-y25" },
+  { "id": "senator-vivek-kumar", "name": "Vivek Kumar", "batch": "phd-y25" },
+  { "id": "senator-avanish-pandey", "name": "Avanish Pandey", "batch": "phd-y25" },
+  { "id": "senator-sharad-yadav", "name": "Sharad Yadav", "batch": "phd-y24" },
+  { "id": "senator-sudhakar-matia", "name": "Sudhakar Matia", "batch": "phd-y24" },
+  { "id": "senator-a-shivnag-sharma", "name": "A Shivnag Sharma", "batch": "phd-y23" },
+  { "id": "senator-akhouri-prateek-sinha", "name": "Akhouri Prateek Sinha", "batch": "phd-y23" },
+  { "id": "senator-ankan-majumdar", "name": "Ankan Majumdar", "batch": "phd-y23" },
+  { "id": "senator-anupam-roy", "name": "Anupam Roy", "batch": "phd-y23" },
+  { "id": "senator-himanshu-yadav", "name": "Himanshu Yadav", "batch": "phd-y23" },
+  { "id": "senator-kshitiz-gupta", "name": "Kshitiz Gupta", "batch": "msr" },
+  { "id": "senator-sameet", "name": "Sameet", "batch": "msc-y25" },
+  { "id": "senator-ravi-parkash-sharma", "name": "Ravi Parkash Sharma", "batch": "two-year-y25" },
+  { "id": "senator-dharmesh-charde", "name": "Dharmesh Charde", "batch": "mtech-y25" },
+  { "id": "senator-manveer", "name": "Manveer", "batch": "mtech-y25" },
+  { "id": "senator-niranjan-p-shankar", "name": "Niranjan P Shankar", "batch": "mtech-y25" },
+  { "id": "senator-rajdatta-g-kohale", "name": "Rajdatta G Kohale", "batch": "mtech-y25" },
+  { "id": "senator-vishal-dixit", "name": "Vishal Dixit", "batch": "mtech-y25" },
+  { "id": "senator-thutta-mohan", "name": "Thutta Mohan", "batch": "mtech-y24" },
+  { "id": "senator-arush-jain", "name": "Arush Jain", "batch": "btbs-y25" },
+  { "id": "senator-atharv-upadhyay", "name": "Atharv Upadhyay", "batch": "btbs-y25" },
+  { "id": "senator-gauri-singh", "name": "Gauri Singh", "batch": "btbs-y25" },
+  { "id": "senator-kushal-kharkia", "name": "Kushal Kharkia", "batch": "btbs-y25" },
+  { "id": "senator-moksh-dalal", "name": "Moksh Dalal", "batch": "btbs-y25" },
+  { "id": "senator-pranav-sable", "name": "Pranav Sable", "batch": "btbs-y25" },
+  { "id": "senator-rujay-gupta", "name": "Rujay Gupta", "batch": "btbs-y25" },
+  { "id": "senator-sukhwinder", "name": "Sukhwinder", "batch": "btbs-y25" },
+  { "id": "senator-chitrank-singh-shekhawat", "name": "Chitrank Singh Shekhawat", "batch": "btbs-y24" },
+  { "id": "senator-dwij-sukhadiya", "name": "Dwij Sukhadiya", "batch": "btbs-y24" },
+  { "id": "senator-eklavya-pratap-singh", "name": "Eklavya Pratap Singh", "batch": "btbs-y24" },
+  { "id": "senator-madhur-kumar", "name": "Madhur Kumar", "batch": "btbs-y23" },
+  { "id": "senator-paveet-singh-saluja", "name": "Paveet Singh Saluja", "batch": "btbs-y23" },
+  { "id": "senator-utkarsh-aman", "name": "Utkarsh Aman", "batch": "btbs-y23" },
+  { "id": "senator-vishvas-patel", "name": "Vishvas Patel", "batch": "btbs-y23" },
+  { "id": "senator-aditya-sati", "name": "Aditya Sati", "batch": "btbs-y23" },
+  { "id": "senator-arihant-satpathy", "name": "Arihant Satpathy", "batch": "btbs-y23" },
+  { "id": "senator-atishay-jain", "name": "Atishay Jain", "batch": "btbs-y23" },
+  { "id": "senator-jaiveer-deepak-sabharwal", "name": "Jaiveer Deepak Sabharwal", "batch": "btbs-y23" },
+  { "id": "senator-parth-arya-bhat", "name": "Parth Arya Bhat", "batch": "btbs-y23" },
+  { "id": "senator-naman-tyagi", "name": "Naman Tyagi", "batch": "btbs-y22" }
+ ],
+ "nominees": {
+  "ssac": [
+   { "name": "Aarnav Gupta", "post": "Nominee", "image": "", "email": "aarnavg23@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Aditya Srivastava", "post": "Nominee", "image": "", "email": "adityasri23@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Ayushi Mishra", "post": "Nominee", "image": "", "email": "ayushim23@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Animesh Kumar Soni", "post": "Nominee", "image": "", "email": "animeshks22@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" }
+  ],
+  "sepc": [
+   { "name": "Utkarsh Tripathi", "post": "Nominee", "image": "", "email": "utkarsht23@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Aryaman Goel", "post": "Nominee", "image": "", "email": "aryamang22@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" }
+  ],
+  "scdmc": [
+   { "name": "Vishal Dixit", "post": "Nominee", "image": "", "email": "vishald25@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Devdhar Patil", "post": "Nominee", "image": "", "email": "devdharup22@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" }
+  ],
+  "slc": [
+   { "name": "Utkarsh Tripathi", "post": "Nominee", "image": "", "email": "utkarsht23@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Shaurya Shrivastava", "post": "Nominee", "image": "", "email": "shauryas23@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" }
+  ],
+  "spgc": [
+   { "name": "Utkarsh Tripathi", "post": "Nominee", "image": "", "email": "utkarsht23@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Philip Varghese Saju", "post": "Nominee", "image": "", "email": "vargheses24@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Jatin Nirwan", "post": "Nominee", "image": "", "email": "jatinnirwan25@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Vishal Dixit", "post": "Nominee", "image": "", "email": "vishald25@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" }
+  ],
+  "sugc": [
+   { "name": "Aditya Srivastava", "post": "Nominee", "image": "", "email": "adityasri23@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Vasundhara Agarwal", "post": "Nominee", "image": "", "email": "vagarwal22@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Moksh Dalal", "post": "Nominee", "image": "", "email": "mokshd25@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Krishna Agrawal", "post": "Nominee", "image": "", "email": "krishnaa24@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Ram Daftari", "post": "Nominee", "image": "", "email": "ramdd24@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" }
+  ],
+  "sspc": [
+   { "name": "Anjali Kumari", "post": "Nominee", "image": "", "email": "anjalikumari25@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Rayeshwar Prakash Anvekar", "post": "Nominee", "image": "", "email": "rayeshwarp25@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Utkarsh Tripathi", "post": "Nominee", "image": "", "email": "utkarsht23@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" }
+  ],
+  "dugc": [
+   { "name": "Chaitanya Goel", "post": "Nominee", "department": "Aerospace Engineering", "image": "", "email": "cgoel23@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Pramit Bhattacharjee", "post": "Nominee", "department": "Aerospace Engineering", "image": "", "email": "pramitb24@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Ayushi Mishra", "post": "Nominee", "department": "Biological Sciences & Bioengineering", "image": "", "email": "ayushim23@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "A Sankara Narayanan", "post": "Nominee", "department": "Biological Sciences & Bioengineering", "image": "", "email": "asankaran24@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Yuvraj", "post": "Nominee", "department": "Civil Engineering", "image": "", "email": "yuvraj23@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Girish Bhojwani", "post": "Nominee", "department": "Civil Engineering", "image": "", "email": "girishb24@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Bharat Sharma", "post": "Nominee", "department": "Civil Engineering", "image": "", "email": "bharats24@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Manas Todi", "post": "Nominee", "department": "Chemical Engineering", "image": "", "email": "manastodi23@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Pallav Pratibh", "post": "Nominee", "department": "Chemical Engineering", "image": "", "email": "pallavp24@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Naitik Singhal", "post": "Nominee", "department": "Chemical Engineering", "image": "", "email": "naitiks24@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Ronit Roy", "post": "Nominee", "department": "Chemistry", "image": "", "email": "ronitr24@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Kamana Gupta", "post": "Nominee", "department": "Chemistry", "image": "", "email": "kamana24@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Brinda Fadadu", "post": "Nominee", "department": "Computer Science and Engineering", "image": "", "email": "brindaf23@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Aman Srivastava", "post": "Nominee", "department": "Computer Science and Engineering", "image": "", "email": "amane24@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Moksh Sanghavi", "post": "Nominee", "department": "Economics", "image": "", "email": "mokshrs24@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Pallav Jain", "post": "Nominee", "department": "Economics", "image": "", "email": "pallavj24@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Adwaaiit Pande", "post": "Nominee", "department": "Electrical Engineering", "image": "", "email": "aswaaiitp23@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Sattyadeep Garg", "post": "Nominee", "department": "Electrical Engineering", "image": "", "email": "sattyadeep23@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Hrishita Singh", "post": "Nominee", "department": "Electrical Engineering", "image": "", "email": "hrishitas24@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Lasya Siri G", "post": "Nominee", "department": "Earth Sciences", "image": "", "email": "lasyasirig23@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Yuvraj Singh Nirban", "post": "Nominee", "department": "Earth Sciences", "image": "", "email": "yuvraj24@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Krishna Agrawal", "post": "Nominee", "department": "Humanities and Social Sciences", "image": "", "email": "krishnaa24@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Mahi Mittal", "post": "Nominee", "department": "Humanities and Social Sciences", "image": "", "email": "mahii24@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Divyansh Shukla", "post": "Nominee", "department": "Material Science and Engineering", "image": "", "email": "divyanshs23@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Harshit Dashore", "post": "Nominee", "department": "Material Science and Engineering", "image": "", "email": "harshitd24@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Anubhab Goswami", "post": "Nominee", "department": "Mathematics and Scientific Computing", "image": "", "email": "anubhabg23@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Aditya Pratap Singh Baghel", "post": "Nominee", "department": "Mathematics and Scientific Computing", "image": "", "email": "adityapsb24@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Shrasti Dwivedi", "post": "Nominee", "department": "Statistics and Data Science", "image": "", "email": "sdwivedi23@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Krishna Khetre", "post": "Nominee", "department": "Statistics and Data Science", "image": "", "email": "krishnakd24@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Aryavart", "post": "Nominee", "department": "Mechanical Engineering", "image": "", "email": "aryavart23@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Namya Mayur Jarag", "post": "Nominee", "department": "Mechanical Engineering", "image": "", "email": "namyamj24@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Satvik Sharma", "post": "Nominee", "department": "Physics", "image": "", "email": "satviksh23@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Raman Vatsal Misra", "post": "Nominee", "department": "Physics", "image": "", "email": "vatsalm24@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Jaiveer Deepak Sabharwal", "post": "Nominee", "department": "DoMS", "image": "", "email": "dsjaiveer23@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Rajeev Ranjan", "post": "Nominee", "department": "DoMS", "image": "", "email": "rajeev24@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Aditya Srivastava", "post": "Nominee", "department": "Intelligent Systems", "image": "", "email": "adityasri23@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Sparsh Pradeep Jain", "post": "Nominee", "department": "Intelligent Systems", "image": "", "email": "sparshp24@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Adwaaiit Pande", "post": "Nominee", "department": "Bachelors of Cybersecurity", "image": "", "email": "aswaaiitp23@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Ram Daftari", "post": "Nominee", "department": "Bachelors of Cybersecurity", "image": "", "email": "ramdd24@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" }
+  ],
+  "dpgc": [
+   { "name": "Tanmay Kansal", "post": "Nominee", "department": "Aerospace Engineering (AE)", "programme": "Masters", "image": "", "email": "tanmayk26@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Deeksha Yadav", "post": "Nominee", "department": "Aerospace Engineering (AE)", "programme": "PhD", "image": "", "email": "deekshay26@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Sarbojit Bhattacharya", "post": "Nominee", "department": "Biological Sciences & Bioengineering (BSBE)", "programme": "Masters", "image": "", "email": "sarbojitb26@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Sharodia Roy", "post": "Nominee", "department": "Chemical Engineering (ChE)", "programme": "Masters", "image": "", "email": "sharodiaroy26@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Paras Chaurasia", "post": "Nominee", "department": "Chemical Engineering (ChE)", "programme": "PhD", "image": "", "email": "parasc26@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Shobhit Shukla", "post": "Nominee", "department": "Chemistry (CHM)", "programme": "Masters", "image": "", "email": "shobhits25@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Ayush Patel", "post": "Nominee", "department": "Chemistry (CHM)", "programme": "MSPD", "image": "", "email": "ayushp26@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Sanyam Chhetri", "post": "Nominee", "department": "Chemistry (CHM)", "programme": "PhD", "image": "", "email": "sanyam23@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Sidharth Sharma", "post": "Nominee", "department": "Civil Engineering (CE)", "programme": "Masters", "image": "", "email": "sidharths26@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Vaishali Narula", "post": "Nominee", "department": "Civil Engineering (CE)", "programme": "PhD", "image": "", "email": "vaishalin26@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Jui Jadhav", "post": "Nominee", "department": "Cognitive Science (CGS)", "programme": "Masters", "image": "", "email": "juir26@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Akanksha Pendharkar", "post": "Nominee", "department": "Cognitive Science (CGS)", "programme": "PhD", "image": "", "email": "akankshap26@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Abhijeet Raj", "post": "Nominee", "department": "Computer Science & Engineering (CSE)", "programme": "Masters", "image": "", "email": "araj26@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Anjali Chouhan", "post": "Nominee", "department": "Computer Science & Engineering (CSE)", "programme": "PhD", "image": "", "email": "anjalic24@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Harshit Sahu", "post": "Nominee", "department": "Design (DES)", "programme": "Masters", "image": "", "email": "harshits26@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Kamal Sahu", "post": "Nominee", "department": "Design (DES)", "programme": "PhD", "image": "", "email": "kamalsahu26@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Manish Pant", "post": "Nominee", "department": "Earth Sciences (ES)", "programme": "Masters", "image": "", "email": "manishpant26@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Debjani Roy", "post": "Nominee", "department": "Earth Sciences (ES)", "programme": "PhD", "image": "", "email": "debjani26@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Atul Kumar", "post": "Nominee", "department": "Economic Sciences (ECO)", "programme": "Masters", "image": "", "email": "atulkumar26@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Aditya Singh Chouhan", "post": "Nominee", "department": "Economic Sciences (ECO)", "programme": "PhD", "image": "", "email": "aschouhan25@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Naveen Kollepara", "post": "Nominee", "department": "Electrical Engineering (EE)", "programme": "Masters", "image": "", "email": "nkollepara25@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Gagan Kumar Soni", "post": "Nominee", "department": "Electrical Engineering (EE)", "programme": "PhD", "image": "", "email": "gaganks25@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Madan Mohan", "post": "Nominee", "department": "Humanities and Social Sciences (HSS)", "programme": "PhD", "image": "", "email": "madanmohan23@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Nimish K Sharma", "post": "Nominee", "department": "Humanities and Social Sciences (HSS)", "programme": "PhD", "image": "", "email": "nimishks24@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Chandranil Das", "post": "Nominee", "department": "Kotak School of Sustainability (KSS)", "programme": "Masters", "image": "", "email": "chandranild26@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Adarsh Maurya", "post": "Nominee", "department": "Kotak School of Sustainability (KSS)", "programme": "PhD", "image": "", "email": "adarshm26@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Samiksha Singh", "post": "Nominee", "department": "Management Sciences (DoMS)", "programme": "MTech", "image": "", "email": "samikshas26@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Aniket Machhindra Gore", "post": "Nominee", "department": "Management Sciences (DoMS)", "programme": "MBA", "image": "", "email": "aniketmg25@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Sahil", "post": "Nominee", "department": "Management Sciences (DoMS)", "programme": "PhD", "image": "", "email": "sahild25@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Vinayak Pandey", "post": "Nominee", "department": "Materials Science & Engineering (MSE)", "programme": "Masters", "image": "", "email": "vinayakp26@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Mahesh Dash", "post": "Nominee", "department": "Materials Science Programme (MSP)", "programme": "Masters", "image": "", "email": "maheshd25@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Monisha Srivastava", "post": "Nominee", "department": "Materials Science Programme (MSP)", "programme": "PhD", "image": "", "email": "monishas24@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Kaustubh Harpalani", "post": "Nominee", "department": "Mathematics (MTH)", "programme": "Masters", "image": "", "email": "kaustubh25@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Govind Kureel", "post": "Nominee", "department": "Mathematics (MTH)", "programme": "PhD", "image": "", "email": "govindku23@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Raj Haresh Vaswani", "post": "Nominee", "department": "Mechanical Engineering (ME)", "programme": "Masters", "image": "", "email": "rajhvaswani26@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Shubham", "post": "Nominee", "department": "Mechanical Engineering (ME)", "programme": "PhD", "image": "", "email": "shubhc23@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Md Hassan", "post": "Nominee", "department": "Photonics Science and Engineering (PSE)", "programme": "Masters", "image": "", "email": "mhassan26@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Chitransh Srivastava", "post": "Nominee", "department": "Photonics Science and Engineering (PSE)", "programme": "PhD", "image": "", "email": "chitranshs25@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Sahil", "post": "Nominee", "department": "Physics (PHY)", "programme": "Masters", "image": "", "email": "sahil25@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Suman Kumar Maharana", "post": "Nominee", "department": "Physics (PHY)", "programme": "PhD", "image": "", "email": "sumanm20@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Diptangshu Dey", "post": "Nominee", "department": "Space, Planetary and Astronomical Sciences & Engineering (SPASE)", "programme": "Masters", "image": "", "email": "ddey25@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Satyendra Kumar", "post": "Nominee", "department": "Space, Planetary and Astronomical Sciences & Engineering (SPASE)", "programme": "PhD", "image": "", "email": "satyenk@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Deepika Jangir", "post": "Nominee", "department": "Statistics & Data Science (SDS)", "programme": "Masters", "image": "", "email": "deepikaj26@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Akshay Sanjay Kalantre", "post": "Nominee", "department": "Statistics & Data Science (SDS)", "programme": "PhD", "image": "", "email": "akshaysk24@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Shaswata Bhattacharyya", "post": "Nominee", "department": "Sustainable Energy Engineering (SEE)", "programme": "Masters", "image": "", "email": "shaswatab26@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Kumar Shashwat", "post": "Nominee", "department": "Sustainable Energy Engineering (SEE)", "programme": "PhD", "image": "", "email": "kumars26@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Sagar Sanjay Pawar", "post": "Nominee", "department": "Wadhwani School of AI & Intelligent Systems (WSAIS) / Intelligent Systems (IS)", "programme": "Masters", "image": "", "email": "sagars26@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Aneek Roy", "post": "Nominee", "department": "Wadhwani School of AI & Intelligent Systems (WSAIS) / Intelligent Systems (IS)", "programme": "PhD", "image": "", "email": "aneekroy26@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" }
+  ]
+ }
+}

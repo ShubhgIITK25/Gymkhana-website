@@ -1,0 +1,132 @@
+{
+ "_help": "People of the Science & Technology Council this year. \"generalSecretaries\" and \"instituteSecretaries\" also appear on the Leadership page. \"groups\" holds the coordinators, leaders or captains of each club, society or team, under its slug from public/content/bodies/content.json; they appear on that group’s page. Fill in \"name\" when the post is decided; until then the Leadership page shows a placeholder card. \"image\" is only ever the path of a file, such as /content/images/people/full-name.jpg; never paste the picture itself (base64). Or save the photo as public/content/images/people/<id>.jpg and leave it empty. Use institute emails. Never add phone or roll numbers.",
+ "term": "2026-27",
+ "generalSecretaries": [
+  { "id": "gs-snt", "name": "Aayush Jhawar", "post": "Officiating General Secretary", "unit": "Science & Technology Council", "council": "snt", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" }
+ ],
+ "instituteSecretaries": [
+  { "name": "Anurag Thakur", "post": "Institute Secretary, Technical Affairs", "image": "/content/images/snt/people/anurag-thakur.webp", "email": "anuragtha23@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/anurag-thakur-089a4b280", "github": "https://github.com/alphaKin12", "instagram": "https://www.instagram.com/anurag_t03/" },
+  { "name": "Vivek Pawar", "post": "Institute Secretary, Teams and Research", "image": "/content/images/snt/people/vivek-pawar.webp", "email": "pawarvi23@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/vivek-pawar-iitk", "github": "", "instagram": "https://www.instagram.com/viwa__pawar" }
+ ],
+ "advisor": { "name": "Abhilash Patel", "post": "Faculty Advisor", "image": "/content/images/snt/people/abhilash-patel.webp", "email": "apatel@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+ "coordinators": [
+  { "name": "Shreyansh Rastogi", "post": "Council Coordinator, Web", "image": "/content/images/snt/people/shreyansh-rastogi.webp", "email": "shreyanshr24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/shreyansh-rastogi-b8a60226a", "github": "https://github.com/Shreyansh1206", "instagram": "https://www.instagram.com/shreyanshrastogi23" },
+  { "name": "Varun Agrawal", "post": "Council Coordinator, Events and Logistics", "image": "/content/images/snt/people/varun-agrawal.webp", "email": "varunagr24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/varunagrawal007", "github": "https://github.com/VarunAgrawal007", "instagram": "https://www.instagram.com/varunagrawal_007" },
+  { "name": "Angel Maheshwari", "post": "Council Coordinator, Design and Outreach", "image": "/content/images/snt/people/angel-maheshwari.webp", "email": "angelm24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/angel-maheshwari/", "github": "https://github.com/angelmaheshwari", "instagram": "https://www.instagram.com/angel.maheshwari" },
+  { "name": "Falgun Dadhich", "post": "Council Coordinator, Finance", "image": "/content/images/snt/people/falgun-dadhich.webp", "email": "falgund24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/falgun-dadhich-286a41316/", "github": "https://github.com/Falgun-Dadhich07", "instagram": "https://www.instagram.com/falgun_dadhich/" },
+  { "name": "Rachna Sinha", "post": "Council Coordinator, Events and Logistics", "image": "/content/images/snt/people/rachna-sinha.webp", "email": "rachnas24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/rachna-sinha-956b84309", "github": "https://github.com/rachna38", "instagram": "https://www.instagram.com/_rachna03" },
+  { "name": "Subhajit Khan", "post": "Council Coordinator, Finance", "image": "/content/images/snt/people/subhajit-khan.webp", "email": "subhajitk24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/subhajit-khan-213163228", "github": "https://github.com/Subhasj2315", "instagram": "https://www.instagram.com/subhajit_sj_2315/" },
+  { "name": "Aditi Mishra", "post": "Council Coordinator, Events and Logistics", "image": "/content/images/snt/people/aditi-mishra.webp", "email": "aditikm24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/aditikm24", "github": "https://github.com/aditikm24", "instagram": "https://www.instagram.com/aditimishra1645" },
+  { "name": "Parth Dhamija", "post": "Council Coordinator, Makerspace", "image": "/content/images/snt/people/parth-dhamija.webp", "email": "parthd24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/parth-dhamija-099112313/", "github": "https://github.com/Fighter-195", "instagram": "https://www.instagram.com/parth._.dhamija" },
+  { "name": "Rushali", "post": "Council Coordinator", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" }
+ ],
+ "groups": {
+  "aeromodelling-club": [
+   { "name": "Nishant Sharma", "post": "Coordinator", "image": "/content/images/snt/people/nishant-sharma.webp", "email": "nishants24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/nishant-sharma-06a37540b", "github": "", "instagram": "https://www.instagram.com/nishant_sharma5206" },
+   { "name": "Ronit Roy", "post": "Coordinator", "image": "/content/images/snt/people/ronit-roy.webp", "email": "ronitr24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/ronit-roy-233155313", "github": "https://github.com/raeyFoxtrot", "instagram": "https://www.instagram.com/ronit_24_" },
+   { "name": "Bala Rohit", "post": "Coordinator", "image": "", "email": "balar24@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+   { "name": "Jija Mahajan", "post": "Coordinator", "image": "/content/images/snt/people/jija-mahajan.webp", "email": "jijam24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/jija-mahajan-459147379", "github": "", "instagram": "https://www.instagram.com/jija_mahajan" }
+  ],
+  "astronomy-club": [
+   { "name": "Harpuneet Singh", "post": "Coordinator", "image": "/content/images/snt/people/harpuneet-singh.webp", "email": "harpuneets24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/harpuneet-singh-449016314/", "github": "https://github.com/Harpuneet-Singh", "instagram": "https://www.instagram.com/harpuneet.singh06/" },
+   { "name": "Aman Pal", "post": "Coordinator", "image": "/content/images/snt/people/aman-pal.webp", "email": "amanp24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/aman-pal-ab829b1a2", "github": "https://github.com/amanpal27", "instagram": "https://www.instagram.com/a_man27_" },
+   { "name": "Mayank Agarwal", "post": "Coordinator", "image": "/content/images/snt/people/mayank-agarwal.webp", "email": "mayankag24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/mayank-agarwal-195b71220", "github": "https://github.com/KorvoArneid", "instagram": "https://www.instagram.com/mayooo_207" },
+   { "name": "Mishthi Sharma", "post": "Coordinator", "image": "/content/images/snt/people/mishthi-sharma.webp", "email": "mishthis24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/mishthi-sharma-41bb4a312/", "github": "", "instagram": "https://www.instagram.com/mishthii.311/" }
+  ],
+  "brain-and-cognitive-society": [
+   { "name": "Suhani Bansal", "post": "Coordinator", "image": "/content/images/snt/people/suhani-bansal.webp", "email": "suhanib24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/suhani-bansal-3b8b39341", "github": "https://github.com/suhani2210", "instagram": "https://www.instagram.com/suhanibansal._/" },
+   { "name": "Archisman Dhar", "post": "Coordinator", "image": "/content/images/snt/people/archisman-dhar.webp", "email": "archismand24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/archisman-dhar", "github": "https://github.com/archislegend100", "instagram": "https://www.instagram.com/archislegend100" },
+   { "name": "Dabeet Das", "post": "Coordinator", "image": "/content/images/snt/people/dabeet-das.webp", "email": "dabeetkd24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/dabeet-das-a17bb22ba", "github": "https://github.com/DabeetDas", "instagram": "https://www.instagram.com/__dabeet" },
+   { "name": "Vishesh Kumar Singh", "post": "Coordinator", "image": "/content/images/snt/people/vishesh-kumar-singh.webp", "email": "visheshk24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/thevishesh16/", "github": "https://github.com/vishesh-kumar-singh", "instagram": "https://www.instagram.com/vishesh_kumar_singh/" }
+  ],
+  "electronics-club": [
+   { "name": "Arushi Kondaskar", "post": "Coordinator", "image": "/content/images/snt/people/arushi-kondaskar.webp", "email": "arushik24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/arushi-kondaskar-90971a319/", "github": "https://github.com/Arushi1407", "instagram": "https://www.instagram.com/arushi_kondaskar_14" },
+   { "name": "Aashutosh Kushwaha", "post": "Coordinator", "image": "/content/images/snt/people/aashutosh-kushwaha.webp", "email": "aashutoshk24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/aashutosh-kushwaha/", "github": "https://github.com/AashutoshKushwaha", "instagram": "https://www.instagram.com/aashutosh_k21" },
+   { "name": "Sahil Agarwal", "post": "Coordinator", "image": "/content/images/snt/people/sahil-agarwal.webp", "email": "sahilag24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/sahil-agarwal-3864a7315", "github": "https://github.com/The-Bread-Omelette", "instagram": "https://www.instagram.com/buri_._buri_._zaemon" },
+   { "name": "Lakshya Gupta", "post": "Coordinator", "image": "/content/images/snt/people/lakshya-gupta.webp", "email": "lakshyag24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/lakshya-gupta-71a909190/", "github": "https://github.com/lakshyagarg911", "instagram": "https://www.instagram.com/lakshyag911" }
+  ],
+  "financeclub": [
+   { "name": "Sthit Pragye", "post": "Coordinator", "image": "/content/images/snt/people/sthit-pragye.webp", "email": "sthitp24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/sthit-pragye/", "github": "https://github.com/sthitpragye", "instagram": "https://www.instagram.com/sthitpragye/" },
+   { "name": "Archit Rahalkar", "post": "Coordinator", "image": "/content/images/snt/people/archit-rahalkar.webp", "email": "architsr24@iitk.ac.in", "linkedin": "https://in.linkedin.com/in/archit-rahalkar-a59b80312", "github": "https://github.com/architsr13", "instagram": "https://www.instagram.com/archit.rahalkar/" },
+   { "name": "Aarmaan Choudhary", "post": "Coordinator", "image": "/content/images/snt/people/aarmaan-choudhary.webp", "email": "aarmaanc24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/aarmaan-c-625558313/", "github": "https://github.com/Aarmaan-Choudhary", "instagram": "https://www.instagram.com/aarmaan1502/" },
+   { "name": "Kritin Khowala", "post": "Coordinator", "image": "/content/images/snt/people/kritin-khowala.webp", "email": "kritink24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/kritin-khowala-08359b322", "github": "https://github.com/kritin06", "instagram": "https://www.instagram.com/kritin.khowala/" }
+  ],
+  "game-development-society": [
+   { "name": "Anshit Goyal", "post": "Coordinator", "image": "/content/images/snt/people/anshit-goyal.webp", "email": "anshitg24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/anshit-goyal-440290312", "github": "https://github.com/4nTor", "instagram": "https://www.instagram.com/sirstupidthe1st" },
+   { "name": "Abhinav Kashyap", "post": "Coordinator", "image": "/content/images/snt/people/abhinav-kashyap.webp", "email": "abhinavk24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/abhinav-kashyap-6a861b316/", "github": "https://github.com/abhikash08", "instagram": "https://www.instagram.com/abhikash_08/" },
+   { "name": "Niket Singh", "post": "Coordinator", "image": "/content/images/snt/people/niket-singh.webp", "email": "niket24@iitk.ac.in", "linkedin": "", "github": "https://github.com/NiketxSingh", "instagram": "https://www.instagram.com/_niket.singh/" },
+   { "name": "Atharv Pinjare", "post": "Coordinator", "image": "/content/images/snt/people/atharv-pinjare.webp", "email": "atharvp24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/atharv-pinjare", "github": "https://github.com/AtharvPinjare", "instagram": "https://www.instagram.com/atharvpinju24" }
+  ],
+  "pclub": [
+   { "name": "Aditya Sai Vemparala", "post": "Coordinator", "image": "/content/images/snt/people/aditya-sai-vemparala.webp", "email": "adityasv24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/aditya-sai-vemparala-10964a31a/", "github": "https://github.com/kingpsi15", "instagram": "https://www.instagram.com/aditya_sv15/" },
+   { "name": "Parth Patil", "post": "Coordinator", "image": "/content/images/snt/people/parth-patil.webp", "email": "parthnp24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/parth2412", "github": "https://github.com/Parth-2412", "instagram": "https://www.instagram.com/parth_2412_/" },
+   { "name": "Suvan Arora", "post": "Coordinator", "image": "/content/images/snt/people/suvan-arora.webp", "email": "suvan24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/suuvannaroraa", "github": "https://github.com/syntaxking-7", "instagram": "https://www.instagram.com/aroraasuuvan" },
+   { "name": "Ketan Agarwal", "post": "Coordinator", "image": "/content/images/snt/people/ketan-agarwal.webp", "email": "ketanlal24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/ketan--agarwal/", "github": "https://github.com/Ketan-Agarwal", "instagram": "https://www.instagram.com/ketan__aggarwal" },
+   { "name": "Ritika Batra", "post": "Coordinator", "image": "/content/images/snt/people/ritika-batra.webp", "email": "ritikab24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/ritika-batra-6203a0276/", "github": "https://github.com/ritgit24", "instagram": "https://www.instagram.com/ritikaabatraa_" }
+  ],
+  "robotics-club": [
+   { "name": "Anurag Patil", "post": "Coordinator", "image": "/content/images/snt/people/anurag-patil.webp", "email": "anuragrp24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/anurag-rameshgouda-patil-96570b314", "github": "https://github.com/AnuragPatil24", "instagram": "" },
+   { "name": "Rudraksh Kumawat", "post": "Coordinator", "image": "/content/images/snt/people/rudraksh-kumawat.webp", "email": "rudrakshk24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/rudraksh-kumawat-04165431b/", "github": "https://github.com/Rudraksh919", "instagram": "https://www.instagram.com/rudrakshk.919/" },
+   { "name": "Vishnu Sarathy B", "post": "Coordinator", "image": "/content/images/snt/people/vishnu-sarathy-b.webp", "email": "vishnusb24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/vishnu-sarathy-071255371/", "github": "https://github.com/VishnuSarathy", "instagram": "https://www.instagram.com/vishnusarathy2006/" },
+   { "name": "Harsh Chandwani", "post": "Coordinator", "image": "/content/images/snt/people/harsh-chandwani.webp", "email": "charsh24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/harsh-chandwani-477969223/", "github": "https://github.com/HarshC2006", "instagram": "https://www.instagram.com/harsh_chandwani24/" }
+  ],
+  "iitk-consulting-group": [
+   { "name": "Piyush Verma", "post": "Leader", "image": "/content/images/snt/people/piyush-verma.webp", "email": "piyushv24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/piyush-verma-ba6922320", "github": "https://github.com/PIYUSH06VERMA", "instagram": "https://www.instagram.com/verma06piyush/" },
+   { "name": "Anubha Jaiswal", "post": "Leader", "image": "/content/images/snt/people/anubha-jaiswal.webp", "email": "anubhaj24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/anubha-jaiswal-ba236028b/", "github": "", "instagram": "https://www.instagram.com/anubha_jaiswal06" },
+   { "name": "Mannat Shrivastav", "post": "Leader", "image": "/content/images/snt/people/mannat-shrivastav.webp", "email": "mannats24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/manshri-muse-28a343355", "github": "https://github.com/Manshri-muse23", "instagram": "https://www.instagram.com/manshri_muse" },
+   { "name": "Sohan Ravindra Kolhe", "post": "Leader", "image": "/content/images/snt/people/sohan-ravindra-kolhe.webp", "email": "sohanr24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/sohan-kolhe-65943b295", "github": "", "instagram": "https://www.instagram.com/_kolhesohan" }
+  ],
+  "scimathsoc": [
+   { "name": "Kshitij Jain", "post": "Leader", "image": "/content/images/snt/people/kshitij-jain.webp", "email": "jkshitij24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/kshitij-jain-5028ba313/", "github": "https://github.com/ks1104", "instagram": "https://www.instagram.com/kj_4611/" },
+   { "name": "Aarya Bhatt", "post": "Leader", "image": "/content/images/snt/people/aarya-bhatt.webp", "email": "aaryajb24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/aarya-bhatt-01666b356", "github": "https://github.com/vbm375", "instagram": "https://www.instagram.com/aaryajb375" },
+   { "name": "Saransh Saluja", "post": "Leader", "image": "/content/images/snt/people/saransh-saluja.webp", "email": "saranshs24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/saransh-saluja-367571335", "github": "https://github.com/strugglingUG", "instagram": "https://www.instagram.com/saransh0606" },
+   { "name": "Vinayak Chandra Srivastava", "post": "Leader", "image": "/content/images/snt/people/vinayak-chandra-srivastava.webp", "email": "vinayakc24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/vinayak-chandra-srivastava/", "github": "https://github.com/vinayakc24", "instagram": "https://www.instagram.com/vinayaksrivastavaa/" }
+  ],
+  "descon": [
+   { "name": "Jayendra Singh", "post": "Leader", "image": "/content/images/snt/people/jayendra-singh.webp", "email": "jayendras24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/jayendra-singh-51b001322/", "github": "https://github.com/jayendrasin", "instagram": "https://www.instagram.com/the_majestic_jatin_27/" },
+   { "name": "Pampana Sashank", "post": "Leader", "image": "/content/images/snt/people/pampana-sashank.webp", "email": "sashankp24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/pampana-sashank-0a8844365", "github": "https://github.com/sashankp24", "instagram": "https://www.instagram.com/sashankp_06" }
+  ],
+  "bis": [
+   { "name": "Chaitanya Vishnoi", "post": "Overall Coordinator", "image": "/content/images/snt/people/chaitanya-vishnoi.webp", "email": "chaitanyav23@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/chaitanya-vishnoi-0939b3164", "github": "https://www.github.com/chaitanyav23", "instagram": "https://www.instagram.com/aesthetic.acoustic" },
+   { "name": "Pushpender", "post": "Overall Coordinator", "image": "/content/images/snt/people/pushpender.webp", "email": "pushpender23@iitk.ac.in", "linkedin": "https://in.linkedin.com/in/pushpender-371176287", "github": "https://github.com/rpyaduvanshi950", "instagram": "https://www.instagram.com/pushpender.9257/" }
+  ],
+  "speedcubing-club": [
+   { "name": "Shubham Joshi", "post": "Coordinator", "image": "/content/images/snt/people/shubham-joshi.webp", "email": "shubhamj24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/shubham-joshi-4a64b4321", "github": "https://github.com/SHUB-1806", "instagram": "https://www.instagram.com/shubhamj_1806" },
+   { "name": "Jeetendar Meena", "post": "Leader", "image": "/content/images/snt/people/jeetendar-meena.webp", "email": "jeetendarm24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/jeetendar-meena-204a11336/", "github": "https://github.com/jeetendarm777-hub", "instagram": "https://www.instagram.com/jeetendar01/" },
+   { "name": "Aditya Krishna", "post": "Leader", "image": "/content/images/snt/people/aditya-krishna.webp", "email": "adityas24@gmail.com", "linkedin": "https://www.linkedin.com/in/aditya-krishna-7000iitk", "github": "https://github.com/assassin-adi", "instagram": "https://www.instagram.com/adityakrishna_7000/" }
+  ],
+  "aerial-robotics": [
+   { "name": "Soumya Jhunjhunwala", "post": "Head", "image": "/content/images/snt/people/soumya-jhunjhunwala.webp", "email": "soumyajh24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/soumya-jhunjhunwala-27b48923b/", "github": "https://github.com/Soumya-prog-tech", "instagram": "https://www.instagram.com/__soumya_26__" },
+   { "name": "Mansoju Vivekananda", "post": "Head", "image": "/content/images/snt/people/mansoju-vivekananda.webp", "email": "mvivek24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/m-vivekananda-77b922284", "github": "https://github.com/CODER-7777", "instagram": "" },
+   { "name": "Vaibhav Vishwakarma", "post": "Head", "image": "/content/images/snt/people/vaibhav-vishwakarma.webp", "email": "vaibhavh24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/vaibhav-vishwakarma-987b0b322", "github": "", "instagram": "https://www.instagram.com/vaibh_av_0507" },
+   { "name": "Sunand Garg", "post": "Head", "image": "/content/images/snt/people/sunand-garg.webp", "email": "sunandg24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/sunand-garg-015879323/", "github": "", "instagram": "" }
+  ],
+  "raset": [
+   { "name": "Aarav Mehta", "post": "Head", "image": "/content/images/snt/people/aarav-mehta.webp", "email": "aaravm24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/aarav-mehta-619ab535b", "github": "", "instagram": "https://www.instagram.com/aarav.m_1486" },
+   { "name": "Bhavishya Lalwani", "post": "Head", "image": "/content/images/snt/people/bhavishya-lalwani.webp", "email": "bhavishyal24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/bhavishya-lalwani-986509377", "github": "", "instagram": "" },
+   { "name": "Chirag Gupta", "post": "Head", "image": "/content/images/snt/people/chirag-gupta.webp", "email": "chiragg24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/chirag-gupta-31737931b", "github": "", "instagram": "https://www.instagram.com/chirag.iitk" },
+   { "name": "Preet Varu", "post": "Head", "image": "/content/images/snt/people/preet-varu.webp", "email": "vpreet24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/preet-varu-b23860325", "github": "", "instagram": "https://www.instagram.com/pr33t_.astro/" }
+  ],
+  "motorsports": [
+   { "name": "Adhitya ST", "post": "Team Captain", "image": "/content/images/snt/people/adhitya-st.webp", "email": "adhityast24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/adhitya-swamynathan-481809323/", "github": "https://github.com/Adhitya009", "instagram": "https://www.instagram.com/adhi_s9t" },
+   { "name": "Kanhaiya Kumar", "post": "Electrical Head", "image": "/content/images/snt/people/kanhaiya-kumar.webp", "email": "krkanhaiyia24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/kanhaiya-kumar0001", "github": "https://github.com/kanhaiya3630", "instagram": "https://www.instagram.com/krkanhaiya24/" },
+   { "name": "Adithya Vishnu", "post": "Manufacturing Head", "image": "/content/images/snt/people/adithya-vishnu.webp", "email": "adithyav24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/adithya-vishnu-874737211", "github": "https://github.com/Adithya-Vishnu", "instagram": "https://www.instagram.com/bold_voyage_06" }
+  ],
+  "humanoid": [
+   { "name": "Krishna Sharma", "post": "Head", "image": "/content/images/snt/people/krishna-sharma.webp", "email": "krishnas24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/krishna-sharma-676767696767676767", "github": "https://github.com/KR10x", "instagram": "https://www.instagram.com/_krsna08" },
+   { "name": "Yash Kumar", "post": "Head", "image": "/content/images/snt/people/yash-kumar.webp", "email": "kyash24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/yash-kumar-504649323", "github": "https://github.com/yashk1690", "instagram": "https://www.instagram.com/yashk1690" },
+   { "name": "Tarun Goyal", "post": "Head", "image": "", "email": "tarung24@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" }
+  ],
+  "era": [
+   { "name": "Aayush Gajeshwar", "post": "Head", "image": "/content/images/snt/people/aayush-gajeshwar.webp", "email": "aayushk24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/aayush-gajeshwar-313017331", "github": "https://github.com/ag3106", "instagram": "" },
+   { "name": "Arnab Datta", "post": "Head", "image": "/content/images/snt/people/arnab-datta.webp", "email": "arnabd24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/arnab-datta-136290317", "github": "https://github.com/DattaArnab", "instagram": "https://www.instagram.com/24arnab/" },
+   { "name": "Sushil Krishna K", "post": "Head", "image": "/content/images/snt/people/sushil-krishna-k.webp", "email": "sushilk24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/sushil-krishna-8170a2210/", "github": "https://github.com/k-sushil78569", "instagram": "https://www.instagram.com/sushilkkrish" },
+   { "name": "Pranesh S", "post": "Head", "image": "/content/images/snt/people/pranesh-s.webp", "email": "pranesh24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/pranesh-s-yes", "github": "", "instagram": "https://www.instagram.com/01pranesh/" }
+  ],
+  "auv": [
+   { "name": "Ayush Muttepawar", "post": "Head", "image": "/content/images/snt/people/ayush-muttepawar.webp", "email": "ayushmg24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/ayush-muttepawar/", "github": "https://github.com/ayushm2048", "instagram": "https://www.instagram.com/ayushm2048/" },
+   { "name": "Arnav Gupta", "post": "Coordinator", "image": "/content/images/snt/people/arnav-gupta.webp", "email": "arnavu24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/arnav-gupta-b0b3b7323/", "github": "https://github.com/Arnav526", "instagram": "https://www.instagram.com/arnavgupta605/" },
+   { "name": "Harikrishna S", "post": "Team Head", "image": "/content/images/snt/people/harikrishna-s.webp", "email": "harikrish24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/harikrishna-s-11356a3b4", "github": "https://github.com/harikrishna240424", "instagram": "" }
+  ]
+ }
+}

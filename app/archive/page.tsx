@@ -1,8 +1,11 @@
 import type { Metadata } from "next";
-import { ArchivePage } from "@/components/info-pages";
+import { LeadershipArchive } from "@/components/leadership-page";
 
-export const metadata: Metadata = { title: "Past Office Bearers Archive" };
+export const metadata: Metadata = {
+  title: "Office Bearers Archive",
+  description: "Presidents, Chairpersons of the Students’ Senate and General Secretaries of the Students’ Gymkhana, IIT Kanpur, year by year.",
+};
 
 export default function Page() {
-  return <ArchivePage  />;
+  return <LeadershipArchive />;
 }

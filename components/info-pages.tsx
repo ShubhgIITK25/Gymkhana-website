@@ -10,7 +10,8 @@ import { ExternalIcon } from "@/components/icons";
 import gov from "@/content/governance/content.json";
 import sup from "@/content/support/content.json";
 import homeContent from "@/content/home/content.json";
-import { batches, groupTitles, leadersOfBody, officerById, officers, officersIn, senators, strength, term } from "@/lib/office-holders";
+import { named, presidentsMembers, profiles } from "@/lib/holders";
+import { batches, leadersOfBody, officerById, officersIn, senators, strength, term } from "@/lib/office-holders";
 
 const tel = (value: string) => `tel:${value.replace(/[^\d+]/g, "")}`;
 const isExternal = (href: string) => /^https?:/.test(href);
@@ -89,30 +90,15 @@ export function CoshaPage() {
 
 export function PresidentsOfficePage() {
   const president = officerById("president")!;
+  const members = named(presidentsMembers).map(holder => ({ id: holder.id, name: holder.name, role: holder.post, email: holder.email, links: profiles(holder) }));
   return <BodiesShell title="The President’s Office" description="The President heads the Students’ Gymkhana, with the General Secretaries of the councils." crumbs={govCrumbs("President’s Office")}>
     <div className="info-president">
       <Avatar id={president.id} name={president.name} shape="portrait" sizes="(max-width: 900px) 50vw, 20rem" />
       <div><p className="info-name">{president.name}</p>
         <blockquote><p>“{homeContent.presidentQuote}”</p><p>{homeContent.presidentBody}</p></blockquote></div>
     </div>
+    {members.length > 0 && <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Office members" /><PersonGrid people={members} /></div>}
     <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Council General Secretaries" description="They work with the President. Each also has a place on their council’s page." /><PositionGrid holders={officersIn("council")} large /></div>
-  </BodiesShell>;
-}
-
-export function OfficeBearersPage() {
-  return <BodiesShell title="Office bearers" description={`The students who lead the Gymkhana in ${term}.`} crumbs={govCrumbs("Office bearers")} stats={[{ value: officers.length, label: "People listed" }, { value: senators.length, label: "Senators" }]}>
-    {(["apex", "council", "senate", "convener"] as const).map((group, index) => <div key={group} className={index ? "bodies-more" : undefined}>
-      <CampusSectionTitle eyebrow="" title={groupTitles[group]} />
-      <PositionGrid holders={officersIn(group)} large={group === "apex" || group === "council"} />
-    </div>)}
-    <p className="bodies-source">The {senators.length} senators are on the <Link href="/senate">Senate page</Link>, grouped by batch.</p>
-    <div className="bodies-more"><LinkCards items={[{ title: "Past office bearers", text: "Earlier Gymkhana leaders, year by year.", href: "/archive", label: "Open the archive" }]} /></div>
-  </BodiesShell>;
-}
-
-export function ArchivePage() {
-  return <BodiesShell title="Past office bearers" description="Earlier Gymkhana leaders, kept so the record is not lost." crumbs={govCrumbs("Archive")} stats={[{ value: gov.archive.length, label: "Years on record" }]}>
-    {gov.archive.map(entry => <div key={entry.year} className="bodies-more"><CampusSectionTitle eyebrow="" title={entry.year} /><People people={entry.people} /></div>)}
   </BodiesShell>;
 }
 

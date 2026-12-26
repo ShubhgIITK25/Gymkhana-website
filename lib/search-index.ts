@@ -3,6 +3,7 @@ import fests from "@/content/fests/content.json";
 import governance from "@/content/governance/content.json";
 import initiatives from "@/content/initiatives/content.json";
 import { cells, clubPath, clubs, councils, typeLabels, wingPath } from "@/lib/bodies";
+import { cellHeads, festivalHeads, instituteSecretaries, named, presidentsMembers } from "@/lib/holders";
 import { officers, roleLine, senators, term } from "@/lib/office-holders";
 import { committees, nomineeBodies } from "@/lib/senate";
 import { serviceBySlug, serviceSlugs } from "@/lib/services";
@@ -59,6 +60,8 @@ export const searchIndex: SearchEntry[] = [
   ...events.items.map(item => ({ title: item.title, kind: "Event", text: item.description, href: "/events" })),
   ...fests.items.map(item => ({ title: item.title, kind: "Festival", text: item.description, href: "/fests" })),
   ...officers.map(person => ({ title: person.name, kind: "Office bearer", text: roleLine(person), href: "/office-bearers" })),
+  ...named([...presidentsMembers, ...cellHeads, ...festivalHeads]).map(person => ({ title: person.name, kind: "Office bearer", text: `${person.post}, ${person.unit}`, href: "/office-bearers" })),
+  ...councils.filter(council => council.slug !== "snt").flatMap(council => named(instituteSecretaries(council.slug)).map(person => ({ title: person.name, kind: "Office bearer", text: `${person.post}, ${council.name}`, href: "/office-bearers#institute-secretaries" }))),
   ...senators.map(person => ({ title: person.name, kind: "Senator", text: `Students’ Senate, ${term}`, href: "/senate" })),
   ...committees.map(item => ({ title: item.name, kind: "Senate committee", text: item.about, href: `/senate#${item.id}` })),
   ...nomineeBodies.map(body => ({ title: `${body.short}: ${body.name}`, kind: "Academic Senate nominees", text: `Students who sit on the ${body.name}.`, href: `/senate#${body.id}` })),

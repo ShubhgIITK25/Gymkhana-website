@@ -1,0 +1,29 @@
+{
+ "_help": "The coordinators of the three festivals, as listed on each festival’s own site (\"source\"). Fill in \"name\" when the post is decided; until then the Leadership page shows a placeholder card. \"image\" is only ever the path of a file, such as /content/images/people/full-name.jpg; never paste the picture itself (base64). Or save the photo as public/content/images/people/<id>.jpg and leave it empty. Use institute emails. Never add phone or roll numbers.",
+ "term": "2026-27",
+ "festivals": {
+  "antaragni": {
+   "edition": "2026",
+   "source": "https://antaragni.in/team",
+   "heads": [
+    { "name": "Vineet Kumar Sharma", "post": "Festival Coordinator", "unit": "Antaragni", "image": "", "email": "", "linkedin": "https://www.linkedin.com/in/vineet-sharma-79b340282/", "github": "", "instagram": "https://www.instagram.com/vineet_xd_/" },
+    { "name": "Harsh Vazirani", "post": "Festival Coordinator", "unit": "Antaragni", "image": "", "email": "", "linkedin": "https://www.linkedin.com/in/harsh-vazirani-747562299/", "github": "", "instagram": "https://www.instagram.com/gabbruuuu_/" }
+   ]
+  },
+  "udghosh": {
+   "edition": "2026",
+   "source": "https://udghosh.org.in/teams",
+   "heads": [
+    { "name": "Sparsh Gupta", "post": "Festival Coordinator", "unit": "Udghosh", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" }
+   ]
+  },
+  "techkriti": {
+   "edition": "2027",
+   "source": "https://techkriti.org/contact",
+   "heads": [
+    { "name": "Tanmay Roy", "post": "Festival Coordinator", "unit": "Techkriti", "image": "", "email": "tanmay@techkriti.org", "linkedin": "https://www.linkedin.com/in/rtanmay588/", "github": "", "instagram": "https://www.instagram.com/rtanmay588" },
+    { "name": "Aditya Sati", "post": "Festival Coordinator", "unit": "Techkriti", "image": "", "email": "saditya@techkriti.org", "linkedin": "https://www.linkedin.com/in/aditya-sati-55a94a2a3/", "github": "", "instagram": "" }
+   ]
+  }
+ }
+}

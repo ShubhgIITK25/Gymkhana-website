@@ -8,8 +8,10 @@ export const External = ({ link, children }: { link: SiteLink; children?: React.
 /** Photo, post, name, email and profiles. A person without a photo gets their initials. */
 function Person({ person, heading: Heading = "h3" }: { person: Member; heading?: "h3" | "h4" | "h5" }) {
   const initials = person.name.split(" ").map(word => word[0]).join("").slice(0, 2);
-  return <article className="sa-person">
-    {person.photo
+  return <article className={`sa-person${person.open ? " sa-person--open" : ""}`}>
+    {person.open
+      ? <span className="sa-person__photo sa-person__photo--none" aria-hidden="true"><svg viewBox="0 0 80 100"><circle cx="40" cy="40" r="17" /><path d="M8 100c0-22 14-36 32-36s32 14 32 36z" /></svg></span>
+      : person.photo
       ? <img className="sa-person__photo" src={file(person.photo)} alt="" width={320} height={400} loading="lazy" />
       : <span className="sa-person__photo sa-person__photo--none" aria-hidden="true">{initials}</span>}
     <div className="sa-person__body">
@@ -24,4 +26,4 @@ function Person({ person, heading: Heading = "h3" }: { person: Member; heading?:
 
 /** A grid of people cards. Used on the council and About pages. */
 export const People = ({ people, className = "", heading, slide = false }: { people: readonly Member[]; className?: string; heading?: "h3" | "h4" | "h5"; slide?: boolean }) =>
-  <ul className={`sa-people ${className}`} role="list">{people.map(person => <li key={person.name} className={slide ? "animate animate--slide-in" : undefined}><Person person={person} heading={heading} /></li>)}</ul>;
+  <ul className={`sa-people ${className}`} role="list">{people.map(person => <li key={`${person.name}-${person.post}-${person.note}`} className={slide ? "animate animate--slide-in" : undefined}><Person person={person} heading={heading} /></li>)}</ul>;

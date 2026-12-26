@@ -1,17 +1,25 @@
-import data from "@/content/governance/people.json";
+import { senate } from "@/data";
+import { conveners, generalSecretaries, named, president, senateOfficers, type Holder } from "@/lib/holders";
 
-/** Office holders and senators. All of it lives in public/content/governance/people.json. */
+/** Office holders and senators in the shape the governance pages read. They are written in data/<year>/. */
 export type Officer = { id: string; name: string; title: string; unit: string; group: "apex" | "council" | "senate" | "convener"; council?: string; body?: string; note?: string };
 export type Batch = { id: string; filter: string; programmes: string[]; label: string; full: string };
 export type Senator = { id: string; name: string; batch: string };
 
-export const term = data.term;
-export const strength = data.strength;
-export const source = data.source;
-export const groupTitles = data.groups as Record<Officer["group"], string>;
-export const officers = data.officers as Officer[];
-export const batches = data.batches as Batch[];
-export const senators = data.senators as Senator[];
+const [chairperson, ...otherOfficers] = senateOfficers;
+const officer = (group: Officer["group"]) => ({ id, name, post, unit, council, body }: Holder): Officer => ({ id: id!, name, title: post, unit: unit!, group, council, body });
+
+export const term = senate.term;
+export const strength = senate.strength;
+export const source = senate.source;
+export const officers: Officer[] = [
+  ...named([president, chairperson]).map(officer("apex")),
+  ...["anc", "snt", "mnc", "gns"].flatMap(council => named(generalSecretaries(council)).map(officer("council"))),
+  ...named(otherOfficers).map(officer("senate")),
+  ...named(conveners).map(officer("convener")),
+];
+export const batches = senate.batches as Batch[];
+export const senators = senate.senators as Senator[];
 
 export const officersIn = (group: Officer["group"]) => officers.filter(officer => officer.group === group);
 export const officerById = (id: string) => officers.find(officer => officer.id === id);

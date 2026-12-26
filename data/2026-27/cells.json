@@ -1,0 +1,52 @@
+{
+ "_help": "The heads of the independent cells, and the managers of their wings. Add one line for each person when a cell has more than one head. Fill in \"name\" when the post is decided; until then the Leadership page shows a placeholder card. \"image\" is only ever the path of a file, such as /content/images/people/full-name.jpg; never paste the picture itself (base64). Or save the photo as public/content/images/people/<id>.jpg and leave it empty. Use institute emails. Never add phone or roll numbers.",
+ "term": "2026-27",
+ "cells": {
+  "ecell": {
+   "heads": [
+    { "id": "ecell-head", "name": "", "post": "Overall Coordinator", "unit": "Entrepreneurship Cell", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" }
+   ],
+   "wings": {}
+  },
+  "cwc": {
+   "heads": [
+    { "id": "cwc-head", "name": "", "post": "Overall Coordinator", "unit": "Community Welfare Cell", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" }
+   ],
+   "wings": {
+    "prakriti": [],
+    "prayas": [],
+    "raktarpan": [],
+    "unmukt": [],
+    "vivekananda-samiti": []
+   }
+  },
+  "outreach": {
+   "heads": [
+    { "id": "outreach-head", "name": "", "post": "Overall Coordinator", "unit": "Outreach Cell", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" }
+   ],
+   "wings": {
+    "alumni": [],
+    "creative": [],
+    "campus": []
+   }
+  },
+  "ppo": {
+   "heads": [
+    { "id": "ppo-head", "name": "", "post": "Overall Coordinator", "unit": "Public Policy and Opinion Cell", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" }
+   ],
+   "wings": {}
+  },
+  "election-commission": {
+   "heads": [
+    { "id": "election-commission-head", "name": "", "post": "Chief Election Officer", "unit": "Election Commission", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" }
+   ],
+   "wings": {}
+  },
+  "vox-populi": {
+   "heads": [
+    { "id": "vox-populi-head", "name": "", "post": "Chief Editor", "unit": "Vox Populi", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" }
+   ],
+   "wings": {}
+  }
+ }
+}

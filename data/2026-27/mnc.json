@@ -1,0 +1,30 @@
+{
+ "_help": "People of the Media & Cultural Council this year. \"generalSecretaries\" and \"instituteSecretaries\" also appear on the Leadership page. \"groups\" holds the coordinators, leaders or captains of each club, society or team, under its slug from public/content/bodies/content.json; they appear on that group’s page. Fill in \"name\" when the post is decided; until then the Leadership page shows a placeholder card. \"image\" is only ever the path of a file, such as /content/images/people/full-name.jpg; never paste the picture itself (base64). Or save the photo as public/content/images/people/<id>.jpg and leave it empty. Use institute emails. Never add phone or roll numbers.",
+ "term": "2026-27",
+ "generalSecretaries": [
+  { "id": "gs-mnc", "name": "Prathvi Rathore", "post": "Officiating General Secretary", "unit": "Media & Cultural Council", "council": "mnc", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" }
+ ],
+ "instituteSecretaries": [
+  { "name": "", "post": "Institute Secretary, Film & Media", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" },
+  { "name": "", "post": "Institute Secretary, Non-Performing Arts", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" },
+  { "name": "", "post": "Institute Secretary, Performing Arts", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" }
+ ],
+ "coordinators": [],
+ "groups": {
+  "book-club": [],
+  "dance-club": [],
+  "design-and-animation-club": [],
+  "dramatics-club": [],
+  "fine-arts-club": [],
+  "film-club": [],
+  "hindi-sahitya-sabha": [],
+  "humour-house": [],
+  "music-club": [],
+  "photography-club": [],
+  "quiz-club": [],
+  "anime-society": [],
+  "debate-and-discussion-society": [],
+  "english-literary-society": [],
+  "student-film-society": []
+ }
+}
