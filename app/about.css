@@ -1,0 +1,117 @@
+/* The About page (components/about-page.tsx): what it has besides the home page's sections (original.css) and the
+   shared people cards, small headings and page links (snt-about.css). Boxes follow the look of gymkhana-diagram.svg. */
+.ab { --ab-line: #bfcec4; --ab-paper: #f9f9f1; --ab-green: #005432; --ab-gold: #baa665; --ab-wire: #008056; }
+.sa.ab .page .hero { background-image: linear-gradient(rgb(0 0 0 / 25%), rgb(0 0 0 / 55%) 36%, rgb(0 0 0 / 55%) 65%, rgb(0 0 0 / 30%)), url("../public/content/images/gallery/campus-sac-dusk.webp"); background-position: center 20%; align-items: flex-start; padding-top: clamp(4rem, 12vh, 6.5rem); }
+.ab-lead { max-width: 46rem; margin: .75rem 0 0; font-size: 1.125rem; line-height: 1.65; }
+
+/* Mandate: the text, and the facts beside it */
+.ab-mission { margin-top: var(--space-6); padding-left: 1.25rem; border-left: 3px solid var(--ab-gold); }
+.ab-mission .sa-subheading { margin: 0 0 .5rem; }
+.ab-mission p { margin: 0; color: var(--color-secondary-evergreen); font: 400 clamp(1.35rem, 2.2vw, 1.75rem)/1.38 "Newsreader", Georgia, serif; text-wrap: balance; }
+.ab-facts { margin: 0; border-top: 3px solid var(--ab-gold); }
+.ab-facts div { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 1rem; padding: .95rem 0; border-bottom: 1px solid #d9e2dd; }
+.ab-facts dt { color: #466069; }
+.ab-facts dd { margin: 0; color: var(--color-secondary-evergreen); font-weight: 600; }
+
+/* Motto and preamble */
+#preamble .section__inner { padding-block: clamp(3.5rem, 7vw, 6rem); }
+.ab-motto__sanskrit { margin: 1.25rem 0 0; font: 400 clamp(1.9rem, 3.1vw, 2.5rem)/1.45 "Noto Sans Devanagari", "Nirmala UI", Mangal, sans-serif; }
+.ab-motto__latin { margin: .35rem 0 1rem; color: var(--color-primary-gold); font: italic 600 1.6rem/1.4 var(--font-family-secondary); }
+.ab-preamble { margin: 0; padding: clamp(1.5rem, 4vw, 3rem); border-top: 6px solid var(--color-primary-gold); border-radius: var(--sa-radius); background: var(--ab-paper); color: var(--color-secondary-evergreen); font: 400 clamp(1.2rem, 1.9vw, 1.5rem)/1.5 "Newsreader", Georgia, serif; }
+.ab-preamble h2 { margin: 0 0 1rem; color: inherit; font: 600 clamp(1.8rem, 2.9vw, 2.25rem)/1.2 var(--font-family-secondary); text-transform: uppercase; }
+.ab-preamble p { margin: 0; }
+.ab-preamble ul { margin: .75rem 0 1.25rem; padding-left: 1.5rem; list-style: disc; }
+.ab-preamble li { margin-top: .4rem; padding-left: .35rem; }
+.ab-preamble li::marker { color: var(--ab-gold); }
+.ab-preamble .ab-preamble__from { margin-top: 1.5rem; padding-top: 1rem; border-top: 1px solid var(--ab-line); color: #466069; font: 400 .875rem/1.5 var(--font-family-primary); }
+
+/* Structure: the supplied drawing with a link over each box */
+.ab-chart { position: relative; margin-top: var(--space-5); }
+.ab-chart img { display: block; width: 100%; height: auto; }
+.ab-chart a { position: absolute; border-radius: .5rem; transition: box-shadow .2s; }
+.ab-chart a:is(:hover, :focus-visible) { outline: 0; box-shadow: 0 0 0 3px var(--ab-gold), 0 .75rem 1.5rem -.75rem rgb(0 47 34 / 45%); }
+.ab-tree { display: none; }
+
+/* A box as in the drawing, for phones and for the Institute links */
+.ab-box { display: flex; flex-direction: column; justify-content: center; gap: .2rem; padding: 1rem 1.1rem; border: 1.5px solid var(--ab-line); border-radius: .5rem; background: #fff; color: #303434; line-height: 1.45; text-align: center; text-decoration: none; }
+.ab-box b { color: var(--ab-green); font: 600 1.45rem/1.15 var(--font-family-secondary); }
+.ab-box strong { color: var(--ab-green); font-weight: 600; }
+.ab-box--main { border-color: var(--ab-green); background: var(--ab-green); color: #fff; }
+.ab-box--main b { color: #fff; font-size: 1.8rem; text-transform: uppercase; }
+.sa a.ab-box, .sa a.ab-box:visited { color: #303434; font-weight: 400; }
+a.ab-box:is(:hover, :focus-visible) { border-color: var(--ab-gold); box-shadow: 0 0 0 1.5px var(--ab-gold); }
+
+/* With the Institute */
+.ab-links { margin-top: var(--space-5); padding: clamp(1rem, 2.5vw, 2rem); border: 1.5px solid #dedec8; border-radius: .75rem; background: var(--ab-paper); }
+.ab-links__head { display: none; }
+.ab-link { display: grid; }
+.ab-link + .ab-link { margin-top: 1.5rem; }
+.ab-link__how { --tip: 90deg; position: relative; display: grid; place-items: center; min-height: 4.25rem; }
+.ab-link__how::before { content: ""; position: absolute; inset: 0 auto .5rem 50%; width: 2.5px; translate: -50% 0; background: var(--ab-wire); }
+.ab-link__how::after { content: ""; position: absolute; bottom: .1rem; left: 50%; translate: -50% 0; border: .45rem solid transparent; border-top: .7rem solid var(--ab-wire); border-bottom: 0; }
+.ab-link[data-back] .ab-link__how::before { inset: .5rem auto 0 50%; }
+.ab-link[data-back] .ab-link__how::after { top: .1rem; bottom: auto; rotate: 180deg; }
+.ab-link__how span { position: relative; z-index: 1; padding: .3rem 1rem; border: 1.5px solid var(--ab-line); border-radius: 2rem; background: #fff; color: var(--ab-green); font-size: .875rem; font-weight: 600; white-space: nowrap; }
+.ab-links ~ .ab-lead { margin-top: 0; margin-bottom: 1.5rem; }
+.sa .section--sand .ab-more { margin: 1.5rem 0 0 -.6rem; padding: 0; }
+
+/* Where we represent you */
+.ab-voices { display: grid; gap: 1.5rem; margin: var(--space-5) 0 0; padding: 0; list-style: none; }
+.ab-voices .initiatives__content p { margin: 0 0 auto; color: #c6ded3; line-height: 1.65; }
+.sa .ab-voices a { align-self: flex-start; margin-top: .6rem; color: #fff; font-weight: 600; text-decoration: underline 2px var(--color-accent-apple); text-underline-offset: .3rem; }
+.sa .ab-voices a:hover { color: #ddf57a; }
+
+/* What we go by: rules by article number */
+.ab-rules { display: grid; margin: var(--space-5) 0 0; border-top: 1px solid var(--color-accent-teal); }
+.ab-rules div { padding: 1.5rem 0; border-bottom: 1px solid var(--color-accent-teal); }
+.ab-rules dt { color: var(--color-secondary-evergreen); font-size: 1.25rem; font-weight: 600; line-height: 1.4; }
+.ab-rules dt > span { display: block; margin-bottom: .35rem; color: #8a7534; font: 700 2.25rem/1 var(--font-family-secondary); }
+.ab-rules dd { margin: .4rem 0 0; line-height: 1.65; }
+
+/* Constitution */
+.sa .ab-read, .sa .ab-read:visited { margin-top: 1.75rem; border-color: var(--color-primary-gold); background: var(--color-primary-gold); color: var(--color-secondary-evergreen); }
+.sa .ab-read:hover { border-color: #fff; background: #fff; }
+.sa-subheading.ab-appendices__title { margin-top: .5rem; margin-bottom: 1rem; }
+.ab-appendices { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--color-accent-teal); }
+.ab-appendices li { display: grid; grid-template-columns: 2rem 1fr; align-items: baseline; padding: .7rem 0; border-bottom: 1px solid var(--color-accent-teal); }
+.ab-appendices b { color: var(--color-primary-gold); font: 700 1.35rem/1 var(--font-family-secondary); }
+
+@media (min-width: 560px) { .ab-voices { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 768px) {
+  .ab-facts { margin-top: calc(var(--space-3) + var(--font-size-h1) * .6); }
+  .ab-links__head { display: grid; grid-template-columns: minmax(0, 1fr) 13rem minmax(0, 1fr); margin-bottom: 1.25rem; }
+  .ab-links__head span:not(.u-hidden) { padding-bottom: .6rem; border-bottom: 3px solid var(--ab-gold); color: var(--ab-green); font: 600 1.6rem/1.2 var(--font-family-secondary); text-align: center; }
+  .ab-links__head span:last-child { grid-column: 3; }
+  .ab-link { grid-template-columns: minmax(0, 1fr) 13rem minmax(0, 1fr); }
+  .ab-link + .ab-link { margin-top: 1rem; }
+  .ab-link__how { min-height: 0; }
+  .ab-link__how::before { inset: 50% .9rem auto .5rem; width: auto; height: 2.5px; translate: 0 -50%; }
+  .ab-link__how::after { inset: 50% .35rem auto auto; translate: 0 -50%; border: .45rem solid transparent; border-left: .7rem solid var(--ab-wire); border-right: 0; }
+  .ab-link[data-back] .ab-link__how::before { inset: 50% .5rem auto .9rem; }
+  .ab-link[data-back] .ab-link__how::after { inset: 50% auto auto .35rem; }
+  .ab-rules { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 3rem; }
+}
+@media (min-width: 1024px) {
+  .ab-voices { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .ab-rules { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+/* Below this width the drawing's words would be too small to read */
+@media (max-width: 1079px) {
+  .ab-chart { display: none; }
+  .ab-tree { display: block; margin-top: var(--space-5); }
+  .ab-tree__link { position: relative; display: grid; place-items: center; height: 4.5rem; margin: 0; }
+  .ab-tree__link::before { content: ""; position: absolute; inset: 0 auto .5rem 50%; translate: -50% 0; border-left: 2.5px dashed var(--ab-wire); }
+  .ab-tree__link::after { content: ""; position: absolute; bottom: 0; left: 50%; translate: -50% 0; border: .45rem solid transparent; border-top: .7rem solid var(--ab-wire); border-bottom: 0; }
+  .ab-tree__link span { position: relative; z-index: 1; padding: .3rem 1rem; border: 1.5px solid var(--ab-line); border-radius: 2rem; background: #fff; color: var(--ab-green); font-size: .875rem; font-weight: 600; }
+  .ab-tree__pair { display: grid; gap: 1rem; margin-top: 1rem; }
+  .ab-tree__side { display: grid; gap: .75rem; margin-top: 1.5rem; padding: 1.1rem; border: 1.5px solid #dedec8; border-radius: .75rem; background: var(--ab-paper); }
+  .ab-tree__side h3 { margin: 0; padding-bottom: .6rem; border-bottom: 3px solid var(--ab-gold); color: var(--ab-green); font: 600 1.6rem/1.2 var(--font-family-secondary); text-align: center; }
+  .ab-tree__note { margin: 1.25rem 0 0; color: #466069; font-size: .875rem; text-align: center; }
+}
+@media (min-width: 640px) and (max-width: 1079px) {
+  .ab-tree__pair { grid-template-columns: 1fr 1fr; }
+  .ab-tree__side { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .ab-tree__side h3 { grid-column: 1 / -1; }
+  .ab-tree__side .ab-box { height: 100%; }
+}
+@media (prefers-reduced-motion: reduce) { .ab-chart a { transition: none; } }

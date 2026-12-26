@@ -2,7 +2,7 @@ import data from "@/content/councils/snt.json";
 
 /** The Science and Technology Council page (/snt). Everything on it is in public/content/councils/snt.json. */
 export type SiteLink = { label: string; href: string };
-export type Member = { name: string; post: string; email?: string; photo?: string; links?: SiteLink[] };
+export type Member = { name: string; post: string; note?: string; email?: string; photo?: string; links?: SiteLink[] };
 export type Group = { id: string; name: string; type: string; since?: string; about: string; photo: string; alt: string; logo: string; links?: SiteLink[]; page?: string; people: Member[] };
 export type Upcoming = { name: string; by: string; month: string; day?: string; when?: string };
 

@@ -9,7 +9,7 @@ import { ExternalIcon } from "@/components/icons";
 import gov from "@/content/governance/content.json";
 import sup from "@/content/support/content.json";
 import homeContent from "@/content/home/content.json";
-import { bodies, cells, councils } from "@/lib/bodies";
+import { cells } from "@/lib/bodies";
 import { batches, groupTitles, leadersOfBody, officerById, officers, officersIn, senators, strength, term } from "@/lib/office-holders";
 
 const tel = (value: string) => `tel:${value.replace(/[^\d+]/g, "")}`;
@@ -42,21 +42,6 @@ export function GovernanceHub() {
       { title: "Faculty and administration", text: "The Dean of Student Affairs office and its contacts.", href: "/administration", label: "See contacts" },
       { title: "Elections", text: "What we know about how the Gymkhana elects its leaders.", href: "/elections", label: "Read more" },
     ]} />
-  </BodiesShell>;
-}
-
-export function AboutPage() {
-  return <BodiesShell title="About the Students’ Gymkhana" description={gov.about.text} crumbs={govCrumbs("About")} stats={[{ value: gov.about.established, label: "Established" }, { value: councils.length, label: "Councils" }, { value: cells.length, label: "Cells" }]}>
-    <div className="bodies-detail">
-      <div className="info-lead"><h2>How it is organised</h2></div>
-      <div className="bodies-detail-copy">
-        <p>A President heads the student body, supported by General Secretaries. Four councils carry out its work with {cells.length} independent cells, and the Students’ Senate is its legislative and advisory body.</p>
-        <p>The councils are <Link href="/snt">Science &amp; Technology</Link>, <Link href="/anc">Academics &amp; Career</Link>, <Link href="/mnc">Media &amp; Cultural</Link> and <Link href="/gns">Games &amp; Sports</Link>. They look after {bodies.clubs.length} clubs, societies, teams and wings that we could confirm.</p>
-        <p>The Gymkhana also stages three festivals: {gov.about.festivals.map((fest, index) => <span key={fest.name}>{index > 0 && (index === gov.about.festivals.length - 1 ? " and " : ", ")}<Ext href={fest.href}>{fest.name}</Ext></span>)}.</p>
-        
-      </div>
-    </div>
-    <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Go further" /><LinkCards items={[{ title: "Councils", text: "See each council and its clubs.", href: "/councils", label: "All councils" }, { title: "Independent cells", text: "Welfare, enterprise, journalism, outreach, policy and elections.", href: "/cells", label: "All cells" }]} /></div>
   </BodiesShell>;
 }
 

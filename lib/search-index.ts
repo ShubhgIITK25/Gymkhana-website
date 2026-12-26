@@ -13,7 +13,7 @@ export type SearchEntry = { title: string; kind: string; text: string; href: str
 const page = (title: string, href: string, text: string): SearchEntry => ({ title, href, text, kind: "Page" });
 
 const pages: SearchEntry[] = [
-  page("About the Students’ Gymkhana", "/about", governance.about.text),
+  page("About the Students’ Gymkhana", "/about", `${governance.about.text} Mandate, mission, motto, preamble, structure and constitution.`),
   page("Students’ Senate", "/senate", governance.senate.text),
   page("CoSHA", "/cosha", `The ${governance.cosha.name} looks after matters that concern every hall of residence.`),
   page("President’s Office", "/presidents-office", "The President and the General Secretaries of the councils."),
