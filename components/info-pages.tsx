@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Avatar } from "@/components/avatar";
 import { PersonGrid, PositionGrid } from "@/components/person-card";
 import { SenatorList } from "@/components/senator-list";
+import { Announcements, Committees, GoverningDocuments, Nominees, Records, SenateOfficers, senateContents } from "@/components/senate-sections";
 import { BodiesShell } from "@/components/bodies-shell";
 import { CampusSectionTitle } from "@/components/campus-shell";
 import { ExternalIcon } from "@/components/icons";
@@ -9,6 +10,7 @@ import gov from "@/content/governance/content.json";
 import sup from "@/content/support/content.json";
 import homeContent from "@/content/home/content.json";
 import { bodies, cells, councils } from "@/lib/bodies";
+import { checked, longDate, role as senateRole } from "@/lib/senate";
 import { batches, groupTitles, leadersOfBody, officerById, officers, officersIn, senators, strength, term } from "@/lib/office-holders";
 
 const tel = (value: string) => `tel:${value.replace(/[^\d+]/g, "")}`;
@@ -67,13 +69,21 @@ export function AboutPage() {
 
 export function SenatePage() {
   const chair = officerById("senate-chairperson")!;
+  const parliamentarian = officerById("senate-parliamentarian")!;
   return <BodiesShell title="Students’ Senate" description={gov.senate.text} tabs={govTabs} current="/senate" crumbs={govCrumbs("Students’ Senate")} stats={[{ value: strength, label: `Members, ${term}` }, { value: senators.length, label: "Senators" }, { value: chair.name, label: "Chairperson" }]}>
-    <div className="bodies-detail">
-      <dl className="bodies-facts"><div><dt>Chairperson</dt><dd>{chair.name}</dd></div><div><dt>Rules</dt><dd><Link href={gov.constitution.documents[1].href}>Appendix I: Rules and Procedures</Link></dd></div></dl>
-      <div className="bodies-detail-copy"><h2>What it does</h2><p>It is the Gymkhana’s main legislative and advisory body. Its rules and procedures are in Appendix I of the Gymkhana constitution.</p><p className="bodies-source">The {term} Senate has {strength} voting members: the President, the General Secretaries, the Senate’s own officers and {senators.length} senators.</p></div>
+    <nav className="svc-contents" aria-label="On this page"><p>On this page</p><ul>{senateContents.map(([id, label]) => <li key={id}><a href={`#${id}`}>{label}</a></li>)}</ul></nav>
+    <div className="bodies-detail bodies-more senate-block" id="role">
+      <dl className="bodies-facts"><div><dt>Chairperson</dt><dd>{chair.name}</dd></div><div><dt>Parliamentarian</dt><dd>{parliamentarian.name}</dd></div><div><dt>Rules</dt><dd><Link href={gov.constitution.documents[1].href}>Appendix I: Rules and Procedures</Link></dd></div></dl>
+      <div className="bodies-detail-copy"><h2>What it does</h2><p>{senateRole.lead}</p><ul className="svc-list">{senateRole.functions.map(item => <li key={item}>{item}</li>)}</ul><p className="bodies-source">The {term} Senate has {strength} voting members: the President, the General Secretaries, the Senate’s own officers and {senators.length} senators.</p></div>
     </div>
-    <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Who leads the Senate" /><PositionGrid holders={[chair, ...officersIn("senate")]} /></div>
-    <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Senators by batch" description="Select a batch year to see the senators elected from it." /><SenatorList batches={batches} senators={senators} /></div>
+    <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Who leads the Senate" /><SenateOfficers /></div>
+    <Announcements />
+    <div className="bodies-more senate-block" id="senators"><CampusSectionTitle eyebrow="" title="Senators" description="Search by name, or filter by programme and batch year." /><SenatorList batches={batches} senators={senators} /></div>
+    <Committees />
+    <Nominees />
+    <Records />
+    <GoverningDocuments />
+    <p className="bodies-source svc-source">Office holders and senators are from the draft minutes of the Senate’s 1st (Regular) Meeting, {term}. Nominee lists are from the IIT Kanpur Academic Affairs, library and scholarship pages, checked on {longDate(checked)}. Committee membership rules are from the Gymkhana constitution.</p>
   </BodiesShell>;
 }
 

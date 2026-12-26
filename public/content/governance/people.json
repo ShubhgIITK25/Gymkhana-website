@@ -107,72 +107,84 @@
  "batches": [
   {
    "id": "phd-y25",
+   "programmes": ["PhD"],
    "filter": "Y25",
    "label": "PhD Y25",
    "full": "Senator PhD Y25 (including MSc-PhD Y23)"
   },
   {
    "id": "phd-y24",
+   "programmes": ["PhD"],
    "filter": "Y24",
    "label": "PhD Y24",
    "full": "Senator PhD Y24 (including MSc-PhD Y22)"
   },
   {
    "id": "phd-y23",
+   "programmes": ["PhD"],
    "filter": "Y23",
    "label": "PhD Y23 and earlier",
    "full": "Senator PhD Y23 and earlier batches (including MSc-PhD Y21)"
   },
   {
    "id": "msr",
+   "programmes": ["MSR"],
    "filter": "MSR",
    "label": "MSR",
    "full": "Senator MSR"
   },
   {
    "id": "msc-y25",
+   "programmes": ["MSc"],
    "filter": "Y25",
    "label": "MSc Y25",
    "full": "Senator MSc Y25 (including MSc-PhD Y25)"
   },
   {
    "id": "two-year-y25",
+   "programmes": ["MBA / MDes"],
    "filter": "Y25",
    "label": "MBA, MDes and other two-year programmes Y25",
    "full": "Senator MBA, MDes and other two-year programmes Y25"
   },
   {
    "id": "mtech-y25",
+   "programmes": ["M.Tech"],
    "filter": "Y25",
    "label": "M.Tech (2 Year) Y25",
    "full": "Senator M.Tech (2 Year) Y25"
   },
   {
    "id": "mtech-y24",
+   "programmes": ["M.Tech"],
    "filter": "Y24",
    "label": "M.Tech (2 Year) Y24",
    "full": "Senator M.Tech (2 Year) Y24"
   },
   {
    "id": "btbs-y25",
+   "programmes": ["UG (BT/BS)"],
    "filter": "Y25",
    "label": "BT/BS Y25",
    "full": "Senator BT/BS Y25"
   },
   {
    "id": "btbs-y24",
+   "programmes": ["UG (BT/BS)"],
    "filter": "Y24",
    "label": "BT/BS Y24",
    "full": "Senator BT/BS Y24"
   },
   {
    "id": "btbs-y23",
+   "programmes": ["UG (BT/BS)"],
    "filter": "Y23",
    "label": "BT/BS Y23",
    "full": "Senator BT/BS Y23"
   },
   {
    "id": "btbs-y22",
+   "programmes": ["UG (BT/BS)", "M.Tech", "MBA / MDes"],
    "filter": "Y22",
    "label": "BT/BS, Double Major, MT, MS, MBA, MDes Y22",
    "full": "Senator BT/BS-Double Major/MT/MS/MBA/MDes Y22"

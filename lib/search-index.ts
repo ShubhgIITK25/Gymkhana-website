@@ -4,6 +4,7 @@ import governance from "@/content/governance/content.json";
 import initiatives from "@/content/initiatives/content.json";
 import { cells, clubPath, clubs, councils, typeLabels, wingPath } from "@/lib/bodies";
 import { officers, roleLine, senators, term } from "@/lib/office-holders";
+import { committees, nomineeBodies } from "@/lib/senate";
 import { serviceBySlug, serviceSlugs } from "@/lib/services";
 
 export type SearchEntry = { title: string; kind: string; text: string; href: string };
@@ -57,4 +58,6 @@ export const searchIndex: SearchEntry[] = [
   ...fests.items.map(item => ({ title: item.title, kind: "Festival", text: item.description, href: "/fests" })),
   ...officers.map(person => ({ title: person.name, kind: "Office bearer", text: roleLine(person), href: "/office-bearers" })),
   ...senators.map(person => ({ title: person.name, kind: "Senator", text: `Students’ Senate, ${term}`, href: "/senate" })),
+  ...committees.map(item => ({ title: item.name, kind: "Senate committee", text: item.about, href: `/senate#${item.id}` })),
+  ...nomineeBodies.map(body => ({ title: `${body.short}: ${body.name}`, kind: "Academic Senate nominees", text: [body.about, ...body.members.map(member => member.name)].join(" "), href: `/senate#${body.id}` })),
 ];

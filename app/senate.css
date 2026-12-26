@@ -1,0 +1,27 @@
+/* Students’ Senate page. It reuses the shared inner-page styles; only what they lack is here. */
+.senate-block, .senate-list details { scroll-margin-top: 5.5rem; }
+.senate-block > .svc-list { margin-top: 1.5rem; }
+.senate-block > section + section { margin-top: 2.5rem; }
+.senate-block > section > .position-title { margin-bottom: .75rem; }
+.senate-officers .svc-list { margin-top: .25rem; }
+
+/* A panel that opens in place: name, a short note beside it, then the + of .svc-faqs */
+.senate-list summary small { margin-inline-start: auto; color: var(--c-muted); font: 400 var(--font-size-sm)/1.5 var(--sans); white-space: nowrap; }
+.senate-panel { display: grid; gap: 1rem; padding-bottom: 1.5rem; }
+.senate-list .senate-panel p { padding-bottom: 0; }
+.senate-panel a { text-decoration: underline; text-underline-offset: .2em; }
+
+/* Announcements and records: title and details on the left, the file on the right */
+.senate-records { display: grid; margin: 0; padding: 0; list-style: none; }
+.senate-records li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 1.5rem; padding: 1.1rem 0; border-bottom: 1px solid var(--c-line); }
+.senate-records b { display: block; }
+.senate-records span { color: var(--c-muted); }
+.senate-records a { display: inline-flex; align-items: center; gap: .3em; color: var(--c-accent); font-weight: 600; }
+.senate-records a svg { inline-size: 1.15em; block-size: 1.15em; }
+
+@media (max-width: 760px) {
+  .senate-list summary { flex-wrap: wrap; row-gap: .25rem; }
+  .senate-list summary > span { flex: 1 1 calc(100% - 3rem); }
+  .senate-list summary::after { order: 1; }
+  .senate-list summary small { order: 2; margin-inline-start: 0; white-space: normal; }
+}
