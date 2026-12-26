@@ -2,33 +2,41 @@
 
 import { useState } from "react";
 
-type Year = { year: string; label: string; from: string; note?: string; people: readonly { post: string; name: string }[] };
+type Row = { post: string; name: string; email?: string };
+export type ArchiveYear = { year: string; label: string; from: string; note?: string; people: readonly Row[] };
 
 const plain = (text: string) => text.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
 
-/** One year at a time, or a search through all of them by name or post. */
-export function ArchiveTable({ years }: { years: readonly Year[] }) {
+/** Pick a year, or search every year by name, post or email. The years come newest first. */
+export function ArchiveTable({ years }: { years: readonly ArchiveYear[] }) {
   const [year, setYear] = useState(years[0].year);
   const [query, setQuery] = useState("");
   const words = plain(query).split(" ").filter(Boolean);
   const chosen = years.find(item => item.year === year)!;
-  const shown = words.length
-    ? years.flatMap(item => item.people.filter(person => words.every(word => plain(`${person.name} ${person.post} ${item.year}`).includes(word))).map(person => ({ ...person, year: item.year })))
-    : chosen.people.map(person => ({ ...person, year: chosen.year }));
+  const rows = (words.length ? years : [chosen]).flatMap(item => item.people
+    .filter(person => words.every(word => plain(`${person.name} ${person.post} ${person.email ?? ""} ${item.year}`).includes(word)))
+    .map(person => ({ ...person, year: item.year, label: item.label })));
   return <div className="ld-archive">
     <div className="ld-tools">
-      <div><label htmlFor="archive-year">Year</label>
+      <div className="ld-field"><label htmlFor="archive-year">Tenure year</label>
         <select id="archive-year" value={year} onChange={event => { setYear(event.target.value); setQuery(""); }}>{years.map(item => <option key={item.year} value={item.year}>{item.label}</option>)}</select></div>
-      <div><label htmlFor="archive-search">Search all years</label>
-        <input id="archive-search" type="search" value={query} onChange={event => setQuery(event.target.value)} placeholder="Name or post" autoComplete="off" /></div>
+      <div className="ld-field ld-field--search"><label htmlFor="archive-search">Search</label>
+        <span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" /><path d="m16 16 4.5 4.5" /></svg>
+          <input id="archive-search" type="search" value={query} onChange={event => setQuery(event.target.value)} placeholder="Name, post or email" autoComplete="off" /></span></div>
     </div>
-    <p className="ld-count" role="status">{words.length ? `${shown.length} ${shown.length === 1 ? "match" : "matches"} in all years` : `${shown.length} ${shown.length === 1 ? "person" : "people"} on record for ${chosen.year}`}</p>
-    {shown.length > 0
-      ? <table className="ld-table">
-          <thead><tr><th scope="col">Post</th><th scope="col">Name</th><th scope="col">Year</th></tr></thead>
-          <tbody>{shown.map(person => <tr key={`${person.year}-${person.post}-${person.name}`}><td>{person.post}</td><th scope="row">{person.name}</th><td>{person.year}</td></tr>)}</tbody>
-        </table>
-      : <p className="ld-none">Nobody on record matches. Try a shorter word.</p>}
-    {!words.length && <p className="ld-from">Source: {chosen.from}.{chosen.note && ` ${chosen.note}`}</p>}
+    <table className="ld-table">
+      <thead><tr><th scope="col">Portfolio / Post</th><th scope="col">Name</th><th scope="col">Email</th><th scope="col">Tenure</th></tr></thead>
+      <tbody>{rows.map(row => <tr key={`${row.year}-${row.post}-${row.name}`}>
+        <th scope="row">{row.post}</th><td>{row.name}</td>
+        <td>{row.email ? <a href={`mailto:${row.email}`}>{row.email}</a> : <span aria-label="Not on record">–</span>}</td>
+        <td>{row.label}</td>
+      </tr>)}
+      {rows.length === 0 && <tr><td colSpan={4}>Nobody on record matches. Try a shorter word.</td></tr>}</tbody>
+    </table>
+    <div className="ld-foot">
+      <p role="status">{words.length ? `${rows.length} ${rows.length === 1 ? "match" : "matches"} in all years` : `Records from ${years[years.length - 1].year} to the present`}</p>
+      {!words.length && <p>Source: {chosen.from}</p>}
+    </div>
+    {!words.length && chosen.note && <p className="ld-note">{chosen.note}</p>}
   </div>;
 }

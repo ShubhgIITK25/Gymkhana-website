@@ -1,4 +1,4 @@
-/* The Leadership page and the archive of office bearers (components/leadership-page.tsx, archive-table.tsx).
+/* The Leadership page and its archive of office bearers (components/leadership-page.tsx, archive-table.tsx).
    Bands, headings and links are the home page's; the people cards are shared with the council page (snt-about.css). */
 .sa.ld .page .hero { min-height: min(calc(100vh - 160px), 26rem); padding-block: 4rem; background-image: linear-gradient(rgb(0 0 0 / 30%), rgb(0 0 0 / 58%) 36%, rgb(0 0 0 / 58%) 65%, rgb(0 0 0 / 35%)), url("../public/content/images/gallery/campus-library-bridge-wide.webp"); background-position: center 45%; }
 .ld-block { margin-top: var(--space-5); }
@@ -12,29 +12,42 @@
 .section--dark .sa-person--open .sa-person__photo { background: #0b4a32; color: #3f7a62; }
 .section--dark .sa-person--open .sa-person__name { color: #c6ded3; }
 .sa .ld-more { margin: 2rem 0 0 -.6rem; padding: 0; }
-.sa .ld-button, .sa .ld-button:visited { margin-top: 1.5rem; background: var(--color-secondary-evergreen); color: #fff; }
-.sa .ld-button:hover { border-color: var(--color-primary-gold); background: var(--color-primary-gold); color: var(--color-secondary-evergreen); }
 
-/* Archive: pick a year, or search */
-.ld-tools { display: grid; gap: 1.25rem 2rem; padding: 1.5rem; border-top: 3px solid #baa665; background: var(--color-secondary-sand); }
-.ld-tools label { display: block; margin-bottom: .4rem; color: var(--color-secondary-evergreen); font-weight: 600; }
-.ld-tools :is(select, input) { width: 100%; height: 3rem; padding: 0 .9rem; border: 1px solid #7f8a93; border-radius: 4px; background-color: #fff; color: #303434; font: 400 1rem/1.5 var(--font-family-primary); }
-.ld-tools :is(select, input):focus-visible { outline: 2px solid var(--color-primary-usfgreen); outline-offset: 2px; }
-.ld-count { margin: 2rem 0 .75rem; color: #466069; }
-.ld-table { width: 100%; border-collapse: collapse; }
-.ld-table thead th { padding: .75rem 1rem .75rem 0; border-bottom: 3px solid var(--color-primary-usfgreen); color: var(--color-secondary-evergreen); font: 600 1.25rem/1.2 var(--font-family-secondary); text-align: left; text-transform: uppercase; }
-.ld-table :is(tbody th, td) { padding: 1rem 1rem 1rem 0; border-bottom: 1px solid #d9e2dd; text-align: left; vertical-align: baseline; }
-.ld-table tbody th { color: var(--color-secondary-evergreen); font-size: 1.125rem; font-weight: 600; }
-.ld-table :is(th, td):last-child { width: 7rem; padding-right: 0; white-space: nowrap; }
-.ld-from { margin: 1.25rem 0 0; color: #466069; font-size: .875rem; }
-.ld-none { margin: 0; padding: 1.5rem 0; }
-@media (min-width: 640px) { .ld-tools { grid-template-columns: 18rem minmax(0, 1fr); } }
-@media (max-width: 639px) {
+/* Archive: a year to pick, a search, and a framed table */
+.ld-archive__head { display: grid; gap: .5rem 3rem; align-items: end; }
+.ld-archive__head p { max-width: 34rem; margin: 0; color: #466069; font-size: 1.125rem; line-height: 1.5; }
+.ld-tools { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1.25rem 2rem; margin-top: var(--space-5); }
+.ld-field { flex: 1 1 100%; }
+.ld-field label, .ld-table thead th { color: #466069; font: 600 1rem/1.3 var(--font-family-secondary); letter-spacing: var(--letter-spacing-wider); text-transform: uppercase; }
+.ld-field label { display: block; margin-bottom: .5rem; }
+.ld-field :is(select, input) { width: 100%; height: 3.25rem; padding: 0 1rem; border: 1px solid #a9b39f; border-radius: 0; background-color: #f9f9f1; color: #303434; font: 400 1rem/1.5 var(--font-family-primary); }
+.ld-field :is(select, input):focus-visible { outline: 2px solid var(--color-primary-usfgreen); outline-offset: 2px; }
+.ld-field select { appearance: none; padding-right: 2.75rem; background: #f9f9f1 url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="%23005432" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>') right .9rem center / 1.15rem no-repeat; }
+.ld-field--search span { position: relative; display: block; }
+.ld-field--search svg { position: absolute; top: 50%; left: 1rem; width: 1.25rem; height: 1.25rem; translate: 0 -50%; fill: none; stroke: #466069; stroke-width: 1.8; stroke-linecap: round; pointer-events: none; }
+.ld-field--search input { padding-left: 2.9rem; }
+.ld-table { width: 100%; margin-top: 2rem; border: 1px solid #dedec8; border-collapse: collapse; text-align: left; }
+.ld-table :is(th, td) { padding: 1.35rem 1.5rem; vertical-align: baseline; }
+.ld-table thead th { border-bottom: 2px solid var(--color-secondary-evergreen); }
+.ld-table tbody tr + tr { border-top: 1px solid #dedec8; }
+.ld-table tbody th { color: var(--color-secondary-evergreen); font-weight: 600; }
+.ld-table a, .ld-table a:visited { color: var(--color-primary-usfgreen); font-weight: 600; text-decoration: underline 1px; text-underline-offset: .25rem; }
+.ld-table a:hover { text-decoration-thickness: 2px; }
+.ld-table :is(thead th, tbody td):nth-child(4) { text-align: right; white-space: nowrap; }
+.ld-table tbody td:nth-child(4) { color: #466069; }
+.ld-foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .25rem 2rem; margin-top: 1rem; color: #466069; font-size: .875rem; }
+.ld-foot p, .ld-note { margin: 0; }
+.ld-note { max-width: 60rem; margin-top: .35rem; color: #466069; font-size: .875rem; }
+@media (hover: hover) { .ld-table tbody tr:hover { background: #f9f9f1; } }
+@media (min-width: 640px) { .ld-field { flex: 0 1 18rem; } .ld-field--search { flex-basis: 24rem; } }
+@media (min-width: 900px) { .ld-archive__head { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } .ld-archive__head p { justify-self: end; } }
+/* Phones and tablets: each person becomes a block, with the post first */
+@media (max-width: 899px) {
   .ld-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-  .ld-table tbody tr { display: grid; padding: .9rem 0; border-bottom: 1px solid #d9e2dd; }
-  .ld-table :is(tbody th, td) { padding: 0; border: 0; }
-  .ld-table tbody th { order: -1; }
-  .ld-table td:last-child { color: #466069; font-size: .875rem; }
+  .ld-table tbody tr { display: grid; gap: .2rem; padding: 1.1rem 1.25rem; }
+  .ld-table tbody :is(th, td) { padding: 0; text-align: left; overflow-wrap: anywhere; }
+  .ld-table tbody td:has(> span) { display: none; }
+  .ld-table tbody td:nth-child(4) { font-size: .875rem; text-align: left; white-space: normal; }
 }
 
 /* Profile links on the person cards of club, cell and wing pages */

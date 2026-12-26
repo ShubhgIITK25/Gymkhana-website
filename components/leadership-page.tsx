@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArchiveTable } from "@/components/archive-table";
+import { ArchiveTable, type ArchiveYear } from "@/components/archive-table";
 import { People } from "@/components/people-cards";
 import { CouncilScripts } from "@/components/snt-scripts";
 import { OriginalFooter } from "@/components/site-footer";
@@ -30,6 +30,12 @@ function Posts({ holders, lead = false, heading = "h4", unit = true }: { holders
 /** Institute Secretaries, council by council. */
 const secretaries = ["mnc", "gns", "snt", "anc"].flatMap(slug => instituteSecretaries(slug).map(holder => card(holder, holder.post, councilBySlug(slug)!.name)));
 
+/** The archive: Presidents, Chairpersons and General Secretaries, newest year first. This year comes from data/<year>/, the rest from data/archive.json. */
+const archiveYears: ArchiveYear[] = [
+  { year, label: `Current year (${year})`, from: "the Students’ Senate", people: named([president, ...senateOfficers.slice(0, 1), ...["mnc", "gns", "snt", "anc"].flatMap(generalSecretaries)]).map(holder => ({ post: line(holder), name: holder.name, email: holder.email })) },
+  ...archive.years.map(({ year, from, people, ...rest }) => ({ year, label: year, from, people, note: "note" in rest ? rest.note as string : undefined })),
+];
+
 /** The people who lead the Gymkhana this year. All of them are in data/<year>/. */
 export function LeadershipPage() {
   return <>
@@ -41,7 +47,7 @@ export function LeadershipPage() {
         </div></div>
 
         <nav className="sa-jump" aria-label="On this page"><ul className="container" role="list">
-          {[["#executives", "Executives"], ["#institute-secretaries", "Institute Secretaries"], ["#senate", "Senate"], ["#standing-councils", "Standing councils"], ["#presidents-office", "President’s Office"], ["#cells", "Cells"], ["#festivals", "Festivals"]].map(([href, label]) => <li key={href}><a href={href}>{label}</a></li>)}
+          {[["#executives", "Executives"], ["#institute-secretaries", "Institute Secretaries"], ["#senate", "Senate"], ["#standing-councils", "Standing councils"], ["#presidents-office", "President’s Office"], ["#cells", "Cells"], ["#festivals", "Festivals"], ["#archive", "Archive"]].map(([href, label]) => <li key={href}><a href={href}>{label}</a></li>)}
         </ul></nav>
 
         <section className="section section--usfgreen section--dark section--connected-lines-left" id="executives" aria-labelledby="executives-title">
@@ -81,38 +87,13 @@ export function LeadershipPage() {
           </div>
         </section>
 
-        <section className="section section--white" aria-labelledby="past-title">
+        <section className="section section--white" id="archive" aria-labelledby="archive-title">
           <div className="section__inner container">
-            <h2 className="section__heading" id="past-title">Earlier years</h2>
-            <p className="ab-lead">Past Presidents, Chairpersons and General Secretaries, year by year.</p>
-            <Link className="button ld-button" href="/archive">Open the archive</Link>
-          </div>
-        </section>
-      </div>
-      <OriginalFooter />
-    </div>
-    <CouncilScripts />
-  </>;
-}
-
-const years = [
-  { year, label: `Current year (${year})`, from: "the Students’ Senate", people: named([president, ...senateOfficers.slice(0, 1), ...["mnc", "gns", "snt", "anc"].flatMap(generalSecretaries)]).map(holder => ({ post: line(holder), name: holder.name })) },
-  ...archive.years.map(({ year, from, people, ...rest }) => ({ year, label: year, from, people, note: "note" in rest ? rest.note as string : undefined })),
-];
-
-/** Presidents, Chairpersons and General Secretaries of every year on record. The current year comes from data/<year>/, the rest from data/archive.json. */
-export function LeadershipArchive() {
-  return <>
-    <div className="original sa ld ld--archive">
-      <OriginalHeader />
-      <div id="content" className="page" role="main">
-        <div id="hero" className="hero"><div className="hero__content container px-4">
-          <h1 className="hero__heading">Office bearers archive <span className="hero__institution">Presidents, Chairpersons and General Secretaries</span></h1>
-        </div></div>
-        <section className="section section--white" aria-label="Office bearers by year">
-          <div className="section__inner container">
-            <ArchiveTable years={years} />
-            <ul className="link-list link-list--inline chevrons-list chevrons-list_teal ld-more" role="list"><li><Link href="/office-bearers">This year’s leadership</Link></li></ul>
+            <div className="ld-archive__head">
+              <h2 className="section__heading" id="archive-title">Office bearers archive</h2>
+              <p>Records of Presidents, Chairpersons and General Secretaries from {archiveYears[archiveYears.length - 1].year} to the present.</p>
+            </div>
+            <ArchiveTable years={archiveYears} />
           </div>
         </section>
       </div>

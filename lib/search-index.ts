@@ -19,7 +19,7 @@ const pages: SearchEntry[] = [
   page("CoSHA", "/cosha", `The ${governance.cosha.name} looks after matters that concern every hall of residence.`),
   page("President’s Office", "/presidents-office", "The President and the General Secretaries of the councils."),
   page("Leadership and office bearers", "/office-bearers", `The students who lead the Gymkhana in ${term}.`),
-  page("Past office bearers", "/archive", "Archive of earlier Gymkhana leaders."),
+  page("Office bearers archive", "/office-bearers#archive", "Past Presidents, Chairpersons and General Secretaries, year by year."),
   page("Rulebooks", "/constitution", "Constitution, statutes, ordinances, Senate Manual, appendices and forms."),
   page("Gymkhana Constitution", "/constitution/full-text", "The full text of the constitution."),
   page("Statutes of the Institute", "/constitution/statutes", "The full text of the statutes."),
