@@ -34,26 +34,30 @@ function ContestCard({ event, full }: { event: Contest; full: boolean }) {
     // Keep keyboard users on the side that is now showing.
     requestAnimationFrame(() => (next ? back : front).current?.focus({ preventScroll: true }));
   };
+  const words = <>
+    <span className={event.image ? "ih-photo" : "ih-photo ih-photo-open"}>{event.image && <Image src={event.image} alt="" fill sizes="(max-width: 1000px) 26rem, 32vw" style={{ objectPosition: event.focus }} />}</span>
+    <b>{event.name}</b><span className="ih-field">{event.field}</span><span>{event.text}</span>
+  </>;
   return <li id={full ? event.id : undefined} data-flipped={flipped || undefined} style={{ "--pool": event.colour } as CSSProperties} onPointerMove={tilt} onPointerLeave={settle}>
     <div className="ih-tilt">
-      <div className="ih-card">
+      {/* A placeholder has nothing on its back yet, so it does not turn over. */}
+      {!event.about ? <div className="ih-card"><div className="ih-face ih-front ih-open">{words}</div></div> : <div className="ih-card">
         <button ref={front} type="button" className="ih-face ih-front" inert={flipped} onClick={() => flip(true)}>
-          {event.image && <span className="ih-photo"><Image src={event.image} alt="" fill sizes="(max-width: 1000px) 26rem, 32vw" style={{ objectPosition: event.focus }} /></span>}
-          <b>{event.name}</b><span className="ih-field">{event.field}</span><span>{event.text}</span>
+          {words}
           <em>Flip for details<ArrowIcon /></em>
         </button>
         <div className="ih-face ih-back" inert={!flipped}>
           <h3>{event.name}</h3>
           <p>{event.about}</p>
-          <Link href={full ? event.href : `/events/interhall#${event.id}`}>{full ? event.link : `More on ${event.name}`}<ArrowIcon /></Link>
+          {(!full || event.href) && <Link href={full ? event.href : `/events/interhall#${event.id}`}>{full ? event.link : `More on ${event.name}`}<ArrowIcon /></Link>}
           <button ref={back} type="button" onClick={() => flip(false)}>Flip back</button>
         </div>
-      </div>
+      </div>}
     </div>
   </li>;
 }
 
-/** Takneek, Galaxy and Inferno. `full` links to the councils (the Interhall page). */
+/** Takneek, Galaxy, Inferno and the two placeholders. `full` links to the councils (the Interhall page). */
 export function InterhallEvents({ full = false }: { full?: boolean }) {
   return <ul className="ih-events">{data.events.map(event => <ContestCard key={event.id} event={event} full={full} />)}</ul>;
 }

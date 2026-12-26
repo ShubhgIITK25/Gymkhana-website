@@ -14,8 +14,9 @@ const pages = [
 
 export type CampusStat = Stat;
 
-export function CampusShell({ title, description, image, imageAlt, imageFit = "cover", current, stats, cta, children }: {
-  title: string; eyebrow: string; description: string; image: string; imageAlt: string; imageFit?: "cover" | "contain";
+/** `banner` takes the place of the usual photo banner (the Events page has the calendar there). */
+export function CampusShell({ title = "", description = "", image, imageAlt, imageFit = "cover", current, stats, cta, banner, children }: {
+  title?: string; eyebrow?: string; description?: string; image?: string; imageAlt?: string; banner?: React.ReactNode; imageFit?: "cover" | "contain";
   current: string; stats?: CampusStat[]; cta?: { label: string; href: string }; children: React.ReactNode;
 }) {
   const index = pages.findIndex(page => page.href === current);
@@ -24,7 +25,7 @@ export function CampusShell({ title, description, image, imageAlt, imageFit = "c
     <a href="#campus-content" className="skip-link">Skip to content</a>
     <SiteHeader />
     <main id="campus-content" className="campus-main">
-      <PageBanner title={title} description={description} image={image} imageAlt={imageAlt} fit={imageFit} stats={stats} cta={cta} />
+      {banner ?? <PageBanner title={title} description={description} image={image} imageAlt={imageAlt} fit={imageFit} stats={stats} cta={cta} />}
       <div className="campus-body">
         {children}
         <aside className="campus-more" aria-label="Keep exploring">

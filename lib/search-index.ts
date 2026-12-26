@@ -2,6 +2,7 @@ import events from "@/content/events/content.json";
 import fests from "@/content/fests/content.json";
 import governance from "@/content/governance/content.json";
 import initiatives from "@/content/initiatives/content.json";
+import { calendar, datesOf } from "@/lib/calendar";
 import { cells, clubPath, clubs, councils, typeLabels, wingPath } from "@/lib/bodies";
 import { cellHeads, festivalHeads, instituteSecretaries, named, presidentsMembers } from "@/lib/holders";
 import { officers, roleLine, senators, term } from "@/lib/office-holders";
@@ -32,7 +33,8 @@ const pages: SearchEntry[] = [
   page("Independent cells", "/cells", "Welfare, enterprise, journalism, outreach, policy and elections."),
   page("Clubs directory", "/clubs", "Every club, hobby group, society, team and wing."),
   page("Events", "/events", events.description),
-  page("Interhall events", "/events/interhall", "Takneek, Galaxy, Inferno and the pools."),
+  page("Interhall events", "/events/interhall", "Takneek, Galaxy, Inferno, Anweshan, Riwayat and the pools."),
+  page("Events calendar", "/events#calendar", "What the councils and cells have planned, month by month."),
   page("Fests and flagships", "/fests", fests.description),
   page("Initiatives", "/initiatives", initiatives.description),
   page("Freshers’ and student guide", "/guide", "An arrival checklist and what to sort out in your first weeks."),
@@ -58,6 +60,7 @@ export const searchIndex: SearchEntry[] = [
   ...snt.groups.flatMap(group => group.people.map(person => ({ title: person.name, kind: "SnT Council", text: `${person.post}, ${group.name}`, href: `/snt#${group.id}` }))),
   ...serviceSlugs.map(slug => ({ title: serviceBySlug(slug).title, kind: "Service", text: serviceBySlug(slug).description, href: `/services/${slug}` })),
   ...events.items.map(item => ({ title: item.title, kind: "Event", text: item.description, href: "/events" })),
+  ...calendar.events.map(event => ({ title: event.title, kind: "Event", text: `${event.by}, ${datesOf(event)}`, href: `/events#${event.id}` })),
   ...fests.items.map(item => ({ title: item.title, kind: "Festival", text: item.description, href: "/fests" })),
   ...officers.map(person => ({ title: person.name, kind: "Office bearer", text: roleLine(person), href: "/office-bearers" })),
   ...named([...presidentsMembers, ...cellHeads, ...festivalHeads]).map(person => ({ title: person.name, kind: "Office bearer", text: `${person.post}, ${person.unit}`, href: "/office-bearers" })),
