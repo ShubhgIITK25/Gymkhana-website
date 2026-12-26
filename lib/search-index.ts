@@ -6,6 +6,7 @@ import { cells, clubPath, clubs, councils, typeLabels, wingPath } from "@/lib/bo
 import { officers, roleLine, senators, term } from "@/lib/office-holders";
 import { committees, nomineeBodies } from "@/lib/senate";
 import { serviceBySlug, serviceSlugs } from "@/lib/services";
+import { snt } from "@/lib/snt";
 
 export type SearchEntry = { title: string; kind: string; text: string; href: string };
 
@@ -53,6 +54,8 @@ export const searchIndex: SearchEntry[] = [
   ...cells.map(cell => ({ title: cell.name, kind: "Cell", text: cell.description, href: `/cells/${cell.slug}` })),
   ...cells.flatMap(cell => cell.wings.map(wing => ({ title: wing.name, kind: `${cell.short} wing`, text: wing.text, href: wingPath(cell.slug, wing.slug) }))),
   ...clubs.map(club => ({ title: club.name, kind: typeLabels[club.type], text: club.description, href: clubPath(club) })),
+  ...[...snt.executives, snt.advisor, ...snt.coordinators].map(person => ({ title: person.name, kind: "SnT Council", text: person.post, href: "/snt#team" })),
+  ...snt.groups.flatMap(group => group.people.map(person => ({ title: person.name, kind: "SnT Council", text: `${person.post}, ${group.name}`, href: `/snt#${group.id}` }))),
   ...serviceSlugs.map(slug => ({ title: serviceBySlug(slug).title, kind: "Service", text: serviceBySlug(slug).description, href: `/services/${slug}` })),
   ...events.items.map(item => ({ title: item.title, kind: "Event", text: item.description, href: "/events" })),
   ...fests.items.map(item => ({ title: item.title, kind: "Festival", text: item.description, href: "/fests" })),

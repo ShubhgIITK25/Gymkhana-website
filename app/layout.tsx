@@ -15,6 +15,7 @@ import "./interhall.css";
 import "./rules.css";
 import "./services.css";
 import "./senate.css";
+import "./snt-about.css";
 import "./search.css";
 import "./type.css";
 

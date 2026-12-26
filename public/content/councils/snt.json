@@ -1,0 +1,2518 @@
+{
+ "_help": "Everything on the Science and Technology Council page (/snt), from the council’s own document for the 2026-27 website. To change a person, edit the entry; \"photo\" is a 4:5 portrait in public/content/images/snt/people/. Leave out \"photo\", \"email\" or \"links\" and the card adjusts. Do not add personal mobile numbers.",
+ "term": "2026-27",
+ "name": "Science & Technology Council",
+ "motto": "Learn, Innovate and Create.",
+ "established": "2000",
+ "overview": [
+  "The Science and Technology Council of IIT Kanpur is a hub of innovation and creativity, empowering students to explore and excel in cutting-edge technologies. Inspired by the principle that \"Imagination is more important than knowledge,\" the Council gives students a supportive platform where imagination can thrive and talent can be showcased.",
+  "Through its clubs, societies, hobby groups and teams it runs workshops, lectures and competitions across robotics, electronics, software, astronomy, aerospace, finance, design and more, along with activities such as fox hunts and glider rides."
+ ],
+ "mission": "To drive technological advancement and scientific inquiry by offering students opportunities to explore, create and excel in various technological domains, bridging the gap between theoretical knowledge and practical application and nurturing future leaders equipped to tackle global challenges.",
+ "stats": [
+  {
+   "value": "2000",
+   "label": "Year established"
+  },
+  {
+   "value": "19",
+   "label": "Clubs, societies and teams"
+  },
+  {
+   "value": "4,500+",
+   "label": "Students so far"
+  },
+  {
+   "value": "33%",
+   "label": "Women in the council today"
+  }
+ ],
+ "links": [
+  {
+   "label": "Council website",
+   "href": "https://sntiitk.co.in/"
+  },
+  {
+   "label": "Instagram",
+   "href": "https://www.instagram.com/sntiitk"
+  },
+  {
+   "label": "LinkedIn",
+   "href": "https://www.linkedin.com/company/sntiitk/"
+  },
+  {
+   "label": "Facebook",
+   "href": "https://www.facebook.com/sntiitk"
+  },
+  {
+   "label": "GitHub",
+   "href": "https://github.com/Web-Division-IITK"
+  }
+ ],
+ "executives": [
+  {
+   "name": "Shivansh Gupta",
+   "post": "General Secretary, Science and Technology",
+   "email": "shivanshg23@iitk.ac.in",
+   "photo": "/content/images/snt/people/shivansh-gupta.webp",
+   "links": [
+    {
+     "label": "GitHub",
+     "href": "https://github.com/Shivansh-gupta2005"
+    },
+    {
+     "label": "Instagram",
+     "href": "https://www.instagram.com/shivanshgupta406"
+    }
+   ]
+  },
+  {
+   "name": "Anurag Thakur",
+   "post": "Institute Secretary, Technical Affairs",
+   "email": "anuragtha23@iitk.ac.in",
+   "photo": "/content/images/snt/people/anurag-thakur.webp",
+   "links": [
+    {
+     "label": "LinkedIn",
+     "href": "https://www.linkedin.com/in/anurag-thakur-089a4b280"
+    },
+    {
+     "label": "GitHub",
+     "href": "https://github.com/alphaKin12"
+    },
+    {
+     "label": "Instagram",
+     "href": "https://www.instagram.com/anurag_t03/"
+    }
+   ]
+  },
+  {
+   "name": "Vivek Pawar",
+   "post": "Institute Secretary, Teams and Research",
+   "email": "pawarvi23@iitk.ac.in",
+   "photo": "/content/images/snt/people/vivek-pawar.webp",
+   "links": [
+    {
+     "label": "LinkedIn",
+     "href": "https://www.linkedin.com/in/vivek-pawar-iitk"
+    },
+    {
+     "label": "Instagram",
+     "href": "https://www.instagram.com/viwa__pawar"
+    }
+   ]
+  }
+ ],
+ "advisor": {
+  "name": "Abhilash Patel",
+  "post": "Faculty Advisor",
+  "email": "apatel@iitk.ac.in",
+  "photo": "/content/images/snt/people/abhilash-patel.webp"
+ },
+ "coordinators": [
+  {
+   "name": "Shreyansh Rastogi",
+   "post": "Council Coordinator, Web",
+   "email": "shreyanshr24@iitk.ac.in",
+   "photo": "/content/images/snt/people/shreyansh-rastogi.webp",
+   "links": [
+    {
+     "label": "LinkedIn",
+     "href": "https://www.linkedin.com/in/shreyansh-rastogi-b8a60226a"
+    },
+    {
+     "label": "GitHub",
+     "href": "https://github.com/Shreyansh1206"
+    },
+    {
+     "label": "Instagram",
+     "href": "https://www.instagram.com/shreyanshrastogi23"
+    }
+   ]
+  },
+  {
+   "name": "Varun Agrawal",
+   "post": "Council Coordinator, Events and Logistics",
+   "email": "varunagr24@iitk.ac.in",
+   "photo": "/content/images/snt/people/varun-agrawal.webp",
+   "links": [
+    {
+     "label": "LinkedIn",
+     "href": "https://www.linkedin.com/in/varunagrawal007"
+    },
+    {
+     "label": "GitHub",
+     "href": "https://github.com/VarunAgrawal007"
+    },
+    {
+     "label": "Instagram",
+     "href": "https://www.instagram.com/varunagrawal_007"
+    }
+   ]
+  },
+  {
+   "name": "Angel Maheshwari",
+   "post": "Council Coordinator, Design and Outreach",
+   "email": "angelm24@iitk.ac.in",
+   "photo": "/content/images/snt/people/angel-maheshwari.webp",
+   "links": [
+    {
+     "label": "LinkedIn",
+     "href": "https://www.linkedin.com/in/angel-maheshwari/"
+    },
+    {
+     "label": "GitHub",
+     "href": "https://github.com/angelmaheshwari"
+    },
+    {
+     "label": "Instagram",
+     "href": "https://www.instagram.com/angel.maheshwari"
+    }
+   ]
+  },
+  {
+   "name": "Falgun Dadhich",
+   "post": "Council Coordinator, Finance",
+   "email": "falgund24@iitk.ac.in",
+   "photo": "/content/images/snt/people/falgun-dadhich.webp",
+   "links": [
+    {
+     "label": "LinkedIn",
+     "href": "https://www.linkedin.com/in/falgun-dadhich-286a41316/"
+    },
+    {
+     "label": "GitHub",
+     "href": "https://github.com/Falgun-Dadhich07"
+    },
+    {
+     "label": "Instagram",
+     "href": "https://www.instagram.com/falgun_dadhich/"
+    }
+   ]
+  },
+  {
+   "name": "Rachna Sinha",
+   "post": "Council Coordinator, Events and Logistics",
+   "email": "rachnas24@iitk.ac.in",
+   "photo": "/content/images/snt/people/rachna-sinha.webp",
+   "links": [
+    {
+     "label": "LinkedIn",
+     "href": "https://www.linkedin.com/in/rachna-sinha-956b84309"
+    },
+    {
+     "label": "GitHub",
+     "href": "https://github.com/rachna38"
+    },
+    {
+     "label": "Instagram",
+     "href": "https://www.instagram.com/_rachna03"
+    }
+   ]
+  },
+  {
+   "name": "Subhajit Khan",
+   "post": "Council Coordinator, Finance",
+   "email": "subhajitk24@iitk.ac.in",
+   "photo": "/content/images/snt/people/subhajit-khan.webp",
+   "links": [
+    {
+     "label": "LinkedIn",
+     "href": "https://www.linkedin.com/in/subhajit-khan-213163228"
+    },
+    {
+     "label": "GitHub",
+     "href": "https://github.com/Subhasj2315"
+    },
+    {
+     "label": "Instagram",
+     "href": "https://www.instagram.com/subhajit_sj_2315/"
+    }
+   ]
+  },
+  {
+   "name": "Aditi Mishra",
+   "post": "Council Coordinator, Events and Logistics",
+   "email": "aditikm24@iitk.ac.in",
+   "photo": "/content/images/snt/people/aditi-mishra.webp",
+   "links": [
+    {
+     "label": "LinkedIn",
+     "href": "https://www.linkedin.com/in/aditikm24"
+    },
+    {
+     "label": "GitHub",
+     "href": "https://github.com/aditikm24"
+    },
+    {
+     "label": "Instagram",
+     "href": "https://www.instagram.com/aditimishra1645"
+    }
+   ]
+  },
+  {
+   "name": "Parth Dhamija",
+   "post": "Council Coordinator, Makerspace",
+   "email": "parthd24@iitk.ac.in",
+   "photo": "/content/images/snt/people/parth-dhamija.webp",
+   "links": [
+    {
+     "label": "LinkedIn",
+     "href": "https://www.linkedin.com/in/parth-dhamija-099112313/"
+    },
+    {
+     "label": "GitHub",
+     "href": "https://github.com/Fighter-195"
+    },
+    {
+     "label": "Instagram",
+     "href": "https://www.instagram.com/parth._.dhamija"
+    }
+   ]
+  },
+  {
+   "name": "Rushali",
+   "post": "Council Coordinator"
+  }
+ ],
+ "past": [
+  {
+   "term": "2025-26",
+   "people": [
+    {
+     "name": "Tanush Goel",
+     "post": "General Secretary",
+     "photo": "/content/images/snt/people/tanush-goel.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/tanush-goel-a622a5289"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/tanush.goel247"
+      }
+     ]
+    },
+    {
+     "name": "Yuval Bansal",
+     "post": "Institute Secretary, Events and Competitions",
+     "photo": "/content/images/snt/people/yuval-bansal.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/yuval-bansal-01465b212"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/yuval_bansal"
+      }
+     ]
+    },
+    {
+     "name": "Aniket Nandi",
+     "post": "Institute Secretary, Teams and Research",
+     "photo": "/content/images/snt/people/aniket-nandi.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/aniket-nandi-6a9832260"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/attenuator2004"
+      }
+     ]
+    },
+    {
+     "name": "Yash Pratap Singh",
+     "post": "Institute Secretary, Technical Affairs",
+     "photo": "/content/images/snt/people/yash-pratap-singh.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/its-me-yps"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/yps_8181"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "term": "2024-25",
+   "people": [
+    {
+     "name": "Hardik Agrawal",
+     "post": "General Secretary",
+     "photo": "/content/images/snt/people/hardik-agrawal.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/hardikagrwl03/"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/hardik_agrwl_1412/"
+      }
+     ]
+    },
+    {
+     "name": "Om Srivastava",
+     "post": "Institute Secretary, Events and Competitions",
+     "photo": "/content/images/snt/people/om-srivastava.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/om-shrivastava-888725223/"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/omshrivastava36/"
+      }
+     ]
+    },
+    {
+     "name": "Shubh Jain",
+     "post": "Institute Secretary, Teams and Research",
+     "photo": "/content/images/snt/people/shubh-jain.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/shubh-jain007/"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/shubhjain__007/"
+      }
+     ]
+    },
+    {
+     "name": "Ridin Datta",
+     "post": "Institute Secretary, Technical Affairs",
+     "photo": "/content/images/snt/people/ridin-datta.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/ridin-datta-932697226/"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/rhydburgerr/"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "id": "aeromodelling",
+   "name": "Aeromodelling Club",
+   "type": "Club",
+   "since": "2003",
+   "about": "Designs, builds and flies new-concept aircraft, inspired by real-life models, and has set benchmarks at competitions like SAE Aero Design. Recent work includes composite fabrication and VTOL aircraft, and the club is moving towards autonomous flight.",
+   "photo": "/content/images/snt/groups/aeromodelling.webp",
+   "alt": "A yellow and blue model aeroplane on the grass",
+   "logo": "/content/images/snt/logos/aeromodelling.webp",
+   "links": [
+    {
+     "label": "Website",
+     "href": "https://aryanraj4049.github.io/club-website-master-2/"
+    },
+    {
+     "label": "Instagram",
+     "href": "https://www.instagram.com/aero_club_iitk/"
+    },
+    {
+     "label": "LinkedIn",
+     "href": "https://www.linkedin.com/company/aeromodelling-club-iitk/mycompany/"
+    },
+    {
+     "label": "Facebook",
+     "href": "https://www.facebook.com/share/RDuuyfCdWNGK1tPU/?mibextid=qi2Omg"
+    }
+   ],
+   "page": "/snt/clubs/aeromodelling-club",
+   "people": [
+    {
+     "name": "Nishant Sharma",
+     "post": "Coordinator",
+     "email": "nishants24@iitk.ac.in",
+     "photo": "/content/images/snt/people/nishant-sharma.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/nishant-sharma-06a37540b"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/nishant_sharma5206"
+      }
+     ]
+    },
+    {
+     "name": "Ronit Roy",
+     "post": "Coordinator",
+     "email": "ronitr24@iitk.ac.in",
+     "photo": "/content/images/snt/people/ronit-roy.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/ronit-roy-233155313"
+      },
+      {
+       "label": "GitHub",
+       "href": "https://github.com/raeyFoxtrot"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/ronit_24_"
+      }
+     ]
+    },
+    {
+     "name": "Bala Rohit",
+     "post": "Coordinator",
+     "email": "balar24@iitk.ac.in"
+    },
+    {
+     "name": "Jija Mahajan",
+     "post": "Coordinator",
+     "email": "jijam24@iitk.ac.in",
+     "photo": "/content/images/snt/people/jija-mahajan.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/jija-mahajan-459147379"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/jija_mahajan"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "astronomy",
+   "name": "Astronomy Club",
+   "type": "Club",
+   "since": "1975",
+   "about": "A community for everyone curious about the cosmos, with no prior experience needed. Runs night-sky observation, astrophotography, planetarium shows, workshops and lectures, and houses a student-built planetarium (largest in Asia, Asia Book of Records) and an observatory with a 14-inch Celestron EdgeHD telescope. Flagship events: Astroventure and Hyperion.",
+   "photo": "/content/images/snt/groups/astronomy.webp",
+   "alt": "Four students at a telescope at night",
+   "logo": "/content/images/snt/logos/astronomy.webp",
+   "links": [
+    {
+     "label": "Website",
+     "href": "https://astroclubiitk.in/"
+    },
+    {
+     "label": "Instagram",
+     "href": "https://www.instagram.com/astroclub.iitk/"
+    },
+    {
+     "label": "Facebook",
+     "href": "https://www.facebook.com/AstroClubIITK/"
+    }
+   ],
+   "page": "/snt/clubs/astronomy-club",
+   "people": [
+    {
+     "name": "Harpuneet Singh",
+     "post": "Coordinator",
+     "email": "harpuneets24@iitk.ac.in",
+     "photo": "/content/images/snt/people/harpuneet-singh.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/harpuneet-singh-449016314/"
+      },
+      {
+       "label": "GitHub",
+       "href": "https://github.com/Harpuneet-Singh"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/harpuneet.singh06/"
+      }
+     ]
+    },
+    {
+     "name": "Aman Pal",
+     "post": "Coordinator",
+     "email": "amanp24@iitk.ac.in",
+     "photo": "/content/images/snt/people/aman-pal.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/aman-pal-ab829b1a2"
+      },
+      {
+       "label": "GitHub",
+       "href": "https://github.com/amanpal27"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/a_man27_"
+      }
+     ]
+    },
+    {
+     "name": "Mayank Agarwal",
+     "post": "Coordinator",
+     "email": "mayankag24@iitk.ac.in",
+     "photo": "/content/images/snt/people/mayank-agarwal.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/mayank-agarwal-195b71220"
+      },
+      {
+       "label": "GitHub",
+       "href": "https://github.com/KorvoArneid"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/mayooo_207"
+      }
+     ]
+    },
+    {
+     "name": "Mishthi Sharma",
+     "post": "Coordinator",
+     "email": "mishthis24@iitk.ac.in",
+     "photo": "/content/images/snt/people/mishthi-sharma.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/mishthi-sharma-41bb4a312/"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/mishthii.311/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "brain-and-cognitive-science",
+   "name": "Brain and Cognitive Science Club",
+   "type": "Club",
+   "since": "2019",
+   "about": "Explores the meeting point of machine learning and neuroscience: computer vision, NLP, neuroimaging, spiking neural networks and brain-computer interfaces, using its own EEG device and eye tracker. Built a RAG chatbot with UP Police. Flagship event: Neural Net November.",
+   "photo": "/content/images/snt/groups/brain-and-cognitive-science.webp",
+   "alt": "Club members with the Inter IIT Tech Meet 14.0 trophy",
+   "logo": "/content/images/snt/logos/brain-and-cognitive-science.webp",
+   "links": [
+    {
+     "label": "Website",
+     "href": "https://bcs-iitk.tech/"
+    },
+    {
+     "label": "Instagram",
+     "href": "https://www.instagram.com/bcs.iitk/"
+    },
+    {
+     "label": "LinkedIn",
+     "href": "https://www.linkedin.com/in/bcs-iitk-266473301/"
+    }
+   ],
+   "people": [
+    {
+     "name": "Suhani Bansal",
+     "post": "Coordinator",
+     "email": "suhanib24@iitk.ac.in",
+     "photo": "/content/images/snt/people/suhani-bansal.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/suhani-bansal-3b8b39341"
+      },
+      {
+       "label": "GitHub",
+       "href": "https://github.com/suhani2210"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/suhanibansal._/"
+      }
+     ]
+    },
+    {
+     "name": "Archisman Dhar",
+     "post": "Coordinator",
+     "email": "archismand24@iitk.ac.in",
+     "photo": "/content/images/snt/people/archisman-dhar.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/archisman-dhar"
+      },
+      {
+       "label": "GitHub",
+       "href": "https://github.com/archislegend100"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/archislegend100"
+      }
+     ]
+    },
+    {
+     "name": "Dabeet Das",
+     "post": "Coordinator",
+     "email": "dabeetkd24@iitk.ac.in",
+     "photo": "/content/images/snt/people/dabeet-das.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/dabeet-das-a17bb22ba"
+      },
+      {
+       "label": "GitHub",
+       "href": "https://github.com/DabeetDas"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/__dabeet"
+      }
+     ]
+    },
+    {
+     "name": "Vishesh Kumar Singh",
+     "post": "Coordinator",
+     "email": "visheshk24@iitk.ac.in",
+     "photo": "/content/images/snt/people/vishesh-kumar-singh.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/thevishesh16/"
+      },
+      {
+       "label": "GitHub",
+       "href": "https://github.com/vishesh-kumar-singh"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/vishesh_kumar_singh/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "electronics",
+   "name": "Electronics Club",
+   "type": "Club",
+   "since": "1980",
+   "about": "A hub for hands-on learning in electronics and embedded systems: signal processing, embedded systems, IoT, analog and digital electronics, and computer vision. Runs workshops, lectures, hackathons, summer and semester-long projects, and industry projects with startups.",
+   "photo": "/content/images/snt/groups/electronics.webp",
+   "alt": "Club members with a trophy at Inter IIT Tech Meet 14.0",
+   "logo": "/content/images/snt/logos/electronics.webp",
+   "links": [
+    {
+     "label": "Instagram",
+     "href": "https://www.instagram.com/electronicsclub.iitk"
+    },
+    {
+     "label": "LinkedIn",
+     "href": "https://www.linkedin.com/company/electronics-club-iit-kanpur/mycompany/"
+    },
+    {
+     "label": "Facebook",
+     "href": "https://www.facebook.com/electronicsclubiitk/?ref=embed_page"
+    }
+   ],
+   "page": "/snt/clubs/electronics-club",
+   "people": [
+    {
+     "name": "Arushi Kondaskar",
+     "post": "Coordinator",
+     "email": "arushik24@iitk.ac.in",
+     "photo": "/content/images/snt/people/arushi-kondaskar.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/arushi-kondaskar-90971a319/"
+      },
+      {
+       "label": "GitHub",
+       "href": "https://github.com/Arushi1407"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/arushi_kondaskar_14"
+      }
+     ]
+    },
+    {
+     "name": "Aashutosh Kushwaha",
+     "post": "Coordinator",
+     "email": "aashutoshk24@iitk.ac.in",
+     "photo": "/content/images/snt/people/aashutosh-kushwaha.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/aashutosh-kushwaha/"
+      },
+      {
+       "label": "GitHub",
+       "href": "https://github.com/AashutoshKushwaha"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/aashutosh_k21"
+      }
+     ]
+    },
+    {
+     "name": "Sahil Agarwal",
+     "post": "Coordinator",
+     "email": "sahilag24@iitk.ac.in",
+     "photo": "/content/images/snt/people/sahil-agarwal.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/sahil-agarwal-3864a7315"
+      },
+      {
+       "label": "GitHub",
+       "href": "https://github.com/The-Bread-Omelette"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/buri_._buri_._zaemon"
+      }
+     ]
+    },
+    {
+     "name": "Lakshya Gupta",
+     "post": "Coordinator",
+     "email": "lakshyag24@iitk.ac.in",
+     "photo": "/content/images/snt/people/lakshya-gupta.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/lakshya-gupta-71a909190/"
+      },
+      {
+       "label": "GitHub",
+       "href": "https://github.com/lakshyagarg911"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/lakshyag911"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "finance-and-analytics",
+   "name": "Finance and Analytics Club",
+   "type": "Club",
+   "since": "2020",
+   "about": "Promotes financial literacy on campus and works where finance meets analytics, through lectures, workshops, summer projects, certification seminars and guest sessions. Flagship event: Non-Core Weekend (NCW).",
+   "photo": "/content/images/snt/groups/finance-and-analytics.webp",
+   "alt": "Club members in suits holding a large trophy",
+   "logo": "/content/images/snt/logos/finance-and-analytics.webp",
+   "links": [
+    {
+     "label": "Website",
+     "href": "https://fac-web-beige.vercel.app/"
+    },
+    {
+     "label": "Instagram",
+     "href": "https://www.instagram.com/fac.iitk/"
+    },
+    {
+     "label": "LinkedIn",
+     "href": "https://www.linkedin.com/company/finance-and-analytics-club/"
+    },
+    {
+     "label": "Facebook",
+     "href": "https://www.facebook.com/fdgiitkanpur/"
+    }
+   ],
+   "people": [
+    {
+     "name": "Sthit Pragye",
+     "post": "Coordinator",
+     "email": "sthitp24@iitk.ac.in",
+     "photo": "/content/images/snt/people/sthit-pragye.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/sthit-pragye/"
+      },
+      {
+       "label": "GitHub",
+       "href": "https://github.com/sthitpragye"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/sthitpragye/"
+      }
+     ]
+    },
+    {
+     "name": "Archit Rahalkar",
+     "post": "Coordinator",
+     "email": "architsr24@iitk.ac.in",
+     "photo": "/content/images/snt/people/archit-rahalkar.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://in.linkedin.com/in/archit-rahalkar-a59b80312"
+      },
+      {
+       "label": "GitHub",
+       "href": "https://github.com/architsr13"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/archit.rahalkar/"
+      }
+     ]
+    },
+    {
+     "name": "Aarmaan Choudhary",
+     "post": "Coordinator",
+     "email": "aarmaanc24@iitk.ac.in",
+     "photo": "/content/images/snt/people/aarmaan-choudhary.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/aarmaan-c-625558313/"
+      },
+      {
+       "label": "GitHub",
+       "href": "https://github.com/Aarmaan-Choudhary"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/aarmaan1502/"
+      }
+     ]
+    },
+    {
+     "name": "Kritin Khowala",
+     "post": "Coordinator",
+     "email": "kritink24@iitk.ac.in",
+     "photo": "/content/images/snt/people/kritin-khowala.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/kritin-khowala-08359b322"
+      },
+      {
+       "label": "GitHub",
+       "href": "https://github.com/kritin06"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/kritin.khowala/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "game-development",
+   "name": "Game Development Club",
+   "type": "Club",
+   "since": "2020 (club since 2022)",
+   "about": "Brings coders, artists and designers together to build games, through workshops, bootcamps, game jams and collaborative projects, and is now exploring AR and VR. Represents IITK at the Inter IIT Tech Meet.",
+   "photo": "/content/images/snt/groups/game-development.webp",
+   "alt": "Illustration of people building a game around a laptop and a controller",
+   "logo": "/content/images/snt/logos/game-development.webp",
+   "links": [
+    {
+     "label": "Website",
+     "href": "https://linktr.ee/gamedeviitk"
+    },
+    {
+     "label": "Instagram",
+     "href": "https://www.instagram.com/gamedev_iitk/"
+    },
+    {
+     "label": "LinkedIn",
+     "href": "https://www.linkedin.com/company/game-development-club-iitk/"
+    },
+    {
+     "label": "Facebook",
+     "href": "https://www.facebook.com/gamedev.iitk"
+    }
+   ],
+   "people": [
+    {
+     "name": "Anshit Goyal",
+     "post": "Coordinator",
+     "email": "anshitg24@iitk.ac.in",
+     "photo": "/content/images/snt/people/anshit-goyal.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/anshit-goyal-440290312"
+      },
+      {
+       "label": "GitHub",
+       "href": "https://github.com/4nTor"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/sirstupidthe1st"
+      }
+     ]
+    },
+    {
+     "name": "Abhinav Kashyap",
+     "post": "Coordinator",
+     "email": "abhinavk24@iitk.ac.in",
+     "photo": "/content/images/snt/people/abhinav-kashyap.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/abhinav-kashyap-6a861b316/"
+      },
+      {
+       "label": "GitHub",
+       "href": "https://github.com/abhikash08"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/abhikash_08/"
+      }
+     ]
+    },
+    {
+     "name": "Niket Singh",
+     "post": "Coordinator",
+     "email": "niket24@iitk.ac.in",
+     "photo": "/content/images/snt/people/niket-singh.webp",
+     "links": [
+      {
+       "label": "GitHub",
+       "href": "https://github.com/NiketxSingh"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/_niket.singh/"
+      }
+     ]
+    },
+    {
+     "name": "Atharv Pinjare",
+     "post": "Coordinator",
+     "email": "atharvp24@iitk.ac.in",
+     "photo": "/content/images/snt/people/atharv-pinjare.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/atharv-pinjare"
+      },
+      {
+       "label": "GitHub",
+       "href": "https://github.com/AtharvPinjare"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/atharvpinju24"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "programming",
+   "name": "Programming Club",
+   "type": "Club",
+   "since": "2002",
+   "about": "A community of coders, ethical hackers, web developers and machine learning enthusiasts. Runs contests, hackathons, CTFs and lecture series, builds campus apps such as Puppy Love, Student Search and Mail Client, and runs Spring Camp and Summer Camp (close to 800 applicants in 2025).",
+   "photo": "/content/images/snt/groups/programming.webp",
+   "alt": "Three students presenting the International Collegiate Programming Contest",
+   "logo": "/content/images/snt/logos/programming.webp",
+   "links": [
+    {
+     "label": "Website",
+     "href": "https://pclub.in/"
+    },
+    {
+     "label": "Instagram",
+     "href": "https://instagram.com/pclubiitk"
+    },
+    {
+     "label": "LinkedIn",
+     "href": "https://www.linkedin.com/in/pclubiitk"
+    },
+    {
+     "label": "Facebook",
+     "href": "https://facebook.com/groups/pclubiitk"
+    }
+   ],
+   "people": [
+    {
+     "name": "Aditya Sai Vemparala",
+     "post": "Coordinator",
+     "email": "adityasv24@iitk.ac.in",
+     "photo": "/content/images/snt/people/aditya-sai-vemparala.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/aditya-sai-vemparala-10964a31a/"
+      },
+      {
+       "label": "GitHub",
+       "href": "https://github.com/kingpsi15"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/aditya_sv15/"
+      }
+     ]
+    },
+    {
+     "name": "Parth Patil",
+     "post": "Coordinator",
+     "email": "parthnp24@iitk.ac.in",
+     "photo": "/content/images/snt/people/parth-patil.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/parth2412"
+      },
+      {
+       "label": "GitHub",
+       "href": "https://github.com/Parth-2412"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/parth_2412_/"
+      }
+     ]
+    },
+    {
+     "name": "Suvan Arora",
+     "post": "Coordinator",
+     "email": "suvan24@iitk.ac.in",
+     "photo": "/content/images/snt/people/suvan-arora.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/suuvannaroraa"
+      },
+      {
+       "label": "GitHub",
+       "href": "https://github.com/syntaxking-7"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/aroraasuuvan"
+      }
+     ]
+    },
+    {
+     "name": "Ketan Agarwal",
+     "post": "Coordinator",
+     "email": "ketanlal24@iitk.ac.in",
+     "photo": "/content/images/snt/people/ketan-agarwal.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/ketan--agarwal/"
+      },
+      {
+       "label": "GitHub",
+       "href": "https://github.com/Ketan-Agarwal"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/ketan__aggarwal"
+      }
+     ]
+    },
+    {
+     "name": "Ritika Batra",
+     "post": "Coordinator",
+     "email": "ritikab24@iitk.ac.in",
+     "photo": "/content/images/snt/people/ritika-batra.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/ritika-batra-6203a0276/"
+      },
+      {
+       "label": "GitHub",
+       "href": "https://github.com/ritgit24"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/ritikaabatraa_"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "robotics",
+   "name": "Robotics Club",
+   "type": "Club",
+   "since": "2008",
+   "about": "Builds robots, goes to competitions and supports any student's robotics project, bringing mechanical, electrical and software engineering together. Aims to become a top competitive team (target: top 5 at IRC 2027). Room A3, Hall 12.",
+   "photo": "/content/images/snt/groups/robotics.webp",
+   "alt": "Club members with certificates on a basketball court at night",
+   "logo": "/content/images/snt/logos/robotics.webp",
+   "links": [
+    {
+     "label": "Website",
+     "href": "https://roboticsclubiitk.github.io/"
+    },
+    {
+     "label": "Instagram",
+     "href": "https://www.instagram.com/roboticsclub_iitk"
+    },
+    {
+     "label": "LinkedIn",
+     "href": "https://www.linkedin.com/company/robotics-club-iit-kanpur/mycompany/"
+    },
+    {
+     "label": "Facebook",
+     "href": "https://www.facebook.com/roboclubiitkanpur/"
+    }
+   ],
+   "page": "/snt/clubs/robotics-club",
+   "people": [
+    {
+     "name": "Anurag Patil",
+     "post": "Coordinator",
+     "email": "anuragrp24@iitk.ac.in",
+     "photo": "/content/images/snt/people/anurag-patil.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/anurag-rameshgouda-patil-96570b314"
+      },
+      {
+       "label": "GitHub",
+       "href": "https://github.com/AnuragPatil24"
+      }
+     ]
+    },
+    {
+     "name": "Rudraksh Kumawat",
+     "post": "Coordinator",
+     "email": "rudrakshk24@iitk.ac.in",
+     "photo": "/content/images/snt/people/rudraksh-kumawat.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/rudraksh-kumawat-04165431b/"
+      },
+      {
+       "label": "GitHub",
+       "href": "https://github.com/Rudraksh919"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/rudrakshk.919/"
+      }
+     ]
+    },
+    {
+     "name": "Vishnu Sarathy B",
+     "post": "Coordinator",
+     "email": "vishnusb24@iitk.ac.in",
+     "photo": "/content/images/snt/people/vishnu-sarathy-b.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/vishnu-sarathy-071255371/"
+      },
+      {
+       "label": "GitHub",
+       "href": "https://github.com/VishnuSarathy"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/vishnusarathy2006/"
+      }
+     ]
+    },
+    {
+     "name": "Harsh Chandwani",
+     "post": "Coordinator",
+     "email": "charsh24@iitk.ac.in",
+     "photo": "/content/images/snt/people/harsh-chandwani.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/harsh-chandwani-477969223/"
+      },
+      {
+       "label": "GitHub",
+       "href": "https://github.com/HarshC2006"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/harsh_chandwani24/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "consulting-group",
+   "name": "IITK Consulting Group",
+   "type": "Society",
+   "since": "2018",
+   "about": "IIT Kanpur's in-house consulting group, using data science, ML and strategy consulting for non-profits, governments and social organisations, in areas such as healthcare, agriculture, education and energy. Mentored by alumni at McKinsey, Bain and BCG.",
+   "photo": "/content/images/snt/groups/consulting-group.webp",
+   "alt": "Three members with certificates at the BCG office",
+   "logo": "/content/images/snt/logos/consulting-group.webp",
+   "links": [
+    {
+     "label": "Website",
+     "href": "https://iitkconsult.org/"
+    },
+    {
+     "label": "Instagram",
+     "href": "https://www.instagram.com/iitkconsult/"
+    },
+    {
+     "label": "LinkedIn",
+     "href": "https://www.linkedin.com/company/iitkconsult/about/"
+    },
+    {
+     "label": "Facebook",
+     "href": "https://www.facebook.com/iitkcg/"
+    }
+   ],
+   "people": [
+    {
+     "name": "Piyush Verma",
+     "post": "Leader",
+     "email": "piyushv24@iitk.ac.in",
+     "photo": "/content/images/snt/people/piyush-verma.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/piyush-verma-ba6922320"
+      },
+      {
+       "label": "GitHub",
+       "href": "https://github.com/PIYUSH06VERMA"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/verma06piyush/"
+      }
+     ]
+    },
+    {
+     "name": "Anubha Jaiswal",
+     "post": "Leader",
+     "email": "anubhaj24@iitk.ac.in",
+     "photo": "/content/images/snt/people/anubha-jaiswal.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/anubha-jaiswal-ba236028b/"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/anubha_jaiswal06"
+      }
+     ]
+    },
+    {
+     "name": "Mannat Shrivastav",
+     "post": "Leader",
+     "email": "mannats24@iitk.ac.in",
+     "photo": "/content/images/snt/people/mannat-shrivastav.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/manshri-muse-28a343355"
+      },
+      {
+       "label": "GitHub",
+       "href": "https://github.com/Manshri-muse23"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/manshri_muse"
+      }
+     ]
+    },
+    {
+     "name": "Sohan Ravindra Kolhe",
+     "post": "Leader",
+     "email": "sohanr24@iitk.ac.in",
+     "photo": "/content/images/snt/people/sohan-ravindra-kolhe.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/sohan-kolhe-65943b295"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/_kolhesohan"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "scimathsoc",
+   "name": "Science and Maths Society (SciMathSoc)",
+   "type": "Society",
+   "about": "A student-run society uniting science and mathematics through discussions, competitions and hands-on projects, rooted in the legacy of The Old Science Coffee House. Runs contests, bootcamps and talks such as Integral Cup, Auctiver, Escape Room and Pi Day.",
+   "photo": "/content/images/snt/groups/scimathsoc.webp",
+   "alt": "Illustration of flasks and instruments bursting out of a wooden chest",
+   "logo": "/content/images/snt/logos/scimathsoc.webp",
+   "links": [
+    {
+     "label": "Website",
+     "href": "https://scimathsoc.pages.dev/"
+    }
+   ],
+   "people": [
+    {
+     "name": "Kshitij Jain",
+     "post": "Leader",
+     "email": "jkshitij24@iitk.ac.in",
+     "photo": "/content/images/snt/people/kshitij-jain.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/kshitij-jain-5028ba313/"
+      },
+      {
+       "label": "GitHub",
+       "href": "https://github.com/ks1104"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/kj_4611/"
+      }
+     ]
+    },
+    {
+     "name": "Aarya Bhatt",
+     "post": "Leader",
+     "email": "aaryajb24@iitk.ac.in",
+     "photo": "/content/images/snt/people/aarya-bhatt.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/aarya-bhatt-01666b356"
+      },
+      {
+       "label": "GitHub",
+       "href": "https://github.com/vbm375"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/aaryajb375"
+      }
+     ]
+    },
+    {
+     "name": "Saransh Saluja",
+     "post": "Leader",
+     "email": "saranshs24@iitk.ac.in",
+     "photo": "/content/images/snt/people/saransh-saluja.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/saransh-saluja-367571335"
+      },
+      {
+       "label": "GitHub",
+       "href": "https://github.com/strugglingUG"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/saransh0606"
+      }
+     ]
+    },
+    {
+     "name": "Vinayak Chandra Srivastava",
+     "post": "Leader",
+     "email": "vinayakc24@iitk.ac.in",
+     "photo": "/content/images/snt/people/vinayak-chandra-srivastava.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/vinayak-chandra-srivastava/"
+      },
+      {
+       "label": "GitHub",
+       "href": "https://github.com/vinayakc24"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/vinayaksrivastavaa/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "descon",
+   "name": "Design and Construction Society (DesCon)",
+   "type": "Society",
+   "since": "2015 (hobby group), society since 2019",
+   "about": "Explores emerging technologies in design and construction: 3D modelling, structural simulation, VR environments and new construction methods such as 3D-printed homes, through hands-on projects and competitions.",
+   "photo": "/content/images/snt/groups/descon.webp",
+   "alt": "Two members with a model truss bridge",
+   "logo": "/content/images/snt/logos/descon.webp",
+   "links": [
+    {
+     "label": "Website",
+     "href": "https://desconiitk.web.app/"
+    }
+   ],
+   "people": [
+    {
+     "name": "Jayendra Singh",
+     "post": "Leader",
+     "email": "jayendras24@iitk.ac.in",
+     "photo": "/content/images/snt/people/jayendra-singh.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/jayendra-singh-51b001322/"
+      },
+      {
+       "label": "GitHub",
+       "href": "https://github.com/jayendrasin"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/the_majestic_jatin_27/"
+      }
+     ]
+    },
+    {
+     "name": "Pampana Sashank",
+     "post": "Leader",
+     "email": "sashankp24@iitk.ac.in",
+     "photo": "/content/images/snt/people/pampana-sashank.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/pampana-sashank-0a8844365"
+      },
+      {
+       "label": "GitHub",
+       "href": "https://github.com/sashankp24"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/sashankp_06"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bis",
+   "name": "Bureau of Indian Standards (BIS) Student Chapter",
+   "type": "Hobby Group",
+   "about": "Promotes awareness of standardisation, quality, safety and industrial best practice, linking academic learning with real-world standards through workshops, competitions, expert talks, exposure visits and BIS internships.",
+   "photo": "/content/images/snt/groups/bis.webp",
+   "alt": "Illustration of standards and quality symbols",
+   "logo": "/content/images/snt/logos/bis.webp",
+   "people": [
+    {
+     "name": "Chaitanya Vishnoi",
+     "post": "Overall Coordinator",
+     "email": "chaitanyav23@iitk.ac.in",
+     "photo": "/content/images/snt/people/chaitanya-vishnoi.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/chaitanya-vishnoi-0939b3164"
+      },
+      {
+       "label": "GitHub",
+       "href": "https://www.github.com/chaitanyav23"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/aesthetic.acoustic"
+      }
+     ]
+    },
+    {
+     "name": "Pushpender",
+     "post": "Overall Coordinator",
+     "email": "pushpender23@iitk.ac.in",
+     "photo": "/content/images/snt/people/pushpender.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://in.linkedin.com/in/pushpender-371176287"
+      },
+      {
+       "label": "GitHub",
+       "href": "https://github.com/rpyaduvanshi950"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/pushpender.9257/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "speedcubing",
+   "name": "Speedcubing",
+   "type": "Hobby Group",
+   "since": "2010",
+   "about": "A community of puzzle lovers, from first-time solvers to sub-10 cubers. Runs workshops and bootcamps, intra-IITK and WCA-style competitions (including the IIT Kanpur Open), and projects such as Rubibot, a cube-solving robot. Holds a Guinness World Record from Techkriti '13.",
+   "photo": "/content/images/snt/groups/speedcubing.webp",
+   "alt": "Four organisers behind a table of medals and trophies",
+   "logo": "/content/images/snt/logos/speedcubing.webp",
+   "links": [
+    {
+     "label": "Website",
+     "href": "https://speedcubingclubiitk.github.io/"
+    },
+    {
+     "label": "Instagram",
+     "href": "https://www.instagram.com/speedcubingiitk/"
+    }
+   ],
+   "people": [
+    {
+     "name": "Shubham Joshi",
+     "post": "Coordinator",
+     "email": "shubhamj24@iitk.ac.in",
+     "photo": "/content/images/snt/people/shubham-joshi.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/shubham-joshi-4a64b4321"
+      },
+      {
+       "label": "GitHub",
+       "href": "https://github.com/SHUB-1806"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/shubhamj_1806"
+      }
+     ]
+    },
+    {
+     "name": "Jeetendar Meena",
+     "post": "Leader",
+     "email": "jeetendarm24@iitk.ac.in",
+     "photo": "/content/images/snt/people/jeetendar-meena.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/jeetendar-meena-204a11336/"
+      },
+      {
+       "label": "GitHub",
+       "href": "https://github.com/jeetendarm777-hub"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/jeetendar01/"
+      }
+     ]
+    },
+    {
+     "name": "Aditya Krishna",
+     "post": "Leader",
+     "email": "adityas24@gmail.com",
+     "photo": "/content/images/snt/people/aditya-krishna.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/aditya-krishna-7000iitk"
+      },
+      {
+       "label": "GitHub",
+       "href": "https://github.com/assassin-adi"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/adityakrishna_7000/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aerial-robotics",
+   "name": "Team Aerial Robotics (AR IITK)",
+   "type": "Team",
+   "since": "2017",
+   "about": "Builds autonomous UAVs and open-source UAV solutions for real-world problems. Top-10 globally at IMAV 2019 and five consecutive podiums at the Inter IIT Tech Meet.",
+   "photo": "/content/images/snt/groups/aerial-robotics.webp",
+   "alt": "A drone flying in front of campus buildings",
+   "logo": "/content/images/snt/logos/aerial-robotics.webp",
+   "links": [
+    {
+     "label": "Website",
+     "href": "https://www.ariitk.in/"
+    }
+   ],
+   "people": [
+    {
+     "name": "Soumya Jhunjhunwala",
+     "post": "Head",
+     "email": "soumyajh24@iitk.ac.in",
+     "photo": "/content/images/snt/people/soumya-jhunjhunwala.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/soumya-jhunjhunwala-27b48923b/"
+      },
+      {
+       "label": "GitHub",
+       "href": "https://github.com/Soumya-prog-tech"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/__soumya_26__"
+      }
+     ]
+    },
+    {
+     "name": "Mansoju Vivekananda",
+     "post": "Head",
+     "email": "mvivek24@iitk.ac.in",
+     "photo": "/content/images/snt/people/mansoju-vivekananda.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/m-vivekananda-77b922284"
+      },
+      {
+       "label": "GitHub",
+       "href": "https://github.com/CODER-7777"
+      }
+     ]
+    },
+    {
+     "name": "Vaibhav Vishwakarma",
+     "post": "Head",
+     "email": "vaibhavh24@iitk.ac.in",
+     "photo": "/content/images/snt/people/vaibhav-vishwakarma.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/vaibhav-vishwakarma-987b0b322"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/vaibh_av_0507"
+      }
+     ]
+    },
+    {
+     "name": "Sunand Garg",
+     "post": "Head",
+     "email": "sunandg24@iitk.ac.in",
+     "photo": "/content/images/snt/people/sunand-garg.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/sunand-garg-015879323/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "raset",
+   "name": "Team Rocketry and Space Exploration (IITK RaSET)",
+   "type": "Team",
+   "since": "2024",
+   "about": "Builds next-generation sounding rockets, with the goal of launching a student-built rocket into space. Its rocket Prometheus crossed Mach 1.",
+   "photo": "/content/images/snt/groups/raset.webp",
+   "alt": "The rocket Prometheus in front of the campus library",
+   "logo": "/content/images/snt/logos/raset.webp",
+   "people": [
+    {
+     "name": "Aarav Mehta",
+     "post": "Head",
+     "email": "aaravm24@iitk.ac.in",
+     "photo": "/content/images/snt/people/aarav-mehta.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/aarav-mehta-619ab535b"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/aarav.m_1486"
+      }
+     ]
+    },
+    {
+     "name": "Bhavishya Lalwani",
+     "post": "Head",
+     "email": "bhavishyal24@iitk.ac.in",
+     "photo": "/content/images/snt/people/bhavishya-lalwani.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/bhavishya-lalwani-986509377"
+      }
+     ]
+    },
+    {
+     "name": "Chirag Gupta",
+     "post": "Head",
+     "email": "chiragg24@iitk.ac.in",
+     "photo": "/content/images/snt/people/chirag-gupta.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/chirag-gupta-31737931b"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/chirag.iitk"
+      }
+     ]
+    },
+    {
+     "name": "Preet Varu",
+     "post": "Head",
+     "email": "vpreet24@iitk.ac.in",
+     "photo": "/content/images/snt/people/preet-varu.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/preet-varu-b23860325"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/pr33t_.astro/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "motorsports",
+   "name": "Team IITK Motorsports (IITKMS)",
+   "type": "Team",
+   "since": "2010",
+   "about": "\"Design & Build a Race Car\": designs, builds and races formula-style, all-terrain and electric vehicles. Has competed at Formula Student Italy, Formula Bharat, SUPRA and the Mega ATV Championship, and won Formula Bharat 2023 (Class I EV).",
+   "photo": "/content/images/snt/groups/motorsports.webp",
+   "alt": "The team’s all-terrain vehicle racing through dust",
+   "logo": "/content/images/snt/logos/motorsports.webp",
+   "links": [
+    {
+     "label": "Website",
+     "href": "https://iitkms.in/"
+    }
+   ],
+   "people": [
+    {
+     "name": "Adhitya ST",
+     "post": "Team Captain",
+     "email": "adhityast24@iitk.ac.in",
+     "photo": "/content/images/snt/people/adhitya-st.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/adhitya-swamynathan-481809323/"
+      },
+      {
+       "label": "GitHub",
+       "href": "https://github.com/Adhitya009"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/adhi_s9t"
+      }
+     ]
+    },
+    {
+     "name": "Kanhaiya Kumar",
+     "post": "Electrical Head",
+     "email": "krkanhaiyia24@iitk.ac.in",
+     "photo": "/content/images/snt/people/kanhaiya-kumar.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/kanhaiya-kumar0001"
+      },
+      {
+       "label": "GitHub",
+       "href": "https://github.com/kanhaiya3630"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/krkanhaiya24/"
+      }
+     ]
+    },
+    {
+     "name": "Adithya Vishnu",
+     "post": "Manufacturing Head",
+     "email": "adithyav24@iitk.ac.in",
+     "photo": "/content/images/snt/people/adithya-vishnu.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/adithya-vishnu-874737211"
+      },
+      {
+       "label": "GitHub",
+       "href": "https://github.com/Adithya-Vishnu"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/bold_voyage_06"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "humanoid",
+   "name": "Team Humanoid",
+   "type": "Team",
+   "since": "2016",
+   "about": "Builds intelligent, autonomous humanoid robots, working on locomotion, perception, balance and manipulation, and competes at FIRA HuroCup, RoboChallenge and other global events.",
+   "photo": "/content/images/snt/groups/humanoid.webp",
+   "alt": "A humanoid robot standing on a workbench",
+   "logo": "/content/images/snt/logos/humanoid.webp",
+   "links": [
+    {
+     "label": "Website",
+     "href": "https://humanoid-site-23.vercel.app/"
+    }
+   ],
+   "people": [
+    {
+     "name": "Krishna Sharma",
+     "post": "Head",
+     "email": "krishnas24@iitk.ac.in",
+     "photo": "/content/images/snt/people/krishna-sharma.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/krishna-sharma-676767696767676767"
+      },
+      {
+       "label": "GitHub",
+       "href": "https://github.com/KR10x"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/_krsna08"
+      }
+     ]
+    },
+    {
+     "name": "Yash Kumar",
+     "post": "Head",
+     "email": "kyash24@iitk.ac.in",
+     "photo": "/content/images/snt/people/yash-kumar.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/yash-kumar-504649323"
+      },
+      {
+       "label": "GitHub",
+       "href": "https://github.com/yashk1690"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/yashk1690"
+      }
+     ]
+    },
+    {
+     "name": "Tarun Goyal",
+     "post": "Head",
+     "email": "tarung24@iitk.ac.in"
+    }
+   ]
+  },
+  {
+   "id": "era",
+   "name": "Team ERA (Equipe de Robotique Autonome)",
+   "type": "Team",
+   "since": "2018",
+   "about": "Undergraduates working with faculty on autonomous robotics, including multi-robot systems for warehouses and mobility. First Indian team to qualify for RoboCup MSL.",
+   "photo": "/content/images/snt/groups/era.webp",
+   "alt": "Robots playing football on a RoboCup field",
+   "logo": "/content/images/snt/logos/era.webp",
+   "links": [
+    {
+     "label": "Website",
+     "href": "https://era-iitk.github.io/"
+    }
+   ],
+   "people": [
+    {
+     "name": "Aayush Gajeshwar",
+     "post": "Head",
+     "email": "aayushk24@iitk.ac.in",
+     "photo": "/content/images/snt/people/aayush-gajeshwar.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/aayush-gajeshwar-313017331"
+      },
+      {
+       "label": "GitHub",
+       "href": "https://github.com/ag3106"
+      }
+     ]
+    },
+    {
+     "name": "Arnab Datta",
+     "post": "Head",
+     "email": "arnabd24@iitk.ac.in",
+     "photo": "/content/images/snt/people/arnab-datta.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/arnab-datta-136290317"
+      },
+      {
+       "label": "GitHub",
+       "href": "https://github.com/DattaArnab"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/24arnab/"
+      }
+     ]
+    },
+    {
+     "name": "Sushil Krishna K",
+     "post": "Head",
+     "email": "sushilk24@iitk.ac.in",
+     "photo": "/content/images/snt/people/sushil-krishna-k.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/sushil-krishna-8170a2210/"
+      },
+      {
+       "label": "GitHub",
+       "href": "https://github.com/k-sushil78569"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/sushilkkrish"
+      }
+     ]
+    },
+    {
+     "name": "Pranesh S",
+     "post": "Head",
+     "email": "pranesh24@iitk.ac.in",
+     "photo": "/content/images/snt/people/pranesh-s.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/pranesh-s-yes"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/01pranesh/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "auv",
+   "name": "Team AUV-IITK",
+   "type": "Team",
+   "since": "2014",
+   "about": "Researches marine robotics and has built three autonomous underwater vehicles (Varun, Anahita and ATAL) that navigate, localise acoustically and use computer vision. Over 40 members across Software, Electrical, Mechanical and Business.",
+   "photo": "/content/images/snt/groups/auv.webp",
+   "alt": "Teams beside the pool at the Singapore AUV Challenge",
+   "logo": "/content/images/snt/logos/auv.webp",
+   "links": [
+    {
+     "label": "Website",
+     "href": "https://auviitk.com/"
+    }
+   ],
+   "people": [
+    {
+     "name": "Ayush Muttepawar",
+     "post": "Head",
+     "email": "ayushmg24@iitk.ac.in",
+     "photo": "/content/images/snt/people/ayush-muttepawar.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/ayush-muttepawar/"
+      },
+      {
+       "label": "GitHub",
+       "href": "https://github.com/ayushm2048"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/ayushm2048/"
+      }
+     ]
+    },
+    {
+     "name": "Arnav Gupta",
+     "post": "Coordinator",
+     "email": "arnavu24@iitk.ac.in",
+     "photo": "/content/images/snt/people/arnav-gupta.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/arnav-gupta-b0b3b7323/"
+      },
+      {
+       "label": "GitHub",
+       "href": "https://github.com/Arnav526"
+      },
+      {
+       "label": "Instagram",
+       "href": "https://www.instagram.com/arnavgupta605/"
+      }
+     ]
+    },
+    {
+     "name": "Harikrishna S",
+     "post": "Team Head",
+     "email": "harikrish24@iitk.ac.in",
+     "photo": "/content/images/snt/people/harikrishna-s.webp",
+     "links": [
+      {
+       "label": "LinkedIn",
+       "href": "https://www.linkedin.com/in/harikrishna-s-11356a3b4"
+      },
+      {
+       "label": "GitHub",
+       "href": "https://github.com/harikrishna240424"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "initiatives": [
+  {
+   "title": "Open Source Conference (OOSC)",
+   "text": "Opportunity Open Source Conference, an annual event at IIT Kanpur celebrating and advancing the open-source movement. OOSC 2025 had participants from over 50 institutes across India, 51 invited speakers from different countries, and a networking dinner for speakers and participants."
+  },
+  {
+   "title": "SnT Summer Projects",
+   "text": "Summer projects offered by all clubs, societies and hobby groups to first-year students. In 2025, 50+ projects with 600+ students were completed over 8 to 10 weeks, partly offline. Programming Club's Summer Camp alone had close to 800 applicants in 2025, and BCS projects get 350+ applicants."
+  },
+  {
+   "title": "Winter Camps & Winter Projects",
+   "text": "December camps and projects run by the groups: Aeromodelling Club and Electronics Club winter camps, DesCon and SciMathSoc winter projects, Astronomy Club winter camp and project."
+  },
+  {
+   "title": "Spring Camp (Programming Club)",
+   "text": "Introduces freshers to web development, competitive programming, cybersecurity, computer systems, machine learning and Web 3.0."
+  },
+  {
+   "title": "Campus apps (Programming Club)",
+   "text": "Apps built for the campus community, such as Puppy Love (Valentine's week), Student Search, Mail Client and the Linux Install Fest."
+  }
+ ],
+ "flagships": [
+  {
+   "title": "Neural Net November",
+   "by": "Brain and Cognitive Science Club",
+   "when": "First week of November",
+   "text": "Annual 3-day celebration of ML and neuroscience, with invited talks by researchers and industry experts, workshops and hackathons, and freshers' amateur projects."
+  },
+  {
+   "title": "Non-Core Weekend (NCW)",
+   "by": "Finance and Analytics Club",
+   "when": "April",
+   "text": "Flagship event bringing together strategists, analytics companies and speakers, with networking and competitions."
+  },
+  {
+   "title": "Astroventure",
+   "by": "Astronomy Club",
+   "when": "March",
+   "text": "Annual flagship astronomy festival with participation from across the country."
+  },
+  {
+   "title": "Hyperion",
+   "by": "Astronomy Club",
+   "when": "January (online)",
+   "text": "Annual flagship event of the Astronomy Club."
+  },
+  {
+   "title": "IIT Kanpur Cube Open",
+   "by": "Speedcubing",
+   "when": "First week of January",
+   "text": "WCA-recognised international speedcubing competition held with Techkriti, where cubers earn official rankings."
+  }
+ ],
+ "takneek": {
+  "text": "Takneek is the annual inter-hall technical competition of the SnT Council and one of the three events that make up the General Championship (GC). Halls, grouped into five pools (Aryans, Nawabs, Kshatriyas, Peshwas and Shauryas), compete on problem statements set by the clubs. It introduces freshers to every SnT domain, builds hall spirit and links seniors with juniors. Events are beginner-friendly, and the contention portal for Zenith and On-Spot problem statements follows the Inter IIT format. Takneek ends with SnT Code, an overnight problem-solving night (8 PM to 6 AM) with results at 7 AM.",
+  "standings": [
+   {
+    "year": "2025",
+    "pools": [
+     "Nawabs",
+     "Aryans",
+     "Kshatriyas",
+     "Peshwas",
+     "Shauryas"
+    ]
+   },
+   {
+    "year": "2024",
+    "pools": [
+     "Nawabs",
+     "Peshwas",
+     "Kshatriyas",
+     "Aryans",
+     "Shauryas"
+    ]
+   },
+   {
+    "year": "2023",
+    "pools": [
+     "Aryans",
+     "Peshwas",
+     "Nawabs",
+     "Kshatriyas",
+     "Shauryas"
+    ]
+   }
+  ]
+ },
+ "interIit": [
+  {
+   "edition": "15.0",
+   "year": "2026",
+   "place": "1st"
+  },
+  {
+   "edition": "14.0",
+   "year": "2025",
+   "place": "2nd"
+  },
+  {
+   "edition": "13.0",
+   "year": "2024",
+   "place": "6th"
+  },
+  {
+   "edition": "12.0",
+   "year": "",
+   "place": "5th"
+  },
+  {
+   "edition": "11.0",
+   "year": "2022",
+   "place": "3rd"
+  },
+  {
+   "edition": "10.0",
+   "year": "",
+   "place": "2nd"
+  },
+  {
+   "edition": "9.0",
+   "year": "",
+   "place": "1st"
+  },
+  {
+   "edition": "8.0",
+   "year": "2019",
+   "place": "3rd"
+  }
+ ],
+ "medals14": {
+  "gold": 2,
+  "silver": 1,
+  "bronze": 4
+ },
+ "medals": {
+  "gold": [
+   "IMC Trading",
+   "Rime",
+   "xTerra (Mid Prep)",
+   "Saptang Labs",
+   "StemVibe"
+  ],
+  "silver": [
+   "Ethereum"
+  ],
+  "points": "3150.26"
+ },
+ "achievements": [
+  {
+   "who": "Team Aerial Robotics",
+   "text": "ICUAS 2025 global winner; top-10 globally at IMAV 2019; ₹2.5 lakh award at Robofest 5.0 (2025); top 6 globally in round 1 of ICUAS '26."
+  },
+  {
+   "who": "Team ERA",
+   "text": "First Indian team to qualify for RoboCup MSL (2024 Ambition Challenge, 2025 Main Challenge, 2026 Seoul); DJI RoboMaster AI Challenge 2022 podium; 3rd at DJI RoboMaster 2019."
+  },
+  {
+   "who": "IITK RaSET",
+   "text": "World Rank 2 at Teknofest Rocketry 2025 CDR (₹2 lakh prize); rocket Prometheus crossed Mach 1."
+  },
+  {
+   "who": "Team IITK Motorsports",
+   "text": "1st overall, Formula Bharat 2023 (Class I EV); 5th in EV category at SUPRA SAE 2025 with 1st in the Cost Event."
+  },
+  {
+   "who": "Team AUV-IITK",
+   "text": "Runners-up at NIOT-SAVe (2016, 2017, 2019); qualified for SAUVC 2025 (Singapore) among 400 participants; only Indian team to publish at the IEEE OES AUV Symposium 2018."
+  },
+  {
+   "who": "Team Humanoid",
+   "text": "Only Indian team to qualify for FIRA HuroCup 2024; 8th at FIRA HuroCup 2019."
+  },
+  {
+   "who": "Programming Club",
+   "text": "niteCTF India Rank 1 (World Rank 8); CSAW CTF Finals India Rank 4; CredTech Hackathon Rank 1."
+  },
+  {
+   "who": "Electronics Club",
+   "text": "Top team in Asia, CSAW AI Hardware 2025; 8th globally at SP Grand Challenge Cup 2026."
+  },
+  {
+   "who": "Game Development Club",
+   "text": "1st place and ₹50,000 at Rendezvous 2025 (IIT Delhi Dev Club x Krafton)."
+  },
+  {
+   "who": "Finance and Analytics Club",
+   "text": "Only undergraduate team invited to the NIBC 2024 finals in Canada."
+  },
+  {
+   "who": "IITK Consulting Group",
+   "text": "Facilitated WHO suggestions affecting 1.77 billion people; raised over $1 million for startups."
+  },
+  {
+   "who": "Speedcubing",
+   "text": "Guinness World Record at Techkriti '13 (1,884 people solving a 3x3x3 in one hour); organised India's first WCA competition (Indian Open)."
+  },
+  {
+   "who": "Astronomy Club",
+   "text": "Largest student-made planetarium in Asia (Asia Book of Records)."
+  },
+  {
+   "who": "Aeromodelling Club",
+   "text": "1st at Boeing's National Aeromodelling Competition (North Zone, Techkriti '24)."
+  },
+  {
+   "who": "Robotics Club",
+   "text": "Final stage of IRC 2026; GUJCOST Robofest finalist with ₹50,000 prize."
+  }
+ ],
+ "upcoming": [
+  {
+   "name": "FPC",
+   "by": "Programming Club",
+   "month": "Dec",
+   "when": "Last week of December"
+  },
+  {
+   "name": "Electroverse",
+   "by": "Electronics Club",
+   "month": "Jan",
+   "when": "Runs until January"
+  },
+  {
+   "name": "IIT Kanpur Cube Open",
+   "by": "Speedcubing",
+   "month": "Jan",
+   "when": "First week of January"
+  },
+  {
+   "name": "FML",
+   "by": "Programming Club",
+   "month": "Jan",
+   "day": "9"
+  },
+  {
+   "name": "Freshers' CTF",
+   "by": "Programming Club",
+   "month": "Jan",
+   "when": "Second week of January"
+  },
+  {
+   "name": "Hyperion",
+   "by": "Astronomy Club",
+   "month": "Jan",
+   "when": "First half of January"
+  },
+  {
+   "name": "Quantile Spark",
+   "by": "Programming Club",
+   "month": "Jan",
+   "day": "17"
+  },
+  {
+   "name": "Model Mania",
+   "by": "DesCon",
+   "month": "Jan",
+   "day": "18"
+  },
+  {
+   "name": "Auctiver (Bid for the Best), Round 1",
+   "by": "SciMathSoc",
+   "month": "Jan",
+   "day": "20–21"
+  },
+  {
+   "name": "Spring Camp",
+   "by": "Programming Club",
+   "month": "Jan",
+   "day": "21",
+   "when": "From 21 January"
+  },
+  {
+   "name": "Sky Strike",
+   "by": "Aeromodelling Club",
+   "month": "Jan",
+   "day": "29–31"
+  },
+  {
+   "name": "Auctiver, Rounds 2 & 3",
+   "by": "SciMathSoc",
+   "month": "Jan",
+   "day": "30–31"
+  },
+  {
+   "name": "Electrovista",
+   "by": "Electronics Club",
+   "month": "Jan",
+   "when": "End of January or early February"
+  },
+  {
+   "name": "OverDrive",
+   "by": "Team IITK Motorsports",
+   "month": "Feb",
+   "when": "First week of February"
+  },
+  {
+   "name": "Convolve",
+   "by": "Finance and Analytics Club",
+   "month": "Feb",
+   "when": "First half of February"
+  },
+  {
+   "name": "PuppyLove",
+   "by": "Programming Club",
+   "month": "Feb",
+   "day": "8–14"
+  },
+  {
+   "name": "Quantile Orbit",
+   "by": "Programming Club",
+   "month": "Feb",
+   "day": "14"
+  },
+  {
+   "name": "NeuroVerse",
+   "by": "Brain and Cognitive Science Club",
+   "month": "Mar",
+   "when": "First week of March"
+  },
+  {
+   "name": "Auctiver Finals",
+   "by": "SciMathSoc",
+   "month": "Mar",
+   "day": "6–8"
+  },
+  {
+   "name": "Pi Day",
+   "by": "SciMathSoc",
+   "month": "Mar",
+   "day": "14"
+  },
+  {
+   "name": "Astroventure",
+   "by": "Astronomy Club",
+   "month": "Mar",
+   "when": "First half of March"
+  },
+  {
+   "name": "Quantile Nova",
+   "by": "Programming Club",
+   "month": "Mar",
+   "day": "27–28"
+  },
+  {
+   "name": "SHARN CTF",
+   "by": "Programming Club",
+   "month": "Mar",
+   "when": "End of March"
+  },
+  {
+   "name": "Non-Core Weekend (NCW)",
+   "by": "Finance and Analytics Club",
+   "month": "Apr",
+   "when": "First half of April"
+  }
+ ],
+ "gallery": [
+  {
+   "src": "/content/images/snt/photos/robotics-club.webp",
+   "alt": "Robotics Club members with certificates on a basketball court"
+  },
+  {
+   "src": "/content/images/snt/photos/drone.webp",
+   "alt": "A Team Aerial Robotics drone in flight on campus"
+  },
+  {
+   "src": "/content/images/snt/photos/robots-on-display.webp",
+   "alt": "Student-built robots on display"
+  },
+  {
+   "src": "/content/images/snt/photos/auv.webp",
+   "alt": "Team AUV-IITK’s underwater vehicle beside the pool"
+  },
+  {
+   "src": "/content/images/snt/photos/robot-team.webp",
+   "alt": "A project team with their robots"
+  },
+  {
+   "src": "/content/images/snt/photos/drones-on-display.webp",
+   "alt": "Drones and aircraft on display"
+  },
+  {
+   "src": "/content/images/snt/photos/aeromodelling-team.webp",
+   "alt": "Aeromodelling team with their aircraft"
+  },
+  {
+   "src": "/content/images/snt/photos/aircraft-on-display.webp",
+   "alt": "Visitors around aircraft on display"
+  },
+  {
+   "src": "/content/images/snt/photos/exhibition.webp",
+   "alt": "Students at the Summer Projects exhibition"
+  },
+  {
+   "src": "/content/images/snt/photos/presentation.webp",
+   "alt": "Students giving a presentation"
+  }
+ ]
+}
