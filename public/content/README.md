@@ -90,3 +90,5 @@ Each photo in `gallery/content.json` can also have:
 - **Website or GitHub link:** add or edit the group's line in `bodies/identity.json`, using the same slug. Only add an address you have opened and checked.
 - Slugs are in `bodies/content.json` (the `slug` of each club, and of each cell).
 - Logos belong to the groups that made them.
+
+- Hall Executive Committees: `halls/hec.json` → update the term and each hall’s list of names, roles, email addresses and phone numbers. The hall keys match the IDs in `services/council-of-wardens.json`. Hall descriptions and photographs are currently configured in `lib/halls.ts`.

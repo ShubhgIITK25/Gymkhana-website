@@ -1,0 +1,607 @@
+{
+  "term": "2026–27",
+  "source": "https://docs.google.com/spreadsheets/d/1EfANq2Iqipmjrgsf9ILMg7nuHRfoJXOqX6tmoAM9mJI/edit?gid=0#gid=0",
+  "halls": {
+    "hall-2": [
+      {
+        "name": "Deepak Kumar",
+        "role": "President"
+      },
+      {
+        "name": "Prince Kumar Agarwal",
+        "role": "Mess & Canteen Secretary"
+      },
+      {
+        "name": "Harsh Mehra",
+        "role": "Mess & Canteen Secretary"
+      },
+      {
+        "name": "Surya Prakash Pingali",
+        "role": "Maintenance Secretary"
+      },
+      {
+        "name": "Aditya Raj",
+        "role": "Maintenance Secretary"
+      },
+      {
+        "name": "Siddharth Mahar",
+        "role": "Cultural Secretary"
+      },
+      {
+        "name": "Himanshu Gupta",
+        "role": "Science & Technology Secretary"
+      },
+      {
+        "name": "Sanchit Bhimrao Hamane",
+        "role": "Sports Secretary"
+      },
+      {
+        "name": "Luv Gupta",
+        "role": "Media & Publicity Secretary"
+      },
+      {
+        "name": "Shreeam Modi",
+        "role": "Finance Secretary"
+      },
+      {
+        "name": "Shashwat Singh",
+        "role": "Outreach Secretary"
+      }
+    ],
+    "hall-3": [
+      {
+        "name": "Eklavya Pratap Singh",
+        "role": "President"
+      },
+      {
+        "name": "Aditya Krishna",
+        "role": "Mess Secretary I"
+      },
+      {
+        "name": "Vinay Jangid",
+        "role": "Mess Secretary II"
+      },
+      {
+        "name": "Sarthak Sehgal",
+        "role": "Maintenance Secretary I"
+      },
+      {
+        "name": "Syed Reebal Faakhir Andrabi",
+        "role": "Maintenance Secretary II"
+      },
+      {
+        "name": "Vishvas Patel",
+        "role": "Cultural Secretary"
+      },
+      {
+        "name": "Subhajit Khan",
+        "role": "Science & Technology Secretary"
+      },
+      {
+        "name": "Prabhanshu",
+        "role": "Sports Secretary"
+      },
+      {
+        "name": "Arin Jain",
+        "role": "Media & Publicity Secretary"
+      },
+      {
+        "name": "Priyanshu Joshi",
+        "role": "Common Room Secretary"
+      },
+      {
+        "name": "Rahul Buraniya",
+        "role": "Finance Secretary"
+      }
+    ],
+    "hall-4": [
+      {
+        "name": "Ayushi Ojha",
+        "role": "President",
+        "email": "ayushio23@iitk.ac.in"
+      },
+      {
+        "name": "Nandini Saha",
+        "role": "Mess Secretary",
+        "email": "nandinis25@iitk.ac.in"
+      },
+      {
+        "name": "Sakshee Tembhurkar",
+        "role": "Mess Secretary",
+        "email": "saksheet24@iitk.ac.in"
+      },
+      {
+        "name": "Sudeshna Bakshi",
+        "role": "Maintenance Secretary",
+        "email": "sbakshi25@iitk.ac.in"
+      },
+      {
+        "name": "Sayoojya S Thannickal",
+        "role": "Common Rooms & Accounts Secretary",
+        "email": "sayoojya25@iitk.ac.in"
+      },
+      {
+        "name": "Riyansha Singh",
+        "role": "Canteen & Gardening Secretary",
+        "email": "riyanshas23@iitk.ac.in"
+      },
+      {
+        "name": "Ashlesha Ingole",
+        "role": "Cultural Secretary",
+        "email": "ashleshan24@iitk.ac.in"
+      },
+      {
+        "name": "Anamika",
+        "role": "Cultural Secretary",
+        "email": "anamika24@iitk.ac.in"
+      },
+      {
+        "name": "Pragya",
+        "role": "Games & Sports Secretary",
+        "email": "pragyaagr24@iitk.ac.in"
+      }
+    ],
+    "hall-5": [
+      {
+        "name": "Yash Jangra",
+        "role": "President",
+        "email": "yashn24@iitk.ac.in",
+        "phone": "8168613555"
+      },
+      {
+        "name": "Vatsal Jain",
+        "role": "Mess & Canteen Secretary",
+        "email": "jvatsal24@iitk.ac.in",
+        "phone": "8851261110"
+      },
+      {
+        "name": "Paveet Singh Saluja",
+        "role": "Mess & Canteen Secretary",
+        "email": "paveets24@iitk.ac.in",
+        "phone": "8509656255"
+      },
+      {
+        "name": "Manish Gurjar",
+        "role": "Maintenance Secretary",
+        "email": "manishg24@iitk.ac.in",
+        "phone": "7375828307"
+      },
+      {
+        "name": "Rhythm Soan",
+        "role": "Maintenance Secretary",
+        "email": "rhythm24@iitk.ac.in"
+      },
+      {
+        "name": "Vansh Ajmera",
+        "role": "Cultural Secretary",
+        "email": "vansha24@iitk.ac.in",
+        "phone": "6376101452"
+      },
+      {
+        "name": "Kovid Saksham Lohia",
+        "role": "Sports Secretary",
+        "email": "sakshaml24@iitk.ac.in"
+      },
+      {
+        "name": "Ish Upadhyay",
+        "role": "SnT Secretary",
+        "email": "ishu24@iitk.ac.in",
+        "phone": "9826889113"
+      },
+      {
+        "name": "Vivekananda Kumbhar",
+        "role": "Film & Media Secretary",
+        "email": "viveka24@iitk.ac.in",
+        "phone": "7608882365"
+      },
+      {
+        "name": "Yatharth Iyer",
+        "role": "Accounts Secretary",
+        "email": "yatharth24@iitk.ac.in",
+        "phone": "9917776558"
+      },
+      {
+        "name": "Snehil Chatterjee",
+        "role": "Common Room Secretary",
+        "email": "snehil24@iitk.ac.in"
+      }
+    ],
+    "hall-7": [
+      {
+        "name": "Aditiya Mishra",
+        "role": "President",
+        "email": "aditiyam25@iitk.ac.in",
+        "phone": "9557936852"
+      },
+      {
+        "name": "Abhyudaya Singh",
+        "role": "Mess Secretary (Operations)",
+        "email": "abhyudaya25@iitk.ac.in",
+        "phone": "8543055831"
+      },
+      {
+        "name": "Roshan K Pujahari",
+        "role": "Maintenance Secretary",
+        "email": "rkpujahari25@iitk.ac.in",
+        "phone": "9348719692"
+      },
+      {
+        "name": "Divyanshu Garg",
+        "role": "Sports Secretary",
+        "email": "divyanshug24@iitk.ac.in",
+        "phone": "8528880526"
+      },
+      {
+        "name": "Siddhartha Srivastava",
+        "role": "Cultural Secretary",
+        "email": "ssrivastava@iitk.ac.in",
+        "phone": "7417240260"
+      },
+      {
+        "name": "Ankit Choudhary",
+        "role": "Mess Secretary (Finance)",
+        "email": "ankitch25@iitk.ac.in",
+        "phone": "9650194390"
+      },
+      {
+        "name": "Prabhpreet S Saini",
+        "role": "Mess Secretary (Stores)",
+        "email": "prabhpreet25@iitk.ac.in",
+        "phone": "9876941709"
+      },
+      {
+        "name": "Gautam Dubey",
+        "role": "Garden & Canteen Secretary",
+        "email": "gautamd25@iitk.ac.in",
+        "phone": "6394189412"
+      },
+      {
+        "name": "Papul Sahu",
+        "role": "Guest Room Secretary",
+        "email": "papuls24@iitk.ac.in",
+        "phone": "7894553040"
+      },
+      {
+        "name": "Santosh Kumar",
+        "role": "TV Room Secretary",
+        "email": "santoshkumar25@iitk.ac.in",
+        "phone": "9473308103"
+      }
+    ],
+    "hall-8": [
+      {
+        "name": "Brij Mohan Bharti",
+        "role": "President",
+        "email": "brijmb24@iitk.ac.in",
+        "phone": "8340343935"
+      },
+      {
+        "name": "Ashish Meena",
+        "role": "Account Secretary",
+        "email": "ashishm24@iitk.ac.in",
+        "phone": "9555350563"
+      },
+      {
+        "name": "Nitish Kumar",
+        "role": "Cultural Secretary",
+        "email": "knitish24@iitk.ac.in",
+        "phone": "8084258538"
+      },
+      {
+        "name": "Bhaskar Lal Das",
+        "role": "Computer and TV Secretary",
+        "email": "bhaskard25@iitk.ac.in",
+        "phone": "9470478066"
+      },
+      {
+        "name": "Nila Kantha Mahanta",
+        "role": "Games and Sports Secretary",
+        "email": "nilak24@iitk.ac.in",
+        "phone": "9348089928"
+      },
+      {
+        "name": "Ankan Majumdar",
+        "role": "Mess Secretary",
+        "email": "ankanm23@iitk.ac.in",
+        "phone": "8733852065"
+      },
+      {
+        "name": "Umer Ali",
+        "role": "Maintenance Secretary",
+        "email": "umerali24@iitk.ac.in",
+        "phone": "7051605709"
+      },
+      {
+        "name": "Roman Wani",
+        "role": "Reading Room Secretary",
+        "email": "romanwani24@iitk.ac.in",
+        "phone": "9906939006"
+      },
+      {
+        "name": "A. Shivnag Sharma",
+        "role": "Canteen Secretary",
+        "email": "shivnag22@iitk.ac.in",
+        "phone": "7879551034"
+      },
+      {
+        "name": "Smruti Ranjan Rout",
+        "role": "Gardening Secretary",
+        "email": "smrutir24@iitk.ac.in",
+        "phone": "7008915119"
+      }
+    ],
+    "hall-10": [
+      {
+        "name": "Manveer",
+        "role": "President"
+      },
+      {
+        "name": "Divyam Nehra",
+        "role": "Mess Secretary 1"
+      },
+      {
+        "name": "Arif Khan",
+        "role": "Mess Secretary 2"
+      },
+      {
+        "name": "Harsh Verma",
+        "role": "Maintenance Secretary 1"
+      },
+      {
+        "name": "Harishankar Tiwari",
+        "role": "Maintenance Secretary 2"
+      },
+      {
+        "name": "Shyam Raj",
+        "role": "Accounts Secretary"
+      },
+      {
+        "name": "Rupesh Mishra",
+        "role": "Sports Secretary"
+      },
+      {
+        "name": "Arpan Khanal",
+        "role": "Cultural Secretary"
+      },
+      {
+        "name": "Dinesh Dewasi",
+        "role": "Gardening & Green Initiative Secretary"
+      },
+      {
+        "name": "Akash Kumar",
+        "role": "Reading Room & Digital Outreach Secretary"
+      }
+    ],
+    "hall-11": [
+      {
+        "name": "Rahul Kumar",
+        "role": "President"
+      },
+      {
+        "name": "Adarsh Singh",
+        "role": "Mess Secretary (Menu & Operations)"
+      },
+      {
+        "name": "Sanjay Kamal",
+        "role": "Maintenance Secretary"
+      },
+      {
+        "name": "Ritesh Kumar Singh",
+        "role": "Cultural & Guest Affairs Secretary"
+      },
+      {
+        "name": "Md Fayez Anwar",
+        "role": "Accounts & Common Rooms Secretary"
+      },
+      {
+        "name": "Shubham Kumar",
+        "role": "Sports Secretary"
+      }
+    ],
+    "hall-12": [
+      {
+        "name": "Mudit Srivastava",
+        "role": "President"
+      },
+      {
+        "name": "Utkarsh Aman",
+        "role": "Mess & Canteen Secretary"
+      },
+      {
+        "name": "Dwij Sukhadiya",
+        "role": "Mess & Canteen Secretary"
+      },
+      {
+        "name": "Arnab Patra",
+        "role": "Maintenance Secretary"
+      },
+      {
+        "name": "Ranjan Ojha",
+        "role": "Maintenance Secretary"
+      },
+      {
+        "name": "Chitrank Singh Shekhawat",
+        "role": "Cultural Secretary"
+      },
+      {
+        "name": "Suryans Kumar",
+        "role": "Cultural Secretary"
+      },
+      {
+        "name": "Arpit Gupta",
+        "role": "Sports Secretary"
+      },
+      {
+        "name": "Ankit Kumar Jha",
+        "role": "SnT Secretary"
+      },
+      {
+        "name": "Piyush",
+        "role": "Accounts Secretary"
+      },
+      {
+        "name": "Lakshya Gupta",
+        "role": "Common Room & Reading Room Secretary"
+      },
+      {
+        "name": "Vansh Sejpal",
+        "role": "FMC"
+      },
+      {
+        "name": "Preet Varu",
+        "role": "Webmaster"
+      }
+    ],
+    "hall-14": [
+      {
+        "name": "Anand Diwakar",
+        "role": "President (HEC)",
+        "phone": "8962789804"
+      },
+      {
+        "name": "Neeraj Kumar Mehta",
+        "role": "Accounts Secretary",
+        "phone": "8340572084"
+      },
+      {
+        "name": "Prajjwal Singh",
+        "role": "Cultural Secretary",
+        "phone": "8826237305"
+      },
+      {
+        "name": "Rituraj Uttam",
+        "role": "Maintenance Secretary",
+        "phone": "6387442514"
+      },
+      {
+        "name": "Prabhat Shukla",
+        "role": "Maintenance Secretary",
+        "phone": "6392487456"
+      },
+      {
+        "name": "Pankaj",
+        "role": "Maintenance Secretary",
+        "phone": "7082246856"
+      },
+      {
+        "name": "Yash Pandey",
+        "role": "Mess Secretary",
+        "phone": "6386126089"
+      },
+      {
+        "name": "Anirban Roy",
+        "role": "Mess Secretary",
+        "phone": "9330281423"
+      },
+      {
+        "name": "Amit Singh Thakur",
+        "role": "Sports Secretary",
+        "phone": "9301119594"
+      }
+    ],
+    "girls-hall-1-gh1": [
+      {
+        "name": "Samiksha Shubhadarshinee",
+        "role": "President",
+        "email": "samiksha24@iitk.ac.in"
+      },
+      {
+        "name": "Rajasee Mukherjee",
+        "role": "Accounts Secretary",
+        "email": "rajaseem24@iitk.ac.in"
+      },
+      {
+        "name": "Raima Ghatak",
+        "role": "Canteen Secretary",
+        "email": "raimag24@iitk.ac.in"
+      },
+      {
+        "name": "Simran Chauhan",
+        "role": "Canteen Secretary",
+        "email": "simranc24@iitk.ac.in"
+      },
+      {
+        "name": "Dishani",
+        "role": "Games and Sports Secretary",
+        "email": "dishani20@iitk.ac.in"
+      },
+      {
+        "name": "Somya Mishra",
+        "role": "Gardening and Common Area Management Secretary",
+        "email": "somyam23@iitk.ac.in"
+      },
+      {
+        "name": "Diya Lahiri",
+        "role": "Mess Secretary",
+        "email": "diyal24@iitk.ac.in"
+      },
+      {
+        "name": "Vaijayanti Burman",
+        "role": "Maintenance, Sanitation and Waste Management Secretary",
+        "email": "vburman24@iitk.ac.in"
+      },
+      {
+        "name": "Sucharita Sen",
+        "role": "Mess Account & Purchase Secretary",
+        "email": "sucharitas23@iitk.ac.in"
+      },
+      {
+        "name": "Lisa Naik",
+        "role": "Mess Store and Supply Secretary",
+        "email": "lisanaik24@iitk.ac.in"
+      },
+      {
+        "name": "Arham Kaiyoom",
+        "role": "Civil Maintenance Secretary",
+        "email": "arhamk24@iitk.ac.in"
+      },
+      {
+        "name": "Yashoyini Sen",
+        "role": "Reading Room and Guest Room Secretary",
+        "email": "yashoyinis24@iitk.ac.in"
+      }
+    ],
+    "hall-6-and-gh-tower": [
+      {
+        "name": "Kanak Sharma",
+        "role": "President"
+      },
+      {
+        "name": "Jujjuvarapu Deekshasri",
+        "role": "Maintenance Secretary (AB Block)"
+      },
+      {
+        "name": "Aditi Pal",
+        "role": "Maintenance Secretary (CD Block)"
+      },
+      {
+        "name": "Manisha Rathod",
+        "role": "Mess Secretary"
+      },
+      {
+        "name": "Kamana Gupta",
+        "role": "Finance Secretary"
+      },
+      {
+        "name": "Malothu Shrusthi",
+        "role": "Cultural Secretary"
+      },
+      {
+        "name": "Neha Liladhar Bedke",
+        "role": "Media & Publicity Secretary"
+      },
+      {
+        "name": "Meghana Dumpala",
+        "role": "SnT Secretary"
+      },
+      {
+        "name": "Diya Gupta",
+        "role": "Sports Secretary"
+      },
+      {
+        "name": "Khasha Meganakshtra",
+        "role": "Mess Secretary"
+      }
+    ]
+  }
+}
