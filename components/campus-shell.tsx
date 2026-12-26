@@ -1,6 +1,5 @@
 import Link from "next/link";
 import { PageBanner, type Stat } from "@/components/page-banner";
-import { SectionTabs } from "@/components/section-tabs";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { ArrowIcon, CalendarIcon, CompassIcon, HeartIcon, ImageIcon, SparkIcon } from "@/components/icons";
@@ -26,7 +25,6 @@ export function CampusShell({ title, description, image, imageAlt, imageFit = "c
     <SiteHeader />
     <main id="campus-content" className="campus-main">
       <PageBanner title={title} description={description} image={image} imageAlt={imageAlt} fit={imageFit} stats={stats} cta={cta} />
-      <SectionTabs label="Campus life pages" current={current} items={pages.map(({ label, href, Icon }) => ({ label, href, icon: <Icon /> }))} />
       <div className="campus-body">
         {children}
         <aside className="campus-more" aria-label="Keep exploring">

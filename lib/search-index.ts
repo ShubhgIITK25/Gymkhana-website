@@ -62,5 +62,5 @@ export const searchIndex: SearchEntry[] = [
   ...officers.map(person => ({ title: person.name, kind: "Office bearer", text: roleLine(person), href: "/office-bearers" })),
   ...senators.map(person => ({ title: person.name, kind: "Senator", text: `Students’ Senate, ${term}`, href: "/senate" })),
   ...committees.map(item => ({ title: item.name, kind: "Senate committee", text: item.about, href: `/senate#${item.id}` })),
-  ...nomineeBodies.map(body => ({ title: `${body.short}: ${body.name}`, kind: "Academic Senate nominees", text: [body.about, ...body.members.map(member => member.name)].join(" "), href: `/senate#${body.id}` })),
+  ...nomineeBodies.map(body => ({ title: `${body.short}: ${body.name}`, kind: "Academic Senate nominees", text: `Students who sit on the ${body.name}.`, href: `/senate#${body.id}` })),
 ];

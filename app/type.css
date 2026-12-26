@@ -18,7 +18,7 @@
 .campus-main :is(.card-name, .tile-name)[data-long], .campus-main .card-title .card-name { font-size: 1.3rem; }
 
 /* Card and list titles, and people's names, as the initiative cards */
-.campus-main :is(.campus-card h3, .campus-event h3, .campus-tip-grid h3, .campus-steps h3, .campus-checklist summary, .campus-more-grid b, .bodies-card b, .bodies-cells b, .info-people b, .info-name, .info-contacts b, .info-numbers a, .person-card h3, .svc-rows b, .svc-faqs summary, .search-results b) { font: 600 1.25rem/1.5 var(--sans); }
+.campus-main :is(.campus-card h3, .campus-event h3, .campus-tip-grid h3, .campus-steps h3, .campus-checklist summary, .campus-more-grid b, .bodies-card b, .bodies-cells b, .info-people b, .info-name, .info-contacts b, .info-numbers a, .person-card h3, .svc-rows b, .svc-faqs summary, .senate-link, .search-results b) { font: 600 1.25rem/1.5 var(--sans); }
 
 /* Small titles, as the names in the events list */
 .campus-main :is(.info-rows b, .award-list b, .bodies-facts dd, .svc-facts dd, .svc-table tbody th, .rules-list li > span, .campus-support-links b, .campus-note span, .campus-meta b, .cth-fest-date, .deck-controls b, .bodies-group-head span) { font-weight: 600; font-size: 1rem; }
@@ -41,6 +41,9 @@
 .campus-main :is(.campus-meta, .campus-result-count, .campus-search label, .campus-select label, .campus-note small, .campus-source, .campus-stats dt, .campus-lightbox-top, .campus-lightbox-copy > a, .bodies-card small, .bodies-note, .bodies-source, .bodies-facts dt, .info-contacts small, .person-card-note, .senator-group h3 small, .medal-list small, .gslide-label small, .gslider-caption span, .gslider-count, .svc-table thead th, .deck-tip, .card-tags li, .card-return, .tile-cue, .tile-note, .rules-source, .rules-text h2 small, .doc-note, .doc-pre) { font-family: var(--sans); font-size: var(--font-size-sm); letter-spacing: 0; text-transform: none; }
 .campus-main :is(.campus-search label, .campus-select label, .svc-table thead th) { font-weight: 600; }
 .campus-main :is(.senator-group h3 small, .rules-text h2 small) { font-weight: 400; line-height: 1.5; }
+
+/* The opening statement of a page's About panel */
+.campus-main .senate-lead { font: 400 clamp(1.25rem, 1.8vw, 1.5rem)/1.55 var(--sans); }
 
 /* Links that lead on, tabs and filters, as the menu bar */
 .campus-main :is(.campus-tabs a, .campus-filters button, .campus-action, .campus-step-body a, .campus-result-count button, .bodies-cells em, .svc-rows em, .svc-contents a, .cb-item em, .cth-pictures-head a, .tile-go, .card-links a, .ih-face em, .ih-back a, .ih-back button, .campus-empty button, .campus-lightbox button, .campus-lightbox-controls a) { font-family: var(--sans); font-size: 1rem; font-weight: 600; font-style: normal; }

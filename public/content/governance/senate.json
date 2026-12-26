@@ -1,13 +1,24 @@
 {
- "_about": "Students’ Senate page. Committee members, nominees, meeting announcements and records. Office holders are named in people.json and looked up here by id. Never add phone numbers, roll numbers or personal email addresses.",
+ "_about": "Students’ Senate page. Committee members, links to the nominee lists, meeting announcements and records. Office holders are named in people.json and looked up here by id. Never add phone numbers, roll numbers or personal email addresses.",
  "checked": "2026-12-26",
  "role": {
-  "lead": "The Students’ Senate is the central representative, legislative and supervisory body of the students.",
   "functions": [
-   "Serves as the main forum where students express their opinion.",
-   "Stays in touch with the General Body, consults students and takes their feedback.",
-   "Makes the Gymkhana’s central policy.",
-   "Guides and checks the work of the executive wings."
+   {
+    "title": "Student voice",
+    "text": "The main forum where students express their opinion."
+   },
+   {
+    "title": "Consultation",
+    "text": "Stays in touch with the General Body, consults students and takes their feedback."
+   },
+   {
+    "title": "Policy",
+    "text": "Makes the Gymkhana’s central policy."
+   },
+   {
+    "title": "Oversight",
+    "text": "Guides and checks the work of the executive branch."
+   }
   ]
  },
  "officers": [
@@ -16,7 +27,8 @@
    "duties": [
     "Convenes and presides over the Senate’s meetings.",
     "Sees that the Senate’s decisions are carried out.",
-    "Keeps the minutes and circulates the agenda."
+    "Represents the Senate at all forums of the Institute.",
+    "Maintains the constitution, its appendices and the Senate’s records."
    ]
   },
   {
@@ -37,10 +49,10 @@
   }
  ],
  "meetingRules": [
-  "The Senate meets at least once a month.",
-  "Members and the General Body get at least 24 hours’ notice of each session.",
-  "The agenda is circulated at least three days in advance.",
-  "Draft minutes are circulated within two weeks and ratified at a later session."
+  "The Senate holds at least four regular sessions each regular semester.",
+  "A call for agenda items usually goes out at least a week before a session.",
+  "The final agenda and its documents are available at least 24 hours before.",
+  "Draft minutes are circulated within a week, then confirmed at a later session."
  ],
  "announcements": [],
  "records": [
@@ -65,20 +77,24 @@
    "seats": [
     {
      "officer": "president",
-     "role": "Chairs the meetings"
+     "role": "Ex-officio Chairperson"
     },
     {
      "officer": "cosha-convener",
      "role": "Convener"
     },
     {
-     "seat": "The Hall President and Mess Secretary of every hall"
+     "officer": "senate-chairperson",
+     "role": "Chairperson, Students’ Senate"
     },
     {
-     "seat": "One representative of the Single Bedroom Apartments (SBRA)"
+     "seat": "The President of each Hall Executive Committee"
     },
     {
-     "seat": "Two senators nominated by the Senate"
+     "seat": "Two nominees of the Students’ Senate"
+    },
+    {
+     "seat": "The President or Convener of SBRA, as a special invitee"
     }
    ]
   },
@@ -86,38 +102,47 @@
    "id": "cofa",
    "kind": "council",
    "short": "CoFA",
-   "name": "Committee of Festival Affairs",
-   "about": "Oversees the day-to-day affairs of Antaragni, Techkriti and Udghosh, with one committee for each festival.",
+   "name": "Council of Festival Affairs",
+   "about": "Supervises Antaragni, Techkriti and Udghosh, with a standing committee for each festival.",
    "seats": [
     {
-     "officer": "gs-mnc",
-     "role": "Chairs CoFA (Antaragni)"
-    },
-    {
-     "officer": "gs-snt",
-     "role": "Chairs CoFA (Techkriti)"
-    },
-    {
-     "officer": "gs-gns",
-     "role": "Chairs CoFA (Udghosh)"
+     "officer": "president",
+     "role": "Ex-officio Chairperson"
     },
     {
      "officer": "senate-chairperson",
-     "role": "Ex-officio member of all three"
-    },
-    {
-     "officer": "president",
-     "role": "Ex-officio member of all three"
+     "role": "Chairperson, Students’ Senate"
     },
     {
      "officer": "senate-finance-convenor",
-     "role": "Ex-officio member of all three"
+     "role": "Finance Convener"
     },
     {
-     "seat": "One Finance Committee member for each festival"
+     "officer": "gs-mnc",
+     "role": "General Secretary, Media & Culture"
     },
     {
-     "seat": "Two members of each Festival Core Team"
+     "officer": "gs-gns",
+     "role": "General Secretary, Games & Sports"
+    },
+    {
+     "officer": "gs-snt",
+     "role": "General Secretary, Science & Technology"
+    },
+    {
+     "seat": "The Convener, CoFA"
+    },
+    {
+     "seat": "The Festival Coordinators of Antaragni, Techkriti and Udghosh"
+    },
+    {
+     "seat": "Three members of the Finance Committee, one for each festival"
+    },
+    {
+     "seat": "Two nominees of the Students’ Senate"
+    },
+    {
+     "seat": "One nominee of the previous year’s Festival Coordinators of each festival"
     }
    ]
   },
@@ -125,29 +150,46 @@
    "id": "ug-sac",
    "kind": "council",
    "short": "UG-SAC",
-   "name": "Undergraduate academic affairs",
-   "about": "Advises and assists the Senate on the undergraduate academic programme.",
-   "note": "The membership below is what the constitution text on this site gives for the Undergraduate Students’ Academic Affairs Committee. It may have changed. The current convener and members are not listed yet.",
+   "name": "Undergraduate Student Affairs Council",
+   "about": "Discusses matters of common interest to all undergraduate students.",
    "seats": [
     {
-     "seat": "The four student members of SUGC"
-    },
-    {
-     "seat": "The student members of each DUGC"
-    },
-    {
-     "seat": "Two undergraduate senators, from the professional years"
-    },
-    {
-     "seat": "Two student members of EPC"
-    },
-    {
      "officer": "president",
-     "role": "Ex-officio member"
+     "role": "Ex-officio Chairperson"
+    },
+    {
+     "seat": "The Convener, UG-SAC"
     },
     {
      "officer": "senate-chairperson",
-     "role": "Ex-officio member"
+     "role": "Chairperson, Students’ Senate"
+    },
+    {
+     "officer": "gs-mnc",
+     "role": "General Secretary, Media & Culture"
+    },
+    {
+     "officer": "gs-gns",
+     "role": "General Secretary, Games & Sports"
+    },
+    {
+     "officer": "gs-snt",
+     "role": "General Secretary, Science & Technology"
+    },
+    {
+     "seat": "The UG Secretary of the Academics and Career Council"
+    },
+    {
+     "seat": "One senator for every 500 students of each UG batch"
+    },
+    {
+     "seat": "The UG nominees to the Academic Senate"
+    },
+    {
+     "seat": "One UG nominee from each standing committee of the Academic Senate"
+    },
+    {
+     "seat": "One UG girl representative or senator"
     }
    ]
   },
@@ -155,47 +197,47 @@
    "id": "pg-sac",
    "kind": "council",
    "short": "PG-SAC",
-   "name": "Postgraduate academic affairs",
-   "about": "Advises and assists the Senate on the postgraduate academic programme.",
-   "note": "Apart from the convener, the membership below is what the constitution text on this site gives for the Postgraduate Students’ Academic Affairs Committee. It may have changed. Current members are not listed yet.",
+   "name": "Postgraduate Student Affairs Council",
+   "about": "Discusses matters of common interest to all postgraduate students.",
    "seats": [
+    {
+     "officer": "president",
+     "role": "Ex-officio Chairperson"
+    },
     {
      "officer": "pgsac-convener",
      "role": "Convener"
     },
     {
-     "seat": "The student members of SPGC"
-    },
-    {
-     "seat": "The student members of each DPGC"
-    },
-    {
-     "seat": "Two postgraduate senators"
-    },
-    {
-     "seat": "Two student members of EPC"
-    },
-    {
-     "officer": "president",
-     "role": "Ex-officio member"
-    },
-    {
      "officer": "senate-chairperson",
-     "role": "Ex-officio member"
-    }
-   ]
-  },
-  {
-   "id": "coca",
-   "kind": "council",
-   "short": "CoCA",
-   "name": "CoCA",
-   "about": "Its convener is listed with the Senate’s office holders for 2026-27.",
-   "note": "Its full name, work and membership are not published here yet.",
-   "seats": [
+     "role": "Chairperson, Students’ Senate"
+    },
     {
-     "officer": "coca-convener",
-     "role": "Convener"
+     "officer": "gs-mnc",
+     "role": "General Secretary, Media & Culture"
+    },
+    {
+     "officer": "gs-gns",
+     "role": "General Secretary, Games & Sports"
+    },
+    {
+     "officer": "gs-snt",
+     "role": "General Secretary, Science & Technology"
+    },
+    {
+     "seat": "The PG Secretary of the Academics and Career Council"
+    },
+    {
+     "seat": "One senator for every 500 students of each PG batch"
+    },
+    {
+     "seat": "All PG nominees to the Academic Senate"
+    },
+    {
+     "seat": "One PG nominee from each standing committee of the Academic Senate"
+    },
+    {
+     "seat": "One PG girl representative or senator"
     }
    ]
   },
@@ -204,14 +246,14 @@
    "kind": "committee",
    "short": "Finance",
    "name": "Finance Committee",
-   "about": "Manages the Gymkhana’s finances and supervises spending by the executive wing.",
+   "about": "Manages the Gymkhana’s finances and supervises spending by the executive branch.",
    "seats": [
     {
      "officer": "senate-finance-convenor",
      "role": "Convener"
     },
     {
-     "seat": "Three non-executive members of the Senate, elected by the Senate"
+     "seat": "Three non-executive members of the General Body, elected by the Senate"
     }
    ]
   },
@@ -227,7 +269,7 @@
      "role": "Ex-officio Convener"
     },
     {
-     "seat": "Three members elected by the Senate from the General Body"
+     "seat": "Three members of the General Body, elected by the Senate"
     }
    ]
   },
@@ -243,7 +285,7 @@
      "role": "Ex-officio Convener"
     },
     {
-     "seat": "Three members elected by the Senate from the General Body"
+     "seat": "Three members of the General Body, elected by the Senate"
     }
    ]
   },
@@ -263,7 +305,7 @@
      "role": "Ex-officio member"
     },
     {
-     "seat": "One member elected by the Senate from the General Body"
+     "seat": "One undergraduate and one postgraduate member of the General Body, elected by the Senate"
     }
    ]
   }
@@ -273,570 +315,126 @@
    "id": "ssac",
    "short": "SSAC",
    "name": "Senate Students’ Affairs Committee",
-   "about": "Student counselling, discipline and hostels.",
-   "seats": "Four students",
-   "year": "",
-   "source": "",
-   "members": []
+   "label": "Spreadsheet",
+   "href": "https://docs.google.com/spreadsheets/d/1A79LYdF8zcxRKilWa0yzdD5PzLNOAGh8UCOLVHK-yZs/preview?gid=0"
   },
   {
    "id": "sugc",
    "short": "SUGC",
    "name": "Senate Under-Graduate Committee",
-   "about": "Courses, admissions, degrees and academic performance for undergraduate programmes.",
-   "seats": "Up to four undergraduates, one from each class (Senate Manual)",
-   "year": "2026-27",
-   "source": "https://www.iitk.ac.in/doaa/data/sugcmember.pdf",
-   "members": [
-    {
-     "name": "Vasundhara Agarwal",
-     "level": "",
-     "dept": "Mechanical Engineering"
-    },
-    {
-     "name": "Aditya Srivastava",
-     "level": "",
-     "dept": "Physics"
-    },
-    {
-     "name": "Moksh Dalal",
-     "level": "",
-     "dept": "Economic Sciences"
-    },
-    {
-     "name": "Krishna Agrawal",
-     "level": "",
-     "dept": "Computer Science and Engineering"
-    },
-    {
-     "name": "Ram Daftari",
-     "level": "",
-     "dept": "Electrical Engineering"
-    }
-   ]
+   "label": "PDF, 2026-27",
+   "href": "https://iitk.ac.in/doaa/data/sugcmember.pdf"
   },
   {
    "id": "spgc",
    "short": "SPGC",
    "name": "Senate Post-Graduate Committee",
-   "about": "Courses, admissions, theses and academic performance for postgraduate programmes.",
-   "seats": "Four students: two PhD and two Masters",
-   "year": "1 October 2026 to 30 September 2027",
-   "source": "https://www.iitk.ac.in/doaa/data/spgcmembers.pdf",
-   "members": [
-    {
-     "name": "Philip Varghese Saju",
-     "level": "",
-     "dept": "Electrical Engineering"
-    },
-    {
-     "name": "Utkarsh Tripathi",
-     "level": "",
-     "dept": "Chemical Engineering"
-    },
-    {
-     "name": "Jatin Nirwan",
-     "level": "",
-     "dept": "Management Sciences"
-    },
-    {
-     "name": "Vishal Dixit",
-     "level": "",
-     "dept": "Management Sciences"
-    }
-   ]
+   "label": "PDF, 2026-27",
+   "href": "https://iitk.ac.in/doaa/data/spgcmembers.pdf"
   },
   {
    "id": "slc",
    "short": "SLC",
    "name": "Senate Library Committee",
-   "about": "Advises the Senate and the Director on library policy.",
-   "seats": "Two students",
-   "year": "2026-27",
-   "source": "https://pkklib.iitk.ac.in/slc",
-   "members": [
-    {
-     "name": "Shaurya Shrivastava",
-     "level": "",
-     "dept": "Chemical Engineering"
-    },
-    {
-     "name": "Utkarsh Tripathi",
-     "level": "",
-     "dept": "Chemical Engineering"
-    }
-   ]
+   "label": "Web page, 2026-27",
+   "href": "https://pkklib.iitk.ac.in/slc"
   },
   {
    "id": "sepc",
    "short": "SEPC",
    "name": "Senate Educational Policy Committee",
-   "about": "Fundamental questions of educational policy, curricula and research.",
-   "seats": "Two students",
-   "year": "",
-   "source": "",
-   "members": []
+   "label": "Spreadsheet",
+   "href": "https://docs.google.com/spreadsheets/d/1A79LYdF8zcxRKilWa0yzdD5PzLNOAGh8UCOLVHK-yZs/preview?gid=0"
   },
   {
    "id": "scdmc",
    "short": "SCDMC",
    "name": "Senate Curriculum Development & Monitoring Committee",
-   "about": "Reviews the content and conduct of courses.",
-   "seats": "Two students",
-   "year": "2022-23",
-   "source": "https://www.iitk.ac.in/scdmc/",
-   "note": "This is the latest list we found. It is from 2022-23, so these are not the current nominees.",
-   "members": [
-    {
-     "name": "Saurabh Borchate",
-     "level": ""
-    },
-    {
-     "name": "Parteek",
-     "level": ""
-    }
-   ]
+   "label": "Spreadsheet",
+   "href": "https://docs.google.com/spreadsheets/d/1A79LYdF8zcxRKilWa0yzdD5PzLNOAGh8UCOLVHK-yZs/preview?gid=0"
   },
   {
    "id": "sspc",
    "short": "SSPC",
    "name": "Senate Scholarships and Prizes Committee",
-   "about": "Policy on scholarships, stipends, medals and prizes.",
-   "seats": "Three students",
-   "year": "2026-27",
-   "source": "https://iitk.ac.in/sspc/sspc-members-2026-27",
-   "members": [
-    {
-     "name": "Anjali Kumari",
-     "level": "UG"
-    },
-    {
-     "name": "Rayeshwar Prakash Anvekar",
-     "level": "UG"
-    },
-    {
-     "name": "Utkarsh Tripathi",
-     "level": "PG"
-    }
-   ]
+   "label": "Web page, 2026-27",
+   "href": "https://www.iitk.ac.in/sspc/sspc-members-2026-27"
   },
   {
    "id": "dugc",
    "short": "DUGC",
    "name": "Departmental Under-Graduate Committees",
-   "about": "Each undergraduate programme has its own committee, with student members.",
-   "seats": "Two or more students in each department",
-   "year": "2026-27",
-   "source": "https://www.iitk.ac.in/doaa/data/dugc_std_dept.pdf",
-   "members": [
-    {
-     "name": "Chaitanya Goel",
-     "dept": "Aerospace Engineering"
-    },
-    {
-     "name": "Pramit Bhattacharjee",
-     "dept": "Aerospace Engineering"
-    },
-    {
-     "name": "Ayushi Mishra",
-     "dept": "Biological Sciences & Bioengineering"
-    },
-    {
-     "name": "A Sankara Narayanan",
-     "dept": "Biological Sciences & Bioengineering"
-    },
-    {
-     "name": "Yuvraj",
-     "dept": "Civil Engineering"
-    },
-    {
-     "name": "Girish Bhojwani",
-     "dept": "Civil Engineering"
-    },
-    {
-     "name": "Bharat Sharma",
-     "dept": "Civil Engineering"
-    },
-    {
-     "name": "Manas Todi",
-     "dept": "Chemical Engineering"
-    },
-    {
-     "name": "Pallav Pratibh",
-     "dept": "Chemical Engineering"
-    },
-    {
-     "name": "Naitik Singhal",
-     "dept": "Chemical Engineering"
-    },
-    {
-     "name": "Ronit Roy",
-     "dept": "Chemistry"
-    },
-    {
-     "name": "Kamana Gupta",
-     "dept": "Chemistry"
-    },
-    {
-     "name": "Brinda Fadadu",
-     "dept": "Computer Science and Engineering"
-    },
-    {
-     "name": "Aman Srivastava",
-     "dept": "Computer Science and Engineering"
-    },
-    {
-     "name": "Archit Rahalkar",
-     "dept": "Economics"
-    },
-    {
-     "name": "Ineni Sree Charan",
-     "dept": "Economics"
-    },
-    {
-     "name": "Adwaaiit Pande",
-     "dept": "Electrical Engineering"
-    },
-    {
-     "name": "Sattyadeep Garg",
-     "dept": "Electrical Engineering"
-    },
-    {
-     "name": "Hrishita Singh",
-     "dept": "Electrical Engineering"
-    },
-    {
-     "name": "Lasya Siri G",
-     "dept": "Earth Sciences"
-    },
-    {
-     "name": "Yuvraj Singh Nirban",
-     "dept": "Earth Sciences"
-    },
-    {
-     "name": "Krishna Agrawal",
-     "dept": "Humanities and Social Sciences"
-    },
-    {
-     "name": "Mahi Mittal",
-     "dept": "Humanities and Social Sciences"
-    },
-    {
-     "name": "Divyansh Shukla",
-     "dept": "Material Science and Engineering"
-    },
-    {
-     "name": "Harshit Dashore",
-     "dept": "Material Science and Engineering"
-    },
-    {
-     "name": "Anubhab Goswami",
-     "dept": "Mathematics and Scientific Computing"
-    },
-    {
-     "name": "Aditya Pratap Singh Baghel",
-     "dept": "Mathematics and Scientific Computing"
-    },
-    {
-     "name": "Shrasti Dwivedi",
-     "dept": "Statistics and Data Science"
-    },
-    {
-     "name": "Krishna Khetre",
-     "dept": "Statistics and Data Science"
-    },
-    {
-     "name": "Aryavart",
-     "dept": "Mechanical Engineering"
-    },
-    {
-     "name": "Namya Mayur Jarag",
-     "dept": "Mechanical Engineering"
-    },
-    {
-     "name": "Satvik Sharma",
-     "dept": "Physics"
-    },
-    {
-     "name": "Raman Vatsal Misra",
-     "dept": "Physics"
-    },
-    {
-     "name": "Jaiveer Deepak Sabharwal",
-     "dept": "DoMS"
-    },
-    {
-     "name": "Ram Daftari",
-     "dept": "DoMS"
-    },
-    {
-     "name": "Aditya Srivastava",
-     "dept": "Intelligent Systems"
-    },
-    {
-     "name": "Sparsh Pradeep Jain",
-     "dept": "Intelligent Systems"
-    },
-    {
-     "name": "Adwaaiit Pande",
-     "dept": "Bachelors of Cybersecurity"
-    },
-    {
-     "name": "Ram Daftari",
-     "dept": "Bachelors of Cybersecurity"
-    }
-   ]
+   "label": "Spreadsheet, 2026-27",
+   "href": "https://docs.google.com/spreadsheets/d/1KANBaOF39xUYjQShUpD2MvSUfzPIFqOFiI5ehMDyuew/preview?gid=0"
   },
   {
    "id": "dpgc",
    "short": "DPGC",
    "name": "Departmental Post-Graduate Committees",
-   "about": "Each department has its own postgraduate committee, with student members.",
-   "seats": "Students from the PhD and Masters programmes of each department",
-   "year": "2026-27",
-   "source": "https://www.iitk.ac.in/doaa/data/dpgc_std_dept.pdf",
-   "members": [
-    {
-     "name": "Tanmay Kansal",
-     "dept": "Aerospace Engineering (AE)",
-     "level": "Masters"
-    },
-    {
-     "name": "Deeksha Yadav",
-     "dept": "Aerospace Engineering (AE)",
-     "level": "PhD"
-    },
-    {
-     "name": "Sarbojit Bhattacharya",
-     "dept": "Biological Sciences & Bioengineering (BSBE)",
-     "level": "Masters"
-    },
-    {
-     "name": "Sharodia Roy",
-     "dept": "Chemical Engineering (ChE)",
-     "level": "Masters"
-    },
-    {
-     "name": "Paras Chaurasia",
-     "dept": "Chemical Engineering (ChE)",
-     "level": "PhD"
-    },
-    {
-     "name": "Shobhit Shukla",
-     "dept": "Chemistry (CHM)",
-     "level": "Masters"
-    },
-    {
-     "name": "Ayush Patel",
-     "dept": "Chemistry (CHM)",
-     "level": "MSPD"
-    },
-    {
-     "name": "Sanyam Chhetri",
-     "dept": "Chemistry (CHM)",
-     "level": "PhD"
-    },
-    {
-     "name": "Sidharth Sharma",
-     "dept": "Civil Engineering (CE)",
-     "level": "Masters"
-    },
-    {
-     "name": "Vaishali Narula",
-     "dept": "Civil Engineering (CE)",
-     "level": "PhD"
-    },
-    {
-     "name": "Jui Jadhav",
-     "dept": "Cognitive Science (CGS)",
-     "level": "Masters"
-    },
-    {
-     "name": "Akanksha Pendharkar",
-     "dept": "Cognitive Science (CGS)",
-     "level": "PhD"
-    },
-    {
-     "name": "Abhijeet Raj",
-     "dept": "Computer Science & Engineering (CSE)",
-     "level": "Masters"
-    },
-    {
-     "name": "Anjali Chouhan",
-     "dept": "Computer Science & Engineering (CSE)",
-     "level": "PhD"
-    },
-    {
-     "name": "Harshit Sahu",
-     "dept": "Design (DES)",
-     "level": "Masters"
-    },
-    {
-     "name": "Kamal Sahu",
-     "dept": "Design (DES)",
-     "level": "PhD"
-    },
-    {
-     "name": "Manish Pant",
-     "dept": "Earth Sciences (ES)",
-     "level": "Masters"
-    },
-    {
-     "name": "Debjani Roy",
-     "dept": "Earth Sciences (ES)",
-     "level": "PhD"
-    },
-    {
-     "name": "Atul Kumar",
-     "dept": "Economic Sciences (ECO)",
-     "level": "Masters"
-    },
-    {
-     "name": "Aditya Singh Chouhan",
-     "dept": "Economic Sciences (ECO)",
-     "level": "PhD"
-    },
-    {
-     "name": "Naveen Kollepara",
-     "dept": "Electrical Engineering (EE)",
-     "level": "Masters"
-    },
-    {
-     "name": "Gagan Kumar Soni",
-     "dept": "Electrical Engineering (EE)",
-     "level": "PhD"
-    },
-    {
-     "name": "Madan Mohan",
-     "dept": "Humanities and Social Sciences (HSS)",
-     "level": "PhD"
-    },
-    {
-     "name": "Nimish K Sharma",
-     "dept": "Humanities and Social Sciences (HSS)",
-     "level": "PhD"
-    },
-    {
-     "name": "Chandranil Das",
-     "dept": "Kotak School of Sustainability (KSS)",
-     "level": "Masters"
-    },
-    {
-     "name": "Adarsh Maurya",
-     "dept": "Kotak School of Sustainability (KSS)",
-     "level": "PhD"
-    },
-    {
-     "name": "Samiksha Singh",
-     "dept": "Management Sciences (DoMS)",
-     "level": "MTech"
-    },
-    {
-     "name": "Aniket Machhindra Gore",
-     "dept": "Management Sciences (DoMS)",
-     "level": "MBA"
-    },
-    {
-     "name": "Sahil",
-     "dept": "Management Sciences (DoMS)",
-     "level": "PhD"
-    },
-    {
-     "name": "Vinayak Pandey",
-     "dept": "Materials Science & Engineering (MSE)",
-     "level": "Masters"
-    },
-    {
-     "name": "Mahesh Dash",
-     "dept": "Materials Science Programme (MSP)",
-     "level": "Masters"
-    },
-    {
-     "name": "Monisha Srivastava",
-     "dept": "Materials Science Programme (MSP)",
-     "level": "PhD"
-    },
-    {
-     "name": "Kaustubh Harpalani",
-     "dept": "Mathematics (MTH)",
-     "level": "Masters"
-    },
-    {
-     "name": "Govind Kureel",
-     "dept": "Mathematics (MTH)",
-     "level": "PhD"
-    },
-    {
-     "name": "Raj Haresh Vaswani",
-     "dept": "Mechanical Engineering (ME)",
-     "level": "Masters"
-    },
-    {
-     "name": "Shubham",
-     "dept": "Mechanical Engineering (ME)",
-     "level": "PhD"
-    },
-    {
-     "name": "Md Hassan",
-     "dept": "Photonics Science and Engineering (PSE)",
-     "level": "Masters"
-    },
-    {
-     "name": "Chitransh Srivastava",
-     "dept": "Photonics Science and Engineering (PSE)",
-     "level": "PhD"
-    },
-    {
-     "name": "Sahil",
-     "dept": "Physics (PHY)",
-     "level": "Masters"
-    },
-    {
-     "name": "Suman Kumar Maharana",
-     "dept": "Physics (PHY)",
-     "level": "PhD"
-    },
-    {
-     "name": "Diptangshu Dey",
-     "dept": "Space, Planetary and Astronomical Sciences & Engineering (SPASE)",
-     "level": "Masters"
-    },
-    {
-     "name": "Satyendra Kumar",
-     "dept": "Space, Planetary and Astronomical Sciences & Engineering (SPASE)",
-     "level": "PhD"
-    },
-    {
-     "name": "Deepika Jangir",
-     "dept": "Statistics & Data Science (SDS)",
-     "level": "Masters"
-    },
-    {
-     "name": "Akshay Sanjay Kalantre",
-     "dept": "Statistics & Data Science (SDS)",
-     "level": "PhD"
-    },
-    {
-     "name": "Shaswata Bhattacharyya",
-     "dept": "Sustainable Energy Engineering (SEE)",
-     "level": "Masters"
-    },
-    {
-     "name": "Kumar Shashwat",
-     "dept": "Sustainable Energy Engineering (SEE)",
-     "level": "PhD"
-    },
-    {
-     "name": "Sagar Sanjay Pawar",
-     "dept": "Wadhwani School of AI & Intelligent Systems (WSAIS) / Intelligent Systems (IS)",
-     "level": "Masters"
-    },
-    {
-     "name": "Aneek Roy",
-     "dept": "Wadhwani School of AI & Intelligent Systems (WSAIS) / Intelligent Systems (IS)",
-     "level": "PhD"
-    }
-   ]
+   "label": "Spreadsheet, 2026-27",
+   "href": "https://docs.google.com/spreadsheets/d/1yzIJF-U9_Pkv6uE3EbxXZVIEJYvK0j8hlZOGkk02hlI/preview?gid=0"
   }
- ]
+ ],
+ "documents": {
+  "current": [
+   {
+    "title": "Constitution of the Students’ Gymkhana (1 March 2024)",
+    "href": "https://drive.google.com/file/d/1MxVy27rWjOlw2JfED-re12tipMRkXp5Q/view"
+   },
+   {
+    "title": "Appendix A: Rules and Procedures of the Students’ Senate",
+    "href": "https://drive.google.com/file/d/1xrL7dDmUH0tUHKDP_Kdmyx7NtIZK9AwO/view"
+   },
+   {
+    "title": "Appendix B: Finance Manual",
+    "href": "https://drive.google.com/file/d/1Hf5LNoXhqLvoi_mhi7Mc2SzKGrCyrTyr/view"
+   },
+   {
+    "title": "Appendix C: CoSHA Manual",
+    "href": "https://drive.google.com/file/d/1VbFuFe2urLoZi3i8ul6_B0Ut2JJui_W2/view"
+   },
+   {
+    "title": "Appendix D: Executive Manual (2024)",
+    "href": "https://drive.google.com/file/d/1MNVKxzZnn-qCXDhnuHMGkJRyfZH9hf5N/view"
+   },
+   {
+    "title": "Appendix E: Festival Manual",
+    "href": "https://drive.google.com/file/d/1ltLMrBJTMKi3RzcdkTnyxSWBNgcA1Xm0/view"
+   },
+   {
+    "title": "Appendix F: Eligibility Manual (2024)",
+    "href": "https://drive.google.com/file/d/1_b0PtmESLwRpfkrh4N4pxPx1iq24wk-4/view"
+   },
+   {
+    "title": "Appendix G: Gymkhana Awards",
+    "href": "https://drive.google.com/file/d/1yqUewGCzW9QG_eGaYxkjiS4-bX2w5u61/view"
+   },
+   {
+    "title": "Appendix H: Gymkhana Forms",
+    "href": "https://drive.google.com/file/d/1zQ9zXGt3SdgRdpbOV8w2mq56ywVKBhCl/view"
+   },
+   {
+    "title": "PoR Handbook",
+    "href": "https://drive.google.com/file/d/1Dpqn2SxZmygnGIbXq8koUY3SatSVHvGl/view"
+   },
+   {
+    "title": "Mandate: PoR Handbook 2022-23",
+    "href": "https://drive.google.com/file/d/1cqf3vIsj_WB_wwgDRlaFw3ir6QBBpZD7/view"
+   },
+   {
+    "title": "Model Constitution for Halls",
+    "href": "https://drive.google.com/file/d/1Myyg3bMQBMhOlSSjFjDezH6EpkPuMoXE/view"
+   }
+  ],
+  "older": [
+   {
+    "title": "Constitution (3 December 2020)",
+    "href": "https://drive.google.com/file/d/1yXHvvj8KBb4NOqEKGosQWxdNZvXc7YbX/view"
+   },
+   {
+    "title": "Appendix D, earlier edition",
+    "href": "https://drive.google.com/file/d/1MZZ4MRqBphkCSQgzHggdAwCqWyVlQEt4/view"
+   }
+  ]
+ }
 }

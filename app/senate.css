@@ -1,11 +1,39 @@
 /* Students’ Senate page. It reuses the shared inner-page styles; only what they lack is here. */
-.senate-block, .senate-list details { scroll-margin-top: 5.5rem; }
-.senate-block > .svc-list { margin-top: 1.5rem; }
-.senate-block > section + section { margin-top: 2.5rem; }
-.senate-block > section > .position-title { margin-bottom: .75rem; }
+/* Each section is a full-width band, white and sand in turn, so the page reads as separate parts */
+.campus-main .campus-body:has(> .senate-bands) { padding: 0; }
+.campus-main .campus-body .senate-band { margin: 0; padding: clamp(2.5rem, 5vw, 4.5rem) var(--edge); scroll-margin-top: 5.5rem; }
+.campus-main .campus-body .senate-band :is(section, .campus-section-title) { margin-inline: 0; padding: 0; }
+.senate-band:nth-child(even) { --c-surface: #fff; background: color-mix(in srgb, var(--c-soft) 55%, #fff); }
+.senate-band + .senate-band { border-top: 1px solid var(--c-line); }
+.senate-list details { scroll-margin-top: 5.5rem; }
+/* About: the statement on green, and what the Senate does in a two by two grid beside it */
+.senate-about { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(2rem, 4vw, 4rem); }
+.senate-intro { display: flex; flex-direction: column; justify-content: space-between; gap: 2rem; padding: clamp(1.5rem, 3vw, 2.75rem); border-radius: var(--radius); background: var(--c-deep); color: var(--c-deep-ink); }
+.senate-intro p:last-child { padding-block-start: 1.25rem; border-block-start: 1px solid color-mix(in srgb, var(--gold) 55%, transparent); color: var(--sand); }
+.senate-functions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem clamp(1.5rem, 3vw, 2.5rem); margin: 0; padding: 0; list-style: none; }
+.senate-functions li { display: grid; align-content: start; gap: .6rem; }
+.senate-functions p { color: var(--c-muted); }
+@media (max-width: 1000px) { .senate-about { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 560px) { .senate-functions { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; } }
+.senate-rules { margin-top: 1.5rem; }
+#announcements .campus-note { margin-bottom: 0; }
+.senate-band > section + section { margin-top: 2.5rem; }
+.senate-band > section > .position-title { margin-bottom: .75rem; }
 .senate-officers .svc-list { margin-top: .25rem; }
 
-/* A panel that opens in place: name, a short note beside it, then the + of .svc-faqs */
+/* Documents: one link each, two to a row */
+.senate-docs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: clamp(2rem, 5vw, 4rem); margin: 0; padding: 0; list-style: none; }
+.senate-docs a { display: flex; align-items: center; justify-content: space-between; gap: 1rem; block-size: 100%; padding: 1rem 0; border-bottom: 1px solid var(--c-line); font-weight: 600; }
+.senate-docs a:hover { color: var(--c-accent); }
+.senate-docs svg { flex: none; inline-size: 1.15em; block-size: 1.15em; color: var(--c-accent); }
+.senate-band > .senate-docs + .position-title { margin: 2.5rem 0 .25rem; }
+
+/* A panel that opens in place: name, a short note beside it, then the + of .svc-faqs.
+   A .senate-link row looks the same but opens a PDF. */
+.senate-link { display: flex; align-items: baseline; justify-content: space-between; gap: 1.5rem; padding: 1rem 0; border-bottom: 1px solid var(--c-line); scroll-margin-top: 5.5rem; }
+.senate-link:hover { color: var(--c-accent); text-decoration: none; }
+.senate-link small { margin-inline-start: auto; color: var(--c-muted); font: 400 var(--font-size-sm)/1.5 var(--sans); white-space: nowrap; }
+.senate-link svg { flex: none; align-self: center; inline-size: 1.15rem; block-size: 1.15rem; color: var(--c-accent); }
 .senate-list summary small { margin-inline-start: auto; color: var(--c-muted); font: 400 var(--font-size-sm)/1.5 var(--sans); white-space: nowrap; }
 .senate-panel { display: grid; gap: 1rem; padding-bottom: 1.5rem; }
 .senate-list .senate-panel p { padding-bottom: 0; }
@@ -20,8 +48,13 @@
 .senate-records a svg { inline-size: 1.15em; block-size: 1.15em; }
 
 @media (max-width: 760px) {
+  .senate-docs { grid-template-columns: minmax(0, 1fr); }
   .senate-list summary { flex-wrap: wrap; row-gap: .25rem; }
   .senate-list summary > span { flex: 1 1 calc(100% - 3rem); }
   .senate-list summary::after { order: 1; }
   .senate-list summary small { order: 2; margin-inline-start: 0; white-space: normal; }
+  .senate-link { flex-wrap: wrap; row-gap: .25rem; }
+  .senate-link > span:first-child { flex: 1 1 calc(100% - 3rem); }
+  .senate-link svg { order: 1; }
+  .senate-link small { order: 2; margin-inline-start: 0; white-space: normal; }
 }

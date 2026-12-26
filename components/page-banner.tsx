@@ -32,7 +32,7 @@ export function PageBanner({ title, description, image, imageAlt = "", focus, fi
   return <div className="campus-hero">
     <div className="campus-hero-photo"><CampusMedia src={photo.src} alt={photo.alt} focus={photo.focus} fit={fit} sizes="100vw" priority /></div>
     <div className="campus-hero-copy">
-      <h1>{title}</h1><p>{description}</p>
+      <h1>{title}</h1>{description && <p>{description}</p>}
       {(cta || cta2) && <div className="campus-actions">
         {cta && <ActionLink action={cta} />}
         {cta2 && <ActionLink action={cta2} ghost />}

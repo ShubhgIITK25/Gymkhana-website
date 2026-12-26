@@ -2,7 +2,7 @@ import Link from "next/link";
 import { Avatar } from "@/components/avatar";
 import { PersonGrid, PositionGrid } from "@/components/person-card";
 import { SenatorList } from "@/components/senator-list";
-import { Announcements, Committees, GoverningDocuments, Nominees, Records, SenateOfficers, senateContents } from "@/components/senate-sections";
+import { About, Announcements, Committees, GoverningDocuments, Nominees, Records, SenateOfficers } from "@/components/senate-sections";
 import { BodiesShell } from "@/components/bodies-shell";
 import { CampusSectionTitle } from "@/components/campus-shell";
 import { ExternalIcon } from "@/components/icons";
@@ -10,18 +10,11 @@ import gov from "@/content/governance/content.json";
 import sup from "@/content/support/content.json";
 import homeContent from "@/content/home/content.json";
 import { bodies, cells, councils } from "@/lib/bodies";
-import { checked, longDate, role as senateRole } from "@/lib/senate";
 import { batches, groupTitles, leadersOfBody, officerById, officers, officersIn, senators, strength, term } from "@/lib/office-holders";
 
 const tel = (value: string) => `tel:${value.replace(/[^\d+]/g, "")}`;
 const isExternal = (href: string) => /^https?:/.test(href);
 
-const govTabs = [
-  { label: "About", href: "/about" }, { label: "Students’ Senate", href: "/senate" }, { label: "COSHA", href: "/cosha" },
-  { label: "President’s Office", href: "/presidents-office" }, { label: "Office bearers", href: "/office-bearers" },
-  { label: "Administration", href: "/administration" }, { label: "Rulebooks", href: "/constitution" }, { label: "Elections", href: "/elections" },
-] as const;
-const supportTabs = [{ label: "Contact & helplines", href: "/contact" }, { label: "Grievances", href: "/grievances" }] as const;
 const hallTabs = [{ label: "Overview", href: "/hall-of-fame" }, { label: "Awards & honours", href: "/hall-of-fame/awards" }, { label: "Inter-IIT", href: "/hall-of-fame/inter-iit" }, { label: "General Championship", href: "/hall-of-fame/general-championship" }] as const;
 const govCrumbs = (label: string) => [{ label: "Home", href: "/" }, { label: "Governance", href: "/governance" }, { label }];
 
@@ -39,7 +32,7 @@ function People({ people }: { people: readonly { id?: string; name: string; role
 }
 
 export function GovernanceHub() {
-  return <BodiesShell title="How the Gymkhana is run" description="The students’ government, its Senate, its offices and the rules it follows." tabs={govTabs} crumbs={[{ label: "Home", href: "/" }, { label: "Governance" }]} image="/content/images/gallery/campus-red-building.webp" imageAlt="A red-brick campus building with a cyclist and motorcyclists passing in front">
+  return <BodiesShell title="How the Gymkhana is run" description="The students’ government, its Senate, its offices and the rules it follows." crumbs={[{ label: "Home", href: "/" }, { label: "Governance" }]} image="/content/images/gallery/campus-red-building.webp" imageAlt="A red-brick campus building with a cyclist and motorcyclists passing in front">
     <CampusSectionTitle eyebrow="" title="Find an office or a document" />
     <LinkCards items={[
       { title: "About the Gymkhana", text: "What it is, when it began and how it is organised.", href: "/about", label: "Read more" },
@@ -53,7 +46,7 @@ export function GovernanceHub() {
 }
 
 export function AboutPage() {
-  return <BodiesShell title="About the Students’ Gymkhana" description={gov.about.text} tabs={govTabs} current="/about" crumbs={govCrumbs("About")} stats={[{ value: gov.about.established, label: "Established" }, { value: councils.length, label: "Councils" }, { value: cells.length, label: "Cells" }]}>
+  return <BodiesShell title="About the Students’ Gymkhana" description={gov.about.text} crumbs={govCrumbs("About")} stats={[{ value: gov.about.established, label: "Established" }, { value: councils.length, label: "Councils" }, { value: cells.length, label: "Cells" }]}>
     <div className="bodies-detail">
       <div className="info-lead"><h2>How it is organised</h2></div>
       <div className="bodies-detail-copy">
@@ -69,27 +62,24 @@ export function AboutPage() {
 
 export function SenatePage() {
   const chair = officerById("senate-chairperson")!;
-  const parliamentarian = officerById("senate-parliamentarian")!;
-  return <BodiesShell title="Students’ Senate" description={gov.senate.text} tabs={govTabs} current="/senate" crumbs={govCrumbs("Students’ Senate")} stats={[{ value: strength, label: `Members, ${term}` }, { value: senators.length, label: "Senators" }, { value: chair.name, label: "Chairperson" }]}>
-    <nav className="svc-contents" aria-label="On this page"><p>On this page</p><ul>{senateContents.map(([id, label]) => <li key={id}><a href={`#${id}`}>{label}</a></li>)}</ul></nav>
-    <div className="bodies-detail bodies-more senate-block" id="role">
-      <dl className="bodies-facts"><div><dt>Chairperson</dt><dd>{chair.name}</dd></div><div><dt>Parliamentarian</dt><dd>{parliamentarian.name}</dd></div><div><dt>Rules</dt><dd><Link href={gov.constitution.documents[1].href}>Appendix I: Rules and Procedures</Link></dd></div></dl>
-      <div className="bodies-detail-copy"><h2>What it does</h2><p>{senateRole.lead}</p><ul className="svc-list">{senateRole.functions.map(item => <li key={item}>{item}</li>)}</ul><p className="bodies-source">The {term} Senate has {strength} voting members: the President, the General Secretaries, the Senate’s own officers and {senators.length} senators.</p></div>
+  // The description is in the About section below, so the banner carries only the title and figures.
+  return <BodiesShell title="Students’ Senate" description="" stats={[{ value: strength, label: `Members, ${term}` }, { value: senators.length, label: "Senators" }, { value: chair.name, label: "Chairperson" }]}>
+    <div className="senate-bands">
+      <About description={gov.senate.text} membership={`The ${term} Senate has ${strength} voting members: the President, the General Secretaries, the Senate’s own officers and ${senators.length} senators.`} />
+      <section className="senate-band" id="leaders"><CampusSectionTitle eyebrow="" title="Who leads the Senate" /><SenateOfficers /></section>
+      <Announcements />
+      <section className="senate-band" id="senators"><CampusSectionTitle eyebrow="" title="Senators" description="Search by name, or filter by programme and batch year." /><SenatorList batches={batches} senators={senators} /></section>
+      <Committees />
+      <Nominees />
+      <Records />
+      <GoverningDocuments />
     </div>
-    <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Who leads the Senate" /><SenateOfficers /></div>
-    <Announcements />
-    <div className="bodies-more senate-block" id="senators"><CampusSectionTitle eyebrow="" title="Senators" description="Search by name, or filter by programme and batch year." /><SenatorList batches={batches} senators={senators} /></div>
-    <Committees />
-    <Nominees />
-    <Records />
-    <GoverningDocuments />
-    <p className="bodies-source svc-source">Office holders and senators are from the draft minutes of the Senate’s 1st (Regular) Meeting, {term}. Nominee lists are from the IIT Kanpur Academic Affairs, library and scholarship pages, checked on {longDate(checked)}. Committee membership rules are from the Gymkhana constitution.</p>
   </BodiesShell>;
 }
 
 export function CoshaPage() {
   const convener = leadersOfBody("cosha");
-  return <BodiesShell title="COSHA" description={`The ${gov.cosha.name} looks after matters that concern every hall of residence.`} tabs={govTabs} current="/cosha" crumbs={govCrumbs("COSHA")}>
+  return <BodiesShell title="COSHA" description={`The ${gov.cosha.name} looks after matters that concern every hall of residence.`} crumbs={govCrumbs("COSHA")}>
     {convener.map(person => <div key={person.id} className="info-president info-convener">
       <Avatar id={person.id} name={person.name} shape="portrait" sizes="(max-width: 900px) 50vw, 20rem" />
       <div><p className="info-name">{person.name}</p><p className="bodies-source">{person.title}, {person.unit}</p>
@@ -114,7 +104,7 @@ export function CoshaPage() {
 
 export function PresidentsOfficePage() {
   const president = officerById("president")!;
-  return <BodiesShell title="The President’s Office" description="The President heads the Students’ Gymkhana, with the General Secretaries of the councils." tabs={govTabs} current="/presidents-office" crumbs={govCrumbs("President’s Office")}>
+  return <BodiesShell title="The President’s Office" description="The President heads the Students’ Gymkhana, with the General Secretaries of the councils." crumbs={govCrumbs("President’s Office")}>
     <div className="info-president">
       <Avatar id={president.id} name={president.name} shape="portrait" sizes="(max-width: 900px) 50vw, 20rem" />
       <div><p className="info-name">{president.name}</p>
@@ -125,24 +115,25 @@ export function PresidentsOfficePage() {
 }
 
 export function OfficeBearersPage() {
-  return <BodiesShell title="Office bearers" description={`The students who lead the Gymkhana in ${term}.`} tabs={govTabs} current="/office-bearers" crumbs={govCrumbs("Office bearers")} stats={[{ value: officers.length, label: "People listed" }, { value: senators.length, label: "Senators" }]}>
+  return <BodiesShell title="Office bearers" description={`The students who lead the Gymkhana in ${term}.`} crumbs={govCrumbs("Office bearers")} stats={[{ value: officers.length, label: "People listed" }, { value: senators.length, label: "Senators" }]}>
     {(["apex", "council", "senate", "convener"] as const).map((group, index) => <div key={group} className={index ? "bodies-more" : undefined}>
       <CampusSectionTitle eyebrow="" title={groupTitles[group]} />
       <PositionGrid holders={officersIn(group)} large={group === "apex" || group === "council"} />
     </div>)}
     <p className="bodies-source">The {senators.length} senators are on the <Link href="/senate">Senate page</Link>, grouped by batch.</p>
+    <div className="bodies-more"><LinkCards items={[{ title: "Past office bearers", text: "Earlier Gymkhana leaders, year by year.", href: "/archive", label: "Open the archive" }]} /></div>
   </BodiesShell>;
 }
 
 export function ArchivePage() {
-  return <BodiesShell title="Past office bearers" description="Earlier Gymkhana leaders, kept so the record is not lost." tabs={govTabs} crumbs={govCrumbs("Archive")} stats={[{ value: gov.archive.length, label: "Years on record" }]}>
+  return <BodiesShell title="Past office bearers" description="Earlier Gymkhana leaders, kept so the record is not lost." crumbs={govCrumbs("Archive")} stats={[{ value: gov.archive.length, label: "Years on record" }]}>
     {gov.archive.map(entry => <div key={entry.year} className="bodies-more"><CampusSectionTitle eyebrow="" title={entry.year} /><People people={entry.people} /></div>)}
   </BodiesShell>;
 }
 
 export function ElectionsPage() {
   const commission = cells.find(cell => cell.slug === "election-commission")!;
-  return <BodiesShell title="Elections" description="The Gymkhana elects its leaders and senators. The Election Commission runs the process." tabs={govTabs} current="/elections" crumbs={govCrumbs("Elections")}>
+  return <BodiesShell title="Elections" description="The Gymkhana elects its leaders and senators. The Election Commission runs the process." crumbs={govCrumbs("Elections")}>
     <div className="bodies-detail">
       <div className="info-lead"><h2>Who runs them</h2></div>
       <div className="bodies-detail-copy"><p>{commission.description}</p><p><Link className="campus-button" href={`/cells/${commission.slug}`}>About the Election Commission</Link></p></div>
@@ -153,7 +144,7 @@ export function ElectionsPage() {
 
 export function ConstitutionPage() {
   const c = gov.constitution;
-  return <BodiesShell title="Rulebooks" description="The documents that set out how the Gymkhana and the Institute’s rules work." tabs={govTabs} current="/constitution" crumbs={govCrumbs("Rulebooks")}>
+  return <BodiesShell title="Rulebooks" description="The documents that set out how the Gymkhana and the Institute’s rules work." crumbs={govCrumbs("Rulebooks")}>
     <div className="bodies-detail">
       <div className="info-lead"><h2>The preamble</h2></div>
       <div className="bodies-detail-copy"><blockquote className="info-quote">“{c.preamble}”</blockquote></div>
@@ -166,7 +157,7 @@ export function ConstitutionPage() {
 
 export function AdministrationPage() {
   const a = gov.administration;
-  return <BodiesShell title="Faculty advisors and administration" description="The Dean of Student Affairs office looks after student life, halls and the Gymkhana’s paperwork." tabs={govTabs} current="/administration" crumbs={govCrumbs("Administration")} stats={[{ value: a.people.length, label: "Contacts listed" }]}>
+  return <BodiesShell title="Faculty advisors and administration" description="The Dean of Student Affairs office looks after student life, halls and the Gymkhana’s paperwork." crumbs={govCrumbs("Administration")} stats={[{ value: a.people.length, label: "Contacts listed" }]}>
     <CampusSectionTitle eyebrow="" title="Student affairs office" />
     <PersonGrid people={a.people} />
     
@@ -213,7 +204,7 @@ function ContactList({ items }: { items: readonly { name: string; detail: string
 }
 
 export function ContactPage() {
-  return <BodiesShell title="Contacts and helplines" description="In an emergency, call the Health Centre or the security control room first. Numbers are copied from IIT Kanpur’s pages." tabs={supportTabs} current="/contact" crumbs={[{ label: "Home", href: "/" }, { label: "Support" }, { label: "Contact" }]} cta={{ label: "Emergency numbers", href: "#emergency" }}>
+  return <BodiesShell title="Contacts and helplines" description="In an emergency, call the Health Centre or the security control room first. Numbers are copied from IIT Kanpur’s pages." crumbs={[{ label: "Home", href: "/" }, { label: "Support" }, { label: "Contact" }]} cta={{ label: "Emergency numbers", href: "#emergency" }}>
     <CampusSectionTitle id="emergency" eyebrow="" title="Emergency" /><ContactList items={sup.emergency} />
     <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Support and offices" /><ContactList items={sup.support} /></div>
     <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Committees" />
@@ -230,7 +221,7 @@ export function ContactPage() {
 }
 
 export function GrievancesPage() {
-  return <BodiesShell title="Grievances and feedback" description="Pick the office that handles your concern. This site does not collect complaints itself." tabs={supportTabs} current="/grievances" crumbs={[{ label: "Home", href: "/" }, { label: "Support" }, { label: "Grievances" }]}>
+  return <BodiesShell title="Grievances and feedback" description="Pick the office that handles your concern. This site does not collect complaints itself." crumbs={[{ label: "Home", href: "/" }, { label: "Support" }, { label: "Grievances" }]}>
     <CampusSectionTitle eyebrow="" title="Where to take it" />
     <LinkCards items={sup.routes} />
     <p className="bodies-source">If someone is in danger, call the numbers on the <Link href="/contact">emergency list</Link>.</p>
