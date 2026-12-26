@@ -10,7 +10,6 @@ import { ExternalIcon } from "@/components/icons";
 import gov from "@/content/governance/content.json";
 import sup from "@/content/support/content.json";
 import homeContent from "@/content/home/content.json";
-import { cells } from "@/lib/bodies";
 import { batches, groupTitles, leadersOfBody, officerById, officers, officersIn, senators, strength, term } from "@/lib/office-holders";
 
 const tel = (value: string) => `tel:${value.replace(/[^\d+]/g, "")}`;
@@ -41,7 +40,7 @@ export function GovernanceHub() {
       { title: "Office bearers", text: "The President, the Senate chairperson, General Secretaries, conveners and senators.", href: "/office-bearers", label: "See the list" },
       { title: "Rulebooks", text: "The constitution, its appendices and the forms the Gymkhana uses.", href: "/constitution", label: "Open rulebooks" },
       { title: "Faculty and administration", text: "The Dean of Student Affairs office and its contacts.", href: "/administration", label: "See contacts" },
-      { title: "Elections", text: "What we know about how the Gymkhana elects its leaders.", href: "/elections", label: "Read more" },
+      { title: "Elections", text: "Run by the Election Commission, on its own website.", href: "https://www.eciitk.com/", label: "Open the website" },
     ]} />
   </BodiesShell>;
 }
@@ -114,17 +113,6 @@ export function OfficeBearersPage() {
 export function ArchivePage() {
   return <BodiesShell title="Past office bearers" description="Earlier Gymkhana leaders, kept so the record is not lost." crumbs={govCrumbs("Archive")} stats={[{ value: gov.archive.length, label: "Years on record" }]}>
     {gov.archive.map(entry => <div key={entry.year} className="bodies-more"><CampusSectionTitle eyebrow="" title={entry.year} /><People people={entry.people} /></div>)}
-  </BodiesShell>;
-}
-
-export function ElectionsPage() {
-  const commission = cells.find(cell => cell.slug === "election-commission")!;
-  return <BodiesShell title="Elections" description="The Gymkhana elects its leaders and senators. The Election Commission runs the process." crumbs={govCrumbs("Elections")}>
-    <div className="bodies-detail">
-      <div className="info-lead"><h2>Who runs them</h2></div>
-      <div className="bodies-detail-copy"><p>{commission.description}</p><p><Link className="campus-button" href={`/cells/${commission.slug}`}>About the Election Commission</Link></p></div>
-    </div>
-    <LinkCards items={[{ title: "The constitution", text: "The rules the elections follow.", href: "/constitution", label: "Open rulebooks" }, { title: "Office bearers", text: "Who holds office now, as listed by the institute.", href: "/office-bearers", label: "See the list" }]} />
   </BodiesShell>;
 }
 

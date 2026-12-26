@@ -40,7 +40,7 @@ export function OriginalHeader() {
 <li><Link href="/presidents-office">President&apos;s Office</Link></li>
 <li><Link href="/office-bearers">Leadership</Link></li>
 <li><Link href="/administration">Administration</Link></li>
-<li><Link href="/elections">Elections</Link></li>
+<li><a href="https://www.eciitk.com/" target="_blank" rel="noopener noreferrer">Elections</a></li>
 </ul>
 </div>
 </div>
@@ -130,7 +130,7 @@ export function OriginalHeader() {
 <li><Link href="/presidents-office">President&apos;s Office</Link></li>
 <li><Link href="/office-bearers">Leadership</Link></li>
 <li><Link href="/administration">Administration</Link></li>
-<li><Link href="/elections">Elections</Link></li>
+<li><a href="https://www.eciitk.com/" target="_blank" rel="noopener noreferrer">Elections</a></li>
 </ul>
 </div>
 </div>

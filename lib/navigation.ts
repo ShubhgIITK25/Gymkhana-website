@@ -7,7 +7,7 @@ export type NavGroup = { label: string; links: readonly NavLink[] };
 export const navigation: readonly NavGroup[] = [
   { label: "Governance", links: [
     ["Students’ Senate", "/senate"], ["CoSHA", "/cosha"], ["President’s Office", "/presidents-office"],
-    ["Leadership", "/office-bearers"], ["Administration", "/administration"], ["Elections", "/elections"], ["Rulebooks", "/constitution"],
+    ["Leadership", "/office-bearers"], ["Administration", "/administration"], ["Elections", "https://www.eciitk.com/"], ["Rulebooks", "/constitution"],
   ] },
   { label: "Councils & Clubs", links: [
     ["Councils", "/councils"], ["Cells", "/cells"], ["Clubs Directory", "/clubs"],
