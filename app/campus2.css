@@ -328,3 +328,17 @@ nav.campus-tabs { position: relative; }
 .campus-main .hall-person h3 { font: 600 1rem/1.4 var(--sans); margin: 0 0 .6rem; }
 .hall-person-entry + .hall-person-entry { margin-top: .75rem; }
 @media (max-width: 550px) { .hall-people { grid-template-columns: 1fr; } }
+
+/* President's Office: committee names and their nominees */
+.president-committees { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 2rem; margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--c-line); }
+.president-committees > li { padding: 1rem 0; border-bottom: 1px solid var(--c-line); }
+.campus-main .president-committees h3 { margin: 0; font: 600 1rem/1.45 var(--sans); }
+.president-committees ul { display: grid; gap: .35rem; list-style: none; padding: .6rem 0 0; margin: 0; }
+.president-committees ul li { display: flex; flex-wrap: wrap; gap: .15rem 1rem; overflow-wrap: anywhere; }
+.president-committees a { text-decoration: underline; text-underline-offset: .2em; }
+@media (max-width: 650px) { .president-committees { grid-template-columns: 1fr; } }
+.president-initiatives { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 2rem; margin: 0 0 1.5rem; padding: 0; list-style: none; border-top: 1px solid var(--c-line); }
+.president-initiatives li { padding: 1.2rem 0; border-bottom: 1px solid var(--c-line); }
+.campus-main .president-initiatives h3 { margin: 0 0 .5rem; font: 600 1.15rem/1.4 var(--sans); }
+.president-initiatives p { margin: 0; max-width: 55ch; line-height: 1.6; }
+@media (max-width: 650px) { .president-initiatives { grid-template-columns: 1fr; } }

@@ -1,0 +1,131 @@
+{
+  "committees": [
+    {
+      "name": "Institute Advisory Committee (IAC)",
+      "nominees": []
+    },
+    {
+      "name": "Health Centre Users’ Committee",
+      "nominees": [
+        {
+          "name": "Aditi Saxena",
+          "email": ""
+        }
+      ]
+    },
+    {
+      "name": "Minimum Wage Monitoring Committee",
+      "nominees": []
+    },
+    {
+      "name": "Women’s Cell",
+      "nominees": []
+    },
+    {
+      "name": "Animal Welfare Cell",
+      "nominees": []
+    },
+    {
+      "name": "Cell for Differently Abled Persons (CDAP)",
+      "nominees": [
+        {
+          "name": "Capriate Yadav",
+          "email": ""
+        },
+        {
+          "name": "Naman Tyagi",
+          "email": ""
+        },
+        {
+          "name": "Mayank Verma",
+          "email": "mayankm24@iitk.ac.in"
+        }
+      ]
+    },
+    {
+      "name": "Waste Management Committee",
+      "nominees": []
+    },
+    {
+      "name": "Security Advisory & Executive Committee",
+      "nominees": []
+    },
+    {
+      "name": "Institute Digital Infrastructure and Automation Committee",
+      "nominees": [
+        {
+          "name": "Manit Kapoor",
+          "email": "manitk23@iitk.ac.in"
+        },
+        {
+          "name": "Utkarsh Tripathi",
+          "email": ""
+        }
+      ]
+    },
+    {
+      "name": "Gender Cell",
+      "nominees": [
+        {
+          "name": "Ajish C Sajayan",
+          "email": ""
+        },
+        {
+          "name": "Akshada Bhagwat",
+          "email": ""
+        },
+        {
+          "name": "Manan Jain",
+          "email": ""
+        }
+      ]
+    },
+    {
+      "name": "Internal Complaints Committee",
+      "nominees": [
+        {
+          "name": "Manit Kapoor",
+          "email": "manitk23@iitk.ac.in"
+        }
+      ]
+    },
+    {
+      "name": "Commercial Establishment Monitoring and Management Committee",
+      "nominees": [
+        {
+          "name": "Mandar Keche",
+          "email": ""
+        }
+      ]
+    },
+    {
+      "name": "Institute-level Anti-Ragging Committee",
+      "nominees": [
+        {
+          "name": "Divyansh Singh Mertia",
+          "email": ""
+        }
+      ]
+    }
+  ],
+  "initiatives": [
+    {
+      "name": "Passport drive",
+      "description": "A sample drive to help students understand passport applications, required documents and appointment steps."
+    },
+    {
+      "name": "Suit drive",
+      "description": "A sample collection and sharing initiative to make formal clothing more accessible for interviews and events."
+    },
+    {
+      "name": "Cycle auction",
+      "description": "A sample campus auction where students can find affordable pre-owned bicycles and give unused cycles a new life."
+    },
+    {
+      "name": "Anjaneya",
+      "description": "A sample community initiative bringing students together for volunteering and local outreach."
+    }
+  ],
+  "source": "https://docs.google.com/spreadsheets/d/15w32jYPX8GdDET7dWSSJhIWxJfDaVym_6-8h-LwsTvY/edit?gid=0#gid=0",
+  "initiativesStatus": "Sample descriptions for illustration only; programme details have not been verified."
+}

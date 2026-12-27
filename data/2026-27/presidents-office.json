@@ -3,10 +3,10 @@
  "term": "2026-27",
  "president": { "id": "president", "name": "Gourav Yadav", "post": "President", "unit": "Students’ Gymkhana", "image": "", "email": "gourav23@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
  "members": [
-  { "id": "po-chief-secretary", "name": "", "post": "Chief Secretary", "unit": "President’s Office", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" },
-  { "id": "po-chief-nominee", "name": "", "post": "Chief President’s Nominee", "unit": "President’s Office", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" },
-  { "id": "po-cmo", "name": "", "post": "Chief Marketing Officer", "unit": "President’s Office", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" },
-  { "id": "po-incharge-sac", "name": "", "post": "In-Charge, SAC", "unit": "President’s Office", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" },
-  { "id": "po-web-secretary", "name": "", "post": "Web Secretary", "unit": "President’s Office", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" }
+  { "id": "po-acting-president", "name": "Naman Agarwal", "post": "Acting President (May–July)", "unit": "Students’ Gymkhana", "image": "", "email": "namanag23@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+  { "id": "po-chief-secretary", "name": "Yashvardhan Singh Chauhan", "post": "Chief Secretary", "unit": "President’s Office", "image": "", "email": "ysingh24@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+  { "id": "po-chief-nominee", "name": "Rajeev Ranjan", "post": "Chief President’s Nominee", "unit": "President’s Office", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" },
+  { "id": "po-cmo", "name": "Kamana Gupta", "post": "Chief of Media & Outreach", "unit": "President’s Office", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" },
+  { "id": "po-incharge-sac", "name": "Dhurv Kejriwal", "post": "In-Charge, SAC", "unit": "President’s Office", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" }
  ]
 }
