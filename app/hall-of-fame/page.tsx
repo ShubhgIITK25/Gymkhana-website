@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
-import { HallOfFamePage } from "@/components/info-pages";
+import { HallOfFame } from "@/components/hall-of-fame";
 
-export const metadata: Metadata = { title: "Hall of Fame" };
+export const metadata: Metadata = { title: "Hall of Fame", description: "Student awards, Inter-IIT results and the General Championship." };
 
 export default function Page() {
-  return <HallOfFamePage view="hub" />;
+  return <HallOfFame />;
 }

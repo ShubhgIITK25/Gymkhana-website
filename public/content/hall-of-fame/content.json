@@ -1,0 +1,271 @@
+{
+  "_help": "The Hall of Fame page (/hall-of-fame). Leave a field as \"\" when it is not known: the page then shows \"To be added\". awards: \"recent\" is the list of student awards, newest first; a medal's \"missing\" says which years have no names yet. interIit.tech: one entry for each Tech Meet; IIT Kanpur's overall place comes from interIit in councils/snt.json. interIit.sports and interIit.cultural: add an entry to \"meets\" for each meet; \"results\" names a sport or event and the men's and women's (or overall) result. championship: one entry for each year; \"standings\" lists the pools from first to last. Takneek's standings come from takneek.standings in councils/snt.json. Clubs' and teams' wins come from achievements in councils/snt.json. Sources: IIT Kanpur's DoAA and Physical Education pages, and the SnT Council's 2026-27 document.",
+  "awards": {
+    "recent": {
+      "checked": "25 December 2026",
+      "source": "https://www.iitk.ac.in/doaa/student-awards-honours",
+      "items": [
+        {"name": "Anandita Bajpai", "programme": "PhD, Humanities and Social Sciences", "award": "EFSLE Ecosophical Researcher’s Grant 2027", "where": "", "date": "Nov 2026"},
+        {"name": "Rohan Singh", "programme": "PhD, Physics", "award": "Best Poster Presentation", "where": "Plasma turbulence conference, ICTS Bengaluru", "date": "Nov 2026"},
+        {"name": "Souvik Das", "programme": "PhD, Chemistry", "award": "Best Poster", "where": "SPSI-CAPCS 2026, CSIR-NCL and IISER Pune", "date": "Nov 2026"},
+        {"name": "Nitin Sharma", "programme": "PhD, Chemistry", "award": "NOST-Anthem Biosciences Best Thesis Award 2026", "where": "", "date": "Nov 2026"},
+        {"name": "Pratyush Gupta", "programme": "PhD, Civil Engineering", "award": "Best Poster Presentation", "where": "Conference on Water Sustainability, IIT Jodhpur", "date": "Oct 2026"},
+        {"name": "Suraj Kumar", "programme": "PhD, Cognitive Science", "award": "Best Paper Presentation", "where": "National symposium on psychology, University of Delhi", "date": "Oct 2026"},
+        {"name": "Chaitanya Sagar", "programme": "MDes, Design", "award": "Best Poster", "where": "India HCI 2026, IIT Hyderabad", "date": "Oct 2026"},
+        {"name": "Shubhi Mishra", "programme": "PhD, Chemistry", "award": "Best Oral Presentation", "where": "Conference on Sustainable Environment and Energy, NIT Allahabad", "date": "Oct 2026"},
+        {"name": "Rakesh Maurya", "programme": "PhD, Materials Science", "award": "Best Poster Presentation", "where": "Materials Science and Engineering Congress, Darmstadt, Germany", "date": "Oct 2026"},
+        {"name": "Ayusie Goyal", "programme": "PhD, Chemistry", "award": "Best Poster", "where": "ACS ES&T Workshop India, IIT Kanpur", "date": "Oct 2026"},
+        {"name": "Praveen Kavuru", "programme": "PhD, Chemical Engineering", "award": "Best Poster", "where": "Conference on Interfacial Phenomena in Droplets, IISc Bangalore", "date": "Oct 2026"},
+        {"name": "Anindya Ganguly and Venkatesh Kumar", "programme": "PhD, Computer Science", "award": "Qualcomm Innovation Fellowship 2026", "where": "For secure system design", "date": "Oct 2026"},
+        {"name": "Manajit Mandal", "programme": "FARE fellow, Chemistry", "award": "Best Poster", "where": "Chirality@TheNanoscale 2026, Lipari, Italy", "date": "Sep 2026"},
+        {"name": "J. Manojkumar", "programme": "PhD, Chemistry", "award": "Emerging Researcher Award", "where": "RSC India Sustainability Forum, Pune", "date": "Sep 2026"},
+        {"name": "Shahid Majeed Dar", "programme": "PhD, Economics", "award": "Best Paper Award 2025", "where": "Journal: Economic Analysis and Policy", "date": "Aug 2026"},
+        {"name": "Bhavi Chaturvedi", "programme": "MTech, Materials Science", "award": "Pratibha-Eaton’s Excellence Award 2026", "where": "For a plan to turn waste heat into power", "date": "Aug 2026"},
+        {"name": "Richa Verma", "programme": "PhD, Economics", "award": "Best Paper", "where": "ICEPAD 2026, BITS Pilani, Goa", "date": "Jul 2026"},
+        {
+          "name": "Kuldeep Chaudhary, Chirayush Mohanty, Abhinav Kumar Karn and Dilip Parmar",
+          "programme": "PhD, Electrical Engineering, Computer Science and Physics",
+          "award": "IndiaAI Research Fellowship",
+          "where": "",
+          "date": "Jul 2026"
+        },
+        {"name": "Tamoghna Chattoraj", "programme": "PhD, Physics", "award": "Best Poster", "where": "QMat 2026, JNU, New Delhi", "date": "Jul 2026"},
+        {"name": "Apratim Shukla", "programme": "PhD, Statistics and Data Science", "award": "Best Poster", "where": "ISBA World Meeting, Nagoya, Japan", "date": "Jul 2026"},
+        {"name": "Jyoti Sharma", "programme": "PhD, Sustainable Energy", "award": "Best Paper", "where": "SASEC 2026, South Africa", "date": "Jul 2026"}
+      ]
+    },
+    "presidentsGoldMedal": {
+      "source": "https://www.iitk.ac.in/doaa/awards-medals",
+      "missing": "2020 to 2026",
+      "list": [
+        ["Someshwar Jain", 2019],
+        ["Saksham Sharma", 2018],
+        ["Sansit Patnaik", 2017],
+        ["Ayush Sekhari", 2016],
+        ["Karan Singh", 2015],
+        ["Nitish Kumar Srivastava", 2014],
+        ["Shubham Tulsiani", 2013],
+        ["Shubhayu Chatterjee, Ankit Kumar and Ashish Gupta", 2012],
+        ["Mohit Mittal", 2011],
+        ["Nerella Tejaswi Venu Madhav", 2010],
+        ["Piyush Srivastava", 2009],
+        ["Anindya De", 2008],
+        ["Ravishankar Sundararaman", 2007],
+        ["Abhinav Agarwal and Subhojoy Gupta", 2006],
+        ["Madhur Tulsiani", 2005],
+        ["Yogeshwer Sharma", 2004],
+        ["Shaunak Sen", 2003],
+        ["Utkarsh Hriday Srivastava", 2002],
+        ["Sourav Chatterji", 2001],
+        ["Sumit Gulwani", 2000],
+        ["S. Viswanath", 1999],
+        ["Rupak Majumdar", 1998],
+        ["Sudipta Sengupta", 1997],
+        ["Anupam Gupta, Geeta Tarachandani and Saurabh Tripathi", 1996],
+        ["Shiraz Naval Minwalla, Gokul Rajaram and Sudipto Guha", 1995],
+        ["Arvind Rajaraman, Alok Agrawal, Amit Mehrotra, Khurram Sajid and Shaz Qadeer", 1994],
+        ["Garud N. R.", 1993],
+        ["Venkat Krishnamurthy", 1992],
+        ["Sudershan Chawathe", 1991],
+        ["V. Ramesh and Vivek Bhatt", 1990],
+        ["Vineet Gupta", 1989],
+        ["Ashish Gupta", 1988],
+        ["Rajiv S. Alur and Dinesh Chandra Verma", 1987],
+        ["Rajesh Kumar Pankaj", 1986],
+        ["Upmanyu Madhow and Mani Bhushan Srivastava", 1985],
+        ["Alok Tandon", 1984],
+        ["G. N. Srinivasa Prasanna", 1983],
+        ["Amod Arvind Ogale and Gopal Raghavan", 1982],
+        ["Sanjay Kasturia", 1981],
+        ["Sanjiva Keshav Lele", 1980],
+        ["Manvendra K. Dubey", 1979],
+        ["Pingali Keshav Kumar, Christopher J. J. Flores and Raghavendra Sahai", 1978],
+        ["Anurag Kumar", 1977],
+        ["Sanjay Kumar Bose and Suresh Kumar Lodha", 1976],
+        ["Sudhir Vyas", 1975],
+        ["Anupam Khanna", 1974],
+        ["Aditya Kumar Gupta", 1973],
+        ["Sudershan Kumar Gupta", 1972],
+        ["Dhiraj Kumar Sharma", 1971],
+        ["Prabhakar Goel and Sartaj Kumar Sahni", 1970],
+        ["Ashok Kumar Chandra", 1969],
+        ["Santosh Kumar Gupta", 1968],
+        ["Shashi Kumar Singhania", 1967],
+        ["Kul Bhushan Ohri", 1966],
+        ["Avadhesh Kumar Nigam", 1965]
+      ]
+    },
+    "directorsGoldMedal": {
+      "source": "https://www.iitk.ac.in/doaa/awards-medals",
+      "missing": "2020 to 2026",
+      "list": [
+        ["Sunil Kumar Pandey", "Mathematics", 2019],
+        ["Anant Narayan Vats", "Computer Science", 2019],
+        ["Kanupriya Agarwal", "Mathematics", 2018],
+        ["Simrat Singh", "Electrical Engineering", 2018],
+        ["Novnit Kashyap", "Civil Engineering", 2017],
+        ["Pallav Goyal", "Mathematics", 2017],
+        ["Unnat Jain", "Electrical Engineering", 2016],
+        ["Shalini Gupta", "Chemistry", 2016],
+        ["Sarthak Chandra", "Physics", 2015],
+        ["Vatsal Sharan", "Electrical Engineering", 2014],
+        ["Shubham Tulsiani", "Computer Science", 2013],
+        ["Tej Pratap", "Electrical Engineering", 2012],
+        ["Pulkit Agrawal", "Electrical Engineering", 2011],
+        ["Paraj Titum", "Physics", 2010],
+        ["Subhonmesh Bose", "Electrical Engineering", 2009],
+        ["Ankit Mishra", "Electrical Engineering", 2008],
+        ["Aparna Singh", "Materials and Metallurgical Engineering", 2007],
+        ["Nidhi", "Electrical Engineering", 2006],
+        ["Madhur Tulsiani", "Computer Science", 2005],
+        ["Siddhartha Chaudhuri", "Computer Science", 2005],
+        ["Vaibhav Vaish", "Electrical Engineering", 2004],
+        ["Comandur Seshadhri", "Computer Science", 2003],
+        ["Preeti Chandra", "Chemical Engineering", 2002],
+        ["Mahim Mishra", "Computer Science", 2001],
+        ["Manish Goyal", "Electrical Engineering", 2000],
+        ["Ankur Prakash", "Electrical Engineering", 1999],
+        ["Atul Mathur", "Electrical Engineering", 1999],
+        ["Atmakuri Govindacharya Ramakrishna", "Civil Engineering", 1998],
+        ["Neelkanth Mishra", "Computer Science", 1997],
+        ["Suman Banerjee", "Computer Science", 1996],
+        ["Manish Kumar Govil", "Mechanical Engineering", 1995]
+      ]
+    },
+    "blues": {
+      "source": "https://iitk.ac.in/pes/institute-blues-awardees",
+      "note": "The institute’s list gives names and years only. It does not say which sport or what the award is for.",
+      "missing": "2022 to 2026",
+      "list": [
+        ["Ashish Milindd Ganvir", 2013],
+        ["Brijesh Kumar Yadav", 2013],
+        ["Veer Singh Meena", 2014],
+        ["Namita Bhatia", 2014],
+        ["Mohit Gupta", 2014],
+        ["Parth Ranjan", 2014],
+        ["Aaditya Ranade", 2015],
+        ["Maitrey Verma", 2016],
+        ["Mutyala Devi", 2016],
+        ["Mendraguthi Surya Prakash", 2017],
+        ["Anisha Thomas", 2017],
+        ["Sagar Batra", 2018],
+        ["Arshil Abbas Naqvi", 2019],
+        ["N Ajay Chandra", 2020],
+        ["Soumarup Bhattacharyya", 2021]
+      ]
+    }
+  },
+  "interIit": {
+    "tech": [
+      {
+        "edition": "15.0",
+        "year": "2026",
+        "host": "IIT Guwahati",
+        "points": "3150.26",
+        "note": "First of 23 IITs, ahead of IIT Roorkee and IIT Indore.",
+        "medals": [
+          {"medal": "Gold", "event": "IMC Trading", "by": ""},
+          {"medal": "Gold", "event": "Rime", "by": ""},
+          {"medal": "Gold", "event": "xTerra (Mid Prep)", "by": ""},
+          {"medal": "Gold", "event": "Saptang Labs", "by": ""},
+          {"medal": "Gold", "event": "StemVibe", "by": ""},
+          {"medal": "Silver", "event": "Ethereum", "by": ""}
+        ]
+      },
+      {
+        "edition": "14.0",
+        "year": "2025",
+        "host": "IIT Patna",
+        "medals": [
+          {"medal": "Gold", "event": "Eternal (Robotics)", "by": "Robotics Club and Team ERA"},
+          {"medal": "Gold", "event": "STEMvibe", "by": ""},
+          {"medal": "Silver", "event": "ISRO Geospatial", "by": "Astronomy Club and Brain and Cognitive Science Club"},
+          {"medal": "Bronze", "event": "LAT Aerospace", "by": ""},
+          {"medal": "Bronze", "event": "Arista Networks", "by": "Electronics Club"},
+          {"medal": "Bronze", "event": "Ebullient Securities (High Prep)", "by": "Finance and Analytics Club"},
+          {"medal": "Bronze", "event": "GDAI (3 Level Platformer)", "by": "Game Development Club"}
+        ]
+      },
+      {
+        "edition": "13.0",
+        "year": "2024",
+        "medals": [
+          {"medal": "Silver", "event": "Zelta (High Prep)", "by": "Finance and Analytics Club"},
+          {"medal": "Bronze", "event": "Low Prep", "by": "Robotics Club"},
+          {"medal": "Bronze", "event": "No Prep", "by": "Robotics Club"},
+          {"medal": "Bronze", "event": "", "by": "Game Development Club"}
+        ]
+      },
+      {"edition": "12.0", "year": "", "medals": [{"medal": "Gold", "event": "", "by": "Team Humanoid"}]},
+      {
+        "edition": "11.0",
+        "year": "2022",
+        "medals": [
+          {"medal": "Gold", "event": "JLR", "by": "Robotics Club"},
+          {"medal": "Gold", "event": "GradCapital (High Prep)", "by": "Finance and Analytics Club"},
+          {"medal": "Gold", "event": "", "by": "Team Humanoid"},
+          {"medal": "Gold", "event": "", "by": "IITK Consulting Group"},
+          {"medal": "Bronze", "event": "QuantInsti (Low Prep)", "by": "Finance and Analytics Club"},
+          {"medal": "Bronze", "event": "Pluto swarm drone challenge", "by": "Team Aerial Robotics"}
+        ]
+      },
+      {"edition": "10.0", "year": "", "medals": [{"medal": "Silver", "event": "DRDO UAV-guided UGV Navigation", "by": "Team Aerial Robotics"}]},
+      {"edition": "9.0", "year": "", "medals": [{"medal": "Bronze", "event": "DRDO UAV Exploration", "by": "Team Aerial Robotics"}]},
+      {
+        "edition": "8.0",
+        "year": "2019",
+        "medals": [
+          {"medal": "Gold", "event": "Sole gold, 400 out of 400, with a DRDO special mention", "by": "Team Aerial Robotics"},
+          {"medal": "Gold", "event": "DRISHTEE", "by": "Electronics Club"},
+          {"medal": "Gold", "event": "", "by": "IITK Consulting Group"},
+          {"medal": "Silver", "event": "BARC", "by": "Electronics Club"},
+          {"medal": "Bronze", "event": "BETiC", "by": "Electronics Club"}
+        ]
+      },
+      {
+        "edition": "7.0",
+        "year": "2018",
+        "medals": [
+          {"medal": "Gold", "event": "DRDO", "by": "Electronics Club"},
+          {"medal": "Silver", "event": "Drona Aviation PlutoX hackathon", "by": "Team Aerial Robotics"},
+          {"medal": "2nd runner-up", "event": "Warehouse event", "by": "Aeromodelling Club"}
+        ]
+      },
+      {"edition": "", "year": "2017", "medals": [{"medal": "Winner", "event": "Aircraft design", "by": "Aeromodelling Club"}]}
+    ],
+    "sports": {
+      "meets": [
+        {"name": "Latest meet", "results": []},
+        {
+          "name": "2019",
+          "results": [
+            {"event": "Athletics", "men": "", "women": ""},
+            {"event": "Aquatics", "men": "", "women": ""},
+            {"event": "Badminton", "men": "", "women": "Silver"},
+            {"event": "Basketball", "men": "", "women": ""},
+            {"event": "Cricket", "men": "", "women": ""},
+            {"event": "Football", "men": "", "women": ""},
+            {"event": "Hockey", "men": "", "women": ""},
+            {"event": "Lawn Tennis", "men": "", "women": ""},
+            {"event": "Squash", "men": "", "women": ""},
+            {"event": "Table Tennis", "men": "", "women": ""},
+            {"event": "Volleyball", "men": "", "women": ""},
+            {"event": "Weightlifting", "men": "", "women": ""}
+          ],
+          "source": "https://iitk.ac.in/badminton"
+        }
+      ],
+      "others": [{"text": "Gold for the girls’ team and silver for the boys’ team at Udghosh 2019.", "source": "https://iitk.ac.in/badminton"}, {"text": "Bronze at Sportech 2019.", "source": "https://iitk.ac.in/badminton"}]
+    },
+    "cultural": {"meets": []}
+  },
+  "championship": {
+    "events": ["Takneek", "Galaxy", "Inferno"],
+    "years": [
+      {"year": "2026–27", "takneek": "2026", "overall": [], "standings": {"Galaxy": [], "Inferno": []}},
+      {"year": "2025–26", "takneek": "2025", "overall": [], "standings": {"Galaxy": [], "Inferno": []}},
+      {"year": "2024–25", "takneek": "2024", "overall": [], "standings": {"Galaxy": [], "Inferno": []}},
+      {"year": "2023–24", "takneek": "2023", "overall": [], "standings": {"Galaxy": [], "Inferno": []}}
+    ]
+  }
+}

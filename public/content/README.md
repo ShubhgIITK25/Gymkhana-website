@@ -7,8 +7,9 @@ public/content/
   home/          the president's message (content.json)
   councils/      the four councils shown on cards
   bodies/        councils (full), cells, and every club, society, hobby group, team and wing
-  governance/    DoSA and DOAA officials, constitution links, awards (office holders are in the data/ folder, see data/README.md)
+  governance/    DoSA and DOAA officials, constitution links (office holders are in the data/ folder, see data/README.md)
   support/       emergency and support phone numbers and emails
+  hall-of-fame/  awards, Inter-IIT results and the General Championship
   events/ fests/ initiatives/ guide/ gallery/   Campus Life pages
   services/      one file for each Campus services page, plus index.json for the list
   images/
@@ -26,6 +27,7 @@ Open the JSON file, find the entry, edit the text, save. Examples:
 - The home page: its four figures are counted from the other files, its events come from `events/content.json` and its initiatives from `initiatives/content.json` (the first four of each). Its other words and pictures are in `components/original-home.tsx`, which is an exact copy of the design file. While `presidentNote` in `home/content.json` has text, the president's message is marked as sample text; empty it when the real message goes in.
 - The events calendar on `/events`: `events/calendar.json`. Copy an entry, give it a new `id`, and set `title`, `group`, `start` and `end` (as 2027-01-09). `_help` at the top explains the optional fields (`time`, `when`, `note`, `type`, `club`). The page’s title and introduction are in `events/content.json`. The layout follows usf.edu/calendar: month, week, day and card views, with a page for each event at `/events#<id>`. Events of more than two weeks are listed once under the calendar instead of running through every day. A wrong date, group or repeated `id` stops the build and says which entry it is in. Leave out personal entries, classes and internal meetings.
 - The interhall events (shown on `/fests` and `/events/interhall`): `events/interhall.json`. Anweshan and Riwayat are placeholders until their `field`, `text`, `about`, `image`, `href` and `link` are filled in.
+- The Hall of Fame (`/hall-of-fame`): `hall-of-fame/content.json`. An empty field shows as “To be added”; fill it in and the page updates. `_help` at the top says what each part is. The Tech Meet places, Takneek standings and club achievements come from `councils/snt.json`.
 - A council's colour: `tone` in `bodies/content.json` and `councils/content.json`. It is a thin accent on dark green, so keep it light.
 - **A new President, General Secretary, convener, cell head, coordinator or nominee:** the `data/2026-27/` folder at the top of the project. `data/README.md` says which file holds whom. Change `name` and the other fields, and keep each `id`. Past years are in `data/archive.json`.
 - A senator: `data/2026-27/senate.json` → `senators`. Each has a `batch` that matches a batch `id` in `batches`; the Senate page groups and filters by it, and by the batch’s `programmes`. To add a senator, copy an entry, give it a new unique `id` and set `name` and `batch`. To add a batch, add it to `batches` (its `filter` is the year tab it appears under).

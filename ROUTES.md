@@ -30,7 +30,7 @@ Campus Life includes the events calendar at `/events`, festival profiles and the
 - `/fests` — Fests & Flagships
 - `/guide` — Freshers’ & Student Guide
 - `/initiatives` — Gymkhana Initiatives
-- `/hall-of-fame` — Hall of Fame
+- `/hall-of-fame` — Hall of Fame (awards, Inter-IIT and General Championship, all on one page)
 - `/gallery` — Gallery
 - `/services` — Campus services
 - `/grievances` — Grievances & Feedback

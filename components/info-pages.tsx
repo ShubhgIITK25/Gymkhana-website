@@ -17,7 +17,6 @@ import { batches, leadersOfBody, officerById, senators, strength, term } from "@
 const tel = (value: string) => `tel:${value.replace(/[^\d+]/g, "")}`;
 const isExternal = (href: string) => /^https?:/.test(href);
 
-const hallTabs = [{ label: "Overview", href: "/hall-of-fame" }, { label: "Awards & honours", href: "/hall-of-fame/awards" }, { label: "Inter-IIT", href: "/hall-of-fame/inter-iit" }, { label: "General Championship", href: "/hall-of-fame/general-championship" }] as const;
 const govCrumbs = (label: string) => [{ label: "Home", href: "/" }, { label: "Governance", href: "/governance" }, { label }];
 
 function Ext({ href, children }: { href: string; children: React.ReactNode }) {
@@ -132,34 +131,6 @@ export function AdministrationPage() {
     <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Call the right desk" /><ul className="info-rows">{a.queries.map(row => <li key={row.topic}><span>{row.topic}</span><b>{row.phone}</b></li>)}</ul></div>
     <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Help from this office" /><LinkCards items={a.docs} /></div>
     
-  </BodiesShell>;
-}
-
-export function HallOfFamePage({ view }: { view: "hub" | "awards" | "inter-iit" | "general" }) {
-  const h = gov.hall;
-  const titles = { hub: "Hall of fame", awards: "Awards and honours", "inter-iit": "Inter-IIT achievements", general: "General Championship" } as const;
-  const current = view === "hub" ? "/hall-of-fame" : view === "awards" ? "/hall-of-fame/awards" : view === "inter-iit" ? "/hall-of-fame/inter-iit" : "/hall-of-fame/general-championship";
-  const descriptions = { hub: "Students recognised for sport, study and service.", awards: "Convocation gold medals since 1965, recent student awards and the Institute Blues.", "inter-iit": "How IIT Kanpur’s teams have done at the Inter-IIT meets.", general: "The overall Inter-IIT sports title." } as const;
-  return <BodiesShell title={titles[view]} description={descriptions[view]} tabs={hallTabs} current={current} crumbs={[{ label: "Home", href: "/" }, { label: "Hall of fame", href: "/hall-of-fame" }, ...(view === "hub" ? [] : [{ label: titles[view] }])]}>
-    {view === "hub" && <LinkCards items={[
-      { title: "Awards and honours", text: "Convocation gold medals, recent student awards and the Institute Blues.", href: "/hall-of-fame/awards", label: "See awards" },
-      { title: "Inter-IIT achievements", text: "Results we could confirm, with their sources.", href: "/hall-of-fame/inter-iit", label: "See results" },
-      { title: "General Championship", text: "What we know and what is missing.", href: "/hall-of-fame/general-championship", label: "Read more" }]} />}
-    {view === "awards" && <>
-      <CampusSectionTitle eyebrow="" title="Recent student awards" description="Prizes, fellowships and grants won since July 2026, newest first." />
-      <ul className="award-list">{h.honours.items.map(item => <li key={item.name + item.award + item.date}><div><b>{item.name}</b><span>{item.programme}</span></div><div><b>{item.award}</b>{item.where && <span>{item.where}</span>}</div><small>{item.date}</small></li>)}</ul>
-      <div className="bodies-more"><CampusSectionTitle eyebrow="" title="President’s Gold Medal" description="Awarded at convocation. The published list runs from 1965 to 2019." />
-        <ul className="info-rows medal-list">{h.presidentsGoldMedal.map(([name, year]) => <li key={year}><span>{name}</span><b>{year}</b></li>)}</ul></div>
-      <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Director’s Gold Medal" description="Awarded at convocation. The published list runs from 1995 to 2019." />
-        <ul className="info-rows medal-list">{h.directorsGoldMedal.map(([name, department, year]) => <li key={`${name}${year}`}><span>{name}<small>{department}</small></span><b>{year}</b></li>)}</ul></div>
-      <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Institute Blues awardees" />
-        <ul className="info-rows medal-list">{h.blues.awardees.map(([name, year]) => <li key={`${name}${year}`}><span>{name}</span><b>{year}</b></li>)}</ul></div>
-      <p className="bodies-source">From the Dean of Academic Affairs and Physical Education pages on the IIT Kanpur website, checked on {h.honours.checked}.</p>
-    </>}
-    {view === "inter-iit" && <>
-      <CampusSectionTitle eyebrow="" title="Results we could confirm" />
-      <ul className="info-rows">{h.badminton.map(item => <li key={item.text}><span>{item.text}</span><b>Badminton</b></li>)}</ul>
-    </>}
   </BodiesShell>;
 }
 

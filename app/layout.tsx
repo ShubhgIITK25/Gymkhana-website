@@ -19,6 +19,7 @@ import "./senate.css";
 import "./snt-about.css";
 import "./about.css";
 import "./leadership.css";
+import "./hall-of-fame.css";
 import "./search.css";
 import "./type.css";
 
