@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { CoshaHalls } from "@/components/cosha-halls";
 import { Avatar } from "@/components/avatar";
-import { PersonGrid, PositionGrid } from "@/components/person-card";
+import { PersonGrid } from "@/components/person-card";
 import { SenatorList } from "@/components/senator-list";
 import { About, Announcements, Committees, GoverningDocuments, Nominees, Records, SenateOfficers } from "@/components/senate-sections";
 import { BodiesShell } from "@/components/bodies-shell";
@@ -12,7 +12,7 @@ import sup from "@/content/support/content.json";
 import homeContent from "@/content/home/content.json";
 import presidentOffice from "@/content/governance/presidents-office.json";
 import { named, presidentsMembers, profiles } from "@/lib/holders";
-import { batches, leadersOfBody, officerById, officersIn, senators, strength, term } from "@/lib/office-holders";
+import { batches, leadersOfBody, officerById, senators, strength, term } from "@/lib/office-holders";
 
 const tel = (value: string) => `tel:${value.replace(/[^\d+]/g, "")}`;
 const isExternal = (href: string) => /^https?:/.test(href);
@@ -93,16 +93,15 @@ export function PresidentsOfficePage() {
   const president = officerById("president")!;
   const members = named(presidentsMembers).map(holder => ({ id: holder.id, name: holder.name, role: holder.post, email: holder.email, links: profiles(holder) }));
   const unnamedMembers = presidentsMembers.filter(holder => !holder.name);
-  return <BodiesShell title="The President’s Office" description="The President heads the Students’ Gymkhana, with the General Secretaries of the councils." crumbs={govCrumbs("President’s Office")}>
+  return <BodiesShell title="The President’s Office" description="The President heads the Students’ Gymkhana and represents students across the Institute." crumbs={govCrumbs("President’s Office")}>
     <nav className="svc-contents" aria-label="On this page"><p>On this page</p><ul><li><a href="#office-overview">Overview</a></li><li><a href="#office-members">Office members</a></li><li><a href="#institute-committees">Institute committees</a></li><li><a href="#office-initiatives">Initiatives</a></li><li><a href="#office-forms">Forms</a></li></ul></nav>
-    <div className="svc-section bodies-detail" id="office-overview"><div className="info-lead"><h2>Overview</h2></div><div className="bodies-detail-copy"><p>The President heads the Students’ Gymkhana and works with the General Secretaries of its councils. The President and nominees also represent students on Institute committees.</p></div></div>
+    <div className="svc-section bodies-detail" id="office-overview"><div className="info-lead"><h2>Overview</h2></div><div className="bodies-detail-copy"><p>The President heads the Students’ Gymkhana. The President and nominees also represent students on Institute committees.</p></div></div>
     <div className="info-president">
       <Avatar id={president.id} name={president.name} shape="portrait" sizes="(max-width: 900px) 50vw, 20rem" />
       <div><p className="info-name">{president.name}</p>
         <blockquote><p>“{homeContent.presidentQuote}”</p><p>{homeContent.presidentBody}</p></blockquote></div>
     </div>
     <div className="bodies-more" id="office-members"><CampusSectionTitle eyebrow="" title="Office members" />{members.length > 0 && <PersonGrid people={members} />}{unnamedMembers.length > 0 && <><p>Names for the following office roles have not yet been provided.</p><ul className="info-chips">{unnamedMembers.map(holder => <li key={holder.id}>{holder.post}</li>)}</ul></>}</div>
-    <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Council General Secretaries" description="They work with the President. Each also has a place on their council’s page." /><PositionGrid holders={officersIn("council")} large /></div>
     <div className="bodies-more" id="institute-committees"><CampusSectionTitle eyebrow="" title="Institute committees and cells" description="Student nominees for 2026–27, where provided." /><ul className="president-committees">{presidentOffice.committees.map(committee => <li key={committee.name}><h3>{committee.name}</h3>{committee.nominees.length > 0 && <ul>{committee.nominees.map(person => <li key={person.name}><span>{person.name}</span>{person.email && <a href={`mailto:${person.email}`}>{person.email}</a>}</li>)}</ul>}</li>)}</ul><p className="bodies-source">Names are from the <Ext href={presidentOffice.source}>President’s Office 2026–27 list</Ext>. Committees without names in the supplied list are shown without nominees.</p></div>
     <div className="bodies-more" id="office-initiatives"><CampusSectionTitle eyebrow="" title="Key works and initiatives" description={presidentOffice.initiativesStatus} /><ul className="president-initiatives">{presidentOffice.initiatives.map(initiative => <li key={initiative.name}><h3>{initiative.name}</h3><p>{initiative.description}</p></li>)}</ul><p>Feedback QR details will be added when available.</p></div>
     <div className="bodies-more" id="office-forms"><CampusSectionTitle eyebrow="" title="Gymkhana forms" description="Forms for events, bookings and payments." /><p><Link className="campus-button" href="/services/gymkhana-forms">Browse Gymkhana forms</Link></p><p><Ext href="https://www.iitk.ac.in/dosa/students-gymkhana-forms">Open the DoSA forms page</Ext></p></div>
