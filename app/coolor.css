@@ -1,0 +1,1476 @@
+/* coolor 3: the home page in this palette and nothing else. Only colours change.
+   The rules below repeat the colour rules of original.css, limited to the home page by .coolor (see app/page.tsx),
+   so the menu and footer on every other page stay as they were. To retune, edit the two blocks that follow. */
+
+.original.coolor {
+  /* The palette */
+  --coolor-dark-slate: #2a4343;
+  --coolor-teal: #416b66;
+  --coolor-olive: #646756;
+  --coolor-sand: #f1d49a;
+  --coolor-rust: #d35e36;
+  --coolor-sage: #c0c29d;
+
+  /* Which colour does which job */
+  --c-paper: var(--coolor-sand);
+  --c-tint: var(--coolor-sage);
+  --c-ink: var(--coolor-dark-slate);
+  --c-brand: var(--coolor-teal);
+  --c-deep: var(--coolor-dark-slate);
+  --c-accent: var(--coolor-rust);
+  --c-glow: var(--coolor-sand);
+  --c-accent2: var(--coolor-sage);
+  --c-mid: var(--coolor-olive);
+  --c-soft: var(--coolor-sage);
+  --c-muted: var(--coolor-olive);
+}
+
+/* The original colour names, pointed at those jobs */
+.original.coolor {
+  --color-primary-usfgreen-50: var(--c-tint);
+  --color-primary-usfgreen-100: var(--c-tint);
+  --color-primary-usfgreen-200: var(--c-tint);
+  --color-primary-usfgreen-300: var(--c-tint);
+  --color-primary-usfgreen-400: var(--c-brand);
+  --color-primary-usfgreen-500: var(--c-brand);
+  --color-primary-usfgreen-600: var(--c-brand);
+  --color-primary-usfgreen-700: var(--c-mid);
+  --color-primary-usfgreen-800: var(--c-brand);
+  --color-primary-usfgreen-900: var(--c-brand);
+  --color-primary-usfgreen-950: var(--c-brand);
+  --color-primary-gold-50: var(--c-accent2);
+  --color-primary-gold-100: var(--c-accent2);
+  --color-primary-gold-200: var(--c-accent2);
+  --color-primary-gold-300: var(--c-accent2);
+  --color-primary-gold-400: var(--c-accent2);
+  --color-primary-gold-500: var(--c-accent2);
+  --color-primary-gold-600: var(--c-accent2);
+  --color-primary-gold-700: var(--c-accent2);
+  --color-primary-gold-800: var(--c-accent2);
+  --color-primary-gold-900: var(--c-accent2);
+  --color-primary-gold-950: var(--c-accent2);
+  --color-secondary-evergreen-50: var(--c-tint);
+  --color-secondary-evergreen-100: var(--c-tint);
+  --color-secondary-evergreen-200: var(--c-tint);
+  --color-secondary-evergreen-300: var(--c-tint);
+  --color-secondary-evergreen-400: var(--c-deep);
+  --color-secondary-evergreen-500: var(--c-deep);
+  --color-secondary-evergreen-600: var(--c-deep);
+  --color-secondary-evergreen-700: var(--c-mid);
+  --color-secondary-evergreen-800: var(--c-deep);
+  --color-secondary-evergreen-900: var(--c-deep);
+  --color-secondary-evergreen-950: var(--c-deep);
+  --color-secondary-sand-50: var(--c-tint);
+  --color-secondary-sand-100: var(--c-tint);
+  --color-secondary-sand-200: var(--c-tint);
+  --color-secondary-sand-300: var(--c-tint);
+  --color-secondary-sand-400: var(--c-tint);
+  --color-secondary-sand-500: var(--c-tint);
+  --color-secondary-sand-600: var(--c-tint);
+  --color-secondary-sand-700: var(--c-tint);
+  --color-secondary-sand-800: var(--c-tint);
+  --color-secondary-sand-900: var(--c-tint);
+  --color-secondary-sand-950: var(--c-tint);
+  --color-accent-apple-50: var(--c-accent);
+  --color-accent-apple-100: var(--c-accent);
+  --color-accent-apple-200: var(--c-accent);
+  --color-accent-apple-300: var(--c-accent);
+  --color-accent-apple-400: var(--c-accent);
+  --color-accent-apple-500: var(--c-accent);
+  --color-accent-apple-600: var(--c-accent);
+  --color-accent-apple-700: var(--c-accent);
+  --color-accent-apple-800: var(--c-accent);
+  --color-accent-apple-900: var(--c-accent);
+  --color-accent-apple-950: var(--c-accent);
+  --color-accent-lemongrass-50: var(--c-accent);
+  --color-accent-lemongrass-100: var(--c-accent);
+  --color-accent-lemongrass-200: var(--c-accent);
+  --color-accent-lemongrass-300: var(--c-accent);
+  --color-accent-lemongrass-400: var(--c-accent);
+  --color-accent-lemongrass-500: var(--c-accent);
+  --color-accent-lemongrass-600: var(--c-accent);
+  --color-accent-lemongrass-700: var(--c-accent);
+  --color-accent-lemongrass-800: var(--c-accent);
+  --color-accent-lemongrass-900: var(--c-accent);
+  --color-accent-lemongrass-950: var(--c-accent);
+  --color-accent-seaglass-50: var(--c-mid);
+  --color-accent-seaglass-100: var(--c-mid);
+  --color-accent-seaglass-200: var(--c-mid);
+  --color-accent-seaglass-300: var(--c-mid);
+  --color-accent-seaglass-400: var(--c-mid);
+  --color-accent-seaglass-500: var(--c-mid);
+  --color-accent-seaglass-600: var(--c-mid);
+  --color-accent-seaglass-700: var(--c-mid);
+  --color-accent-seaglass-800: var(--c-mid);
+  --color-accent-seaglass-900: var(--c-mid);
+  --color-accent-seaglass-950: var(--c-mid);
+  --color-accent-sky-50: var(--c-accent);
+  --color-accent-sky-100: var(--c-accent);
+  --color-accent-sky-200: var(--c-accent);
+  --color-accent-sky-300: var(--c-accent);
+  --color-accent-sky-400: var(--c-accent);
+  --color-accent-sky-500: var(--c-accent);
+  --color-accent-sky-600: var(--c-accent);
+  --color-accent-sky-700: var(--c-accent);
+  --color-accent-sky-800: var(--c-accent);
+  --color-accent-sky-900: var(--c-accent);
+  --color-accent-sky-950: var(--c-accent);
+  --color-accent-storm-50: var(--c-accent);
+  --color-accent-storm-100: var(--c-accent);
+  --color-accent-storm-200: var(--c-accent);
+  --color-accent-storm-300: var(--c-accent);
+  --color-accent-storm-400: var(--c-accent);
+  --color-accent-storm-500: var(--c-accent);
+  --color-accent-storm-600: var(--c-accent);
+  --color-accent-storm-700: var(--c-ink);
+  --color-accent-storm-800: var(--c-ink);
+  --color-accent-storm-900: var(--c-ink);
+  --color-accent-storm-950: var(--c-ink);
+  --color-accent-teal-50: var(--c-mid);
+  --color-accent-teal-100: var(--c-mid);
+  --color-accent-teal-200: var(--c-mid);
+  --color-accent-teal-300: var(--c-mid);
+  --color-accent-teal-400: var(--c-mid);
+  --color-accent-teal-500: var(--c-mid);
+  --color-accent-teal-600: var(--c-mid);
+  --color-accent-teal-700: var(--c-mid);
+  --color-accent-teal-800: var(--c-mid);
+  --color-accent-teal-900: var(--c-mid);
+  --color-accent-teal-950: var(--c-mid);
+  --color-neutral-slate-50: var(--c-ink);
+  --color-neutral-slate-100: var(--c-ink);
+  --color-neutral-slate-200: var(--c-ink);
+  --color-neutral-slate-300: var(--c-ink);
+  --color-neutral-slate-400: var(--c-ink);
+  --color-neutral-slate-500: var(--c-ink);
+  --color-neutral-slate-600: var(--c-ink);
+  --color-neutral-slate-700: var(--c-ink);
+  --color-neutral-slate-800: var(--c-ink);
+  --color-neutral-slate-900: var(--c-ink);
+  --color-neutral-slate-950: var(--c-ink);
+  --color-neutral-gray-50: var(--c-soft);
+  --color-neutral-gray-100: var(--c-soft);
+  --color-neutral-gray-200: var(--c-soft);
+  --color-neutral-gray-300: var(--c-soft);
+  --color-neutral-gray-400: var(--c-soft);
+  --color-neutral-gray-500: var(--c-soft);
+  --color-neutral-gray-600: var(--c-soft);
+  --color-neutral-gray-700: var(--c-soft);
+  --color-neutral-gray-800: var(--c-soft);
+  --color-neutral-gray-900: var(--c-soft);
+  --color-neutral-gray-950: var(--c-soft);
+  --color-neutral-silver-50: var(--c-soft);
+  --color-neutral-silver-100: var(--c-soft);
+  --color-neutral-silver-200: var(--c-soft);
+  --color-neutral-silver-300: var(--c-soft);
+  --color-neutral-silver-400: var(--c-soft);
+  --color-neutral-silver-500: var(--c-soft);
+  --color-neutral-silver-600: var(--c-soft);
+  --color-neutral-silver-700: var(--c-soft);
+  --color-neutral-silver-800: var(--c-soft);
+  --color-neutral-silver-900: var(--c-soft);
+  --color-neutral-silver-950: var(--c-soft);
+  --color-neutral-softblack-50: var(--c-tint);
+  --color-neutral-softblack-100: var(--c-tint);
+  --color-neutral-softblack-200: var(--c-tint);
+  --color-neutral-softblack-300: var(--c-tint);
+  --color-neutral-softblack-400: var(--c-ink);
+  --color-neutral-softblack-500: var(--c-ink);
+  --color-neutral-softblack-600: var(--c-ink);
+  --color-neutral-softblack-700: var(--c-ink);
+  --color-neutral-softblack-800: var(--c-ink);
+  --color-neutral-softblack-900: var(--c-ink);
+  --color-neutral-softblack-950: var(--c-ink);
+  --color-primary-usfgreen: var(--c-brand);
+  --color-primary-gold: var(--c-accent2);
+  --color-secondary-evergreen: var(--c-deep);
+  --color-secondary-sand: var(--c-tint);
+  --color-accent-apple: var(--c-accent);
+  --color-accent-lemongrass: var(--c-accent);
+  --color-accent-seaglass: var(--c-mid);
+  --color-accent-sky: var(--c-accent);
+  --color-accent-storm: var(--c-ink);
+  --color-accent-teal: var(--c-mid);
+  --color-neutral-lightgray: var(--c-tint);
+  --color-neutral-gray: var(--c-soft);
+  --color-neutral-silver: var(--c-soft);
+  --color-neutral-slate: var(--c-ink);
+  --color-neutral-softblack: var(--c-ink);
+  --color-transparent: transparent;
+  --color-utility-success-50: var(--c-accent);
+  --color-utility-success-100: var(--c-accent);
+  --color-utility-success-200: var(--c-accent);
+  --color-utility-success-300: var(--c-accent);
+  --color-utility-success-400: var(--c-accent);
+  --color-utility-success-500: var(--c-accent);
+  --color-utility-success-600: var(--c-accent);
+  --color-utility-success-700: var(--c-accent);
+  --color-utility-success-800: var(--c-accent);
+  --color-utility-success-900: var(--c-accent);
+  --color-utility-success-950: var(--c-accent);
+  --color-utility-information-50: var(--c-accent);
+  --color-utility-information-100: var(--c-accent);
+  --color-utility-information-200: var(--c-accent);
+  --color-utility-information-300: var(--c-accent);
+  --color-utility-information-400: var(--c-accent);
+  --color-utility-information-500: var(--c-accent);
+  --color-utility-information-600: var(--c-accent);
+  --color-utility-information-700: var(--c-accent);
+  --color-utility-information-800: var(--c-accent);
+  --color-utility-information-900: var(--c-accent);
+  --color-utility-information-950: var(--c-accent);
+  --color-utility-warning-50: var(--c-accent2);
+  --color-utility-warning-100: var(--c-accent2);
+  --color-utility-warning-200: var(--c-accent2);
+  --color-utility-warning-300: var(--c-accent2);
+  --color-utility-warning-400: var(--c-accent2);
+  --color-utility-warning-500: var(--c-accent2);
+  --color-utility-warning-600: var(--c-accent2);
+  --color-utility-warning-700: var(--c-accent2);
+  --color-utility-warning-800: var(--c-accent2);
+  --color-utility-warning-900: var(--c-accent2);
+  --color-utility-warning-950: var(--c-accent2);
+  --color-utility-danger-50: var(--c-accent);
+  --color-utility-danger-100: var(--c-accent);
+  --color-utility-danger-200: var(--c-accent);
+  --color-utility-danger-300: var(--c-accent);
+  --color-utility-danger-400: var(--c-accent);
+  --color-utility-danger-500: var(--c-accent);
+  --color-utility-danger-600: var(--c-accent);
+  --color-utility-danger-700: var(--c-accent);
+  --color-utility-danger-800: var(--c-accent);
+  --color-utility-danger-900: var(--c-accent);
+  --color-utility-danger-950: var(--c-accent);
+  --color-utility-success: var(--c-accent);
+  --color-utility-information: var(--c-accent);
+  --color-utility-warning: var(--c-accent2);
+  --color-utility-danger: var(--c-accent);
+  --color-text-light: var(--c-paper);
+  --color-text-dark: var(--c-ink);
+  --color-text-muted: var(--c-muted);
+}
+
+.original.coolor { background-color: var(--c-paper); }
+
+.original.coolor {
+    color: var(--color-text-dark)
+}
+.original.coolor hr {
+    background-color: var(--color-neutral-softblack);
+    border: 0
+}
+.original.coolor a, 
+.original.coolor a:visited {
+    color: var(--color-primary-usfgreen)
+}
+.original.coolor a:hover,
+.original.coolor a:active,
+.original.coolor a:focus {
+    color: var(--c-ink)
+}
+.original.coolor p a:hover,
+.original.coolor p a:active,
+.original.coolor p a:focus {
+    background-color: var(--color-secondary-evergreen);
+    color: var(--color-primary-gold);
+    text-decoration-color: var(--color-secondary-evergreen)
+}
+.original.coolor .dialog__overlay {
+    background-color: color-mix(in srgb, var(--c-ink) 75%, transparent)
+}
+.original.coolor .dialog-button-close {
+    background-color: transparent;
+    border: 3px solid var(--color-text-light);
+    border-radius: 1.5rem;
+    color: var(--color-text-light)
+}
+.original.coolor .dialog-button-close:hover, 
+.original.coolor .dialog-button-close:active, 
+.original.coolor .dialog-button-close:focus {
+    background-color: var(--color-primary-usfgreen)
+}
+.original.coolor .link-list a {
+    text-decoration-line: underline;
+    text-decoration-color: transparent;
+    text-decoration-thickness: 2px
+}
+.original.coolor .link-list a:hover,
+.original.coolor .link-list a:active,
+.original.coolor .link-list a:focus {
+    color: var(--color-primary-usfgreen);
+    text-decoration-color: currentcolor
+}
+.original.coolor .chevrons-list_apple a::before {
+    background-color: var(--color-accent-apple)
+}
+.original.coolor .chevrons-list_teal a::before {
+    background-color: var(--color-accent-teal)
+}
+.original.coolor .link-list--inline.chevrons-list_apple a {
+    text-decoration-color: var(--color-accent-apple)
+}
+.original.coolor .link-list--inline.chevrons-list_teal a {
+    text-decoration-color: var(--color-accent-teal)
+}
+.original.coolor .link-list--alt li + li {
+    border-top: 1px solid var(--color-accent-teal)
+}
+.original.coolor .link-list--alt a, 
+.original.coolor .link-list--alt a:visited {
+    color: var(--color-neutral-slate)
+}
+.original.coolor .link-list--alt a:hover, 
+.original.coolor .link-list--alt a:active, 
+.original.coolor .link-list--alt a:focus {
+    color: var(--color-neutral-slate)
+}
+.original.coolor .button {
+    border: 1px var(--color-primary-usfgreen) solid;
+    border-radius: var(--radius-sm);
+    text-decoration: none
+}
+.original.coolor .button:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px var(--c-paper), 0 0 3px 5px var(--color-accent-sky)
+}
+.original.coolor .button:active {
+    background-color: var(--color-secondary-evergreen);
+    color: var(--color-text-light)
+}
+.original.coolor .arrow-link {
+    text-decoration: none
+}
+.original.coolor .arrow-link__text {
+    border-bottom: 2px solid var(--color-accent-teal);
+    color: var(--color-text-dark)
+}
+.original.coolor .arrow-link__icon {
+    color: var(--color-accent-teal)
+}
+.original.coolor p .arrow-link:hover,
+.original.coolor p .arrow-link:active,
+.original.coolor p .arrow-link:focus {
+    background-color: transparent
+}
+.original.coolor .card {
+    background-color: var(--c-tint);
+    box-shadow: 3px 3px 15px var(--c-tint)
+}
+.original.coolor .stat-group {
+    color: var(--color-secondary-evergreen)
+}
+.original.coolor .stat a,
+.original.coolor .stat a:visited {
+    color: var(--color-secondary-evergreen);
+    text-decoration: none
+}
+.original.coolor .stat a .stat__text,
+.original.coolor .stat a:visited .stat__text {
+    text-decoration: underline
+}
+.original.coolor .stat a:hover,
+.original.coolor .stat a:active,
+.original.coolor .stat a:focus {
+    color: var(--color-text-dark)
+}
+.original.coolor .stat + .stat:before {
+    background: linear-gradient(to top left, transparent calc(50% - 2px), var(--color-accent-teal), transparent calc(50% + 2px))
+}
+.original.coolor header {
+    background-color: var(--color-secondary-evergreen)
+}
+.original.coolor header,
+.original.coolor header :is(a, button),
+.original.coolor header :is(a, button):visited {
+    color: var(--color-text-light);
+    text-decoration-color: transparent
+}
+.original.coolor header button {
+    background-color: transparent;
+    border: none;
+    text-decoration-line: underline
+}
+.original.coolor header :is(a, button):hover, .original.coolor header :is(a, button):active, .original.coolor header :is(a, button):focus {
+    color: var(--color-text-light);
+    text-decoration-color: currentColor
+}
+.original.coolor header .button,
+.original.coolor header .button:visited {
+    color: var(--color-text-light);
+    border-color: var(--color-text-light)
+}
+.original.coolor header .button:hover, 
+.original.coolor header .button:active, 
+.original.coolor header .button:focus {
+    background-color: var(--color-primary-gold);
+    color: var(--color-secondary-evergreen);
+    border-color: var(--color-primary-gold)
+}
+@media (min-width: 1024px) {
+    .js .original.coolor .header__utilities-menu {
+        background-color: var(--color-secondary-evergreen-950);
+        border-radius: var(--radius-sm);
+        box-shadow: 5px 5px 5px color-mix(in srgb, var(--c-ink) 25%, transparent)
+    }
+    .js .original.coolor .header__utilities-menu .link-list li + li {
+        border-top-color: var(--color-secondary-evergreen-800)
+    }
+    .js .original.coolor .header__utilities-menu :is(.square-arrow-list, .chevrons-list) a::before {
+        background-color: var(--color-text-light)
+    }
+    .js .original.coolor .header__utilities-menu .link-list--alt a, 
+	.js .original.coolor .header__utilities-menu .link-list--alt a:visited {
+        color: var(--color-text-light)
+    }
+}
+@media (min-width: 1024px) {
+    .original.coolor .header__nav {
+        background-color: var(--color-neutral-lightgray)
+    }
+    .original.coolor .header__nav-link,
+	.original.coolor .header__nav-link:visited {
+        color: var(--color-primary-usfgreen)
+    }
+    .original.coolor .header__nav-link:hover,
+	.original.coolor .header__nav-link:active,
+	.original.coolor .header__nav-link:focus {
+        color: var(--color-primary-usfgreen)
+    }
+    .original.coolor .header__nav-link.js-collapsible-button-expanded:after {
+        border-left: var(--space-2) solid transparent;
+        border-right: var(--space-2) solid transparent;
+        border-bottom: var(--space-2) solid var(--color-primary-usfgreen)
+    }
+    .js .original.coolor .header__nav-menu {
+        background-color: var(--color-primary-usfgreen);
+        border-radius: var(--radius-sm);
+        box-shadow: 5px 5px 5px color-mix(in srgb, var(--c-ink) 25%, transparent);
+        color: var(--color-text-light)
+    }
+    .js .original.coolor .header__nav-heading {
+        color: var(--color-text-light)
+    }
+    .js .original.coolor .header__nav-heading span {
+        background-color: var(--color-primary-usfgreen)
+    }
+    .js .original.coolor .header__nav-heading:before {
+        background-image: url('https://www.usf.edu/_resources/images/v4/template-elements/diagonal-lines-gold.png')
+    }
+    .js .original.coolor .header__nav-menu ul:before {
+        background-color: var(--color-primary-usfgreen)
+    }
+    .js .original.coolor .header__nav-menu li:first-child {
+        border-top: 1px solid var(--c-tint)
+    }
+    .js .original.coolor .header__nav-menu li + li {
+        border-top: 1px solid var(--color-accent-teal)
+    }
+    .js .original.coolor .header__nav-menu li a,
+	.js .original.coolor .header__nav-menu li a:visited {
+        color: var(--color-text-light);
+        text-decoration-thickness: 2px
+    }
+    .js .original.coolor .header__nav-menu li a:before {
+        background-color: var(--color-primary-gold)
+    }
+}
+.original.coolor .header--overlay {
+    color: var(--color-text-light)
+}
+.js .original.coolor .header--overlay-inner {
+    background-color: transparent
+}
+.js .original.coolor .header--overlay-inner:before {
+    background-color: var(--color-primary-usfgreen);
+    background: linear-gradient(180deg, color-mix(in srgb, var(--c-brand) 75%, transparent), transparent)
+}
+@media (min-width: 1024px) {
+    .original.coolor .header--overlay .header__nav {
+        background-color: transparent
+    }
+    .original.coolor .header--overlay .header__nav-link {
+        color: var(--color-text-light)
+    }
+}
+.js .original.coolor .mobile-drawer__content {
+    background-color: var(--color-primary-usfgreen)
+}
+.js .original.coolor .mobile-drawer__link-text .dropdown-icon {
+    color: var(--color-text-light)
+}
+.original.coolor .mobile-drawer__header:has(.header__name:last-child) + .mobile-drawer__nav {
+    border-top: 1px solid var(--color-accent-teal)
+}
+.original.coolor :is(.header--overlay, .header--dropdown-white) .header__nav-link.js-collapsible-button-expanded:after {
+    border-bottom-color: var(--color-text-light)
+}
+.js .original.coolor :is(.header--overlay, .header--dropdown-white) .header__utilities-menu, .js .original.coolor :is(.header--overlay, .header--dropdown-white) .header__nav-menu, .js .original.coolor :is(.header--overlay, .header--dropdown-white) .header__nav-heading span, .js .original.coolor :is(.header--overlay, .header--dropdown-white) .header__nav-menu ul:before {
+    background-color: var(--color-text-light)
+}
+.js .original.coolor :is(.header--overlay, .header--dropdown-white) .header__utilities-menu .link-list--alt li + li {
+    border-top-color: var(--color-accent-teal)
+}
+.js .original.coolor :is(.header--overlay, .header--dropdown-white) .header__utilities-menu .link-list--alt a, .js .original.coolor :is(.header--overlay, .header--dropdown-white) .header__utilities-menu .link-list--alt a:visited {
+    color: var(--color-neutral-slate)
+}
+.js .original.coolor :is(.header--overlay, .header--dropdown-white) .header__utilities-menu :is(.square-arrow-list, .chevrons-list) a::before {
+    background-color: var(--color-accent-teal)
+}
+.js .original.coolor :is(.header--overlay, .header--dropdown-white) .header__nav-menu {
+    border-radius: var(--radius-sm) var(--radius-sm) var(--radius-md) var(--radius-md);
+    color: var(--color-text-dark)
+}
+.js .original.coolor :is(.header--overlay, .header--dropdown-white) .header__nav-menu:after {
+    background-image: url('https://www.usf.edu/_resources/images/v4/template-elements/wavy-lines-usfgreen.svg');
+    background-size: 50%;
+    border-radius: 0 0 var(--radius-sm) var(--radius-sm)
+}
+.js .original.coolor :is(.header--overlay, .header--dropdown-white) .header__nav-heading {
+    color: var(--color-primary-usfgreen)
+}
+.js .original.coolor :is(.header--overlay, .header--dropdown-white) .header__nav-heading:before {
+    background-image: url('https://www.usf.edu/_resources/images/v4/template-elements/diagonal-lines.png')
+}
+.js .original.coolor :is(.header--overlay, .header--dropdown-white) .header__nav-menu li:first-child {
+    border-top-color: var(--color-text-light)
+}
+.js .original.coolor :is(.header--overlay, .header--dropdown-white) .header__nav-menu li a, .js .original.coolor :is(.header--overlay, .header--dropdown-white) .header__nav-menu li a:visited {
+    color: var(--color-neutral-slate)
+}
+.js .original.coolor :is(.header--overlay, .header--dropdown-white) .header__nav-menu li a:before {
+    background-color: var(--color-accent-teal)
+}
+.original.coolor footer {
+    background-color: var(--color-primary-usfgreen);
+    color: var(--color-text-light)
+}
+.original.coolor .footer--crow::before {
+    background: url("../public/content/images/original/crow.png") no-repeat center / contain
+}
+.original.coolor footer a, 
+.original.coolor footer a:visited {
+    color: var(--color-text-light);
+    text-decoration-color: transparent
+}
+.original.coolor footer a:hover, 
+.original.coolor footer a:active, 
+.original.coolor footer a:focus {
+    background-color: transparent;
+    color: var(--color-text-light);
+    text-decoration-color: currentColor
+}
+.original.coolor .gymkhana-footer {
+    border-top: 1px solid color-mix(in srgb, var(--c-paper) 10%, transparent)
+}
+.original.coolor .gymkhana-footer a.gymkhana-footer__brand {
+    text-decoration: none
+}
+.original.coolor .gymkhana-footer__utilities {
+    color: color-mix(in srgb, var(--c-paper) 84%, transparent)
+}
+.original.coolor .gymkhana-footer__institute {
+    color: color-mix(in srgb, var(--c-paper) 84%, transparent)
+}
+.original.coolor .gymkhana-footer__title {
+    border-bottom: 2px solid color-mix(in srgb, var(--c-paper) 20%, transparent);
+    color: var(--c-paper)
+}
+.original.coolor .gymkhana-footer__links a {
+    color: color-mix(in srgb, var(--c-paper) 84%, transparent)
+}
+.original.coolor .gymkhana-footer__links a:is(:hover, :focus-visible, :active) {
+    color: var(--c-paper)
+}
+.original.coolor .gymkhana-footer__utilities {
+    border-top: 2px solid color-mix(in srgb, var(--c-paper) 18%, transparent)
+}
+.original.coolor .page .hero {
+    color: var(--color-text-light);
+    background: linear-gradient(color-mix(in srgb, var(--c-ink) 18%, transparent), color-mix(in srgb, var(--c-ink) 56%, transparent) 36%, color-mix(in srgb, var(--c-ink) 56%, transparent) 65%, color-mix(in srgb, var(--c-ink) 24%, transparent)),
+		url("../public/content/images/original/Home.webp") center / cover no-repeat var(--color-primary-usfgreen-950)
+}
+.original.coolor .hero__divider {
+    color: color-mix(in srgb, var(--c-paper) 85%, transparent)
+}
+.original.coolor .hero__divider::before,
+.original.coolor .hero__divider::after {
+    background: linear-gradient(90deg, transparent, currentColor)
+}
+.original.coolor .hero__divider-mark {
+    background-color: currentColor
+}
+@media (prefers-reduced-motion: no-preference) {
+    .original.coolor .hero__motto--animated .hero__motto-output::after {
+        background-color: currentColor
+    }
+}
+.original.coolor .page .hero a,
+.original.coolor .page .hero a:visited,
+.original.coolor .page .hero .arrow-link__text,
+.original.coolor .page .hero .arrow-link__icon {
+    color: var(--color-text-light)
+}
+.original.coolor .page .hero .arrow-link__text {
+    border-bottom-color: var(--color-text-light)
+}
+.original.coolor .audience-gateway {
+    background-color: var(--color-primary-usfgreen);
+    background-image: linear-gradient(90deg, color-mix(in srgb, var(--c-brand) 50%, transparent), transparent 80%), url("https://www.usf.edu/_resources/images/v4/template-elements/halftone-stripes-usfgreen-small.png");
+    background-position: center;
+    color: var(--color-text-light)
+}
+.original.coolor .audience-gateway .stat-group {
+    color: inherit
+}
+.original.coolor .audience-gateway .stat + .stat::before {
+    background: var(--color-primary-gold-400)
+}
+.original.coolor .section--white {
+    background-color: var(--c-paper)
+}
+.original.coolor .section__heading {
+    color: var(--color-secondary-evergreen)
+}
+.original.coolor .section__heading:before {
+    background: repeating-linear-gradient(-45deg, var(--color-primary-usfgreen), var(--color-primary-usfgreen) 1px, var(--color-transparent) 2px, var(--color-transparent) 5px)
+}
+.original.coolor #test-1 .overview-photo {
+    border: 2px solid var(--c-mid);
+    border-radius: 0
+}
+.original.coolor .section--dark,
+.original.coolor .section--dark .section__heading {
+    color: var(--color-text-light)
+}
+.original.coolor .section--dark a,
+.original.coolor .section--dark a:visited {
+    color: var(--color-secondary-sand)
+}
+.original.coolor .section--dark p a:hover,
+.original.coolor .section--dark p a:active,
+.original.coolor .section--dark p a:focus {
+    background-color: var(--color-primary-gold);
+    color: var(--color-secondary-evergreen);
+    text-decoration-color: var(--color-primary-gold)
+}
+.original.coolor .section--dark .section__heading:before {
+    background: repeating-linear-gradient(-45deg, var(--color-accent-apple), var(--color-accent-apple) 1px, var(--color-transparent) 2px, var(--color-transparent) 5px)
+}
+.original.coolor .section--dark p .arrow-link:hover,
+.original.coolor .section--dark p .arrow-link:active,
+.original.coolor .section--dark p .arrow-link:focus {
+    background-color: transparent
+}
+.original.coolor .section--dark .arrow-link__text {
+    border-bottom: 2px solid var(--color-accent-apple);
+    color: var(--color-text-light)
+}
+.original.coolor .section--dark .arrow-link__icon {
+    color: var(--c-glow)
+}
+.original.coolor .section--dark .button:hover,
+.original.coolor .section--dark .button:active,
+.original.coolor .section--dark .button:focus {
+    background-color: var(--color-primary-gold);
+    border-color: var(--color-primary-gold);
+    color: var(--color-secondary-evergreen)
+}
+.original.coolor .section--dark .card:not(.card--usfgreen) {
+    color: var(--color-neutral-slate)
+}
+.original.coolor .section--dark .link-list a,
+.original.coolor .section--dark .link-list a:visited {
+    color: var(--color-text-light)
+}
+.original.coolor .section--dark .link-list:not(.link-list--inline) a:hover,
+.original.coolor .section--dark .link-list:not(.link-list--inline) a:active,
+.original.coolor .section--dark .link-list:not(.link-list--inline) a:active {
+    text-decoration-color: currentcolor
+}
+.original.coolor .section--dark .stat-group {
+    color: var(--color-text-light)
+}
+.original.coolor .section--dark .stat + .stat:before {
+    background-image: linear-gradient(to top left, transparent calc(50% - 2px), var(--color-accent-apple), transparent calc(50% + 2px))
+}
+.original.coolor .section--usfgreen {
+    background-color: var(--color-primary-usfgreen)
+}
+.original.coolor .section--usfgreen.section--top-desc-tint:before {
+    background-image: linear-gradient(1.5deg, var(--c-mid) 50%, transparent calc(50% + 2px))
+}
+.original.coolor .section--usfgreen.section--top-desc-solid:before {
+    background-image: linear-gradient(1.5deg, var(--color-primary-usfgreen) 50%, transparent calc(50% + 2px))
+}
+.original.coolor .section--usfgreen.section--bottom-desc-solid:after {
+    background-image: linear-gradient(1.5deg, transparent 50%, var(--color-primary-usfgreen) calc(50% + 2px))
+}
+.original.coolor .section--usfgreen.section--gradient-left {
+    background-image: linear-gradient(180deg, var(--color-accent-teal), var(--color-primary-usfgreen) 15%)
+}
+@media (min-width: 768px) {
+    .original.coolor .section--usfgreen.section--gradient-left {
+        background-image: linear-gradient(90deg, var(--color-accent-teal), var(--color-primary-usfgreen) 50%)
+    }
+}
+.original.coolor .section--usfgreen.section--connected-lines-left {
+    background-image: linear-gradient(180deg, transparent, var(--color-primary-usfgreen) 40%), url("https://www.usf.edu/_resources/images/v4/template-elements/connected-lines-usfgreen.svg");
+    background-size: 200%
+}
+@media (min-width: 768px) {
+    .original.coolor .section--usfgreen.section--connected-lines-left {
+        background-image: linear-gradient(90deg, transparent, var(--connected-lines-fade, var(--color-primary-usfgreen) 50%)), url("https://www.usf.edu/_resources/images/v4/template-elements/connected-lines-usfgreen.svg");
+        background-size: auto
+    }
+}
+.original.coolor .section--usfgreen .card {
+    box-shadow: 3px 3px 15px var(--color-secondary-evergreen)
+}
+.original.coolor .section--evergreen {
+    background-color: var(--color-secondary-evergreen)
+}
+.original.coolor .section--evergreen.section--top-desc-tint:before {
+    background-image: linear-gradient(1.5deg, var(--c-mid) 50%, transparent calc(50% + 2px))
+}
+.original.coolor .section--evergreen.section--top-desc-solid:before {
+    background-image: linear-gradient(1.5deg, var(--color-secondary-evergreen) 50%, transparent calc(50% + 2px))
+}
+.original.coolor .section--evergreen.section--bottom-desc-solid:after {
+    background-image: linear-gradient(1.5deg, transparent 50%, var(--color-secondary-evergreen) calc(50% + 2px))
+}
+.original.coolor .section--evergreen.section--gradient-left {
+    background-image: linear-gradient(180deg, var(--color-accent-teal), var(--color-secondary-evergreen) 15%)
+}
+@media (min-width: 768px) {
+    .original.coolor .section--evergreen.section--gradient-left {
+        background-image: linear-gradient(90deg, var(--color-accent-teal), var(--color-secondary-evergreen) 50%)
+    }
+}
+.original.coolor .section--evergreen .card {
+    box-shadow: 3px 3px 15px var(--c-deep)
+}
+.original.coolor .section--sand {
+    background-color: var(--color-secondary-sand)
+}
+.original.coolor .section--sand.section--top-desc-tint:before {
+    background-image: linear-gradient(1.5deg, var(--c-paper) 50%, transparent calc(50% + 2px))
+}
+.original.coolor .section--sand.section--top-desc-solid:before {
+    background-image: linear-gradient(1.5deg, var(--color-secondary-sand) 50%, transparent calc(50% + 2px))
+}
+.original.coolor .section--sand.section--bottom-desc-solid:after {
+    background-image: linear-gradient(1.5deg, transparent 50%, var(--color-secondary-sand) calc(50% + 2px))
+}
+.original.coolor .section--sand.section--gradient-left {
+    background-image: linear-gradient(180deg, var(--color-primary-gold), var(--color-secondary-sand) 15%)
+}
+@media (min-width: 768px) {
+    .original.coolor .section--sand.section--gradient-left {
+        background-image: linear-gradient(90deg, var(--color-primary-gold), var(--color-secondary-sand) 50%)
+    }
+}
+.original.coolor .section--sand .card:not(.card--usfgreen) {
+    box-shadow: 3px 3px 15px var(--color-primary-gold)
+}
+.original.coolor .section--sand .link-list--alt li + li {
+    border-top-color: var(--c-accent2)
+}
+.original.coolor .section--image {
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat
+}
+.original.coolor [class*=section--image-cover] {
+    background-size: cover
+}
+.original.coolor [class*=section--image-contain] {
+    background-size: contain
+}
+.original.coolor [class*=section--image-cover],
+.original.coolor [class*=section--image-contain] {
+    background-position: top center
+}
+@media (min-width: 768px) {
+    .original.coolor .section--image-cover-cc {
+        background-position: center center
+    }
+    .original.coolor .section--image-contain-bl {
+        background-position: bottom left
+    }
+}
+.original.coolor .header__nav-search-controls {
+    background-color: var(--color-neutral-lightgray)
+}
+.original.coolor .header__nav-search-controls input[type="search"] {
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    color: var(--color-text-dark)
+}
+.original.coolor .header__nav-search-controls input[type="search"]::placeholder {
+    color: var(--color-text-muted)
+}
+.original.coolor .header__nav-search-controls input[type="search"]:focus {
+    outline: 2px solid var(--color-accent-teal);
+    outline-offset: -2px
+}
+.original.coolor header .header__nav-search-submit {
+    background-color: var(--color-primary-usfgreen);
+    color: var(--color-text-light);
+    text-decoration: none
+}
+.original.coolor header .header__nav-search-submit:hover,
+.original.coolor header .header__nav-search-submit:focus {
+    background-color: var(--color-primary-usfgreen-700);
+    color: var(--color-text-light);
+    text-decoration: none
+}
+@media (min-width: 1024px) {
+    .original.coolor .header__nav-search-popular h4 {
+        color: var(--color-primary-usfgreen)
+    }
+}
+@media (max-width: 1023px) {
+    .original.coolor .mobile-drawer__search-heading {
+        color: var(--color-text-light)
+    }
+    .original.coolor .mobile-drawer__search-menu .header__nav-search-controls {
+        border: 1px solid var(--color-accent-teal);
+        background-color: var(--color-secondary-evergreen-900)
+    }
+    .original.coolor .mobile-drawer__search-menu .header__nav-search-controls input[type="search"] {
+        color: var(--color-text-light)
+    }
+    .original.coolor .mobile-drawer__search-menu .header__nav-search-controls input[type="search"]::placeholder {
+        color: var(--color-neutral-silver-300)
+    }
+    .original.coolor header .mobile-drawer__search-menu .header__nav-search-submit {
+        background-color: var(--color-primary-gold);
+        color: var(--color-secondary-evergreen-950)
+    }
+    .original.coolor header .mobile-drawer__search-menu .header__nav-search-submit:hover,
+	.original.coolor header .mobile-drawer__search-menu .header__nav-search-submit:focus {
+        background-color: var(--color-primary-gold-400);
+        color: var(--color-secondary-evergreen-950)
+    }
+    .original.coolor .mobile-drawer__search-menu .header__nav-search-popular h4 {
+        color: var(--color-text-light)
+    }
+}
+.original.coolor .header--overlay,
+.original.coolor .header--overlay .header--overlay-inner,
+.original.coolor .header--overlay .header__nav {
+    background-color: var(--c-paper)
+}
+.original.coolor .header--overlay .header__global-logo-link,
+.original.coolor .header--overlay .header__nav-link,
+.original.coolor .header--overlay .header__nav-link:visited,
+.original.coolor .header--overlay .mobile-drawer__open-button {
+    color: var(--color-primary-usfgreen)
+}
+.original.coolor .header--overlay .header__global-logo-link:hover,
+.original.coolor .header--overlay .header__global-logo-link:focus,
+.original.coolor .header--overlay .header__nav-link:hover,
+.original.coolor .header--overlay .header__nav-link:active,
+.original.coolor .header--overlay .header__nav-link:focus,
+.original.coolor .header--overlay .mobile-drawer__open-button:hover,
+.original.coolor .header--overlay .mobile-drawer__open-button:focus {
+    color: var(--color-secondary-evergreen-900)
+}
+.js .original.coolor .header--overlay .header__nav-link.js-collapsible-button-expanded:after {
+    border-bottom-color: var(--color-primary-usfgreen)
+}
+@media (max-width: 1023px) {
+    .js .original.coolor .mobile-drawer__content {
+        background-color: var(--c-paper);
+        color: var(--color-text-dark)
+    }
+    .js .original.coolor .mobile-drawer__content :is(a, button), .js .original.coolor .mobile-drawer__content :is(a, button):visited {
+        color: var(--color-primary-usfgreen)
+    }
+    .js .original.coolor .mobile-drawer__content :is(a, button):hover, .js .original.coolor .mobile-drawer__content :is(a, button):active, .js .original.coolor .mobile-drawer__content :is(a, button):focus {
+        color: var(--color-secondary-evergreen-900)
+    }
+    .js .original.coolor .mobile-drawer__content .dropdown-icon,
+	.js .original.coolor .mobile-drawer__content .menu-icon {
+        color: var(--color-primary-usfgreen)
+    }
+    .js .original.coolor .mobile-drawer__search-heading,
+	.js .original.coolor .mobile-drawer__search-menu .header__nav-search-popular h4 {
+        color: var(--color-primary-usfgreen)
+    }
+    .js .original.coolor .mobile-drawer__search-menu .header__nav-search-controls {
+        border-color: var(--color-accent-teal);
+        background-color: var(--color-neutral-lightgray)
+    }
+    .js .original.coolor .mobile-drawer__search-menu .header__nav-search-controls input[type="search"] {
+        color: var(--color-text-dark)
+    }
+    .js .original.coolor .mobile-drawer__search-menu .header__nav-search-controls input[type="search"]::placeholder {
+        color: var(--color-text-muted)
+    }
+    .original.coolor header .mobile-drawer__search-menu .header__nav-search-submit {
+        background-color: var(--color-primary-usfgreen);
+        color: var(--c-paper)
+    }
+    .original.coolor header .mobile-drawer__search-menu .header__nav-search-submit:hover,
+	.original.coolor header .mobile-drawer__search-menu .header__nav-search-submit:focus {
+        background-color: var(--color-primary-usfgreen-700);
+        color: var(--c-paper)
+    }
+}
+.original.coolor .header--overlay {
+    box-shadow: 0 4px 10px color-mix(in srgb, var(--c-ink) 18%, transparent)
+}
+.js .original.coolor .header--overlay-inner {
+    background-color: transparent
+}
+.js .original.coolor .header--overlay .header__nav-menu,
+.js .original.coolor .header--overlay .header__nav-heading span,
+.js .original.coolor .header--overlay .header__nav-menu ul::before {
+    background-color: var(--c-paper)
+}
+.js .original.coolor .header--overlay .header__nav-menu {
+    outline: 1px solid var(--c-mid);
+    outline-offset: -1px
+}
+.js .original.coolor .header--overlay .header__nav-link.js-collapsible-button-expanded::after {
+    border: 0;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 18 9"><path d="M0 9 9 .5 18 9Z" fill="%23f1d49a"/><path d="M1 8 9 .5 17 8" fill="none" stroke="%23646756"/></svg>') center / 100% 100% no-repeat
+}
+.original.coolor .gymkhana-splash[open] {
+    border: 0;
+    outline: none;
+    background: var(--c-paper)
+}
+.original.coolor .gymkhana-splash::backdrop {
+    background: transparent
+}
+.original.coolor .section--councils {
+    --connected-lines-fade: color-mix(in srgb, var(--color-primary-usfgreen-900) 78%, transparent) 100%
+}
+.original.coolor .section--councils + .section--sand.section--top-desc-solid {
+    box-shadow: 0 -2px var(--color-secondary-sand)
+}
+.original.coolor .council-card {
+    border: 1px solid color-mix(in srgb, var(--c-paper) 14%, transparent);
+    border-radius: var(--council-card-radius);
+    background-color: var(--c-deep)
+}
+.original.coolor .council-card::after {
+    border-radius: calc(var(--council-card-radius) - 1px);
+    box-shadow: inset 0 0 0 2px var(--council-card-accent)
+}
+.original.coolor .council-card--mnc {
+    --council-card-accent: var(--c-accent)
+}
+.original.coolor .council-card--snt {
+    --council-card-accent: var(--c-glow)
+}
+.original.coolor .council-card--gns {
+    --council-card-accent: var(--c-soft)
+}
+.original.coolor .council-card--anc-ug {
+    --council-card-accent: var(--c-accent)
+}
+.original.coolor .council-card--anc-pg {
+    --council-card-accent: var(--c-tint)
+}
+.original.coolor .council-card__scrim {
+    background: linear-gradient(to bottom, color-mix(in srgb, var(--c-deep) 92%, transparent), color-mix(in srgb, var(--c-deep) 70%, transparent) 16%, color-mix(in srgb, var(--c-deep) 15%, transparent) 31%, transparent calc(41% + 20px)),
+		linear-gradient(to top,
+			color-mix(in srgb, var(--c-deep) 99%, transparent),
+			color-mix(in srgb, var(--c-deep) 95%, transparent) 3.25rem,
+			color-mix(in srgb, var(--c-deep) 78%, transparent) 4.25rem,
+			color-mix(in srgb, var(--c-deep) 35%, transparent) 5.5rem,
+			transparent calc(7.75rem + 20px))
+}
+.original.coolor .council-card__content {
+    text-shadow: 0 1px 4px color-mix(in srgb, var(--c-ink) 80%, transparent)
+}
+.original.coolor .section--councils .council-card__link {
+    border-top: 1px solid color-mix(in srgb, var(--c-paper) 18%, transparent);
+    color: var(--color-text-light);
+    text-decoration: none
+}
+.original.coolor .section--councils .council-card__link::after {
+    background-color: var(--color-accent-apple)
+}
+@media (hover: hover) {
+    .original.coolor .councils-grid > li:hover .council-card__link-text {
+        text-decoration: underline 2px var(--color-accent-apple)
+    }
+    .original.coolor .councils-grid > li:hover .council-card {
+        border-color: var(--council-card-accent);
+        box-shadow: 0 0 20px color-mix(in srgb, var(--council-card-accent) 28%, transparent)
+    }
+}
+.original.coolor .section--sac-tower::before {
+    background: url("../public/content/images/original/SAC_Tower.png") no-repeat bottom left / auto 100%
+}
+.original.coolor .events-panel {
+    border-radius: 0.375rem;
+    background: var(--color-secondary-evergreen);
+    color: var(--c-paper);
+    box-shadow: 0 1.25rem 2.75rem -1rem color-mix(in srgb, var(--c-deep) 28%, transparent)
+}
+.original.coolor .events-panel__photo {
+    background: var(--c-deep);
+    color: var(--color-secondary-sand)
+}
+.original.coolor .events-panel__header .section__heading {
+    color: var(--c-paper)
+}
+.original.coolor .events-panel__event {
+    border-radius: 0.25rem
+}
+.original.coolor .events-panel__event::after {
+    border-bottom: 1px solid var(--color-accent-teal)
+}
+@media (hover: hover) {
+    .original.coolor .events-panel__event:hover {
+        background-color: color-mix(in srgb, var(--c-paper) 10%, transparent)
+    }
+    .original.coolor .events-panel__event:hover .events-panel__name {
+        text-decoration-color: currentColor
+    }
+}
+.original.coolor .events-panel__date {
+    background: var(--color-primary-gold);
+    color: var(--color-secondary-evergreen)
+}
+.original.coolor .events-panel__name {
+    color: var(--c-paper);
+    text-decoration: underline 2px transparent
+}
+.original.coolor .events-panel__meta {
+    color: var(--c-soft)
+}
+.original.coolor .events-panel__meta svg {
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.75;
+    stroke-linecap: round;
+    stroke-linejoin: round
+}
+.original.coolor .events-panel__footer {
+    color: var(--color-text-light)
+}
+.original.coolor .events-panel__footer [role="link"] {
+    text-decoration: underline 2px var(--color-accent-apple)
+}
+.original.coolor .events-panel__footer [role="link"]::before {
+    background-color: var(--color-accent-apple)
+}
+.original.coolor .section--councils + .film-gallery.section--top-desc-solid::before,
+.original.coolor .film-gallery.section--bottom-desc-solid::after {
+    background: var(--color-secondary-sand)
+}
+.original.coolor .film-gallery__reel {
+    background: var(--c-ink)
+}
+.original.coolor .film-gallery__frames::before,
+.original.coolor .film-gallery__frames::after {
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="24" height="12"><rect x="5.5" y="2" width="13" height="8" rx="2" fill="%23c0c29d"/></svg>') repeat-x left center
+}
+.original.coolor .film-gallery__frame {
+    border-radius: 0.1875rem;
+    background: var(--c-deep)
+}
+.original.coolor .film-gallery__frame:focus-visible {
+    outline: 3px solid var(--color-accent-apple);
+    outline-offset: -3px
+}
+.original.coolor .film-gallery__viewer {
+    border: 0;
+    background: transparent;
+    color: var(--c-paper)
+}
+.original.coolor .film-gallery__viewer::backdrop {
+    background: color-mix(in srgb, var(--c-ink) 92%, transparent)
+}
+.original.coolor .film-gallery__photo {
+    border-radius: 0.5rem
+}
+.original.coolor .film-gallery__viewer-button {
+    border: 0;
+    border-radius: 50%;
+    color: var(--c-paper);
+    background: var(--c-ink)
+}
+.original.coolor .film-gallery__viewer-button:hover {
+    background: var(--c-mid)
+}
+.original.coolor .film-gallery__thumb-list {
+    border-radius: 0.75rem;
+    background: var(--c-ink)
+}
+.original.coolor .film-gallery__thumb-list button {
+    border: 0;
+    border-radius: 0.3rem;
+    background: var(--c-ink)
+}
+.original.coolor .film-gallery__thumb-list button[aria-current="true"] {
+    outline: 2px solid var(--c-paper)
+}
+.original.coolor .initiatives__all {
+    color: var(--color-text-light);
+    text-decoration: underline 2px var(--color-accent-apple)
+}
+.original.coolor .initiatives__all svg {
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    color: var(--c-glow)
+}
+.original.coolor .initiatives__card {
+    border: 1px solid color-mix(in srgb, var(--c-paper) 10%, transparent);
+    border-radius: 0.5rem;
+    background: var(--c-deep)
+}
+.original.coolor .initiatives__image {
+    background: var(--c-deep)
+}
+.original.coolor .initiatives__owner {
+    color: var(--c-soft)
+}
+.original.coolor .initiatives__content .initiatives__owner {
+    color: var(--c-soft)
+}
+.original.coolor .initiatives__title {
+    color: var(--color-text-light)
+}
+.original.coolor .initiatives__content .initiatives__summary {
+    color: var(--c-soft)
+}
+.original.coolor .initiatives__open {
+    border: 0;
+    background: transparent
+}
+.original.coolor .initiatives__open:focus-visible {
+    outline: 2px solid var(--c-glow);
+    outline-offset: -4px;
+    border-radius: inherit
+}
+.original.coolor .initiatives__control,
+.original.coolor .initiatives__close {
+    border: 1px solid color-mix(in srgb, var(--c-paper) 25%, transparent);
+    border-radius: 50%;
+    background: var(--c-deep);
+    color: var(--color-text-light)
+}
+.original.coolor .initiatives__close:hover {
+    border-color: color-mix(in srgb, var(--c-paper) 65%, transparent)
+}
+.original.coolor .initiatives__control:not([aria-disabled="true"]):hover {
+    border-color: color-mix(in srgb, var(--c-glow) 60%, transparent);
+    background: var(--c-deep);
+    color: var(--c-glow)
+}
+@media (hover: hover) {
+    .original.coolor .initiatives__card:hover {
+        border-color: color-mix(in srgb, var(--c-glow) 55%, transparent);
+        background: var(--c-deep);
+        box-shadow: 0 22px 40px -16px color-mix(in srgb, var(--c-ink) 50%, transparent)
+    }
+    .original.coolor .initiatives__card:hover .initiatives__owner {
+        color: var(--c-glow)
+    }
+    .original.coolor .initiatives__card:hover .initiatives__title {
+        color: var(--c-glow)
+    }
+    .original.coolor .initiatives__all:hover {
+        color: var(--c-glow)
+    }
+}
+.original.coolor .initiatives__dialog {
+    border: 1px solid var(--c-mid);
+    border-radius: 0.5rem;
+    background: var(--c-deep);
+    color: var(--color-text-light)
+}
+.original.coolor .initiatives__dialog::backdrop {
+    background: color-mix(in srgb, var(--c-ink) 75%, transparent)
+}
+.original.coolor .initiatives__close {
+    background: color-mix(in srgb, var(--c-ink) 45%, transparent)
+}
+.original.coolor .initiatives__scroll:focus-visible {
+    outline: 2px solid var(--c-glow);
+    outline-offset: -4px
+}
+.original.coolor .initiatives__progress {
+    background: color-mix(in srgb, var(--c-paper) 10%, transparent)
+}
+.original.coolor .initiatives__progress span {
+    background: var(--c-glow)
+}
+.original.coolor .initiatives__fade {
+    background: linear-gradient(to top, color-mix(in srgb, var(--c-deep) 60%, transparent), color-mix(in srgb, var(--c-deep) 22%, transparent), transparent)
+}
+.original.coolor .initiatives__description {
+    color: var(--c-soft)
+}
+.original.coolor .section--image.life-iitk {
+    background-image: linear-gradient(color-mix(in srgb, var(--c-ink) 42%, transparent), color-mix(in srgb, var(--c-ink) 42%, transparent)), url("../public/content/images/original/Lifeatiitk.jpg");
+    background-position: center top
+}
+.original.coolor .life-iitk__inner {
+    color: var(--c-paper)
+}
+.original.coolor .life-iitk__inner .section__heading {
+    color: var(--color-text-light);
+    text-shadow: 0 2px 10px var(--c-ink)
+}
+.original.coolor .life-iitk__card {
+    border: 1px solid color-mix(in srgb, var(--c-tint) 40%, transparent);
+    border-radius: 0.85rem;
+    background: var(--c-ink)
+}
+.original.coolor .life-iitk__card--center {
+    border-color: var(--c-tint);
+    box-shadow: 0 14px 32px color-mix(in srgb, var(--c-ink) 35%, transparent)
+}
+.original.coolor .life-iitk__more .button {
+    background: var(--c-tint);
+    color: var(--c-deep);
+    box-shadow: 0 10px 15px -3px color-mix(in srgb, var(--c-ink) 30%, transparent), 0 4px 6px -4px color-mix(in srgb, var(--c-ink) 30%, transparent)
+}
+.original.coolor .life-iitk__more .button:is(:hover, :focus-visible) {
+    background: var(--c-tint);
+    color: var(--c-deep)
+}
+.original.coolor .life-iitk__arrow {
+    border: 1px solid color-mix(in srgb, var(--c-tint) 40%, transparent);
+    border-radius: 50%;
+    background: color-mix(in srgb, var(--c-ink) 75%, transparent);
+    color: var(--c-paper)
+}
+.original.coolor .life-iitk__arrow:hover {
+    background: var(--c-tint);
+    color: var(--c-deep)
+}
+.original.coolor .life-iitk__dot {
+    border: 0;
+    background: transparent
+}
+.original.coolor .life-iitk__dot::before {
+    border-radius: 1rem;
+    background: var(--c-soft);
+    box-shadow: 0 1px 3px var(--c-ink)
+}
+.original.coolor .life-iitk__dot[aria-current="true"]::before {
+    background: var(--c-tint)
+}
+.original.coolor .life-iitk button:focus-visible {
+    outline: 2px solid var(--c-tint);
+    outline-offset: 3px
+}
+.original.coolor .life-iitk__preview {
+    border: 0;
+    background: transparent;
+    color: var(--c-paper)
+}
+.original.coolor .life-iitk__preview::backdrop {
+    background: color-mix(in srgb, var(--c-deep) 82%, transparent)
+}
+.original.coolor .life-iitk__frame {
+    border: 1px solid color-mix(in srgb, var(--c-tint) 24%, transparent);
+    border-radius: 1rem;
+    background: var(--c-ink);
+    box-shadow: 0 24px 64px color-mix(in srgb, var(--c-ink) 65%, transparent)
+}
+.original.coolor .life-iitk__modal-btn {
+    border: 1px solid color-mix(in srgb, var(--c-tint) 32%, transparent);
+    border-radius: 50%;
+    background: color-mix(in srgb, var(--c-deep) 72%, transparent);
+    color: var(--c-tint);
+    box-shadow: 0 8px 24px color-mix(in srgb, var(--c-ink) 35%, transparent)
+}
+.original.coolor .life-iitk__modal-btn:is(:hover, :focus-visible) {
+    background: var(--c-tint);
+    border-color: var(--c-tint);
+    color: var(--c-deep)
+}
+.original.coolor .president {
+    --president-forest: var(--c-brand);
+    --president-forest-dark: var(--c-deep);
+    --president-cream: var(--c-accent2);
+    --president-paper: var(--c-paper);
+    --president-border: var(--c-tint)
+}
+.original.coolor .president__heading {
+    color: var(--president-forest)
+}
+.original.coolor .president__hatch {
+    color: var(--president-forest)
+}
+.original.coolor .president__trigger {
+    border: 0;
+    background: transparent
+}
+.original.coolor .president__banner {
+    border-radius: 0.5rem;
+    background: var(--president-forest-dark);
+    box-shadow: 0 10px 30px -12px color-mix(in srgb, var(--c-ink) 14%, transparent), 0 2px 6px -1px color-mix(in srgb, var(--c-ink) 6%, transparent);
+    color: var(--c-paper)
+}
+.original.coolor .president__watermark {
+    color: color-mix(in srgb, var(--c-accent2) 10%, transparent)
+}
+.original.coolor .president__portrait::before {
+    border: 1px solid color-mix(in srgb, var(--c-accent2) 40%, transparent);
+    border-radius: 0.375rem
+}
+.original.coolor .president__portrait-frame {
+    border: 1px solid color-mix(in srgb, var(--c-accent2) 70%, transparent);
+    border-radius: 0.375rem;
+    background: var(--c-paper);
+    box-shadow: 0 10px 15px -3px color-mix(in srgb, var(--c-ink) 10%, transparent)
+}
+.original.coolor .president__badge {
+    border-radius: 0.125rem;
+    background: var(--president-cream);
+    color: var(--president-forest-dark)
+}
+.original.coolor .president__quote {
+    color: color-mix(in srgb, var(--c-paper) 95%, transparent)
+}
+.original.coolor .president__signature {
+    color: color-mix(in srgb, var(--c-accent2) 90%, transparent)
+}
+.original.coolor .president__attribution {
+    border-top: 1px solid color-mix(in srgb, var(--c-paper) 15%, transparent)
+}
+.original.coolor .president__role {
+    color: color-mix(in srgb, var(--c-paper) 75%, transparent)
+}
+.original.coolor .president__letter {
+    border: 1px solid var(--president-border);
+    border-radius: 0.75rem;
+    background: var(--president-paper);
+    color: var(--c-ink);
+    box-shadow: 0 25px 50px -12px color-mix(in srgb, var(--c-ink) 25%, transparent)
+}
+.original.coolor .president__letter::backdrop {
+    background: color-mix(in srgb, var(--c-ink) 60%, transparent)
+}
+.original.coolor .president__letter-fade {
+    background: linear-gradient(to top, var(--president-paper), transparent)
+}
+.original.coolor .president__letter-header {
+    border-bottom: 1px solid var(--president-border);
+    background: color-mix(in srgb, var(--c-paper) 95%, transparent)
+}
+.original.coolor .president__letter-title {
+    color: var(--c-ink)
+}
+.original.coolor .president__letter-date {
+    color: var(--c-ink)
+}
+.original.coolor .president__close {
+    border: 0;
+    border-radius: 0.5rem;
+    background: transparent;
+    color: var(--c-ink)
+}
+.original.coolor .president__close:hover {
+    background: var(--c-tint);
+    color: var(--c-ink)
+}
+.original.coolor .president__close svg {
+    color: inherit
+}
+.original.coolor .president__salutation {
+    color: var(--c-ink)
+}
+.original.coolor .president__signoff {
+    border-top: 1px solid var(--president-border)
+}
+.original.coolor .president__signoff svg {
+    color: var(--president-forest-dark)
+}
+.original.coolor .president__signoff .president__name {
+    color: var(--c-ink)
+}
+.original.coolor .president__signoff .president__role {
+    color: var(--c-ink)
+}
+.original.coolor .campus-puzzle__shell {
+    border: 1px solid var(--c-mid);
+    border-radius: clamp(1.125rem, 3vw, 1.75rem);
+    background: linear-gradient(135deg, color-mix(in srgb, var(--c-paper) 15%, transparent), transparent 34%, color-mix(in srgb, var(--c-ink) 30%, transparent)),
+		repeating-linear-gradient(89deg, transparent 0 2px, color-mix(in srgb, var(--c-ink) 24%, transparent) 3px, transparent 4px 7px, color-mix(in srgb, var(--c-paper) 18%, transparent) 8px, transparent 9px 13px),
+		repeating-linear-gradient(91deg, color-mix(in srgb, var(--c-ink) 25%, transparent) 0, transparent 2px 9px, color-mix(in srgb, var(--c-ink) 22%, transparent) 12px 13px, transparent 18px 29px),
+		linear-gradient(90deg, var(--c-mid), var(--c-mid) 22%, var(--c-mid) 43%, var(--c-mid) 68%, var(--c-mid));
+    box-shadow: inset 0 2px 2px color-mix(in srgb, var(--c-paper) 40%, transparent),
+		inset 0 -3px 3px color-mix(in srgb, var(--c-ink) 48%, transparent),
+		0 12px 24px color-mix(in srgb, var(--c-deep) 35%, transparent)
+}
+.original.coolor .campus-puzzle__board {
+    background: var(--c-ink)
+}
+.original.coolor .campus-puzzle__board::before {
+    box-shadow: inset 0 0 0 1px var(--c-ink), inset 0 3px 7px color-mix(in srgb, var(--c-ink) 58%, transparent)
+}
+.original.coolor .campus-puzzle__board::after {
+    border-radius: clamp(0.375rem, 1vw, 0.75rem);
+    background: var(--puzzle-photo) center / cover;
+    box-shadow: 0 0 0 1rem var(--c-ink)
+}
+.original.coolor .campus-puzzle__tile {
+    border: 0;
+    background: transparent
+}
+.original.coolor .campus-puzzle__tile::before {
+    border-radius: clamp(0.375rem, 1vw, 0.75rem);
+    background-image: var(--puzzle-photo);
+    background-position: inherit;
+    background-size: calc(100% * var(--puzzle-size)) calc(100% * var(--puzzle-size));
+    box-shadow: inset 0 1px 2px color-mix(in srgb, var(--c-paper) 42%, transparent),
+		inset 0 -3px 4px color-mix(in srgb, var(--c-ink) 42%, transparent),
+		0 2px 3px color-mix(in srgb, var(--c-ink) 50%, transparent)
+}
+.original.coolor .campus-puzzle__board[data-solved] .campus-puzzle__tile::before {
+    border-radius: 0;
+    box-shadow: none
+}
+.original.coolor .campus-puzzle__board[data-solved]::before {
+    box-shadow: none
+}
+.original.coolor .campus-puzzle__moves,
+.original.coolor .campus-puzzle__controls button {
+    border: 1px solid transparent;
+    border-radius: 1.5rem
+}
+.original.coolor .campus-puzzle__moves {
+    border-color: color-mix(in srgb, var(--c-paper) 12%, transparent);
+    background: var(--c-deep)
+}
+.original.coolor .campus-puzzle__moves output {
+    color: var(--c-glow)
+}
+.original.coolor .campus-puzzle__controls button {
+    background: color-mix(in srgb, var(--c-paper) 10%, transparent);
+    color: inherit
+}
+.original.coolor .campus-puzzle__controls button:is(:hover, [aria-pressed="true"]) {
+    background: color-mix(in srgb, var(--c-paper) 20%, transparent)
+}
+.original.coolor .campus-puzzle__board:focus-visible,
+.original.coolor .campus-puzzle__controls button:focus-visible {
+    outline: 2px solid var(--color-accent-apple);
+    outline-offset: 3px
+}
+
+/* The logo file has a white box of its own; blending lets the header colour show through it. */
+.original.coolor .header__title { background-color: var(--c-paper); }
+.original.coolor .header__global-logo { mix-blend-mode: multiply; }
+/* Decorations that brought their own colours: two green images from another site and the two-colour gradients. */
+.original.coolor .audience-gateway { background-image: none; }
+.original.coolor .section--usfgreen:is(.section--gradient-left, .section--connected-lines-left) { background-image: none; }
+.original.coolor .campus-puzzle__shell { background: var(--c-mid); }
+/* Sage text on teal is faint; sand reads better. */
+.original.coolor .section--dark a.initiatives__all { color: var(--c-paper); }
