@@ -17,11 +17,11 @@ export function OriginalFooter() {
 <path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z" /><circle cx="12" cy="10" r="2.5" />
 </svg>
 <span>New SAC, IIT Kanpur<br />Kalyanpur, Kanpur, UP 208016</span>
-</a>{" "}<a href="mailto:president_sg@iitk.ac.in">
+</a>{" "}<a href="mailto:presidentsg@iitk.ac.in">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
 <rect x="3" y="5" width={18} height={14} rx="2" /><path d="m3 7 9 6 9-6" />
 </svg>
-<span>president_sg@iitk.ac.in</span>
+<span>presidentsg@iitk.ac.in</span>
 </a>
 </address>
 <div className="gymkhana-footer__social">

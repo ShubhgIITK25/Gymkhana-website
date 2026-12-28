@@ -158,14 +158,6 @@ export function ContactPage() {
   </BodiesShell>;
 }
 
-export function GrievancesPage() {
-  return <BodiesShell title="Grievances and feedback" description="Pick the office that handles your concern. This site does not collect complaints itself." crumbs={[{ label: "Home", href: "/" }, { label: "Support" }, { label: "Grievances" }]}>
-    <CampusSectionTitle eyebrow="" title="Where to take it" />
-    <LinkCards items={sup.routes} />
-    <p className="bodies-source">If someone is in danger, call the numbers on the <Link href="/contact">emergency list</Link>.</p>
-  </BodiesShell>;
-}
-
 export function LoginPage() {
   return <BodiesShell title="Student login" description="This site has no sign-in yet, so there is nothing to log in to here." tabs={[]} crumbs={[{ label: "Home", href: "/" }, { label: "Student login" }]}>
     <CampusSectionTitle eyebrow="" title="Where to sign in" description="Each page below gives the address to type. Never enter your institute password on a page you reached from a message." />

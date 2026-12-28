@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { GrievancesPage } from "@/components/info-pages";
+import { GrievancesPage } from "@/components/grievances-page";
 
 export const metadata: Metadata = { title: "Grievances & Feedback" };
 

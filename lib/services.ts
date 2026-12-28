@@ -65,4 +65,11 @@ export function serviceBySlug(slug: string): ServicePage {
   return page;
 }
 
+/** One contact from a service page, by name, so other pages can show it without storing the number again. */
+export function serviceContact(slug: string, name: string): ServiceContact {
+  const contact = serviceBySlug(slug).sections.flatMap(section => section.contacts ?? []).find(item => item.name === name);
+  if (!contact) throw new Error(`The service page "${slug}" has no contact called "${name}"`);
+  return contact;
+}
+
 export const serviceGroupOf = (slug: string) => index.groups.find(group => group.pages.some(page => page.slug === slug))!;

@@ -116,48 +116,85 @@
    "label": "Get help or complain"
   }
  ],
- "routes": [
-  {
-   "title": "Student affairs, hostels and fees",
-   "text": "Write to the Dean of Student Affairs office, or call the DoSA desk for your topic.",
-   "href": "/services/student-affairs",
-   "label": "Find the right desk"
-  },
-  {
-   "title": "Counselling and wellbeing",
-   "text": "Contact CMHW, or go to the Health Centre in an emergency.",
-   "href": "/services/wellbeing",
-   "label": "Get support"
-  },
-  {
-   "title": "Sexual harassment",
-   "text": "The Gender Cell can advise you. The Internal Complaints Committee takes formal complaints.",
-   "href": "/services/harassment-support",
-   "label": "Get help or complain"
-  },
-  {
-   "title": "Ragging",
-   "text": "Anyone can report it, and your name is kept confidential.",
-   "href": "/services/anti-ragging",
-   "label": "How to report ragging"
-  },
-  {
-   "title": "Caste discrimination",
-   "text": "Complain to the Liaison Officer in person, by phone or by email.",
-   "href": "/services/caste-discrimination",
-   "label": "How to complain"
-  },
-  {
-   "title": "Unresolved or serious complaints",
-   "text": "The Students’ Ombudsperson panel and the Appeals Committee can look at a case again.",
-   "href": "/services/ombudsperson",
-   "label": "How it works"
-  },
-  {
-   "title": "Government public grievance",
-   "text": "The institute’s home page links to the national portal.",
-   "href": "https://pgportal.gov.in/",
-   "label": "Public Grievance portal"
-  }
- ]
+ "grievances": {
+  "urgent": [
+   { "label": "Security", "name": "Security control room" },
+   { "label": "Health Centre", "name": "Health Centre emergency (indoor)" }
+  ],
+  "help": [
+   {
+    "title": "Sexual harassment",
+    "text": "The Gender Cell can advise you. The Internal Complaints Committee takes formal complaints. Both keep what you say confidential.",
+    "contacts": [
+     { "page": "harassment-support", "name": "Internal Complaints Committee" },
+     { "page": "harassment-support", "name": "Gender Cell" }
+    ],
+    "href": "/services/harassment-support",
+    "label": "Get help or complain"
+   },
+   {
+    "title": "Ragging",
+    "text": "Anyone can report it, and your name is kept confidential. The national helpline is free and open 24 hours a day.",
+    "contacts": [
+     { "page": "anti-ragging", "name": "National helpline" },
+     { "page": "anti-ragging", "name": "Dean of Student Affairs" }
+    ],
+    "href": "/services/anti-ragging",
+    "label": "How to report ragging"
+   },
+   {
+    "title": "Caste discrimination",
+    "text": "Complain to the Liaison Officer in person, by phone or by email.",
+    "contacts": [
+     { "page": "caste-discrimination", "name": "Amar Pal, Liaison Officer" }
+    ],
+    "href": "/services/caste-discrimination",
+    "label": "How to complain"
+   },
+   {
+    "title": "Counselling and wellbeing",
+    "text": "Free and confidential for every student. You do not need to be in a crisis to go.",
+    "contacts": [
+     { "page": "wellbeing", "name": "CMHW office" }
+    ],
+    "href": "/services/wellbeing",
+    "label": "Get support"
+   }
+  ],
+  "everyday": [
+   {
+    "title": "Hall or mess",
+    "text": "Start with your hall office, then write to a warden.",
+    "href": "/services/council-of-wardens",
+    "label": "Find your warden"
+   },
+   {
+    "title": "Fees and refunds",
+    "text": "Call or write to the Dean of Student Affairs (DoSA) desk for your topic.",
+    "href": "/services/student-affairs",
+    "label": "Find the right desk"
+   },
+   {
+    "title": "Academics",
+    "text": "Ask your department office first. If that does not settle it, write to Academic Affairs.",
+    "href": "/services/academic-affairs",
+    "label": "See who to write to"
+   }
+  ],
+  "unresolved": [
+   {
+    "title": "Ombudsperson and appeals",
+    "text": "For a complaint that has not been settled, or a suspension you want looked at again.",
+    "href": "/services/ombudsperson",
+    "label": "How it works"
+   },
+   {
+    "title": "Government grievance portal",
+    "text": "The national portal for public grievances, run outside the institute.",
+    "href": "https://pgportal.gov.in/",
+    "label": "Open the portal"
+   }
+  ],
+  "feedback": { "page": "anti-ragging", "name": "President, Students’ Gymkhana" }
+ }
 }
