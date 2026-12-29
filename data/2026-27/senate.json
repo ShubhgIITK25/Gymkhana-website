@@ -27,7 +27,7 @@
    ],
    "filter": "Y25",
    "label": "PhD Y25",
-   "full": "Senator PhD Y25 (including MSc-PhD Y23)"
+   "full": "Senator PhD Y25 (Including MSc-PhD Y23)"
   },
   {
    "id": "phd-y24",
@@ -36,7 +36,7 @@
    ],
    "filter": "Y24",
    "label": "PhD Y24",
-   "full": "Senator PhD Y24 (including MSc-PhD Y22)"
+   "full": "Senator PhD Y24 (Including MSc-PhD Y22)"
   },
   {
    "id": "phd-y23",
@@ -45,7 +45,7 @@
    ],
    "filter": "Y23",
    "label": "PhD Y23 and earlier",
-   "full": "Senator PhD Y23 and earlier batches (including MSc-PhD Y21)"
+   "full": "Senator PhD Y23 and earlier batches (Including MSc-PhD Y21)"
   },
   {
    "id": "msr",
@@ -63,7 +63,7 @@
    ],
    "filter": "Y25",
    "label": "MSc Y25",
-   "full": "Senator MSc Y25 (including MSc-PhD Y25)"
+   "full": "Senator MSc Y25 (Including MSc-PhD Y25)"
   },
   {
    "id": "two-year-y25",

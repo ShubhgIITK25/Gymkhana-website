@@ -1,80 +1,43 @@
 {
- "_help": "The About page (/about). Facts and quotes come from the Gymkhana constitution updated on 1 March 2024 (documents/gymkhana-constitution-2024.pdf), its appendices and the PoR Handbook; \"source\" says where each one is. The structure chart is images/about/gymkhana-diagram.svg. If the chart changes, change \"chart\" too: phones show it as text.",
- "stats": [
-  { "value": "1962", "label": "Year established" },
-  { "value": "5", "label": "Executive councils" },
-  { "value": "6", "label": "Independent cells" },
-  { "value": "3", "label": "Festivals" }
+ "_help": "The About page (/about). Facts and quotes come from the Gymkhana constitution updated on 1 March 2024 (documents/gymkhana-constitution-2024.pdf), its appendices and the PoR Handbook; \"source\" says where each one is. The hierarchy uses logos from images/about/logos/.",
+ "introduction": [
+  "The **Students’ Gymkhana** is the official student governing body of IIT Kanpur, coordinating student representation, hostel affairs, academic advocacy, sports, culture, technical clubs, and campus festivals.",
+  "Guided by its **Constitution** and working alongside the **Dean of Student Affairs (DoSA)**, it operates as a democratically elected forum led by the **Students’ Senate** and its **Executive Councils**. Chosen annually through the General Elections, its student representatives serve as the link between the student community and the Institute administration, shaping campus policy and everyday life at IIT Kanpur."
  ],
- "mandate": [
-  "The Students’ Gymkhana is the self-governing body of the students of IIT Kanpur, established in **1962**. Every registered student who pays the Gymkhana fee is a member, and together they form its **General Body**.",
-  "It works through two arms. The **Students’ Senate** represents students, makes policy and checks the executive. The **executive branch** does the work, through five executive councils, six cells and three festivals."
- ],
- "mission": "To foster equality of status, all-round development and student welfare.",
- "facts": [
-  { "label": "Members", "value": "All registered students who pay the Gymkhana fee", "source": "Article 1.1" },
-  { "label": "Works through", "value": "The Students’ Senate and the executive branch", "source": "Article 2.1" },
-  { "label": "Chief Executive", "value": "The President, elected by the students", "source": "Article 2.6" },
-  { "label": "Patron", "value": "The Director of IIT Kanpur", "source": "Article 1.2" },
-  { "label": "Chief Counsellor", "value": "The Dean of Student Affairs", "source": "Article 1.3" },
-  { "label": "General elections", "value": "Around 20 January each year", "source": "Article 3.4" },
-  { "label": "Handover", "value": "Around 14 March each year", "source": "Article 3.17" }
- ],
- "motto": { "sanskrit": "तमसो मा ज्योतिर्गमय", "latin": "Tamaso mā jyotirgamaya", "meaning": "From darkness, lead me to light." },
  "preamble": {
-  "opening": "For the purpose of:",
+  "opening": "For the purpose of—",
   "purposes": [
-   "Fostering a corporate life based on equality of status and sound moral judgement;",
-   "Developing all round extra-curricular activities to supplement education; and",
-   "Advancing the general welfare of our fellow Students"
+   "**Fostering** a corporate life based on **equality of status** and **sound moral judgement**;",
+   "**Developing** all-round **extra-curricular activities** to supplement education; and",
+   "**Advancing** the **general welfare** of our fellow students;"
   ],
-  "closing": "We, the students of Indian Institute of Technology, Kanpur resolve to constitute a self-governing democratic organization called the Students’ Gymkhana and do hereby adopt this Constitution."
+  "closing": "We, the students of **Indian Institute of Technology Kanpur**, resolve to constitute a self-governing democratic organization called **Students' Gymkhana** and do hereby adopt this **Constitution**."
  },
  "chart": {
-  "width": 2880, "height": 1278,
-  "centre": [
-   { "title": "Institute Advisory Body", "lines": ["Director (Patron) · DoSA (Chief Counsellor)"], "href": "/administration", "box": [948, 162, 984, 204], "then": "Advises & Accounts" },
-   { "title": "Students’ Gymkhana", "lines": ["General Body (All Students)"], "main": true },
-   { "title": "Students’ Senate", "sub": "(Legislative)", "lines": ["Standing Councils:", "CoSHA · CoFA", "UG-SAC · PG-SAC"], "href": "/senate", "box": [876, 807, 552, 348] },
-   { "title": "President’s Office", "sub": "(Central Executive)", "lines": ["Institute Liaison · SAC", "CMO · Independent Groups"], "href": "/presidents-office", "box": [1452, 807, 552, 348] }
+  "councils": [
+   { "title": "MnC", "href": "/mnc", "logo": "mnciitk" },
+   { "title": "GnS", "href": "/gns", "logo": "gnsiitk" },
+   { "title": "SnT", "href": "/snt", "logo": "sntiitk" }
   ],
-  "sides": [
-   { "title": "Extracurricular Councils", "items": [
-    { "title": "MnC Council", "sub": "Media & Culture", "lines": ["Clubs · Societies · Wings"], "href": "/mnc", "box": [60, 162, 606, 276] },
-    { "title": "GnS Council", "sub": "Games & Sports", "lines": ["Clubs · Societies · Teams"], "href": "/gns", "box": [60, 471, 606, 276] },
-    { "title": "SnT Council", "sub": "Science & Tech", "lines": ["Clubs · Societies · SnT Teams"], "href": "/snt", "box": [60, 780, 606, 354] }
-   ] },
-   { "title": "Academics, Cells & Festivals", "items": [
-    { "title": "AnC Council", "sub": "Academics & Career", "lines": ["UG/PG Wings · Research · IR"], "href": "/anc", "box": [2214, 162, 606, 276] },
-    { "title": "Independent Cells (6)", "lines": ["E-Cell · CWC · Outreach", "PPOC · Vox Populi", "Election Comm."], "href": "/cells", "box": [2214, 471, 606, 276] },
-    { "title": "Gymkhana Festivals (3)", "sub": "Antaragni · Udghosh · Techkriti", "lines": ["Associated with Councils", "Overseen by CoFA"], "href": "/fests", "box": [2214, 780, 606, 354] }
-   ] }
+  "academics": { "title": "AnC", "href": "/anc", "logo": "anciitk" },
+  "cells": [
+   { "title": "E-Cell", "href": "/cells/ecell", "logo": "ecelliitk" },
+   { "title": "CWC", "href": "/cells/cwc", "logo": "cwc.iitk" },
+   { "title": "Outreach Cell", "href": "/cells/outreach", "logo": "outreach.cell.iitk" },
+   { "title": "PPOC", "href": "/cells/ppo", "logo": "ppoc_iitk" },
+   { "title": "Vox Populi", "href": "/cells/vox-populi", "logo": "voxpopuli.iitk" },
+   { "title": "Election Commission", "href": "/cells/election-commission", "logo": "ec_iitk" }
+  ],
+  "festivals": [
+   { "title": "Antaragni", "href": "/fests#flagships", "logo": "antaragni.iitkanpur" },
+   { "title": "Udghosh", "href": "/fests#flagships", "logo": "udghosh_iitk" },
+   { "title": "Techkriti", "href": "/fests#flagships", "logo": "techkriti.iitk" }
   ]
  },
- "institute": [
-  { "from": "President and Senate Chairperson", "how": "Special invitees", "to": "Academic Senate", "detail": "The Institute’s own Senate, not the Students’ Senate", "source": "Articles 2.6 and 2.7" },
-  { "from": "Students’ Senate nominees", "how": "Members", "to": "Academic Senate committees", "detail": "SSAC · SUGC · SPGC · SEPC · SCDMC · SLC · SSPC", "source": "PoR Handbook, pages 6 and 7" },
-  { "from": "Students’ Senate nominees", "how": "Members", "to": "Department committees", "detail": "DUGC (undergraduate) · DPGC (postgraduate)", "source": "PoR Handbook, page 7" },
-  { "from": "President’s nominees", "how": "Members", "to": "Institute committees", "detail": "Health Center Users’ Committee, Women’s Cell and others", "source": "PoR Handbook, page 10" },
-  { "from": "CoSHA", "how": "Advised by", "to": "Dean of Student Affairs and hall wardens", "detail": "On hostel administration in every hall", "source": "Appendix C, 1.9 and 1.10", "back": true }
- ],
  "represents": [
-  { "area": "Hostels and mess", "who": "CoSHA", "text": "Takes hostel matters from every hall to the Institute. In a hall, the Mess Secretary looks after the mess, its menu and its bills.", "href": "/cosha", "link": "About CoSHA", "image": "/content/images/gallery/campus-hall-11.webp", "alt": "The entrance of Hall of Residence XI behind flower beds", "focus": "50% 60%", "source": "Appendix C, 1.2; PoR Handbook, page 27" },
-  { "area": "Academics", "who": "Senate nominees", "text": "Students sit on the committees that decide courses, exams and scholarships, for the Institute and for each department.", "href": "/anc", "link": "Academics & Career Council", "image": "/content/images/gallery/campus-lecture-complex.webp", "alt": "Bicycles parked along the path to the Lecture Hall Complex", "focus": "50% 70%", "source": "PoR Handbook, pages 6 and 7" },
-  { "area": "Co-curriculars", "who": "The General Secretaries", "text": "Each one runs a council and answers for its clubs, societies and teams, and for its festival where it has one.", "href": "/councils", "link": "See the councils", "image": "/content/images/gallery/campus-open-air-theatre.webp", "alt": "The Open Air Theatre’s curved seating and covered stage", "focus": "50% 60%", "source": "Articles 2.8 to 2.12" },
-  { "area": "Welfare", "who": "The President and nominees", "text": "They speak for students on Institute committees such as the Health Center Users’ Committee, the Women’s Cell and the Cell for Differently Abled.", "href": "/grievances", "link": "Raise a concern", "image": "/content/images/gallery/campus-sac-tower.webp", "alt": "The Students’ Activity Centre tower framed by flowers", "focus": "50% 45%", "source": "PoR Handbook, page 10" }
- ],
- "principles": [
-  { "article": "2.15", "title": "Democratic at every level", "text": "Every body in the Gymkhana that takes decisions works on democratic principles." },
-  { "article": "2.16", "title": "Students have the last word", "text": "Councils, cells and committees answer to the Senate, and the Senate answers to the General Body." },
-  { "article": "2.17", "title": "The common interest first", "text": "The general interest of students is placed above the interest of any individual student." },
-  { "article": "2.18", "title": "Majority decides, dissent is heard", "text": "Majority decisions are binding. Anyone who disagrees can report to every higher body, up to the General Body." },
-  { "article": "2.20", "title": "It can go to every student", "text": "If a third of the Senate asks, the President or the Chairperson may take a matter to a meeting of all students or a referendum." },
-  { "article": "2.26", "title": "Work is reported and handed over", "text": "Each year the outgoing and incoming Senates meet together, and the annual reports are presented." }
- ],
- "constitution": {
-  "text": "The constitution sets out who is a member, how elections are held, and what the Senate, the councils and the cells may do. This is the version updated on 1 March 2024.",
-  "file": "/documents/gymkhana-constitution-2024.pdf",
-  "appendices": ["Rules and Procedures of the Students’ Senate", "Rules and Procedures regarding Financial Affairs", "Constitution of the COSHA", "Executive Manual", "Festival Manual", "Eligibility Criteria for Gymkhana posts", "Gymkhana Awards", "Gymkhana Forms"]
- }
+  { "area": "Hostels & mess", "who": "RESIDENTIAL LIFE", "text": "CoSHA coordinates hostel affairs across all Halls of Residence with the Wardens and DoSA, alongside student representation on HMC and CoW. Within each hall, elected HEC representatives work with Wardens and the Mess Committee on dining, bills, and maintenance.", "href": "/cosha", "link": "About CoSHA", "image": "/content/images/gallery/campus-hall-11.webp", "alt": "The entrance of Hall of Residence XI behind flower beds", "focus": "50% 60%", "source": "Appendix C, 1.2; PoR Handbook, page 27" },
+  { "area": "Academics & career", "who": "ACADEMICS (UG & PG)", "text": "Students' Senate nominees represent student interests on SUGC, SPGC, SSPC, and departmental DUGC/DPGC committees. The Academics & Career Council (AnC) drives departmental mentorship, research, international relations, and career support.", "href": "/anc", "link": "Academics & Career Council", "image": "/content/images/gallery/campus-lecture-complex.webp", "alt": "Bicycles parked along the path to the Lecture Hall Complex", "focus": "50% 70%", "source": "PoR Handbook, pages 6 and 7" },
+  { "area": "Culture, sports & tech", "who": "CO-CURRICULARS", "text": "MnC, GnS, and SnT Councils run campus clubs, societies, and hobby groups across culture, sports, and tech, driving year-round workshops and campus competitions while coordinating with Institute sports teams, SnT technical teams, and Inter-IIT contingents.", "href": "/councils", "link": "Explore councils", "image": "/content/images/gallery/campus-open-air-theatre.webp", "alt": "The Open Air Theatre’s curved seating and covered stage", "focus": "50% 60%", "source": "Articles 2.8 to 2.12" },
+  { "area": "Campus welfare", "who": "STUDENT WELFARE", "text": "The President and President's Nominees represent students on Institute committees including CEMMC, Health Center Users' Committee, Women's Cell, and the Cell for Differently Abled. The President's Office also oversees New SAC, general student affairs, and Institute liaison.", "href": "/presidents-office", "link": "President's Office", "image": "/content/images/gallery/campus-sac-tower.webp", "alt": "The Students’ Activity Centre tower framed by flowers", "focus": "50% 45%", "source": "PoR Handbook, page 10" }
+ ]
 }

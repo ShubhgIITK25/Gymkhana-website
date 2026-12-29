@@ -11,13 +11,18 @@
 .campus-main :is(.info-lead h2, .bodies-detail-copy h2, .rules-text h2, .campus-support h2, .bodies-group-head h2, .campus-lightbox-copy h2, .cal-head h2, .cal-detail h2) { font: 600 clamp(1.8rem, 2.9vw, 2.25rem)/1.2 var(--display); text-transform: uppercase; }
 
 /* Small headings, as "Connect with us" */
+#nominees h3 { font: 600 calc(1.25rem + 3px)/1.2 var(--display); text-transform: uppercase; }
 .campus-main :is(.position-title, .senator-group h3, .rules-text h3, .ih-back h3, .campus-empty h3, .cal-toolbar h3, .cal-running h4) { font: 600 calc(1.25rem + 3px)/1.2 var(--display); text-transform: uppercase; }
 
 /* Names on picture cards, as the council cards */
+.senate-nominees b { font: 600 clamp(1.45rem, 2vw, 1.8rem)/1.05 var(--display); }
 .campus-main :is(.cb-title, .card-name, .tile-name, .gslide-label b, .gslider-caption b, .cth-caption, .campus-photo-caption b, .ih-pools b) { font: 600 clamp(1.45rem, 2vw, 1.8rem)/1.05 var(--display); text-transform: uppercase; }
 .campus-main :is(.card-name, .tile-name)[data-long], .campus-main .card-title .card-name { font-size: 1.3rem; }
 
 /* Card and list titles, and people's names, as the initiative cards */
+.senate-list summary { font: 600 var(--font-size-h5)/var(--line-height-normal) var(--sans); }
+.senate-panel, .senate-nominees p { font: 400 1rem/var(--line-height-relaxed) var(--sans); }
+#committees .senate-chips button { font: 600 1rem/var(--line-height-normal) var(--sans); }
 .campus-main :is(.campus-card h3, .campus-event h3, .campus-tip-grid h3, .campus-steps h3, .campus-checklist summary, .campus-more-grid b, .bodies-card b, .bodies-cells b, .info-people b, .info-name, .info-contacts b, .info-numbers a, .person-card h3, .svc-rows b, .svc-faqs summary, .senate-link, .search-results b, .cal-card b) { font: 600 1.25rem/1.5 var(--sans); }
 
 /* Small titles, as the names in the events list */
@@ -51,9 +56,6 @@
 .campus-main :is(.campus-meta, .campus-result-count, .cal-fact, .cal-buttons button, .cal-today, .cal-export, .cal-choices button, .cal-picker, .cal-related, .cal-note, .cal-running a, .campus-search label, .campus-select label, .campus-note small, .campus-source, .campus-stats dt, .campus-lightbox-top, .campus-lightbox-copy > a, .bodies-card small, .bodies-note, .bodies-source, .bodies-facts dt, .info-contacts small, .person-card-note, .senator-group h3 small, .gslide-label small, .gslider-caption span, .gslider-count, .svc-table thead th, .deck-tip, .card-tags li, .card-return, .tile-cue, .tile-note, .rules-source, .rules-text h2 small, .doc-note, .doc-pre) { font-family: var(--sans); font-size: var(--font-size-sm); letter-spacing: 0; text-transform: none; }
 .campus-main :is(.campus-search label, .campus-select label, .svc-table thead th) { font-weight: 600; }
 .campus-main :is(.senator-group h3 small, .rules-text h2 small) { font-weight: 400; line-height: 1.5; }
-
-/* The opening statement of a page's About panel */
-.campus-main .senate-lead { font: 400 clamp(1.25rem, 1.8vw, 1.5rem)/1.55 var(--sans); }
 
 /* Links that lead on, tabs and filters, as the menu bar */
 .campus-main :is(.campus-tabs a, .campus-filters button, .cal-drop-button, .cal-filter-toggle, .cal-return, .cal-detail-side a, .cal-detail-side button, .campus-action, .campus-step-body a, .campus-result-count button, .bodies-cells em, .svc-rows em, .svc-contents a, .cb-item em, .cth-pictures-head a, .tile-go, .card-links a, .ih-face em, .ih-back a, .ih-back button, .campus-empty button, .campus-lightbox button, .campus-lightbox-controls a) { font-family: var(--sans); font-size: 1rem; font-weight: 600; font-style: normal; }

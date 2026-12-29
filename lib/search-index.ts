@@ -66,6 +66,6 @@ export const searchIndex: SearchEntry[] = [
   ...named([...presidentsMembers, ...cellHeads, ...festivalHeads]).map(person => ({ title: person.name, kind: "Office bearer", text: `${person.post}, ${person.unit}`, href: "/office-bearers" })),
   ...councils.filter(council => council.slug !== "snt").flatMap(council => named(instituteSecretaries(council.slug)).map(person => ({ title: person.name, kind: "Office bearer", text: `${person.post}, ${council.name}`, href: "/office-bearers#institute-secretaries" }))),
   ...senators.map(person => ({ title: person.name, kind: "Senator", text: `Students’ Senate, ${term}`, href: "/senate" })),
-  ...committees.map(item => ({ title: item.name, kind: "Senate committee", text: item.about, href: `/senate#${item.id}` })),
-  ...nomineeBodies.map(body => ({ title: `${body.short}: ${body.name}`, kind: "Academic Senate nominees", text: `Students who sit on the ${body.name}.`, href: `/senate#${body.id}` })),
+  ...committees.map(item => ({ title: item.name, kind: item.kind === "council" ? "Standing council" : "Standing committee", text: item.about, href: `/senate#${item.id}` })),
+  ...nomineeBodies.map(body => ({ title: `${body.short}: ${body.name}`, kind: body.department ? "Departmental nominees" : "Academic Senate nominees", text: `Students who sit on the ${body.name}.`, href: `/senate#${body.id}` })),
 ];

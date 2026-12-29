@@ -40,3 +40,6 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 /.next-pages/
+
+# Original Senate correspondence, internal indexes and unreviewed attachments
+/data/senate-archive/source/

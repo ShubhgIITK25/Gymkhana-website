@@ -1,6 +1,11 @@
 import Link from "next/link";
 import { Fragment } from "react";
 
+/** Text from the content file, with **bold** words. */
+export function Bold({ children }: { children: string }) {
+  return <>{children.split("**").map((part, index) => index % 2 ? <strong key={index}>{part}</strong> : part)}</>;
+}
+
 export const telHref = (value: string) => `tel:${value.replace(/[^\d+]/g, "")}`;
 
 // An email address, a phone number written with hyphens, or a [label](/page) link.

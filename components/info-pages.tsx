@@ -2,8 +2,9 @@ import Link from "next/link";
 import { CoshaHalls } from "@/components/cosha-halls";
 import { Avatar } from "@/components/avatar";
 import { PersonGrid } from "@/components/person-card";
+import { SenateNavigation } from "@/components/senate-navigation";
 import { SenatorList } from "@/components/senator-list";
-import { About, Announcements, Committees, GoverningDocuments, Nominees, Records, SenateOfficers } from "@/components/senate-sections";
+import { About, Committees, GoverningDocuments, Sessions, SenateOfficers } from "@/components/senate-sections";
 import { BodiesShell } from "@/components/bodies-shell";
 import { CampusSectionTitle } from "@/components/campus-shell";
 import { ExternalIcon } from "@/components/icons";
@@ -12,7 +13,7 @@ import sup from "@/content/support/content.json";
 import homeContent from "@/content/home/content.json";
 import presidentOffice from "@/content/governance/presidents-office.json";
 import { named, presidentsMembers, profiles } from "@/lib/holders";
-import { batches, leadersOfBody, officerById, senators, strength, term } from "@/lib/office-holders";
+import { batches, leadersOfBody, officerById, senators } from "@/lib/office-holders";
 
 const tel = (value: string) => `tel:${value.replace(/[^\d+]/g, "")}`;
 const isExternal = (href: string) => /^https?:/.test(href);
@@ -47,17 +48,17 @@ export function GovernanceHub() {
 }
 
 export function SenatePage() {
-  const chair = officerById("senate-chairperson")!;
-  // The description is in the About section below, so the banner carries only the title and figures.
-  return <BodiesShell title="Students’ Senate" description="" stats={[{ value: strength, label: `Members, ${term}` }, { value: senators.length, label: "Senators" }, { value: chair.name, label: "Chairperson" }]}>
+  return <BodiesShell title="Students’ Senate" description="" hideBanner>
     <div className="senate-bands">
-      <About description={gov.senate.text} membership={`The ${term} Senate has ${strength} voting members: the President, the General Secretaries, the Senate’s own officers and ${senators.length} senators.`} />
-      <section className="senate-band" id="leaders"><CampusSectionTitle eyebrow="" title="Who leads the Senate" /><SenateOfficers /></section>
-      <Announcements />
-      <section className="senate-band" id="senators"><CampusSectionTitle eyebrow="" title="Senators" description="Search by name, or filter by programme and batch year." /><SenatorList batches={batches} senators={senators} /></section>
+      <About />
+      <SenateNavigation />
+      <SenateOfficers />
+      <section className="senate-band" id="senators">
+        <h2>Elected Senators</h2>
+        <SenatorList batches={batches} senators={senators} />
+      </section>
       <Committees />
-      <Nominees />
-      <Records />
+      <Sessions />
       <GoverningDocuments />
     </div>
   </BodiesShell>;

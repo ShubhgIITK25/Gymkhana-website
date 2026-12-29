@@ -4,7 +4,7 @@ import { conveners, generalSecretaries, named, president, senateOfficers, type H
 /** Office holders and senators in the shape the governance pages read. They are written in data/<year>/. */
 export type Officer = { id: string; name: string; title: string; unit: string; group: "apex" | "council" | "senate" | "convener"; council?: string; body?: string; note?: string };
 export type Batch = { id: string; filter: string; programmes: string[]; label: string; full: string };
-export type Senator = { id: string; name: string; batch: string };
+export type Senator = { id: string; name: string; batch: string; email?: string; phone?: string };
 
 const [chairperson, ...otherOfficers] = senateOfficers;
 const officer = (group: Officer["group"]) => ({ id, name, post, unit, council, body }: Holder): Officer => ({ id: id!, name, title: post, unit: unit!, group, council, body });

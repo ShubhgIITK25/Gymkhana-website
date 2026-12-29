@@ -2,24 +2,8 @@
  "_about": "Students’ Senate page. Committee members, links to the nominee lists, meeting announcements and records. Office holders are named in people.json and looked up here by id. Never add phone numbers, roll numbers or personal email addresses.",
  "checked": "2026-12-26",
  "role": {
-  "functions": [
-   {
-    "title": "Student voice",
-    "text": "The main forum where students express their opinion."
-   },
-   {
-    "title": "Consultation",
-    "text": "Stays in touch with the General Body, consults students and takes their feedback."
-   },
-   {
-    "title": "Policy",
-    "text": "Makes the Gymkhana’s central policy."
-   },
-   {
-    "title": "Oversight",
-    "text": "Guides and checks the work of the executive branch."
-   }
-  ]
+  "introduction": "The **Students’ Senate** is the central **representative, legislative, and supervisory body** of the Students’ Gymkhana at IIT Kanpur. Comprising **elected batch Senators** and the **six Gymkhana Executives**, it acts as the Gymkhana’s **policy-making body**, approving the annual budget, ratifying key appointments, and checking the functioning of the Executive branch.",
+  "representation": "Through its sessions, **Standing Councils**, and **Standing Committees**, the Senate lays down guidelines for the **Executive Councils, independent Cells, and Gymkhana Festivals**, while overseeing Gymkhana finances, rules, and elections. It also represents students on Institute decision-making bodies, including the **Academic Senate** and departmental **DUGC/DPGC committees**, acting across academic and educational policy, hostels and residential life, and general student welfare and campus life."
  },
  "officers": [
   {
@@ -55,17 +39,6 @@
   "Draft minutes are circulated within a week, then confirmed at a later session."
  ],
  "announcements": [],
- "records": [
-  {
-   "id": "2026-27-regular-1",
-   "session": "2026-27",
-   "type": "Minutes",
-   "title": "1st (Regular) Meeting of the Students’ Senate",
-   "date": "2026-08-08",
-   "status": "Draft",
-   "file": ""
-  }
- ],
  "committees": [
   {
    "id": "cosha",
@@ -347,18 +320,18 @@
    "href": "https://docs.google.com/spreadsheets/d/1A79LYdF8zcxRKilWa0yzdD5PzLNOAGh8UCOLVHK-yZs/preview?gid=0"
   },
   {
-   "id": "scdmc",
-   "short": "SCDMC",
-   "name": "Senate Curriculum Development & Monitoring Committee",
-   "label": "Spreadsheet",
-   "href": "https://docs.google.com/spreadsheets/d/1A79LYdF8zcxRKilWa0yzdD5PzLNOAGh8UCOLVHK-yZs/preview?gid=0"
-  },
-  {
    "id": "sspc",
    "short": "SSPC",
    "name": "Senate Scholarships and Prizes Committee",
    "label": "Web page, 2026-27",
    "href": "https://www.iitk.ac.in/sspc/sspc-members-2026-27"
+  },
+  {
+   "id": "scdmc",
+   "short": "SCDMC",
+   "name": "Senate Curriculum Development & Monitoring Committee",
+   "label": "Spreadsheet",
+   "href": "https://docs.google.com/spreadsheets/d/1A79LYdF8zcxRKilWa0yzdD5PzLNOAGh8UCOLVHK-yZs/preview?gid=0"
   },
   {
    "id": "dugc",
@@ -378,7 +351,7 @@
  "documents": {
   "current": [
    {
-    "title": "Constitution of the Students’ Gymkhana (1 March 2024)",
+    "title": "Constitution of the Students’ Gymkhana",
     "href": "https://drive.google.com/file/d/1MxVy27rWjOlw2JfED-re12tipMRkXp5Q/view"
    },
    {
@@ -394,7 +367,7 @@
     "href": "https://drive.google.com/file/d/1VbFuFe2urLoZi3i8ul6_B0Ut2JJui_W2/view"
    },
    {
-    "title": "Appendix D: Executive Manual (2024)",
+    "title": "Appendix D: Executive Manual",
     "href": "https://drive.google.com/file/d/1MNVKxzZnn-qCXDhnuHMGkJRyfZH9hf5N/view"
    },
    {
@@ -402,7 +375,7 @@
     "href": "https://drive.google.com/file/d/1ltLMrBJTMKi3RzcdkTnyxSWBNgcA1Xm0/view"
    },
    {
-    "title": "Appendix F: Eligibility Manual (2024)",
+    "title": "Appendix F: Eligibility Manual",
     "href": "https://drive.google.com/file/d/1_b0PtmESLwRpfkrh4N4pxPx1iq24wk-4/view"
    },
    {
@@ -418,7 +391,7 @@
     "href": "https://drive.google.com/file/d/1Dpqn2SxZmygnGIbXq8koUY3SatSVHvGl/view"
    },
    {
-    "title": "Mandate: PoR Handbook 2022-23",
+    "title": "Mandate: PoR Handbook",
     "href": "https://drive.google.com/file/d/1cqf3vIsj_WB_wwgDRlaFw3ir6QBBpZD7/view"
    },
    {
@@ -428,11 +401,11 @@
   ],
   "older": [
    {
-    "title": "Constitution (3 December 2020)",
+    "title": "Constitution of the Students’ Gymkhana",
     "href": "https://drive.google.com/file/d/1yXHvvj8KBb4NOqEKGosQWxdNZvXc7YbX/view"
    },
    {
-    "title": "Appendix D, earlier edition",
+    "title": "Appendix D: Executive Manual",
     "href": "https://drive.google.com/file/d/1MZZ4MRqBphkCSQgzHggdAwCqWyVlQEt4/view"
    }
   ]
