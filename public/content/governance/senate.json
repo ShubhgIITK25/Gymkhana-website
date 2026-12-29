@@ -38,57 +38,116 @@
   "The final agenda and its documents are available at least 24 hours before.",
   "Draft minutes are circulated within a week, then confirmed at a later session."
  ],
- "announcements": [],
+ "announcements": [
+  {
+   "title": "3rd Regular Meeting Rescheduled",
+   "date": "2026-11-09",
+   "summary": "Moved from 7 November to 9 November 2026, 9 PM, online. The agenda has been circulated.",
+   "meeting": "2026-27-regular-03"
+  },
+  {
+   "title": "Agenda for the 2nd Regular Meeting",
+   "date": "2026-09-27",
+   "summary": "Circulated for the meeting on 27 September 2026, 8 PM, at the Senate Hall, New SAC.",
+   "meeting": "2026-27-regular-02"
+  },
+  {
+   "title": "Call for Agenda: 2nd Regular Meeting",
+   "date": "2026-09-24",
+   "summary": "Agenda items invited for the 2nd Regular Meeting of the Students’ Senate.",
+   "meeting": "2026-27-regular-02"
+  },
+  {
+   "title": "1st Regular Meeting Continued",
+   "date": "2026-08-09",
+   "summary": "The meeting of 8 August continues on 9 August 2026, 5 PM, at the Senate Hall, New SAC.",
+   "meeting": "2026-27-regular-01"
+  },
+  {
+   "title": "1st Regular Meeting Announced",
+   "date": "2026-08-05",
+   "summary": "To be held on 8 August 2026, 9 PM, at the Senate Hall, New SAC.",
+   "meeting": "2026-27-regular-01"
+  },
+  {
+   "title": "1st Special Meeting Announced",
+   "date": "2026-05-30",
+   "summary": "To be held online on 31 May 2026, 8 PM.",
+   "meeting": "2026-27-special-01"
+  },
+  {
+   "title": "Joint Meeting of the Students’ Senate",
+   "date": "2026-05-09",
+   "summary": "The incoming and outgoing Senates meet on 10 May 2026 for the charge handover.",
+   "meeting": "2026-27-joint"
+  }
+ ],
  "committees": [
   {
    "id": "cosha",
    "kind": "council",
    "short": "CoSHA",
    "name": "Council of Students for Hostel Affairs",
-   "about": "Supervises and coordinates matters of common interest to all halls of residence.",
-   "href": "/cosha",
+   "about": "Supervises and coordinates student matters and opinion pertaining to hostel administration across all Halls of Residence, advises the Students’ Senate on hostel affairs, and serves as a bridge between the Institute and the General Body.",
    "seats": [
     {
-     "officer": "president",
-     "role": "Ex-officio Chairperson"
+     "officer": "cosha-convener",
+     "role": "Convener",
+     "note": "Ex-officio In-Charge, Hostel Affairs"
     },
     {
-     "officer": "cosha-convener",
-     "role": "Convener"
+     "officer": "president",
+     "role": "Ex-officio Chairperson",
+     "note": "President, Students’ Gymkhana"
     },
     {
      "officer": "senate-chairperson",
      "role": "Chairperson, Students’ Senate"
     },
     {
-     "seat": "The President of each Hall Executive Committee"
+     "seat": "The President of the Hall Executive Committee of each Hall of Residence"
     },
     {
-     "seat": "Two nominees of the Students’ Senate"
-    },
-    {
-     "seat": "The President or Convener of SBRA, as a special invitee"
+     "seat": "Two nominees of the Students’ Senate",
+     "note": "elected from amongst the Senators"
     }
-   ]
+   ],
+   "invitees": {
+    "label": "Special Invitees",
+    "seats": [
+     {
+      "seat": "The President or Convener of SBRA"
+     },
+     {
+      "seat": "One Gymkhana Representative from each Hall of Residence",
+      "note": "non-executive General Body member appointed by the President and ratified by the Senate"
+     }
+    ]
+   }
   },
   {
    "id": "cofa",
    "kind": "council",
    "short": "CoFA",
    "name": "Council of Festival Affairs",
-   "about": "Supervises Antaragni, Techkriti and Udghosh, with a standing committee for each festival.",
+   "about": "Supervises and coordinates Antaragni, Techkriti, and Udghosh at an implementation and policy level, operating through a dedicated standing Sub-Committee of Festival Affairs (SCoFA) for each festival.",
    "seats": [
     {
-     "officer": "president",
-     "role": "Ex-officio Chairperson"
+     "officer": "cofa-convener",
+     "role": "Convener"
     },
     {
-     "officer": "senate-chairperson",
-     "role": "Chairperson, Students’ Senate"
+     "officer": "president",
+     "role": "Ex-officio Chairperson",
+     "note": "President, Students’ Gymkhana"
     },
     {
      "officer": "senate-finance-convenor",
      "role": "Finance Convener"
+    },
+    {
+     "officer": "senate-chairperson",
+     "role": "Chairperson, Students’ Senate"
     },
     {
      "officer": "gs-mnc",
@@ -103,19 +162,17 @@
      "role": "General Secretary, Science & Technology"
     },
     {
-     "seat": "The Convener, CoFA"
+     "seat": "The Festival Coordinator(s) of Antaragni, Techkriti, and Udghosh"
     },
     {
-     "seat": "The Festival Coordinators of Antaragni, Techkriti and Udghosh"
+     "seat": "Three members of the Finance Committee, one associated with each festival"
     },
     {
-     "seat": "Three members of the Finance Committee, one for each festival"
+     "seat": "Two nominees of the Students’ Senate",
+     "note": "appointed from amongst the Senators"
     },
     {
-     "seat": "Two nominees of the Students’ Senate"
-    },
-    {
-     "seat": "One nominee of the previous year’s Festival Coordinators of each festival"
+     "seat": "One nominee of the previous Gymkhana year’s Festival Coordinator(s) of each festival"
     }
    ]
   },
@@ -124,14 +181,16 @@
    "kind": "council",
    "short": "UG-SAC",
    "name": "Undergraduate Student Affairs Council",
-   "about": "Discusses matters of common interest to all undergraduate students.",
+   "about": "Discusses matters of common interest to all undergraduate students of the Institute and conducts mid-term and end-term performance and manifesto reviews of undergraduate Senators.",
    "seats": [
     {
-     "officer": "president",
-     "role": "Ex-officio Chairperson"
+     "officer": "ugsac-convener",
+     "role": "Convener"
     },
     {
-     "seat": "The Convener, UG-SAC"
+     "officer": "president",
+     "role": "Ex-officio Chairperson",
+     "note": "President, Students’ Gymkhana"
     },
     {
      "officer": "senate-chairperson",
@@ -150,36 +209,46 @@
      "role": "General Secretary, Science & Technology"
     },
     {
-     "seat": "The UG Secretary of the Academics and Career Council"
+     "seat": "General Secretary (UG), Academics and Career",
+     "note": "ex-officio"
     },
     {
-     "seat": "One senator for every 500 students of each UG batch"
+     "seat": "One Senator (rounded up) per 500 students from each batch governed by the UG Manual"
     },
     {
-     "seat": "The UG nominees to the Academic Senate"
+     "seat": "All UG nominees to the Academic Senate"
     },
     {
      "seat": "One UG nominee from each standing committee of the Academic Senate"
     },
     {
-     "seat": "One UG girl representative or senator"
+     "seat": "One UG Girl Representative or Senator"
     }
-   ]
+   ],
+   "invitees": {
+    "label": "Special Invitees (as required)",
+    "seats": [
+     {
+      "seat": "Representatives from the Counselling Service and the Students’ Placement Office (SPO)"
+     }
+    ]
+   }
   },
   {
    "id": "pg-sac",
    "kind": "council",
    "short": "PG-SAC",
    "name": "Postgraduate Student Affairs Council",
-   "about": "Discusses matters of common interest to all postgraduate students.",
+   "about": "Discusses matters of common interest to all postgraduate students of the Institute and conducts mid-term and end-term performance and manifesto reviews of postgraduate Senators.",
    "seats": [
-    {
-     "officer": "president",
-     "role": "Ex-officio Chairperson"
-    },
     {
      "officer": "pgsac-convener",
      "role": "Convener"
+    },
+    {
+     "officer": "president",
+     "role": "Ex-officio Chairperson",
+     "note": "President, Students’ Gymkhana"
     },
     {
      "officer": "senate-chairperson",
@@ -198,10 +267,11 @@
      "role": "General Secretary, Science & Technology"
     },
     {
-     "seat": "The PG Secretary of the Academics and Career Council"
+     "seat": "General Secretary (PG), Academics and Career",
+     "note": "ex-officio"
     },
     {
-     "seat": "One senator for every 500 students of each PG batch"
+     "seat": "One Senator (rounded up) per 500 students from each batch governed by the PG Manual"
     },
     {
      "seat": "All PG nominees to the Academic Senate"
@@ -210,7 +280,58 @@
      "seat": "One PG nominee from each standing committee of the Academic Senate"
     },
     {
-     "seat": "One PG girl representative or senator"
+     "seat": "One PG Girl Representative or Senator"
+    }
+   ],
+   "invitees": {
+    "label": "Special Invitees (as required)",
+    "seats": [
+     {
+      "seat": "Representatives from the Counselling Service and the Students’ Placement Office (SPO)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "coca",
+   "kind": "council",
+   "short": "CoCA",
+   "name": "Council of Cell Affairs",
+   "about": "Provides a forum for discourse on matters of common and general interest to the Cells of the Students’ Gymkhana, without interfering in their independent functioning. Subordinate to the Students’ Senate in all decision-making powers.",
+   "seats": [
+    {
+     "officer": "coca-convener",
+     "role": "Convener"
+    },
+    {
+     "officer": "president",
+     "role": "Ex-officio Chairperson",
+     "note": "President, Students’ Gymkhana"
+    },
+    {
+     "officer": "senate-chairperson",
+     "role": "Chairperson, Students’ Senate"
+    },
+    {
+     "seat": "Overall Coordinator(s) of the Community Welfare Cell (CWC)"
+    },
+    {
+     "seat": "Chief Election Officer, Students’ Gymkhana"
+    },
+    {
+     "seat": "Overall Coordinator(s) of the Entrepreneurship Cell (E-Cell)"
+    },
+    {
+     "seat": "Overall Coordinator(s) of the Public Policy and Opinion Cell (PPOC)"
+    },
+    {
+     "seat": "Overall Coordinator(s) of the Outreach Cell"
+    },
+    {
+     "seat": "Chief Editor(s) of Vox Populi"
+    },
+    {
+     "seat": "Four Senators nominated by the Students’ Senate"
     }
    ]
   },
@@ -219,14 +340,18 @@
    "kind": "committee",
    "short": "Finance",
    "name": "Finance Committee",
-   "about": "Manages the Gymkhana’s finances and supervises spending by the executive branch.",
+   "about": "Manages the Gymkhana’s finances, prepares the annual budget, and supervises expenditure across the executive branch and festivals.",
    "seats": [
     {
      "officer": "senate-finance-convenor",
-     "role": "Convener"
+     "role": "Ex-officio Convener",
+     "note": "Finance Convener, Students’ Senate"
     },
     {
-     "seat": "Three non-executive members of the General Body, elected by the Senate"
+     "seat": "Three non-executive members of the General Body, elected by the Students’ Senate"
+    },
+    {
+     "seat": "Each is assigned to one Gymkhana festival on the Chairperson’s recommendation, serves ex-officio on CoFA, and cannot be part of any festival team"
     }
    ]
   },
@@ -235,14 +360,15 @@
    "kind": "committee",
    "short": "Steering",
    "name": "Steering Committee",
-   "about": "Helps the Chairperson steer the meetings of the Senate.",
+   "about": "Assists the Chairperson in conducting Senate sessions, preparing agendas, recording minutes, and maintaining attendance records.",
    "seats": [
     {
      "officer": "senate-chairperson",
-     "role": "Ex-officio Convener"
+     "role": "Ex-officio Convener",
+     "note": "Chairperson, Students’ Senate"
     },
     {
-     "seat": "Three members of the General Body, elected by the Senate"
+     "seat": "Three members of the General Body, elected by the Students’ Senate, ordinarily including at least one undergraduate and one postgraduate student"
     }
    ]
   },
@@ -251,14 +377,15 @@
    "kind": "committee",
    "short": "Rules and Procedures",
    "name": "Rules and Procedures Committee",
-   "about": "Considers matters about the constitution and the Senate’s rules.",
+   "about": "Reviews constitutional and procedural matters of the Gymkhana and the Senate, and advises on all proposed amendments.",
    "seats": [
     {
      "officer": "senate-parliamentarian",
-     "role": "Ex-officio Convener"
+     "role": "Ex-officio Convener",
+     "note": "Parliamentarian, Students’ Senate"
     },
     {
-     "seat": "Three members of the General Body, elected by the Senate"
+     "seat": "Three members of the General Body, elected by the Students’ Senate, ordinarily including at least one undergraduate and one postgraduate student"
     }
    ]
   },
@@ -267,18 +394,20 @@
    "kind": "committee",
    "short": "Nominations",
    "name": "Nominations Committee",
-   "about": "Recommends the Senate’s representatives, including the student nominees to the Academic Senate’s committees.",
+   "about": "Interviews and recommends student representatives to Academic Senate, departmental, and Institute committees, as well as Cell leadership and Senate-ratified posts.",
    "seats": [
     {
      "officer": "president",
-     "role": "Ex-officio Convener"
+     "role": "Ex-officio Convener",
+     "note": "President, Students’ Gymkhana"
     },
     {
      "officer": "senate-chairperson",
-     "role": "Ex-officio member"
+     "role": "Ex-officio Member",
+     "note": "Chairperson, Students’ Senate"
     },
     {
-     "seat": "One undergraduate and one postgraduate member of the General Body, elected by the Senate"
+     "seat": "One undergraduate and one postgraduate member of the General Body, elected by the Students’ Senate"
     }
    ]
   }

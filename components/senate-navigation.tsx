@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState, type ReactNode } from "react";
+import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from "react";
 
 const sections = [
   ["leaders", "Leadership"],
@@ -10,19 +10,16 @@ const sections = [
   ["documents", "Governing Documents"],
 ];
 
-export function SenateNavigation() {
-  const [active, setActive] = useState("");
-  const [hovered, setHovered] = useState("");
-  const [focused, setFocused] = useState("");
+/** The line that slides under the highlighted link or tab. An index of -1 hides it. */
+function useIndicator(index: number) {
   const strip = useRef<HTMLDivElement>(null);
   const indicator = useRef<HTMLSpanElement>(null);
-  const highlighted = hovered || focused || active;
 
   useEffect(() => {
-    const links = strip.current;
     const line = indicator.current;
-    if (!links || !line) return;
-    const target = Array.from(links.querySelectorAll("a")).find(link => link.hash === `#${highlighted}`);
+    if (!strip.current || !line) return;
+    const items = Array.from(strip.current.querySelectorAll<HTMLElement>("a, button"));
+    const target = items[index];
     if (!target) {
       line.style.opacity = "0";
       return;
@@ -34,9 +31,19 @@ export function SenateNavigation() {
     };
     position();
     const observer = new ResizeObserver(position);
-    for (const link of links.querySelectorAll("a")) observer.observe(link);
+    for (const item of items) observer.observe(item);
     return () => observer.disconnect();
-  }, [highlighted]);
+  }, [index]);
+
+  return { strip, indicator };
+}
+
+export function SenateNavigation() {
+  const [active, setActive] = useState("");
+  const [hovered, setHovered] = useState("");
+  const [focused, setFocused] = useState("");
+  const highlighted = hovered || focused || active;
+  const { strip, indicator } = useIndicator(sections.findIndex(([id]) => id === highlighted));
 
   useEffect(() => {
     const update = () => {
@@ -61,9 +68,46 @@ export function SenateNavigation() {
   </nav>;
 }
 
+/** Tabs with a line that slides under the chosen one. Give "controls" when each tab shows a panel of its own. */
+export function TabStrip({ labels, active, onSelect, label, controls }: {
+  labels: string[]; active: number; onSelect: (index: number) => void; label: string; controls?: string;
+}) {
+  const [hovered, setHovered] = useState(-1);
+  const { strip, indicator } = useIndicator(hovered < 0 ? active : hovered);
+  return <div ref={strip} className="committee-tabs" role="group" aria-label={label} onPointerLeave={() => setHovered(-1)}>
+    {labels.map((text, index) => <button key={text} type="button" aria-pressed={index === active}
+      aria-controls={controls && `${controls}-${index}`} onClick={() => onSelect(index)}
+      onPointerEnter={event => { if (event.pointerType === "mouse") setHovered(index); }}>{text}</button>)}
+    <span ref={indicator} className="senate-indicator" aria-hidden="true" />
+  </div>;
+}
+
 export function SenateTabs({ labels, children }: { labels: string[]; children: ReactNode[] }) {
   const root = useRef<HTMLDivElement>(null);
   const [active, setActive] = useState(0);
+  const panels = useRef<HTMLDivElement>(null);
+  const previousHeight = useRef<number>(null);
+
+  // After a click, the section eases from the old panel's height to the new one while the new panel fades in.
+  useLayoutEffect(() => {
+    const body = panels.current;
+    const from = previousHeight.current;
+    previousHeight.current = null;
+    if (!body || from === null || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const timing = { duration: 450, easing: "ease-in-out" };
+    const resize = body.animate([{ height: `${from}px`, overflow: "clip" }, { height: `${body.offsetHeight}px`, overflow: "clip" }], timing);
+    const fade = body.children[active].animate([{ opacity: 0 }, { opacity: 1 }], timing);
+    return () => {
+      resize.cancel();
+      fade.cancel();
+    };
+  }, [active]);
+
+  function select(index: number) {
+    if (index === active) return;
+    previousHeight.current = panels.current?.offsetHeight ?? null;
+    setActive(index);
+  }
 
   useEffect(() => {
     const showTarget = () => {
@@ -80,12 +124,11 @@ export function SenateTabs({ labels, children }: { labels: string[]; children: R
   }, []);
 
   return <div ref={root}>
-    <div className="senate-chips" role="group" aria-label="Representation">
-      {labels.map((label, index) => <button key={label} type="button" aria-pressed={index === active}
-        aria-controls={`senate-panel-${index}`} onClick={() => setActive(index)}>{label}</button>)}
+    <TabStrip labels={labels} active={active} onSelect={select} label="Representation" controls="senate-panel" />
+    <div ref={panels}>
+      {children.map((child, index) => <div key={index} id={`senate-panel-${index}`} data-panel={index} hidden={index !== active}>
+        {child}
+      </div>)}
     </div>
-    {children.map((child, index) => <div key={index} id={`senate-panel-${index}`} data-panel={index} hidden={index !== active}>
-      {child}
-    </div>)}
   </div>;
 }

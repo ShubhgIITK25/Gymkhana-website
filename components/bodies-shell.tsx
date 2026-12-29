@@ -12,7 +12,6 @@ export function BodiesShell({ title, description, hideBanner = false, current, t
   cta?: { label: string; href: string }; cta2?: { label: string; href: string; external?: boolean }; council?: Council; crumbs?: { label: string; href?: string }[]; children: React.ReactNode;
 }) {
   return <div className="campus-page bodies-page" id="top" data-council={council?.slug} style={council ? { "--tone": council.tone } as React.CSSProperties : undefined}>
-    <a href="#bodies-content" className="skip-link">Skip to content</a>
     <SiteHeader />
     <main id="bodies-content" className="campus-main">
       {!hideBanner &&

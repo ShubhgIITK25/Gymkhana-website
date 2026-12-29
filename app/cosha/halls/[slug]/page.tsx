@@ -26,7 +26,7 @@ export default async function HallPage({ params }: Props) {
   const warden = hall.table?.rows.find(row => row[0].includes("in charge"));
 
   return <div className="campus-page bodies-page hall-page" id="top">
-    <a className="skip-link" href="#hall-content">Skip to content</a><SiteHeader />
+    <SiteHeader />
     <main id="hall-content" className="campus-main"><div className="campus-body hall-body">
       <Link href="/cosha#halls" className="hall-back">← All halls</Link>
       <header className="hall-heading"><h1>{hall.heading}</h1><p>Hall information, student representatives and contacts.</p></header>

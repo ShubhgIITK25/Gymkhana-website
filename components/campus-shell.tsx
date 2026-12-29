@@ -22,7 +22,6 @@ export function CampusShell({ title = "", description = "", image, imageAlt, ima
   const index = pages.findIndex(page => page.href === current);
   const more = [1, 2].map(step => pages[(index + step) % pages.length]);
   return <div className="campus-page" id="top">
-    <a href="#campus-content" className="skip-link">Skip to content</a>
     <SiteHeader />
     <main id="campus-content" className="campus-main">
       {banner ?? <PageBanner title={title} description={description} image={image} imageAlt={imageAlt} fit={imageFit} stats={stats} cta={cta} />}

@@ -1,52 +1,9 @@
 "use client";
 
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
-import { ChevronDownIcon, CloseIcon, EnvelopeIcon, PhoneIcon, SearchIcon } from "@/components/icons";
+import { FilterBar } from "@/components/filter-bar";
+import { CloseIcon, EnvelopeIcon, PhoneIcon } from "@/components/icons";
 import type { Batch, Senator } from "@/lib/office-holders";
-
-function SenatorFilter({ label, options, value, onChange }: {
-  label: "Batch" | "Year";
-  options: string[];
-  value: string;
-  onChange: (value: string) => void;
-}) {
-  const [open, setOpen] = useState(false);
-  const container = useRef<HTMLDivElement>(null);
-  const trigger = useRef<HTMLButtonElement>(null);
-  const menuId = `senator-${label.toLowerCase()}-menu`;
-
-  useEffect(() => {
-    if (!open) return;
-    const dismiss = (event: PointerEvent) => {
-      if (!container.current?.contains(event.target as Node)) setOpen(false);
-    };
-    document.addEventListener("pointerdown", dismiss);
-    return () => document.removeEventListener("pointerdown", dismiss);
-  }, [open]);
-
-  function close() {
-    setOpen(false);
-    trigger.current?.focus();
-  }
-
-  return <div ref={container} className="senator-select"
-    onBlur={event => { if (!event.currentTarget.contains(event.relatedTarget)) setOpen(false); }}
-    onKeyDown={event => { if (open && event.key === "Escape") close(); }}>
-    <button ref={trigger} type="button" className="senator-trigger" data-active={!!value}
-      aria-label={`Filter by ${label.toLowerCase()}: ${value || `All ${label}s`}`}
-      aria-controls={menuId} aria-expanded={open} onClick={() => setOpen(!open)}>
-      {value || label}<ChevronDownIcon strokeWidth={2} />
-    </button>
-    <div id={menuId} className="senator-menu" hidden={!open} role="group" aria-label={`${label} options`}>
-      {["", ...options].map(option => <button key={option} type="button" aria-pressed={value === option}
-        onClick={() => { onChange(option); close(); }}>
-        {option || `All ${label}s`}
-        {value === option && <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"
-          strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>}
-      </button>)}
-    </div>
-  </div>;
-}
 
 function initials(name: string) {
   const words = name.trim().split(/\s+/);
@@ -142,25 +99,15 @@ export function SenatorList({ batches, senators }: { batches: readonly Batch[]; 
   const { grid, ordered } = useCardOrder(groups);
 
   return <div className="senators">
-    <div className="senator-filters" role="group" aria-label="Search and filter senators">
-      <div className="senator-search">
-        <SearchIcon strokeWidth={2} />
-        <input type="text" aria-label="Search senators by name" placeholder="Search senators by name..."
-          value={query} onChange={event => setQuery(event.target.value)} />
-        {query && <button type="button" aria-label="Clear search text" onClick={() => setQuery("")}>
-          <CloseIcon />
-        </button>}
-      </div>
-      <div className="senator-options">
-        <SenatorFilter label="Batch" options={programmes} value={batch} onChange={setBatch} />
-        <SenatorFilter label="Year" options={years} value={year} onChange={setYear} />
-        {(batch || year || term) && <button className="senator-clear" type="button" aria-label="Clear all filters" onClick={() => {
-          setBatch("");
-          setYear("");
-          setQuery("");
-        }}><CloseIcon />Clear</button>}
-      </div>
-    </div>
+    <FilterBar label="Search and filter senators" searchLabel="Search senators by name" placeholder="Search senators by name..."
+      query={query} onQuery={setQuery} filters={[
+        { label: "Batch", all: "All Batches", options: programmes, value: batch, onChange: setBatch },
+        { label: "Year", all: "All Years", options: years, value: year, onChange: setYear },
+      ]} onClear={() => {
+        setBatch("");
+        setYear("");
+        setQuery("");
+      }} />
     <div ref={grid} className="senate-groups">
       {ordered.map(({ group, members }) => {
         const title = group.full.replace(/ \(including .*\)$/i, "");

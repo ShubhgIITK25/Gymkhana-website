@@ -76,8 +76,6 @@
 .hm .hm-gallery-head { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: 2rem; align-items: end; margin-bottom: clamp(2rem, 4vw, 3.5rem); }
 .hm .hm-gallery-head p { color: var(--soft); max-inline-size: 36ch; }
 
-/* Keep older shared footer legible inside the new wrapper */
-.hm .skip-link:focus-visible { outline-color: #fff; }
 
 @media (max-width: 900px) {
         .hm .hm-president { grid-template-columns: minmax(0, 1fr); }

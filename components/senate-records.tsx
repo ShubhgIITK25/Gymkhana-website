@@ -1,119 +1,108 @@
 "use client";
 
-import { useEffect, useState } from "react";
-import { SearchIcon } from "@/components/icons";
-import { longDate, type SenateMeeting, type SenateRecord } from "@/lib/senate";
+import { useLayoutEffect, useRef, useState } from "react";
+import { FilterBar } from "@/components/filter-bar";
+import { ClockIcon, CloseIcon, ExternalIcon, PinIcon } from "@/components/icons";
+import { longDate, shortDate, shortTitle, type SenateMeeting } from "@/lib/senate";
 
-const types = ["All", "Notice", "Agenda", "Minutes", "Resolution"];
+const base = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+const types = ["Agenda", "Minutes"];
 
+/** "2026–27", from "2026-27". */
+const tenure = (meeting: SenateMeeting) => meeting.academicYear.replace("-", "–");
+
+/** "9:00 PM", from "21:00". */
 function time(ist: string) {
   const [hour, minute] = ist.split(":");
-  return `${Number(hour) % 12 || 12}:${minute} ${Number(hour) < 12 ? "AM" : "PM"} IST`;
+  return `${Number(hour) % 12 || 12}:${minute} ${Number(hour) < 12 ? "AM" : "PM"}`;
 }
 
-function publication(record: Pick<SenateRecord, "status" | "publishedDate">) {
-  return record.publishedDate ? `${record.status} · Published ${longDate(record.publishedDate)}` : record.status;
+/** The agenda and minutes of a meeting. An agenda without a file has only its text, which opens in a popup. */
+function meetingDocuments({ records, related }: SenateMeeting) {
+  const documents: { label: string; href?: string; items?: string[] }[] = records.flatMap(record => {
+    if (record.type === "Agenda") return [{ label: "Agenda", href: record.folder, items: record.items }];
+    const label = record.status === "Draft" ? "Draft minutes" : "Minutes";
+    const links = (record.versions ?? []).flatMap(version => version.url ? [version.url.startsWith("/") ? base + version.url : version.url] : []);
+    if (links.length === 0) return [{ label }];
+    return links.map((href, index) => ({ label: links.length > 1 ? `${label} (version ${index + 1})` : label, href }));
+  });
+  return related ? [...documents, { label: "Open House minutes", href: related.url }] : documents;
 }
 
-function RecordDetails({ record }: { record: SenateRecord }) {
-  const { versions } = record;
-  return <div className="senate-record">
-    <h4>{record.type}</h4>
-    {versions ? versions.map((version, index) => <div key={index}>
-      <p>{publication(version)}</p>
-      {version.url
-        ? <a href={version.url}>View minutes{versions.length > 1 && ` · Version ${index + 1}`}</a>
-        : <p>Attachment only</p>}
-    </div>) : <p>{publication(record)}</p>}
-    {record.title && <p>{record.title}</p>}
-    {record.minutes && <a href={record.minutes}>View the draft minutes containing this resolution</a>}
-    {record.folder && <a href={record.folder}>Supporting documents folder</a>}
-    {record.items && <ol>{record.items.map((item, index) => <li key={index}>{item}</li>)}</ol>}
-  </div>;
-}
-
-function MeetingDetails({ meeting, records }: { meeting: SenateMeeting; records: SenateRecord[] }) {
-  const { scheduledTimeIST, actualStartTimeIST, venue, related } = meeting;
-  return <details id={meeting.id} className="senate-meeting">
-    <summary>
-      <b>{meeting.title}</b>
-      <span>{longDate(meeting.meetingDate)} · {meeting.academicYear}</span>
-      <span>{records.map(record => record.type).join(" · ")}</span>
-    </summary>
-    <div className="senate-meeting-body">
-      <p>{meeting.documented ? "Meeting held" : "Announced · Meeting unconfirmed"}{venue && ` · ${venue}`}</p>
-      {scheduledTimeIST && <p>Scheduled for {time(scheduledTimeIST)}</p>}
-      {actualStartTimeIST && <p>Started at {time(actualStartTimeIST)}</p>}
-      {meeting.continuations.map(item => <p key={item.date}>
-        {item.status === "announced" ? "Continuation announced" : "Meeting continued"} · {longDate(item.date)} · {time(item.scheduledTimeIST)} · {item.venue}
-        {item.agenda && ` · ${item.agenda}`}
-      </p>)}
-      {meeting.note && <p>{meeting.note}</p>}
-      {records.map(record => <RecordDetails key={record.type} record={record} />)}
-      {related && records.some(record => record.type === "Agenda") && <div className="senate-record">
-        <h4>{related.title}</h4>
-        <p>{longDate(related.meetingDate)} · Published {longDate(related.publishedDate)}</p>
-        <a href={related.url}>Open House minutes and decisions</a>
-      </div>}
+/** Laid out as the events on the home page, with the documents at the side. */
+function MeetingRow({ meeting, onAgenda }: { meeting: SenateMeeting; onAgenda: () => void }) {
+  const [day, month] = shortDate(meeting.meetingDate).split(" ");
+  const venue = meeting.venue?.replace(/ \(.*\)$/, "");
+  const start = meeting.scheduledTimeIST ?? meeting.actualStartTimeIST;
+  return <article className="session-row">
+    <time className="session-date" dateTime={meeting.meetingDate}><span>{month}</span> <b>{day}</b></time>
+    <div>
+      <h3>{meeting.title}</h3>
+      {(venue || start) && <p className="session-meta">
+        {venue && <span><PinIcon />{venue}</span>}
+        {start && <span><ClockIcon />{time(start)}</span>}
+      </p>}
     </div>
-  </details>;
+    <div className="session-links">{meetingDocuments(meeting).map(({ label, href, items }) => {
+      const name = `${label}: ${meeting.title}`;
+      if (href) return <a key={label} href={href} target="_blank" rel="noopener" aria-label={name}>{label}<ExternalIcon /></a>;
+      if (items) return <button key={label} type="button" aria-haspopup="dialog" aria-label={name} onClick={onAgenda}>{label}</button>;
+      return <span key={label}>{label}</span>;
+    })}</div>
+  </article>;
+}
+
+/** The points of an agenda that has no file. */
+function AgendaPopup({ meeting, onClose }: { meeting: SenateMeeting; onClose: () => void }) {
+  const dialog = useRef<HTMLDialogElement>(null);
+  // Closed before it is removed, so focus goes back to the button.
+  useLayoutEffect(() => {
+    const popup = dialog.current;
+    popup?.showModal();
+    return () => popup?.close();
+  }, []);
+  const agenda = meeting.records.find(record => record.type === "Agenda");
+  return <dialog ref={dialog} className="agenda-popup" aria-label={`Agenda: ${meeting.title}`} onCancel={onClose} onClose={event => { if (!event.currentTarget.open) onClose(); }}
+    onClick={event => { if (event.target === event.currentTarget) onClose(); }}>
+    <button type="button" className="agenda-close" aria-label="Close agenda" onClick={onClose}><CloseIcon /></button>
+    <div>
+      <h3>Agenda</h3>
+      <ol>{agenda?.items?.map((item, index) => <li key={index}>{item}</li>)}</ol>
+    </div>
+  </dialog>;
 }
 
 export function SenateRecords({ meetings }: { meetings: readonly SenateMeeting[] }) {
-  const years = ["All", ...new Set(meetings.map(meeting => meeting.academicYear))];
-  const [year, setYear] = useState("All");
-  const [type, setType] = useState("All");
+  const years = [...new Set(meetings.map(tenure))];
+  const [year, setYear] = useState(years[0]);
+  const [type, setType] = useState("");
   const [query, setQuery] = useState("");
+  const [opened, setOpened] = useState<SenateMeeting | null>(null);
   const term = query.trim().toLowerCase();
-  const shown = meetings.filter(meeting => year === "All" || meeting.academicYear === year)
-    .map(meeting => {
-      const heading = [meeting.title, longDate(meeting.meetingDate), meeting.meetingDate, meeting.venue].join(" ").toLowerCase();
-      const records = meeting.records.filter(record =>
-        (type === "All" || type === record.type) &&
-        (heading.includes(term) || [record.title, record.status, ...(record.items ?? [])].join(" ").toLowerCase().includes(term)));
-      return { meeting, records };
-    }).filter(entry => entry.records.length > 0);
-  const count = shown.reduce((total, entry) => total + entry.records.length, 0);
+  const found = meetings.filter(meeting => {
+    if (tenure(meeting) !== year) return false;
+    if (type && !meeting.records.some(record => record.type === type)) return false;
+    return [meeting.title, shortTitle(meeting), longDate(meeting.meetingDate), shortDate(meeting.meetingDate), meeting.meetingDate, meeting.academicYear, tenure(meeting), meeting.venue, meeting.note,
+      ...meeting.records.flatMap(record => [record.type, record.status, ...(record.items ?? [])])].join(" ").toLowerCase().includes(term);
+  });
 
   function reset() {
-    setYear("All");
-    setType("All");
+    setYear(years[0]);
+    setType("");
     setQuery("");
   }
 
-  useEffect(() => {
-    function showMeeting() {
-      const id = window.location.hash.slice(1);
-      if (!meetings.some(meeting => meeting.id === id)) return;
-      reset();
-      requestAnimationFrame(() => {
-        const panel = document.getElementById(id);
-        if (panel instanceof HTMLDetailsElement) {
-          panel.open = true;
-          panel.scrollIntoView();
-        }
-      });
-    }
-    showMeeting();
-    window.addEventListener("hashchange", showMeeting);
-    return () => window.removeEventListener("hashchange", showMeeting);
-  }, [meetings]);
-
   return <div>
-    <div className="senate-toolbar">
-      <div className="senate-search">
-        <label className="sr-only" htmlFor="record-search">Search records</label>
-        <div className="senate-input"><SearchIcon />
-          <input id="record-search" type="search" value={query} onChange={event => setQuery(event.target.value)} placeholder="Search meetings, agendas and records…" />
-        </div>
-      </div>
-      <div className="senate-chips" role="group" aria-label="Record type">{types.map(value =>
-        <button key={value} type="button" aria-pressed={type === value} onClick={() => setType(value)}>{value}</button>)}</div>
-      <div className="senate-chips" role="group" aria-label="Academic year">{years.map(value =>
-        <button key={value} type="button" aria-pressed={year === value} onClick={() => setYear(value)}>{value}</button>)}</div>
-      <p className="senate-count" role="status">{count} {count === 1 ? "record" : "records"} · {shown.length} {shown.length === 1 ? "meeting" : "meetings"}</p>
+    <FilterBar label="Search and filter meetings" searchLabel="Search records" placeholder="Search meetings, dates, or agenda items…"
+      query={query} onQuery={setQuery} filters={[
+        { label: "Document Type", all: "All Types", options: types, value: type, onChange: setType },
+        { label: "Tenure", options: years, value: year, onChange: setYear },
+      ]} />
+    <p className="sr-only" role="status">{found.length} {found.length === 1 ? "meeting" : "meetings"}</p>
+    <div className="session-card">
+      {found.map(meeting => <MeetingRow key={meeting.id} meeting={meeting} onAgenda={() => setOpened(meeting)} />)}
+      {found.length === 0 && <div className="session-empty"><p>No meetings match the selected filters.</p><button type="button" onClick={reset}>Reset filters</button></div>}
     </div>
-    {shown.map(entry => <MeetingDetails key={entry.meeting.id} {...entry} />)}
-    {shown.length === 0 && <div className="senate-empty"><h3>No records found</h3><button type="button" onClick={reset}>Clear filters</button></div>}
+    {opened && <AgendaPopup key={opened.id} meeting={opened} onClose={() => setOpened(null)} />}
   </div>;
 }

@@ -1,14 +1,14 @@
 import Image from "next/image";
-import Link from "next/link";
 import { Bold } from "@/components/rich-text";
 import { Avatar } from "@/components/avatar";
 import { SlideInScripts } from "@/components/home-scripts";
-import { ChevronDownIcon, DownloadIcon, ExternalIcon, GitHubIcon, InstagramIcon, LinkedInIcon, MailIcon } from "@/components/icons";
+import { ChevronDownIcon, GitHubIcon, InstagramIcon, LinkedInIcon, MailIcon } from "@/components/icons";
+import { SenateAnnouncements } from "@/components/senate-announcements";
 import { SenateTabs } from "@/components/senate-navigation";
 import { SenateRecords } from "@/components/senate-records";
 import { senateOfficers, type Holder } from "@/lib/holders";
 import { officerById } from "@/lib/office-holders";
-import { announcements, committees, documents, longDate, meetingRules, meetings, nomineeBodies, role, type Committee } from "@/lib/senate";
+import { announcements, committees, documents, meetings, nomineeBodies, role, type Committee, type Seat } from "@/lib/senate";
 
 const base = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
@@ -67,42 +67,58 @@ export function SenateOfficers() {
   </section>;
 }
 
-function Announcements() {
-  return <div id="announcements">
-    <div className="senate-card senate-notice">
-      <p className="senate-label">Meeting announcements</p>
-      {announcements.length === 0
-        ? <><strong>No upcoming meeting listed</strong>
-          <p>Latest notice in the archive</p>
-          <a href={`#${meetings[0].id}`}>{meetings[0].title} · {longDate(meetings[0].meetingDate)}</a>
-          <p>{meetings[0].note}</p>
-        </>
-        : <ul className="senate-records">{announcements.map(item => <li key={`${item.date}-${item.title}`}>
-          <div><b>{item.title}</b><span>{[longDate(item.date), item.time, item.venue].filter(Boolean).join(" · ")}</span></div>
-          {item.file && <a href={`${base}${item.file}`} download>Agenda<DownloadIcon /></a>}
-        </li>)}</ul>}
-    </div>
-    <div className="senate-card senate-rules">
-      <h3 className="senate-label">How sessions work</h3>
-      <ol>{meetingRules.map(rule => <li key={rule}>{rule}</li>)}</ol>
-    </div>
+/** The convener comes first, then the other people who lead the body. */
+const isConvener = (role = "") => /^(Ex-officio )?Convener$/.test(role);
+const isLead = (role = "") => role.includes("Convener") || role.startsWith("Ex-officio");
+
+/** "General Secretaries (MnC, GnS, SnT)": the General Secretaries share one entry. */
+const councilShort: Record<string, string> = { "Media & Culture": "MnC", "Games & Sports": "GnS", "Science & Technology": "SnT", "Academics & Career": "AnC" };
+function ExOfficioMembers({ roles }: { roles: string[] }) {
+  const prefix = "General Secretary, ";
+  const councils = roles.filter(role => role.startsWith(prefix)).map(role => role.slice(prefix.length));
+  return <div>
+    <dt>Ex-officio Members</dt>
+    {roles.filter(role => !role.startsWith(prefix)).map(role => <dd key={role}>{role}</dd>)}
+    {councils.length > 0 && <dd>General Secretaries ({councils.map(name => councilShort[name] ?? name).join(", ")})</dd>}
   </div>;
 }
 
+function SeatList({ seats }: { seats: Seat[] }) {
+  return <ul>{seats.map(({ seat, note }) => <li key={seat}>{seat}{note && <em> ({note})</em>}</li>)}</ul>;
+}
+
 function CommitteePanel({ committee }: { committee: Committee }) {
-  const held = committee.seats.filter(seat => seat.officer);
-  const other = committee.seats.filter(seat => seat.seat);
-  return <details className="senate-card" id={committee.id}>
+  const held = committee.seats.filter(seat => seat.officer)
+    .map(seat => ({ role: seat.role ?? "", note: seat.note, name: officerById(seat.officer!)?.name || "To be updated" }));
+  const leads = held.filter(seat => isLead(seat.role)).sort((a, b) => Number(isConvener(b.role)) - Number(isConvener(a.role)));
+  const others = held.filter(seat => !isLead(seat.role));
+  const composition = committee.seats.filter(seat => seat.seat);
+  return <details className="committee-row" id={committee.id} name="senate-committees">
     <summary>
-      {committee.short !== committee.name && <span>{committee.short} · </span>}
-      {committee.name}
+      <span className="committee-title">
+        {committee.kind === "council" && <span className="committee-code">{committee.short}</span>}
+        <b>{committee.name}</b>
+      </span>
+      <span className="committee-about">{committee.about}</span>
+      {leads[0] && <span className="committee-lead"><small>{leads[0].role}</small><span>{leads[0].name}</span></span>}
     </summary>
-    <div className="senate-panel">
-      <p>{committee.about}</p>
-      {held.length > 0 && <dl className="svc-facts">{held.map(seat => <div key={seat.officer}><dt>{seat.role}</dt><dd>{officerById(seat.officer!)?.name}</dd></div>)}</dl>}
-      {other.length > 0 && <><p><strong>{held.length ? "Also on it" : "Who is on it"}</strong></p><ul className="svc-list">{other.map(seat => <li key={seat.seat}>{seat.seat}</li>)}</ul></>}
-      {committee.note && <p className="svc-note">{committee.note}</p>}
-      {committee.href && <p><Link href={committee.href}>More about {committee.short}</Link></p>}
+    <div className="committee-body">
+      <div>
+        <h3 className="committee-kicker">Primary Leadership</h3>
+        <dl>
+          {leads.map(lead => <div key={lead.role}><dt>{lead.role}</dt><dd>{lead.name}{lead.note && <small>{lead.note}</small>}</dd></div>)}
+          {others.length > 0 && <ExOfficioMembers roles={others.map(seat => seat.role)} />}
+        </dl>
+      </div>
+      <div>
+        <h3 className="committee-kicker">Composition</h3>
+        <SeatList seats={composition} />
+        {committee.invitees && <>
+          <h3 className="committee-kicker">{committee.invitees.label}</h3>
+          <SeatList seats={committee.invitees.seats} />
+        </>}
+        {committee.note && <p className="committee-also">{committee.note}</p>}
+      </div>
     </div>
   </details>;
 }
@@ -110,11 +126,10 @@ function CommitteePanel({ committee }: { committee: Committee }) {
 function NomineeLists({ department }: { department: boolean }) {
   const bodies = nomineeBodies.filter(body => body.department === department);
   return <>
-    <h3>{department ? "Departmental Committee Nominees" : "Academic Senate Nominees"}</h3>
-    <div className="senate-nominees">
-      {bodies.map(body => <a key={body.id} id={body.id} href={body.href}>
-        <b>{body.short}<span><ExternalIcon width={16} height={16} strokeWidth={2.2} /></span></b>
-        <p>{body.name}</p>
+    <h3 className="committee-kicker">{department ? "Departmental Committee Nominees" : "Academic Senate Nominees"}</h3>
+    <div className="nominee-rows">
+      {bodies.map(body => <a key={body.id} id={body.id} href={body.href} target="_blank" rel="noopener">
+        <b>{body.short}</b><span>{body.name}</span><ExternalArrow />
       </a>)}
     </div>
   </>;
@@ -126,15 +141,15 @@ export function Committees() {
   return <section className="senate-band" id="committees">
     <h2>Councils, Committees &amp; Nominees</h2>
     <SenateTabs labels={["Standing Councils", "Standing Committees", "Nominees"]}>
-      <div className="senate-list" id="senate-council">
+      <div className="committee-list" id="senate-council">
         {councils.map(item => <CommitteePanel key={item.id} committee={item} />)}
       </div>
-      <div className="senate-list" id="senate-committee">
+      <div className="committee-list" id="senate-committee">
         {standing.map(item => <CommitteePanel key={item.id} committee={item} />)}
       </div>
-      <div id="nominees">
-        <NomineeLists department={false} />
-        <NomineeLists department />
+      <div className="nominee-columns" id="nominees">
+        <div><NomineeLists department={false} /></div>
+        <div><NomineeLists department /></div>
       </div>
     </SenateTabs>
   </section>;
@@ -142,11 +157,10 @@ export function Committees() {
 
 export function Sessions() {
   return <section className="senate-band" id="sessions">
-    <p className="senate-label">04 / Public Record</p>
     <h2>Sessions, Notices &amp; Records</h2>
-    <div className="senate-sessions">
-      <Announcements />
-      <div id="records" className="senate-card senate-ledger"><SenateRecords meetings={meetings} /></div>
+    <div className="session-layout">
+      <SenateAnnouncements items={announcements} />
+      <div id="records"><SenateRecords meetings={meetings} /></div>
     </div>
   </section>;
 }
@@ -155,10 +169,15 @@ function PdfIcon() {
   return <Image src={`${base}/pdf.svg`} alt="" width={20} height={20} unoptimized />;
 }
 
+/** The arrow drawn in the footer. */
+function ExternalArrow() {
+  return <svg viewBox="0 0 16 16" aria-hidden="true"><use href="#gymkhana-footer-external-arrow" /></svg>;
+}
+
 function PdfLabel() {
   return <small>
     <PdfIcon />
-    PDF <ExternalIcon />
+    PDF <ExternalArrow />
   </small>;
 }
 
@@ -170,7 +189,7 @@ export function GoverningDocuments() {
     <h2>Governing Documents</h2>
     {featured && <div className="senate-card senate-featured">
       <h3>{featured.title}</h3>
-      <a href={featured.href} target="_blank" rel="noopener"><PdfIcon /> Open PDF <ExternalIcon /></a>
+      <a href={featured.href} target="_blank" rel="noopener"><PdfIcon /> Open PDF <ExternalArrow /></a>
     </div>}
     <h3 className="senate-label">Appendices A — H</h3>
     <ul className="senate-docs">{appendices.map(item => {
