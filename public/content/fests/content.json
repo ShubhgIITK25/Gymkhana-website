@@ -1,61 +1,352 @@
 {
- "title": "Three festivals. Countless stories.",
- "description": "Culture, technology and sport take centre stage at IIT Kanpur\u2019s student festivals. Find your kind of celebration.",
- "verifiedOn": "2026-12-22",
+ "_help": "The Fests & Flagships page. Dates, editions and competitions were read on each festival's own site on 29 December 2026 (\"source\"). When a new edition is announced, change edition, start, end, when, note and register; the countdown works itself out from start and end. \"lineup\" is three rows of names: large, medium, small. \"dip\" is what the lucky dip can draw: use only competitions the festival has announced. Photographs are smaller copies of the ones in the gallery; keep their credits.",
+ "title": "Fests & Flagships",
+ "description": "Three festivals, run by students: one to build, one to play, one to perform. Grab a pass.",
+ "verifiedOn": "2026-12-29",
  "items": [
-  {
-   "id": "antaragni",
-   "title": "Antaragni",
-   "category": "Culture",
-   "status": "Annual festival",
-   "description": "Music, dance, theatre and literary expression come together at IIT Kanpur\u2019s cultural festival. Explore the official edition for performances, competitions and festival memories.",
-   "image": "/content/images/gallery/antaragni-concert.jpg",
-   "imageAlt": "A night concert at Antaragni, with a large crowd in front of a floodlit stage",
-   "date": "2026 edition: 29 October \u2013 1 November (past)",
-   "href": "https://antaragni.in/",
-   "linkLabel": "Discover Antaragni",
-   "source": "https://antaragni.in/",
-   "sourceLabel": "Antaragni organizers",
-   "logo": "/content/images/logos/antaragni.svg",
-   "logoBg": "#f7ede1",
-   "credit": "Vineethkuruvath \u00b7 CC BY-SA 3.0",
-   "creditHref": "https://commons.wikimedia.org/wiki/File:POTF_IITK.JPG"
-  },
   {
    "id": "techkriti",
    "title": "Techkriti",
    "category": "Technology",
-   "status": "Annual festival",
-   "description": "A meeting place for technical ideas and entrepreneurship: competitions, hackathons, workshops and conversations with people building what comes next.",
-   "image": "/content/images/gallery/techkriti-junkyard-wars.jpg",
-   "imageAlt": "A student riding a homemade motorised tricycle past tyres at Techkriti while a crowd watches",
-   "date": "2027 edition announced; consult organizer for dates",
+   "edition": "’27",
+   "start": "2027-01-28",
+   "end": "2027-01-31",
+   "when": "28–31 January 2027",
+   "short": "28–31 Jan",
+   "note": "33rd edition",
+   "description": "IIT Kanpur’s technology and entrepreneurship festival. Bring a robot, a drone, a startup idea or just your curiosity: there are competitions, hackathons, workshops and talks.",
    "href": "https://techkriti.org/",
-   "linkLabel": "Discover Techkriti",
+   "register": "https://techkriti.org/register",
    "source": "https://techkriti.org/",
-   "sourceLabel": "Techkriti organizers",
+   "events": "https://techkriti.org/competitions",
    "logo": "/content/images/logos/techkriti.svg",
    "logoBg": "#14213d",
-   "credit": "Techkriti organisers \u00b7 CC BY-SA 3.0",
-   "creditHref": "https://commons.wikimedia.org/wiki/File:Junkyard_Wars.jpg"
+   "photos": [
+    {
+     "src": "/content/images/fests/techkriti-junkyard-wars.jpg",
+     "alt": "A student riding a homemade motorised tricycle past tyres while a crowd watches",
+     "caption": "Homemade machines, real tyres",
+     "credit": "Techkriti organisers, CC BY-SA 3.0",
+     "creditHref": "https://commons.wikimedia.org/wiki/File:Junkyard_Wars.jpg"
+    },
+    {
+     "src": "/content/images/fests/techkriti-aeromodelling.jpg",
+     "alt": "A participant holding a model aeroplane overhead on a green field while a teammate holds the remote controller",
+     "caption": "Ready for take-off",
+     "credit": "Qwsxza123890, CC BY-SA 4.0",
+     "creditHref": "https://commons.wikimedia.org/wiki/File:Take_Off_Techkriti.JPG"
+    },
+    {
+     "src": "/content/images/fests/techkriti-robotics.jpg",
+     "alt": "A small wheeled robot crossing a wooden ramp over water while a hand steadies it",
+     "caption": "A robot meets a puddle",
+     "credit": "Qwsxza123890, CC BY-SA 4.0",
+     "creditHref": "https://commons.wikimedia.org/wiki/File:Robo_Techkriti.jpg"
+    },
+    {
+     "src": "/content/images/fests/techkriti-robogames.jpg",
+     "alt": "Students carrying a wire-and-board robot prototype at a robotics contest",
+     "caption": "Teams and their machines",
+     "credit": "Techkriti organisers, CC BY-SA 3.0",
+     "creditHref": "https://commons.wikimedia.org/wiki/File:Robogames.jpg",
+     "focus": "60% 40%"
+    },
+    {
+     "src": "/content/images/fests/techkriti-lecture.jpg",
+     "alt": "A speaker writing equations on a blackboard on an easel outdoors",
+     "caption": "Physics, outdoors",
+     "credit": "Qwsxza123890, CC BY-SA 4.0",
+     "creditHref": "https://commons.wikimedia.org/wiki/File:Walter_Lewin_Techkriti.JPG"
+    },
+    {
+     "src": "/content/images/fests/techkriti-stage.jpg",
+     "alt": "A guitarist seen from behind in warm stage light with a music stand beside him",
+     "caption": "And a show after dark",
+     "credit": "Qwsxza123890, CC BY-SA 4.0",
+     "creditHref": "https://commons.wikimedia.org/wiki/File:Shows_Techkriti.jpg"
+    }
+   ],
+   "lineup": [
+    [
+     "Robowars",
+     "Drone Soccer"
+    ],
+    [
+     "Techkriti Grand Prix",
+     "Hovermania",
+     "Techkriti Tank"
+    ],
+    [
+     "SkySparks",
+     "Robo Race",
+     "Manoeuvre",
+     "CTF",
+     "Astro Quiz",
+     "Code and Compete",
+     "Pitch Premier"
+    ]
+   ],
+   "dip": [
+    [
+     "Robowars",
+     "Robots of up to 30 kg fight one against one."
+    ],
+    [
+     "Drone Soccer",
+     "Score goals with a flying drone."
+    ],
+    [
+     "Techkriti Grand Prix",
+     "Race a radio-controlled car your team built."
+    ],
+    [
+     "Hovermania",
+     "Build a hovercraft, then race it."
+    ],
+    [
+     "Robo Race",
+     "Get your robot round the track first."
+    ],
+    [
+     "Manoeuvre",
+     "Make a robot grab and stack blocks on rough ground."
+    ],
+    [
+     "SkySparks",
+     "Fly a model plane, drop its load, land on the spot."
+    ],
+    [
+     "CTF",
+     "Crack codes to find hidden flags, in six hours."
+    ],
+    [
+     "Astro Quiz",
+     "How well do you know the stars?"
+    ],
+    [
+     "Techkriti Tank",
+     "Pitch your startup to investors."
+    ]
+   ]
   },
   {
    "id": "udghosh",
    "title": "Udghosh",
-   "category": "Sports",
-   "status": "Annual festival",
-   "description": "IIT Kanpur\u2019s inter-college sports festival celebrates sporting competition and team spirit. For the next edition, follow official festival announcements.",
-   "image": "/content/images/gallery/sports.jpg",
-   "imageAlt": "Players in a football match on a campus ground",
-   "date": "Next edition dates not verified",
+   "category": "Sport",
+   "edition": "’26",
+   "start": "2026-10-09",
+   "end": "2026-10-11",
+   "when": "9–11 October 2026",
+   "short": "9–11 Oct",
+   "note": "22nd edition",
+   "description": "IIT Kanpur’s sports festival. Colleges from across the country come to play: 20 sports in three days, from kabaddi and kho-kho to chess, squash and ultimate frisbee.",
    "href": "https://udghosh.org.in/",
-   "linkLabel": "Discover Udghosh",
-   "source": "https://spo.iitk.ac.in/about",
-   "sourceLabel": "IITK Students\u2019 Placement Office",
+   "source": "https://events.udghosh.org.in/",
+   "events": "https://events.udghosh.org.in/",
    "logo": "/content/images/logos/udghosh.png",
    "logoBg": "#f3f7f6",
-   "credit": "IIT Kanpur \u00b7 Campus life",
-   "creditHref": "https://iitk.ac.in/student-campus-life"
+   "photos": [
+    {
+     "src": "/content/images/gallery/sports.jpg",
+     "alt": "Players in a football match on a wet campus ground",
+     "caption": "Mud is part of the kit",
+     "credit": "IIT Kanpur, Campus life",
+     "focus": "72% 40%"
+    },
+    {
+     "src": "/content/images/fests/cricket.jpg",
+     "alt": "A batter in the nets at night with the wicketkeeper crouched behind",
+     "caption": "Cricket under the lights"
+    },
+    {
+     "src": "/content/images/gallery/sports-floodlights.webp",
+     "alt": "A sports ground lit by floodlights under a deep red and blue evening sky",
+     "caption": "The ground after sunset"
+    }
+   ],
+   "lineup": [
+    [
+     "Football",
+     "Kabaddi",
+     "Cricket"
+    ],
+    [
+     "Basketball",
+     "Hockey",
+     "Kho-Kho",
+     "Volleyball",
+     "Athletics"
+    ],
+    [
+     "Badminton",
+     "Squash",
+     "Lawn Tennis",
+     "Table Tennis",
+     "Chess",
+     "Aquatics",
+     "Taekwondo",
+     "Powerlifting",
+     "Weightlifting",
+     "Ultimate Frisbee",
+     "Esports"
+    ]
+   ],
+   "dip": [
+    [
+     "Kabaddi",
+     "Raid, tag and get back in one breath. Seven a side."
+    ],
+    [
+     "Kho-Kho",
+     "Chase, dodge and tag. Nine a side."
+    ],
+    [
+     "Ultimate Frisbee",
+     "Mixed teams of seven and one flying disc."
+    ],
+    [
+     "Chess",
+     "The quietest way to win."
+    ],
+    [
+     "Taekwondo",
+     "Kicks, with rules."
+    ],
+    [
+     "Powerlifting",
+     "You against the bar."
+    ],
+    [
+     "Squash",
+     "Four walls, one small ball."
+    ],
+    [
+     "Aquatics",
+     "Straight into the pool."
+    ],
+    [
+     "Esports",
+     "Play as a squad or on your own."
+    ],
+    [
+     "Football",
+     "Eleven a side on the main ground."
+    ]
+   ]
+  },
+  {
+   "id": "antaragni",
+   "title": "Antaragni",
+   "category": "Culture",
+   "edition": "’26",
+   "start": "2026-10-29",
+   "end": "2026-11-01",
+   "when": "29 October – 1 November 2026",
+   "short": "29 Oct – 1 Nov",
+   "note": "Since 1965",
+   "description": "IIT Kanpur’s cultural festival. Four days of music, dance, theatre, art, words and fashion, with 51 competitions and students from colleges across India.",
+   "href": "https://antaragni.in/",
+   "source": "https://antaragni.in/",
+   "events": "https://antaragni.in/events",
+   "logo": "/content/images/logos/antaragni.svg",
+   "logoBg": "#f7ede1",
+   "photos": [
+    {
+     "src": "/content/images/fests/antaragni-concert.jpg",
+     "alt": "A night concert at Antaragni, with a large crowd in front of a floodlit stage",
+     "caption": "Everyone’s here",
+     "credit": "Vineethkuruvath, CC BY-SA 3.0",
+     "creditHref": "https://commons.wikimedia.org/wiki/File:POTF_IITK.JPG"
+    },
+    {
+     "src": "/content/images/fests/antaragni-dance.jpg",
+     "alt": "A classical dancer balancing on a stage platform while two dancers perform behind him",
+     "caption": "Classical, on one foot",
+     "credit": "Vineethkuruvath, CC BY-SA 3.0",
+     "creditHref": "https://commons.wikimedia.org/wiki/File:Indian_IITK.JPG",
+     "focus": "40% 30%"
+    },
+    {
+     "src": "/content/images/fests/antaragni-floor-art.jpg",
+     "alt": "A large painted face on a floor with an artist at work beside it",
+     "caption": "Mind where you step",
+     "credit": "Vineethkuruvath, CC BY-SA 3.0",
+     "creditHref": "https://commons.wikimedia.org/wiki/File:Floordraw.JPG"
+    },
+    {
+     "src": "/content/images/fests/antaragni-stage.jpg",
+     "alt": "Performers and hosts lined up on a stage under an Antaragni banner",
+     "caption": "Take a bow",
+     "credit": "Vineethkuruvath, CC BY-SA 3.0",
+     "creditHref": "https://commons.wikimedia.org/wiki/File:Mridaksh.jpg"
+    }
+   ],
+   "lineup": [
+    [
+     "Battle of Bands",
+     "Nukkad Natak"
+    ],
+    [
+     "Antaragni Idol",
+     "Cosplay",
+     "Poetry Slam",
+     "Ritambhara"
+    ],
+    [
+     "Jitterbug",
+     "Mimica",
+     "Mono Act",
+     "A Cappella",
+     "Turn Coat",
+     "Aperture",
+     "Mandala Arts",
+     "Creative Writing",
+     "Mela Quiz",
+     "Nrityangana"
+    ]
+   ],
+   "dip": [
+    [
+     "Nukkad Natak",
+     "Street theatre: no stage, no curtain."
+    ],
+    [
+     "Battle of Bands",
+     "Bring the band. Bring everyone."
+    ],
+    [
+     "Mimica",
+     "Tell a whole story without a word."
+    ],
+    [
+     "Mono Act",
+     "One actor, the whole stage."
+    ],
+    [
+     "A Cappella",
+     "Sing it with no instruments at all."
+    ],
+    [
+     "Poetry Slam",
+     "Your poem, out loud."
+    ],
+    [
+     "Cosplay",
+     "Come as someone else."
+    ],
+    [
+     "Turn Coat",
+     "Argue one side, then switch."
+    ],
+    [
+     "Just a Minute",
+     "Talk for a minute. Harder than it sounds."
+    ],
+    [
+     "Antaragni Idol",
+     "It’s your turn at the mic."
+    ]
+   ]
   }
  ],
  "tips": [
@@ -65,11 +356,11 @@
   },
   {
    "title": "Check the details",
-   "text": "Read the organizer\u2019s eligibility, registration and access requirements for the current edition."
+   "text": "Read the organizer’s eligibility, registration and access requirements for the current edition."
   },
   {
    "title": "Make it a team effort",
-   "text": "Share the programme with friends and check each event\u2019s rules before forming a team."
+   "text": "Share the programme with friends and check each event’s rules before forming a team."
   }
  ]
 }

@@ -62,7 +62,7 @@ export const searchIndex: SearchEntry[] = [
   ...serviceSlugs.map(slug => ({ title: serviceBySlug(slug).title, kind: "Service", text: serviceBySlug(slug).description, href: `/services/${slug}` })),
   ...events.items.map(item => ({ title: item.title, kind: "Event", text: item.description, href: "/events" })),
   ...calendar.events.map(event => ({ title: event.title, kind: "Event", text: `${event.by}, ${datesOf(event)}`, href: `/events#${event.id}` })),
-  ...fests.items.map(item => ({ title: item.title, kind: "Festival", text: item.description, href: "/fests" })),
+  ...fests.items.map(item => ({ title: item.title, kind: "Festival", text: item.description, href: `/fests#${item.id}` })),
   ...officers.map(person => ({ title: person.name, kind: "Office bearer", text: roleLine(person), href: "/office-bearers" })),
   ...named([...presidentsMembers, ...cellHeads, ...festivalHeads]).map(person => ({ title: person.name, kind: "Office bearer", text: `${person.post}, ${person.unit}`, href: "/office-bearers" })),
   ...councils.filter(council => council.slug !== "snt").flatMap(council => named(instituteSecretaries(council.slug)).map(person => ({ title: person.name, kind: "Office bearer", text: `${person.post}, ${council.name}`, href: "/office-bearers#institute-secretaries" }))),

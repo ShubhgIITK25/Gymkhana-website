@@ -29,9 +29,9 @@
    { "title": "Election Commission", "href": "/cells/election-commission", "logo": "ec_iitk" }
   ],
   "festivals": [
-   { "title": "Antaragni", "href": "/fests#flagships", "logo": "antaragni.iitkanpur" },
-   { "title": "Udghosh", "href": "/fests#flagships", "logo": "udghosh_iitk" },
-   { "title": "Techkriti", "href": "/fests#flagships", "logo": "techkriti.iitk" }
+   { "title": "Antaragni", "href": "/fests#antaragni", "logo": "antaragni.iitkanpur" },
+   { "title": "Udghosh", "href": "/fests#udghosh", "logo": "udghosh_iitk" },
+   { "title": "Techkriti", "href": "/fests#techkriti", "logo": "techkriti.iitk" }
   ]
  },
  "represents": [

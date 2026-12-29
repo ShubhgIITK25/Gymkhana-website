@@ -17,6 +17,7 @@ import "./rules.css";
 import "./services.css";
 import "./senate.css";
 import "./cosha.css";
+import "./fests.css";
 import "./snt-about.css";
 import "./about.css";
 import "./grievances.css";

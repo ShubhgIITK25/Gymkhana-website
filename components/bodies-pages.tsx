@@ -67,8 +67,8 @@ function CouncilFest({ council, fest, photo }: { council: string; fest: NonNulla
       <p>{council}’s flagship festival</p>
       <h2 id="cth-fest-h">{fest.title}</h2>
       <p>{fest.description}</p>
-      <p className="cth-fest-date">{fest.date}</p>
-      <a className="campus-button" href={fest.href} rel="noopener noreferrer">{fest.linkLabel}<ExternalIcon /><span className="sr-only"> (opens another site)</span></a>
+      <p className="cth-fest-date">{fest.title} {fest.edition}: {fest.when}</p>
+      <a className="campus-button" href={fest.href} rel="noopener noreferrer">Discover {fest.title}<ExternalIcon /><span className="sr-only"> (opens another site)</span></a>
     </div>
   </section>;
 }
