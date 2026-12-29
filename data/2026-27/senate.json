@@ -10,7 +10,7 @@
   { "id": "senate-chairperson", "name": "Aarnav Gupta", "post": "Chairperson", "unit": "Students’ Senate", "image": "", "email": "aarnavg23@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
   { "id": "senate-parliamentarian", "name": "Daksh Nandan", "post": "Parliamentarian", "unit": "Students’ Senate", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" },
   { "id": "senate-finance-convenor", "name": "Rajat", "post": "Finance Convenor", "unit": "Students’ Senate", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" },
-  { "id": "senate-chief-secretary", "name": "", "post": "Chief Secretary", "unit": "Students’ Senate", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" }
+  { "id": "senate-chief-secretary", "name": "Paveet Singh Saluja", "post": "Chief Secretary", "unit": "Students’ Senate", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" }
  ],
  "conveners": [
   { "id": "cosha-convener", "name": "Avinav Alankar", "post": "Convener", "unit": "CoSHA", "body": "cosha", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" },

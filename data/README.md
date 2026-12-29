@@ -34,9 +34,9 @@ Hall Executive Committees are in `public/content/halls/hec.json`.
 
 | File | Pages |
 |---|---|
-| `presidents-office.json` | Leadership, President’s Office, Senate, archive (current year) |
-| `senate.json` | Leadership, Senate, CoSHA, archive (current year) |
-| `anc` `gns` `mnc` `snt` | Leadership, the council’s page, each club’s own page, archive (current year) |
+| `presidents-office.json` | Leadership, President’s Office, Senate |
+| `senate.json` | Leadership, Senate, CoSHA |
+| `anc` `gns` `mnc` `snt` | Leadership, the council’s page, each club’s own page |
 | `cells.json` | Leadership, each cell’s and wing’s own page |
 | `festivals.json` | Leadership |
 
@@ -46,4 +46,4 @@ Hall Executive Committees are in `public/content/halls/hec.json`.
 
 1. Copy `2026-27` to `2027-28` and fill in the new names.
 2. In `index.ts`, change `2026-27` to `2027-28`.
-3. In `archive.json`, add last year’s President, Chairperson and General Secretaries at the top of `years`. They appear in the archive at the foot of the Leadership page. An `"email"` can be added to a person there too.
+3. In `archive.json`, add last year’s President, Chairperson and General Secretaries at the top of `years`. They appear in the archive at the foot of the Leadership page.

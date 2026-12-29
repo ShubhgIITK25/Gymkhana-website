@@ -152,6 +152,11 @@
 .senate-social > :nth-child(3) svg { width: 1.25rem; height: 1.25rem; }
 .senate-social > :last-child svg { width: 1.625rem; height: 1.625rem; }
 .senate-social span { opacity: .55; }
+/* The email icon copies the address; the note shows above it */
+.copy-email { position: relative; }
+.copy-email button { display: grid; place-items: center; width: 100%; height: 100%; padding: 0; border: 0; background: none; color: inherit; cursor: pointer; }
+.senate-profile .senate-social .copy-email__note { position: absolute; right: -.25rem; bottom: calc(100% + .375rem); margin: 0; padding: .3rem .6rem; border-radius: 4px; background: #14213d; color: #fff; font: 600 .8125rem/1.3 var(--font-family-primary); white-space: nowrap; pointer-events: none; }
+.senate-profile .senate-social .copy-email__note:empty { padding: 0; }
 #senators {
   --forest: #243b5a;
   --line: #e2e8f0;
@@ -511,7 +516,7 @@
 .notice-list { margin-top: 18px; }
 .notice { padding-block: 16px; }
 .notice + .notice { border-top: 1px solid var(--line); }
-.notice:first-child { margin-bottom: 16px; padding: 0 0 0 12px; border-left: 3px solid var(--gold-400); }
+.notice:first-child { padding-top: 0; }
 #sessions .notice h4 { margin: 5px 0 0; color: var(--ink); font: 600 16px/1.35 var(--sans); }
 #sessions .notice h4 + p { margin-top: 5px; color: var(--soft); font-size: 14px; }
 #sessions .notice a { display: inline-flex; align-items: center; gap: 4px; margin-top: 8px; font-size: 14px; }
@@ -527,7 +532,7 @@
 #sessions .senator-filters { --senator-accent: var(--navy); --senator-tint: #eaf1fb; margin-bottom: 16px; }
 #sessions :is(.senator-filters, .senator-trigger, .senator-menu, .senator-menu button) { border-radius: 4px; }
 #sessions .senator-search input:focus-visible { outline: none; }
-.session-row { display: grid; grid-template-columns: auto minmax(0, 1fr) fit-content(290px); align-items: center; gap: 12px 16px; padding: 18px 20px; }
+.session-row { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: start; gap: 16px; padding: 18px 20px; }
 .session-row + .session-row { border-top: 1px solid var(--line); }
 #sessions .session-date { display: flex; flex: none; flex-direction: column; align-items: center; justify-content: center; width: 62px; height: 62px; background: var(--gold); color: var(--navy); font: 600 18px/1.1 var(--display); letter-spacing: .05em; text-transform: uppercase; }
 .session-date b { font-size: 26px; font-weight: 600; line-height: 1; letter-spacing: 0; }
@@ -536,17 +541,11 @@
 #sessions .session-meta { display: flex; flex-wrap: wrap; gap: 2px 16px; margin-top: 4px; font-size: 15px; }
 .session-meta span { display: inline-flex; align-items: center; gap: 6px; }
 #sessions .session-meta svg { flex: none; width: 19px; height: 19px; margin: 0; }
-.session-links { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px; }
-#sessions .session-links > * { display: inline-flex; align-items: center; gap: 6px; padding: 6px 13px; border: 1px solid #dbe2ea; border-radius: 4px; background: #f8fafc; color: #334155; font: 600 14px/1.5 var(--sans); white-space: nowrap; }
-#sessions .session-links > :is(a, button):first-child { border-color: #c3d5ec; background: #eaf1fb; color: var(--navy); }
-#sessions .session-links > :is(a, button):hover { border-color: var(--navy); background: var(--navy); color: white; text-decoration: none; }
-/* No copy online. */
-#sessions .session-links > span { border-style: dashed; background: none; color: var(--muted); font-weight: 400; }
-#sessions .session-links svg { width: 15px; height: 15px; margin: 0; }
-@media (max-width: 680px) {
-  .session-row { grid-template-columns: auto minmax(0, 1fr); }
-  .session-links { grid-column: 2; justify-content: flex-start; }
-}
+#sessions .session-links { display: flex; flex-wrap: wrap; gap: 2px 18px; margin-top: 6px; }
+#sessions .session-links button { color: var(--navy); font: inherit; font-weight: 600; cursor: pointer; }
+#sessions .session-links button:hover { text-decoration: underline; text-underline-offset: 3px; }
+#sessions .session-links :is(a, button) { white-space: nowrap; }
+#sessions .session-links svg { width: 17px; height: 17px; margin: 0 0 0 2px; vertical-align: -3px; }
 .agenda-popup { width: min(56rem, calc(100% - 2rem)); max-height: calc(100% - 2rem); margin: auto; padding: 0; border: 1px solid var(--line); border-radius: 4px; background: white; color: var(--ink); overflow: hidden; }
 .agenda-popup::backdrop { background: rgb(15 23 42 / 55%); backdrop-filter: blur(4px); }
 body:has(.agenda-popup[open]) { overflow: hidden; }
@@ -710,7 +709,7 @@ body:has(.agenda-popup[open]) { overflow: hidden; }
 }
 @media (min-width: 768px) {
   .senate-officers, .senate-handbooks { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .senate-profile:first-child { grid-column: 1 / -1; }
+  .senate-officers > .senate-profile:first-child { grid-column: 1 / -1; }
   .senate-groups, .senate-docs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (min-width: 1024px) {

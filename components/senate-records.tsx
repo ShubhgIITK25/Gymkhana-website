@@ -29,7 +29,7 @@ function meetingDocuments({ records, related }: SenateMeeting) {
   return related ? [...documents, { label: "Open House minutes", href: related.url }] : documents;
 }
 
-/** Laid out as the events on the home page, with the documents at the side. */
+/** Laid out as the events on the home page, with the documents below. */
 function MeetingRow({ meeting, onAgenda }: { meeting: SenateMeeting; onAgenda: () => void }) {
   const [day, month] = shortDate(meeting.meetingDate).split(" ");
   const venue = meeting.venue?.replace(/ \(.*\)$/, "");
@@ -42,13 +42,13 @@ function MeetingRow({ meeting, onAgenda }: { meeting: SenateMeeting; onAgenda: (
         {venue && <span><PinIcon />{venue}</span>}
         {start && <span><ClockIcon />{time(start)}</span>}
       </p>}
+      <p className="session-links">{meetingDocuments(meeting).map(({ label, href, items }) => {
+        const name = `${label}: ${meeting.title}`;
+        if (href) return <a key={label} href={href} target="_blank" rel="noopener" aria-label={name}>{label}<ExternalIcon /></a>;
+        if (items) return <button key={label} type="button" aria-haspopup="dialog" aria-label={name} onClick={onAgenda}>{label}</button>;
+        return <span key={label}>{label}</span>;
+      })}</p>
     </div>
-    <div className="session-links">{meetingDocuments(meeting).map(({ label, href, items }) => {
-      const name = `${label}: ${meeting.title}`;
-      if (href) return <a key={label} href={href} target="_blank" rel="noopener" aria-label={name}>{label}<ExternalIcon /></a>;
-      if (items) return <button key={label} type="button" aria-haspopup="dialog" aria-label={name} onClick={onAgenda}>{label}</button>;
-      return <span key={label}>{label}</span>;
-    })}</div>
   </article>;
 }
 

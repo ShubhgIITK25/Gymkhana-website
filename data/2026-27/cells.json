@@ -4,13 +4,15 @@
  "cells": {
   "ecell": {
    "heads": [
-    { "id": "ecell-head", "name": "", "post": "Overall Coordinator", "unit": "Entrepreneurship Cell", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" }
+    { "id": "ecell-head", "name": "Anand Bugalia", "post": "Overall Coordinator", "unit": "Entrepreneurship Cell", "image": "/content/images/people/anand-bugalia.jpg", "email": "", "linkedin": "https://www.linkedin.com/in/anand-bugalia-54b50a368", "github": "", "instagram": "" },
+    { "id": "ecell-head-2", "name": "Hirani Shah", "post": "Overall Coordinator", "unit": "Entrepreneurship Cell", "image": "/content/images/people/hirani-shah.jpg", "email": "", "linkedin": "https://www.linkedin.com/in/hirani-shah/", "github": "", "instagram": "" }
    ],
    "wings": {}
   },
   "cwc": {
    "heads": [
-    { "id": "cwc-head", "name": "", "post": "Overall Coordinator", "unit": "Community Welfare Cell", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" }
+    { "id": "cwc-head", "name": "", "post": "Overall Coordinator", "unit": "Community Welfare Cell", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" },
+    { "id": "cwc-head-2", "name": "", "post": "Overall Coordinator", "unit": "Community Welfare Cell", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" }
    ],
    "wings": {
     "prakriti": [],
@@ -22,7 +24,8 @@
   },
   "outreach": {
    "heads": [
-    { "id": "outreach-head", "name": "", "post": "Overall Coordinator", "unit": "Outreach Cell", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" }
+    { "id": "outreach-head", "name": "", "post": "Overall Coordinator", "unit": "Outreach Cell", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" },
+    { "id": "outreach-head-2", "name": "", "post": "Overall Coordinator", "unit": "Outreach Cell", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" }
    ],
    "wings": {
     "alumni": [],
@@ -32,19 +35,21 @@
   },
   "ppo": {
    "heads": [
-    { "id": "ppo-head", "name": "", "post": "Overall Coordinator", "unit": "Public Policy and Opinion Cell", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" }
+    { "id": "ppo-head", "name": "Aviral Singh", "post": "Overall Coordinator", "unit": "Public Policy and Opinion Cell", "image": "/content/images/people/aviral-singh.jpg", "email": "", "linkedin": "", "github": "", "instagram": "" },
+    { "id": "ppo-head-2", "name": "Adity Raj", "post": "Overall Coordinator", "unit": "Public Policy and Opinion Cell", "image": "/content/images/people/adity-raj.jpg", "email": "", "linkedin": "", "github": "", "instagram": "" }
    ],
    "wings": {}
   },
   "election-commission": {
    "heads": [
-    { "id": "election-commission-head", "name": "", "post": "Chief Election Officer", "unit": "Election Commission", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" }
+    { "id": "election-commission-head", "name": "Love Chourasia", "post": "Chief Election Officer", "unit": "Election Commission", "image": "/content/images/people/love-chourasia.jpg", "email": "lovec23@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" }
    ],
    "wings": {}
   },
   "vox-populi": {
    "heads": [
-    { "id": "vox-populi-head", "name": "", "post": "Chief Editor", "unit": "Vox Populi", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" }
+    { "id": "vox-populi-head", "name": "Manya Dixit", "post": "Chief Editor", "unit": "Vox Populi", "image": "/content/images/people/manya-dixit.jpg", "email": "", "linkedin": "", "github": "", "instagram": "" },
+    { "id": "vox-populi-head-2", "name": "Rohan Sawlani", "post": "Chief Editor", "unit": "Vox Populi", "image": "/content/images/people/rohan-sawlani.jpg", "email": "", "linkedin": "", "github": "", "instagram": "" }
    ],
    "wings": {}
   }

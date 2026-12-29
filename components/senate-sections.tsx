@@ -1,12 +1,12 @@
 import Image from "next/image";
 import { Bold } from "@/components/rich-text";
-import { Avatar } from "@/components/avatar";
 import { SlideInScripts } from "@/components/home-scripts";
-import { ChevronDownIcon, GitHubIcon, InstagramIcon, LinkedInIcon, MailIcon } from "@/components/icons";
+import { ChevronDownIcon } from "@/components/icons";
+import { OfficerProfile } from "@/components/officer-profile";
 import { SenateAnnouncements } from "@/components/senate-announcements";
 import { SenateTabs } from "@/components/senate-navigation";
 import { SenateRecords } from "@/components/senate-records";
-import { senateOfficers, type Holder } from "@/lib/holders";
+import { senateOfficers } from "@/lib/holders";
 import { officerById } from "@/lib/office-holders";
 import { announcements, committees, documents, meetings, nomineeBodies, role, type Committee, type Seat } from "@/lib/senate";
 
@@ -34,28 +34,6 @@ export function About() {
     </div>
     <SlideInScripts />
   </section>;
-}
-
-function OfficerProfile({ officer }: { officer: Holder }) {
-  const name = officer.name || "To be announced";
-  const profiles = [
-    { label: "LinkedIn", href: officer.linkedin, Icon: LinkedInIcon },
-    { label: "Instagram", href: officer.instagram, Icon: InstagramIcon },
-    { label: "GitHub", href: officer.github, Icon: GitHubIcon },
-    { label: "Email", href: officer.email && `mailto:${officer.email}`, Icon: MailIcon },
-  ];
-  return <article className="senate-profile">
-    <Avatar id={officer.id ?? officer.post} name={name} image={officer.image} sizes="300px" />
-    <div className="senate-profile-body">
-      <h3>{name}</h3>
-      <p>{officer.post}</p>
-      <div className="senate-social">
-        {profiles.map(({ label, href, Icon }) => href
-          ? <a key={label} href={href} aria-label={`${label} for ${name}`} title={label}><Icon /></a>
-          : <span key={label} role="img" aria-label={`${label} unavailable`} title={`${label} unavailable`}><Icon /></span>)}
-      </div>
-    </div>
-  </article>;
 }
 
 export function SenateOfficers() {
