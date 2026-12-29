@@ -165,12 +165,12 @@ export function Sessions() {
   </section>;
 }
 
-function PdfIcon() {
+export function PdfIcon() {
   return <Image src={`${base}/pdf.svg`} alt="" width={20} height={20} unoptimized />;
 }
 
 /** The arrow drawn in the footer. */
-function ExternalArrow() {
+export function ExternalArrow() {
   return <svg viewBox="0 0 16 16" aria-hidden="true"><use href="#gymkhana-footer-external-arrow" /></svg>;
 }
 

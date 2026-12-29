@@ -250,24 +250,6 @@
       ]
     }
   },
-  "cosha": {
-    "name": "Committee of Students for Hostel Affairs",
-    "role": "COSHA supervises and coordinates matters of common interest to all halls of residence.",
-    "members": [
-      "The President of the Students’ Gymkhana, who chairs the meetings",
-      "The In-charge, Hostel Affairs, who is the Convener",
-      "The Hall President and Mess Secretary of every hall",
-      "One representative of the Single Bedroom Apartments (SBRA)",
-      "Two senators, nominated by the Senate"
-    ],
-    "work": [
-      "It keeps its own constitution, as an appendix to the Gymkhana constitution.",
-      "The chairperson makes sure its decisions are carried out.",
-      "The Convener is elected from the senators who hold no executive post. They keep the records and speak for COSHA in the Senate."
-    ],
-    "source": "https://www.iitk.ac.in/dosa/corrected_CONSTITUTION.pdf",
-    "sourceLabel": "Gymkhana constitution, section 4.08"
-  },
   "hallsOfResidence": [
     "Hall 1",
     "Hall 2",

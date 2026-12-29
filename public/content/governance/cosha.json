@@ -1,0 +1,40 @@
+{
+ "_about": "The CoSHA page. Facts come from the CoSHA Manual (Appendix C), the Model Constitution for Halls (articles 1.5 and 4.6 to 4.14) and the 2024 constitution (article 6 on the Senate's councils), read on 29 December 2026. Members come from senate.json, hall committees from halls/hec.json and wardens from services/council-of-wardens.json.",
+ "name": "Council of Students for Hostel Affairs",
+ "introduction": [
+  "**CoSHA** is the Students’ Senate’s standing council for **everything to do with the hostels**. It brings together student opinion from every Hall of Residence, advises the Senate, and is the **bridge between students and the Institute** on hostel matters.",
+  "It can take up any hostel matter that affects students at large **without waiting to be asked**, and can send its recommendations **straight to the wardens**. The President of every hall sits on it, so your hall already has a voice."
+ ],
+ "photos": [
+  { "src": "/content/images/gallery/campus-hall-13.webp", "alt": "Hall 13 with its windows lit across a dark lawn under a blue evening sky", "caption": "Hall 13 in the evening", "focus": "62% 50%" },
+  { "src": "/content/images/gallery/campus-hall-3-gate.webp", "alt": "The blue gatehouse of Hall 3, with its name painted on the front", "caption": "The Hall 3 gate", "focus": "40% 62%" },
+  { "src": "/content/images/cosha/hall-2-lawn.jpg", "alt": "Two peacocks on the wide green lawn of Hall 2", "caption": "Hall 2’s lawn", "focus": "42% 62%" }
+ ],
+ "route": [
+  { "title": "Tell the person in charge of it", "text": "Go to the secretary or committee that handles it. If you object to a decision, say so within 48 hours of it being announced.", "due": { "time": "48 hours", "text": "to get an answer" } },
+  { "title": "Take it to your Hall Executive Committee", "text": "Not happy with the answer? Send it on to the HEC. If your complaint is about one of its members, they take no part in the decision.", "due": { "time": "7 days", "text": "to act, normally" } },
+  { "title": "Take it to CoSHA or the Senate", "text": "Still not settled? Your hall’s Gymkhana Representative can forward it to CoSHA or the Students’ Senate." }
+ ],
+ "duties": {
+  "Chairperson": "Runs the meetings and sees that decisions are carried out.",
+  "Convener": "Keeps the records and speaks for CoSHA in the Senate."
+ },
+ "matters": [
+  { "matter": "Food, the menu and the mess bill", "role": "mess", "who": "Mess Secretary", "text": "The mess committee sets the menu, confirms the final bill and answers complaints every day." },
+  { "matter": "Toilets, common rooms, gardens and cleaning", "role": "maintenance", "who": "Maintenance Secretary", "text": "Also the reading room, computer centre, TV room and guest rooms." },
+  { "matter": "How the hall spends its money", "role": "finance", "who": "Finance Secretary", "text": "Prepares the hall’s budget and keeps a public record of its spending." },
+  { "matter": "Sports equipment and the first-aid box", "role": "sports", "who": "Sports Secretary", "text": "Gives out the hall’s equipment and arranges the first-aid box." }
+ ],
+ "meetings": [
+  { "title": "You can walk in", "text": "Meetings are ordinarily open to every student. Ask the Chairperson if you want to speak." },
+  { "title": "You can suggest an item", "text": "Before a regular meeting, the call for agenda goes to all students." },
+  { "title": "You are told in time", "text": "The notice, agenda and papers go out at least 24 hours before a regular or special meeting." },
+  { "title": "You see what was said", "text": "The Convener sends the draft minutes to all students." },
+  { "title": "You can call one", "text": "If a third of all students ask for a meeting, it has to be called within 48 hours." }
+ ],
+ "documents": [
+  { "title": "Appendix C: CoSHA Manual", "label": "CoSHA Manual", "text": "How CoSHA is formed, meets and decides." },
+  { "title": "Model Constitution for Halls", "label": "Model Constitution for Halls", "text": "What a hall committee does, and how to raise a complaint." },
+  { "title": "Constitution of the Students’ Gymkhana", "label": "Constitution of the Students’ Gymkhana", "text": "Where CoSHA fits in the Senate." }
+ ]
+}

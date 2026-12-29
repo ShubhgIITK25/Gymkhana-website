@@ -7,7 +7,7 @@ Campus Life includes the events calendar at `/events`, festival profiles and the
 - `/governance` — Governance
 - `/about` — About Gymkhana
 - `/senate` — Students’ Senate
-- `/cosha` — COSHA
+- `/cosha` — CoSHA
 - `/presidents-office` — President’s Office
 - `/office-bearers` — Office Bearers
 - `/leadership` — Office Bearers

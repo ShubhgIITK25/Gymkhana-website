@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { CoshaHalls } from "@/components/cosha-halls";
 import { Avatar } from "@/components/avatar";
 import { PersonGrid } from "@/components/person-card";
 import { SenateNavigation } from "@/components/senate-navigation";
@@ -13,7 +12,7 @@ import sup from "@/content/support/content.json";
 import homeContent from "@/content/home/content.json";
 import presidentOffice from "@/content/governance/presidents-office.json";
 import { named, presidentsMembers, profiles } from "@/lib/holders";
-import { batches, leadersOfBody, officerById, senators } from "@/lib/office-holders";
+import { batches, officerById, senators } from "@/lib/office-holders";
 
 const tel = (value: string) => `tel:${value.replace(/[^\d+]/g, "")}`;
 const isExternal = (href: string) => /^https?:/.test(href);
@@ -61,31 +60,6 @@ export function SenatePage() {
       <Sessions />
       <GoverningDocuments />
     </div>
-  </BodiesShell>;
-}
-
-export function CoshaPage() {
-  const convener = leadersOfBody("cosha");
-  return <BodiesShell title="COSHA" description={`The ${gov.cosha.name} coordinates matters shared by the halls of residence.`} crumbs={govCrumbs("COSHA")}>
-    <nav className="svc-contents" aria-label="On this page"><p>On this page</p><ul><li><a href="#role">What CoSHA does</a></li><li><a href="#halls">Find your hall / HEC</a></li><li><a href="#records">Minutes and documents</a></li></ul></nav>
-    <div className="svc-section bodies-detail" id="role"><div className="info-lead"><h2>What CoSHA does</h2></div><div className="bodies-detail-copy"><p>CoSHA is a committee under the <Link href="/senate">Students’ Senate</Link>. It coordinates cross-hall hostel matters across the Halls of Residence, advises the Senate, and connects students with the Institute’s hostel administration.</p><ul className="svc-list"><li><strong>Cross-hall policy:</strong> Takes up initiatives on matters shared by halls.</li><li><strong>Mess and maintenance coordination:</strong> Brings common concerns across halls together.</li><li><strong>Institute and warden liaison:</strong> Connects student representatives with hostel administration and wardens.</li><li><strong>General body information:</strong> Helps communicate information to students across halls.</li></ul></div></div>
-    {convener.map(person => <div key={person.id} className="info-president info-convener">
-      <Avatar id={person.id} name={person.name} shape="portrait" sizes="(max-width: 900px) 50vw, 20rem" />
-      <div><p className="info-name">{person.name}</p><p className="bodies-source">{person.title}, {person.unit}</p>
-        <p className="info-role">{gov.cosha.role}</p></div>
-    </div>)}
-    <div className="svc-section bodies-detail">
-      <div className="info-lead"><h2>Who is on it</h2></div>
-      <div className="bodies-detail-copy"><ul className="svc-list">{gov.cosha.members.map(item => <li key={item}>{item}</li>)}</ul></div>
-    </div>
-    <div className="svc-section bodies-detail">
-      <div className="info-lead"><h2>How it works</h2></div>
-      <div className="bodies-detail-copy"><ul className="svc-list">{gov.cosha.work.map(item => <li key={item}>{item}</li>)}</ul></div>
-    </div>
-    <div className="bodies-more" id="halls"><CampusSectionTitle eyebrow="" title="Find your hall / HEC" description="Search for a hall or SBRA and open its details. HEC member information will be added when available." /><CoshaHalls /></div>
-    <div className="svc-section bodies-detail" id="records"><div className="info-lead"><h2>Minutes and governing documents</h2></div><div className="bodies-detail-copy"><p>CoSHA minutes, Appendix C (CoSHA Constitution), and the Model Constitution for Halls are not currently available on this site.</p><p>For the committee’s membership and role, see the <Link href="/constitution/full-text">Gymkhana constitution</Link>, section 4.08.</p></div></div>
-    <div className="bodies-more"><LinkCards items={[{ title: "Council of Wardens", text: "The wardens and the hall office for each hall.", href: "/services/council-of-wardens", label: "Find your warden" }, { title: "Rooms, mess charges and refunds", text: "The Dean of Student Affairs desks that handle them.", href: "/services/student-affairs", label: "Find the right desk" }]} /></div>
-    <p className="bodies-source">From the <Link href="/constitution/full-text">Gymkhana constitution</Link>, section 4.08, and the Senate’s own COSHA page.</p>
   </BodiesShell>;
 }
 

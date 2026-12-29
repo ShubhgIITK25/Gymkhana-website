@@ -2,7 +2,7 @@
 
 import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from "react";
 
-const sections = [
+const senateSections: [string, string][] = [
   ["leaders", "Leadership"],
   ["senators", "Elected Senators"],
   ["committees", "Councils & Committees"],
@@ -38,7 +38,8 @@ function useIndicator(index: number) {
   return { strip, indicator };
 }
 
-export function SenateNavigation() {
+/** The bar of links that stays at the top. Other pages give their own sections, listed outside the component. */
+export function SenateNavigation({ sections = senateSections }: { sections?: [string, string][] }) {
   const [active, setActive] = useState("");
   const [hovered, setHovered] = useState("");
   const [focused, setFocused] = useState("");
@@ -53,7 +54,7 @@ export function SenateNavigation() {
     update();
     window.addEventListener("scroll", update, { passive: true });
     return () => window.removeEventListener("scroll", update);
-  }, []);
+  }, [sections]);
 
   return <nav className="senate-jump" aria-label="Page sections">
     <div ref={strip} onPointerLeave={() => setHovered("")}>

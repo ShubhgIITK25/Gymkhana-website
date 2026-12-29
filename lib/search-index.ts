@@ -1,6 +1,7 @@
 import events from "@/content/events/content.json";
 import fests from "@/content/fests/content.json";
 import governance from "@/content/governance/content.json";
+import cosha from "@/content/governance/cosha.json";
 import initiatives from "@/content/initiatives/content.json";
 import { calendar, datesOf } from "@/lib/calendar";
 import { cells, clubPath, clubs, councils, typeLabels, wingPath } from "@/lib/bodies";
@@ -17,7 +18,7 @@ const page = (title: string, href: string, text: string): SearchEntry => ({ titl
 const pages: SearchEntry[] = [
   page("About the Students’ Gymkhana", "/about", `${governance.about.text} Mandate, mission, motto, preamble, structure and constitution.`),
   page("Students’ Senate", "/senate", governance.senate.text),
-  page("CoSHA", "/cosha", `The ${governance.cosha.name} looks after matters that concern every hall of residence.`),
+  page("CoSHA", "/cosha", `The ${cosha.name} looks after matters that concern every hall of residence.`),
   page("President’s Office", "/presidents-office", "The President and the General Secretaries of the councils."),
   page("Leadership and office bearers", "/office-bearers", `The students who lead the Gymkhana in ${term}.`),
   page("Office bearers archive", "/office-bearers#archive", "Past Presidents, Chairpersons and General Secretaries, year by year."),
