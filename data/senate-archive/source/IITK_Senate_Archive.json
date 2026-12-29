@@ -1,0 +1,3528 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2026-12-29",
+  "timezone": "Asia/Kolkata",
+  "scope": "Student-wide Senate-related correspondence indexed in Mayank’s IITK webmail; search results from 22 July 2024 through 14 December 2026 and linked folders. Latest meeting announcement found is 9 November 2026. Not a verified complete official archive.",
+  "counts": {
+    "meetings": 31,
+    "byAcademicYear": {
+      "2026-27": 5,
+      "2025-26": 11,
+      "2024-25": 15
+    },
+    "records": 80,
+    "recordsByType": {
+      "Notice": 30,
+      "Agenda": 30,
+      "Minutes": 19,
+      "Resolution": 1
+    },
+    "localPDFs": 13,
+    "sourceEmailsReviewed": 79,
+    "senateSearchResultsScreened": 519,
+    "supportingFoldersReviewed": 24,
+    "supportingFolderItemsObserved": 222
+  },
+  "currentAnnouncement": null,
+  "currentAnnouncementNote": "No future Senate meeting announcement was found in the reviewed correspondence as of 29 December 2026. This is a search finding, not a definitive official status.",
+  "statusLabels": {
+    "draft": "Draft",
+    "ratification_recorded_in_draft": "Ratification recorded in draft minutes",
+    "ratification_recorded_in_minutes": "Ratification recorded in minutes",
+    "minutes_circulated_confirmation_unverified": "Circulated; confirmation not verified",
+    "circulated": "Circulated",
+    "announced": "Announced",
+    "supporting_documents_only": "Supporting documents only"
+  },
+  "meetings": [
+    {
+      "id": "2026-27-regular-03",
+      "academicYear": "2026-27",
+      "type": "Regular",
+      "number": 3,
+      "title": "3rd (Regular) Meeting of the Students’ Senate",
+      "meetingDate": "2026-11-09",
+      "scheduledTimeIST": "21:00",
+      "actualStartTimeIST": null,
+      "venue": "Online",
+      "meetingStatus": "past_announcement_not_independently_confirmed",
+      "continuations": [],
+      "noticeSourceIds": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "agendaSourceId": 0,
+      "supportingDocumentsFolder": "https://drive.google.com/drive/folders/1a1DkZ-hpT8pfIcRIfiDBRX1FOOsykmBu",
+      "recordIds": [
+        "2026-27-regular-03-notice",
+        "2026-27-regular-03-agenda"
+      ],
+      "notes": "Originally announced for 7 Nov. A 6 Nov update had a day/date inconsistency; the 8 and 9 Nov reminders consistently announce Monday, 9 Nov 2026, 9 PM. No minutes found.",
+      "relatedAcademicYear": null,
+      "publicationReviewRequired": true
+    },
+    {
+      "id": "2026-27-regular-02",
+      "academicYear": "2026-27",
+      "type": "Regular",
+      "number": 2,
+      "title": "2nd (Regular) Meeting of the Students’ Senate",
+      "meetingDate": "2026-09-27",
+      "scheduledTimeIST": "20:00",
+      "actualStartTimeIST": "20:41",
+      "venue": "Senate Hall, New SAC",
+      "meetingStatus": "held_documented",
+      "continuations": [],
+      "noticeSourceIds": [
+        6,
+        5,
+        4
+      ],
+      "agendaSourceId": 4,
+      "supportingDocumentsFolder": "https://drive.google.com/drive/folders/1Qio5DsXXKCTCrMWf72Astb8aUvg3xa9-",
+      "recordIds": [
+        "2026-27-regular-02-notice",
+        "2026-27-regular-02-agenda",
+        "2026-27-regular-02-minutes"
+      ],
+      "notes": null,
+      "relatedAcademicYear": null,
+      "publicationReviewRequired": true
+    },
+    {
+      "id": "2026-27-regular-01",
+      "academicYear": "2026-27",
+      "type": "Regular",
+      "number": 1,
+      "title": "1st (Regular) Meeting of the Students’ Senate",
+      "meetingDate": "2026-08-08",
+      "scheduledTimeIST": "21:00",
+      "actualStartTimeIST": "21:15",
+      "venue": "Senate Hall, New SAC",
+      "meetingStatus": "held_documented",
+      "continuations": [
+        {
+          "date": "2026-08-09",
+          "scheduledTimeIST": "17:00",
+          "venue": "Senate Hall, New SAC",
+          "status": "held_documented"
+        }
+      ],
+      "noticeSourceIds": [
+        10,
+        9,
+        8,
+        7
+      ],
+      "agendaSourceId": 8,
+      "supportingDocumentsFolder": "https://drive.google.com/drive/folders/14RsqJcW_ieAkMbVd6oZ_DMXiftM4ARuG",
+      "recordIds": [
+        "2026-27-regular-01-notice",
+        "2026-27-regular-01-agenda",
+        "2026-27-regular-01-minutes"
+      ],
+      "notes": "Continuation on 9 August, confirmed in the draft minutes.",
+      "relatedAcademicYear": null,
+      "publicationReviewRequired": true
+    },
+    {
+      "id": "2026-27-special-01",
+      "academicYear": "2026-27",
+      "type": "Special",
+      "number": 1,
+      "title": "1st (Special) Meeting of the Students’ Senate",
+      "meetingDate": "2026-05-31",
+      "scheduledTimeIST": "20:00",
+      "actualStartTimeIST": "20:16",
+      "venue": "Online",
+      "meetingStatus": "held_documented",
+      "continuations": [],
+      "noticeSourceIds": [
+        12,
+        11
+      ],
+      "agendaSourceId": 11,
+      "supportingDocumentsFolder": "https://drive.google.com/drive/folders/1tBXKu7-SIlLgry8FSEGMyjddAmXTNeyI",
+      "recordIds": [
+        "2026-27-special-01-notice",
+        "2026-27-special-01-agenda",
+        "2026-27-special-01-minutes"
+      ],
+      "notes": null,
+      "relatedAcademicYear": null,
+      "publicationReviewRequired": true
+    },
+    {
+      "id": "2026-27-joint",
+      "academicYear": "2026-27",
+      "type": "Joint",
+      "number": null,
+      "title": "Joint Meeting of the Students’ Senate",
+      "meetingDate": "2026-05-10",
+      "scheduledTimeIST": "10:30",
+      "actualStartTimeIST": null,
+      "venue": "Senate Hall, New SAC",
+      "meetingStatus": "past_announcement_not_independently_confirmed",
+      "continuations": [],
+      "noticeSourceIds": [
+        13
+      ],
+      "agendaSourceId": 13,
+      "supportingDocumentsFolder": null,
+      "recordIds": [
+        "2026-27-joint-notice",
+        "2026-27-joint-agenda"
+      ],
+      "notes": "Joint meeting of incoming and outgoing tenures for charge handover.",
+      "relatedAcademicYear": "2025-26",
+      "publicationReviewRequired": true
+    },
+    {
+      "id": "2025-26-emergency-01",
+      "academicYear": "2025-26",
+      "type": "Emergency",
+      "number": 1,
+      "title": "1st (Emergency) Meeting of the Students’ Senate",
+      "meetingDate": "2026-03-13",
+      "scheduledTimeIST": "21:30",
+      "actualStartTimeIST": null,
+      "venue": "Senate Hall, New SAC",
+      "meetingStatus": "past_announcement_not_independently_confirmed",
+      "continuations": [],
+      "noticeSourceIds": [
+        14
+      ],
+      "agendaSourceId": 14,
+      "supportingDocumentsFolder": null,
+      "recordIds": [
+        "2025-26-emergency-01-notice",
+        "2025-26-emergency-01-agenda"
+      ],
+      "notes": null,
+      "relatedAcademicYear": null,
+      "publicationReviewRequired": true
+    },
+    {
+      "id": "2025-26-regular-05",
+      "academicYear": "2025-26",
+      "type": "Regular",
+      "number": 5,
+      "title": "5th (Regular) Meeting of the Students’ Senate",
+      "meetingDate": "2026-03-10",
+      "scheduledTimeIST": "21:00",
+      "actualStartTimeIST": null,
+      "venue": "Senate Hall, New SAC",
+      "meetingStatus": "past_announcement_not_independently_confirmed",
+      "continuations": [],
+      "noticeSourceIds": [
+        17,
+        15
+      ],
+      "agendaSourceId": 15,
+      "supportingDocumentsFolder": "https://drive.google.com/drive/folders/1VVDsuQ204XzNQgP1cFidPWKyM_ntrJRZ",
+      "recordIds": [
+        "2025-26-regular-05-notice",
+        "2025-26-regular-05-agenda"
+      ],
+      "notes": null,
+      "relatedAcademicYear": null,
+      "publicationReviewRequired": true
+    },
+    {
+      "id": "2025-26-special-04",
+      "academicYear": "2025-26",
+      "type": "Special",
+      "number": 4,
+      "title": "4th (Special) Meeting of the Students’ Senate",
+      "meetingDate": "2026-01-23",
+      "scheduledTimeIST": "20:30",
+      "actualStartTimeIST": null,
+      "venue": "OAT",
+      "meetingStatus": "past_announcement_not_independently_confirmed",
+      "continuations": [],
+      "noticeSourceIds": [
+        20,
+        19
+      ],
+      "agendaSourceId": 20,
+      "supportingDocumentsFolder": null,
+      "recordIds": [
+        "2025-26-special-04-notice",
+        "2025-26-special-04-agenda"
+      ],
+      "notes": "Student concerns ahead of the institute Open House on 24 January; Open House minutes are separately indexed.",
+      "relatedAcademicYear": null,
+      "publicationReviewRequired": true
+    },
+    {
+      "id": "2025-26-regular-04",
+      "academicYear": "2025-26",
+      "type": "Regular",
+      "number": 4,
+      "title": "4th (Regular) Meeting of the Students’ Senate",
+      "meetingDate": "2025-12-20",
+      "scheduledTimeIST": "21:00",
+      "actualStartTimeIST": "21:18",
+      "venue": "Online",
+      "meetingStatus": "held_documented",
+      "continuations": [
+        {
+          "date": "2025-12-24",
+          "scheduledTimeIST": "21:00",
+          "venue": "Online",
+          "status": "announced",
+          "agenda": "Pre-conduction report for General Elections 2026."
+        }
+      ],
+      "noticeSourceIds": [
+        26,
+        24,
+        23,
+        22,
+        21
+      ],
+      "agendaSourceId": 24,
+      "supportingDocumentsFolder": "https://drive.google.com/drive/folders/15mrAdT6UIymn__wo8D3aRcx-6ej9RvnV",
+      "recordIds": [
+        "2025-26-regular-04-notice",
+        "2025-26-regular-04-agenda",
+        "2025-26-regular-04-minutes"
+      ],
+      "notes": "Reconvening announced for 24 December to complete the pending General Elections pre-conduction report.",
+      "relatedAcademicYear": null,
+      "publicationReviewRequired": true
+    },
+    {
+      "id": "2025-26-regular-03",
+      "academicYear": "2025-26",
+      "type": "Regular",
+      "number": 3,
+      "title": "3rd (Regular) Meeting of the Students’ Senate",
+      "meetingDate": "2025-10-26",
+      "scheduledTimeIST": "15:00",
+      "actualStartTimeIST": null,
+      "venue": "Senate Hall, New SAC",
+      "meetingStatus": "held_documented",
+      "continuations": [],
+      "noticeSourceIds": [
+        29,
+        27
+      ],
+      "agendaSourceId": 27,
+      "supportingDocumentsFolder": "https://drive.google.com/drive/folders/18UA212XRkmh1pQuZPyByYWttZ2eA4DB_",
+      "recordIds": [
+        "2025-26-regular-03-notice",
+        "2025-26-regular-03-agenda",
+        "2025-26-regular-03-minutes"
+      ],
+      "notes": "Call for agenda originally specified 9 PM; the later meeting notice specified 3 PM. Minutes confirm date and venue but omit actual start time.",
+      "relatedAcademicYear": null,
+      "publicationReviewRequired": true
+    },
+    {
+      "id": "2025-26-regular-02",
+      "academicYear": "2025-26",
+      "type": "Regular",
+      "number": 2,
+      "title": "2nd (Regular) Meeting of the Students’ Senate",
+      "meetingDate": "2025-09-26",
+      "scheduledTimeIST": "21:00",
+      "actualStartTimeIST": "21:25",
+      "venue": "Senate Hall, New SAC",
+      "meetingStatus": "held_documented",
+      "continuations": [],
+      "noticeSourceIds": [
+        32,
+        30
+      ],
+      "agendaSourceId": 30,
+      "supportingDocumentsFolder": "https://drive.google.com/drive/folders/1UIRGV-FwpNb0mCs_NT-OeAGzqLtylB4n",
+      "recordIds": [
+        "2025-26-regular-02-notice",
+        "2025-26-regular-02-agenda",
+        "2025-26-regular-02-minutes"
+      ],
+      "notes": "Originally announced for 25 September; later postponed to 26 September.",
+      "relatedAcademicYear": null,
+      "publicationReviewRequired": true
+    },
+    {
+      "id": "2025-26-special-03",
+      "academicYear": "2025-26",
+      "type": "Special",
+      "number": 3,
+      "title": "3rd (Special) Meeting of the Students’ Senate",
+      "meetingDate": "2025-08-23",
+      "scheduledTimeIST": "21:00",
+      "actualStartTimeIST": "21:32",
+      "venue": "Senate Hall, New SAC",
+      "meetingStatus": "held_documented",
+      "continuations": [],
+      "noticeSourceIds": [
+        33
+      ],
+      "agendaSourceId": 33,
+      "supportingDocumentsFolder": "https://drive.google.com/drive/folders/1drqFkCvFJmg3EC9i2gETJE0SlN8NBaQg",
+      "recordIds": [
+        "2025-26-special-03-notice",
+        "2025-26-special-03-agenda",
+        "2025-26-special-03-minutes"
+      ],
+      "notes": null,
+      "relatedAcademicYear": null,
+      "publicationReviewRequired": true
+    },
+    {
+      "id": "2025-26-regular-01",
+      "academicYear": "2025-26",
+      "type": "Regular",
+      "number": 1,
+      "title": "1st (Regular) Meeting of the Students’ Senate",
+      "meetingDate": "2025-08-02",
+      "scheduledTimeIST": "21:00",
+      "actualStartTimeIST": "21:44",
+      "venue": "Senate Hall, New SAC",
+      "meetingStatus": "held_documented",
+      "continuations": [],
+      "noticeSourceIds": [
+        36,
+        35
+      ],
+      "agendaSourceId": 35,
+      "supportingDocumentsFolder": "https://drive.google.com/drive/folders/1DDz6rvv-_r0NEBSYHbT_iITekmB018nx",
+      "recordIds": [
+        "2025-26-regular-01-notice",
+        "2025-26-regular-01-agenda",
+        "2025-26-regular-01-minutes"
+      ],
+      "notes": null,
+      "relatedAcademicYear": null,
+      "publicationReviewRequired": true
+    },
+    {
+      "id": "2025-26-special-02",
+      "academicYear": "2025-26",
+      "type": "Special",
+      "number": 2,
+      "title": "2nd (Special) Meeting of the Students’ Senate",
+      "meetingDate": "2025-06-15",
+      "scheduledTimeIST": "21:00",
+      "actualStartTimeIST": "21:10",
+      "venue": "Online",
+      "meetingStatus": "held_documented",
+      "continuations": [],
+      "noticeSourceIds": [
+        39,
+        38
+      ],
+      "agendaSourceId": 39,
+      "supportingDocumentsFolder": "https://drive.google.com/drive/folders/1SqxTOZWdRoOinuIYOZueCc0N19SsAwEu",
+      "recordIds": [
+        "2025-26-special-02-notice",
+        "2025-26-special-02-agenda",
+        "2025-26-special-02-minutes"
+      ],
+      "notes": null,
+      "relatedAcademicYear": null,
+      "publicationReviewRequired": true
+    },
+    {
+      "id": "2025-26-special-01",
+      "academicYear": "2025-26",
+      "type": "Special",
+      "number": 1,
+      "title": "1st (Special) Meeting of the Students’ Senate",
+      "meetingDate": "2025-05-24",
+      "scheduledTimeIST": "21:30",
+      "actualStartTimeIST": "21:41",
+      "venue": "Online",
+      "meetingStatus": "held_documented",
+      "continuations": [],
+      "noticeSourceIds": [
+        42,
+        41
+      ],
+      "agendaSourceId": 42,
+      "supportingDocumentsFolder": "https://drive.google.com/drive/folders/1b67tQahD-UNCsER7T2DNaI9sJrucE20T",
+      "recordIds": [
+        "2025-26-special-01-notice",
+        "2025-26-special-01-agenda",
+        "2025-26-special-01-minutes"
+      ],
+      "notes": null,
+      "relatedAcademicYear": null,
+      "publicationReviewRequired": true
+    },
+    {
+      "id": "2025-26-joint",
+      "academicYear": "2025-26",
+      "type": "Joint",
+      "number": null,
+      "title": "Joint Meeting of the Students’ Senate",
+      "meetingDate": "2025-04-24",
+      "scheduledTimeIST": "18:30",
+      "actualStartTimeIST": null,
+      "venue": "Senate Hall, New SAC",
+      "meetingStatus": "past_announcement_not_independently_confirmed",
+      "continuations": [],
+      "noticeSourceIds": [
+        45,
+        44,
+        43
+      ],
+      "agendaSourceId": 45,
+      "supportingDocumentsFolder": "https://drive.google.com/drive/folders/145svx-B_EEmlrCjkIo42JtJN2QyGlaQ_",
+      "recordIds": [
+        "2025-26-joint-notice",
+        "2025-26-joint-agenda"
+      ],
+      "notes": "Joint meeting and charge handover rescheduled from earlier dates; latest announcement specifies 24 April, 6:30 PM. Supporting folder contains end-term reports.",
+      "relatedAcademicYear": "2024-25",
+      "publicationReviewRequired": true
+    },
+    {
+      "id": "2024-25-special-12",
+      "academicYear": "2024-25",
+      "type": "Special",
+      "number": 12,
+      "title": "12th (Special) Meeting of the Students’ Senate",
+      "meetingDate": "2025-04-23",
+      "scheduledTimeIST": "21:00",
+      "actualStartTimeIST": null,
+      "venue": null,
+      "meetingStatus": "past_announcement_not_independently_confirmed",
+      "continuations": [],
+      "noticeSourceIds": [
+        46
+      ],
+      "agendaSourceId": 46,
+      "supportingDocumentsFolder": "https://drive.google.com/drive/folders/1WSJ7LeU_5rMqfujIcv8PIbsZDDiH0DWd",
+      "recordIds": [
+        "2024-25-special-12-notice",
+        "2024-25-special-12-agenda"
+      ],
+      "notes": "Venue was not specified in the recovered notice.",
+      "relatedAcademicYear": null,
+      "publicationReviewRequired": true
+    },
+    {
+      "id": "2024-25-special-11",
+      "academicYear": "2024-25",
+      "type": "Special",
+      "number": 11,
+      "title": "11th (Special) Meeting of the Students’ Senate",
+      "meetingDate": "2025-04-20",
+      "scheduledTimeIST": "15:30",
+      "actualStartTimeIST": null,
+      "venue": null,
+      "meetingStatus": "past_announcement_not_independently_confirmed",
+      "continuations": [],
+      "noticeSourceIds": [
+        47
+      ],
+      "agendaSourceId": 47,
+      "supportingDocumentsFolder": "https://drive.google.com/drive/folders/1cNCEcKPeGbQTszpmx2AqZfFgvrOdXvQ7",
+      "recordIds": [
+        "2024-25-special-11-notice",
+        "2024-25-special-11-agenda"
+      ],
+      "notes": "Venue was not specified in the recovered notice.",
+      "relatedAcademicYear": null,
+      "publicationReviewRequired": true
+    },
+    {
+      "id": "2024-25-emergency-01",
+      "academicYear": "2024-25",
+      "type": "Emergency",
+      "number": 1,
+      "title": "1st (Emergency) Meeting of the Students’ Senate",
+      "meetingDate": "2025-04-15",
+      "scheduledTimeIST": "21:30",
+      "actualStartTimeIST": null,
+      "venue": "Senate Hall, New SAC",
+      "meetingStatus": "past_announcement_not_independently_confirmed",
+      "continuations": [],
+      "noticeSourceIds": [
+        48
+      ],
+      "agendaSourceId": 48,
+      "supportingDocumentsFolder": null,
+      "recordIds": [
+        "2024-25-emergency-01-notice",
+        "2024-25-emergency-01-agenda"
+      ],
+      "notes": null,
+      "relatedAcademicYear": null,
+      "publicationReviewRequired": true
+    },
+    {
+      "id": "2024-25-special-10",
+      "academicYear": "2024-25",
+      "type": "Special",
+      "number": 10,
+      "title": "10th (Special) Meeting of the Students’ Senate",
+      "meetingDate": "2025-03-13",
+      "scheduledTimeIST": "22:00",
+      "actualStartTimeIST": null,
+      "venue": "Online",
+      "meetingStatus": "past_announcement_not_independently_confirmed",
+      "continuations": [],
+      "noticeSourceIds": [
+        51,
+        50
+      ],
+      "agendaSourceId": 51,
+      "supportingDocumentsFolder": "https://drive.google.com/drive/folders/1mTxc1Fp-ajnw4M_hA1Vs_2f9ShJDcmrN",
+      "recordIds": [
+        "2024-25-special-10-notice",
+        "2024-25-special-10-agenda"
+      ],
+      "notes": null,
+      "relatedAcademicYear": null,
+      "publicationReviewRequired": true
+    },
+    {
+      "id": "2024-25-special-09",
+      "academicYear": "2024-25",
+      "type": "Special",
+      "number": 9,
+      "title": "9th (Special) Meeting of the Students’ Senate",
+      "meetingDate": "2025-02-17",
+      "scheduledTimeIST": "21:00",
+      "actualStartTimeIST": null,
+      "venue": "Senate Hall",
+      "meetingStatus": "past_announcement_not_independently_confirmed",
+      "continuations": [],
+      "noticeSourceIds": [
+        52
+      ],
+      "agendaSourceId": 52,
+      "supportingDocumentsFolder": "https://drive.google.com/drive/folders/1pMSW3HjY-4njQEgNR4INwvJksl3gPrQ-",
+      "recordIds": [
+        "2024-25-special-09-notice",
+        "2024-25-special-09-agenda"
+      ],
+      "notes": null,
+      "relatedAcademicYear": null,
+      "publicationReviewRequired": true
+    },
+    {
+      "id": "2024-25-regular-04",
+      "academicYear": "2024-25",
+      "type": "Regular",
+      "number": 4,
+      "title": "4th (Regular) Meeting of the Students’ Senate",
+      "meetingDate": "2025-01-30",
+      "scheduledTimeIST": "21:00",
+      "actualStartTimeIST": null,
+      "venue": "Senate Hall, New SAC",
+      "meetingStatus": "past_announcement_not_independently_confirmed",
+      "continuations": [],
+      "noticeSourceIds": [
+        55,
+        54
+      ],
+      "agendaSourceId": 54,
+      "supportingDocumentsFolder": "https://drive.google.com/drive/folders/16kcRzZQ1b6f-DrsggqBn54l2zlpPL_ZH",
+      "recordIds": [
+        "2024-25-regular-04-notice",
+        "2024-25-regular-04-agenda"
+      ],
+      "notes": null,
+      "relatedAcademicYear": null,
+      "publicationReviewRequired": true
+    },
+    {
+      "id": "2024-25-special-08",
+      "academicYear": "2024-25",
+      "type": "Special",
+      "number": 8,
+      "title": "8th (Special) Meeting of the Students’ Senate",
+      "meetingDate": "2025-01-05",
+      "scheduledTimeIST": "21:00",
+      "actualStartTimeIST": "21:07",
+      "venue": "Online",
+      "meetingStatus": "held_documented",
+      "continuations": [],
+      "noticeSourceIds": [
+        57,
+        56
+      ],
+      "agendaSourceId": 57,
+      "supportingDocumentsFolder": "https://drive.google.com/drive/folders/1ev58Zm5JYaz0xc-lBoElsOKp_K3iVOe9",
+      "recordIds": [
+        "2024-25-special-08-notice",
+        "2024-25-special-08-agenda",
+        "2024-25-special-08-minutes"
+      ],
+      "notes": null,
+      "relatedAcademicYear": null,
+      "publicationReviewRequired": true
+    },
+    {
+      "id": "2024-25-special-07",
+      "academicYear": "2024-25",
+      "type": "Special",
+      "number": 7,
+      "title": "7th (Special) Meeting of the Students’ Senate",
+      "meetingDate": "2024-12-28",
+      "scheduledTimeIST": "21:00",
+      "actualStartTimeIST": "21:11",
+      "venue": "Online",
+      "meetingStatus": "held_documented",
+      "continuations": [],
+      "noticeSourceIds": [
+        61,
+        60
+      ],
+      "agendaSourceId": 61,
+      "supportingDocumentsFolder": "https://drive.google.com/drive/folders/1J-AUvezku5JzED1-nUj81KMBlphvr6nz",
+      "recordIds": [
+        "2024-25-special-07-notice",
+        "2024-25-special-07-agenda",
+        "2024-25-special-07-minutes"
+      ],
+      "notes": null,
+      "relatedAcademicYear": null,
+      "publicationReviewRequired": true
+    },
+    {
+      "id": "2024-25-regular-03",
+      "academicYear": "2024-25",
+      "type": "Regular",
+      "number": 3,
+      "title": "3rd (Regular) Meeting of the Students’ Senate",
+      "meetingDate": "2024-10-16",
+      "scheduledTimeIST": "21:30",
+      "actualStartTimeIST": "21:35",
+      "venue": "Senate Hall, New SAC",
+      "meetingStatus": "held_documented",
+      "continuations": [],
+      "noticeSourceIds": [
+        67,
+        66,
+        65,
+        64,
+        63
+      ],
+      "agendaSourceId": 65,
+      "supportingDocumentsFolder": "https://drive.google.com/drive/folders/16Q7bJhrE-XN8ANCmwtjaM_XUp3b8Imd_",
+      "recordIds": [
+        "2024-25-regular-03-notice",
+        "2024-25-regular-03-agenda",
+        "2024-25-regular-03-minutes"
+      ],
+      "notes": "Rescheduled twice; final notice specified 16 October at 9:30 PM.",
+      "relatedAcademicYear": null,
+      "publicationReviewRequired": true
+    },
+    {
+      "id": "2024-25-special-06",
+      "academicYear": "2024-25",
+      "type": "Special",
+      "number": 6,
+      "title": "6th (Special) Meeting of the Students’ Senate",
+      "meetingDate": "2024-10-02",
+      "scheduledTimeIST": null,
+      "actualStartTimeIST": "15:35",
+      "venue": "Offline (venue not independently verified)",
+      "meetingStatus": "held_documented",
+      "continuations": [],
+      "noticeSourceIds": [
+        68
+      ],
+      "agendaSourceId": 68,
+      "supportingDocumentsFolder": "https://drive.google.com/drive/folders/1A-SHgzDZ89HNID3GiZJJhna4guy7Q31G",
+      "recordIds": [
+        "2024-25-special-06-notice",
+        "2024-25-special-06-agenda",
+        "2024-25-special-06-minutes"
+      ],
+      "notes": null,
+      "relatedAcademicYear": null,
+      "publicationReviewRequired": true
+    },
+    {
+      "id": "2024-25-special-05",
+      "academicYear": "2024-25",
+      "type": "Special",
+      "number": 5,
+      "title": "5th (Special) Meeting of the Students’ Senate",
+      "meetingDate": "2024-09-27",
+      "scheduledTimeIST": "22:30",
+      "actualStartTimeIST": "22:35",
+      "venue": null,
+      "meetingStatus": "held_documented",
+      "continuations": [],
+      "noticeSourceIds": [
+        69
+      ],
+      "agendaSourceId": 69,
+      "supportingDocumentsFolder": null,
+      "recordIds": [
+        "2024-25-special-05-notice",
+        "2024-25-special-05-agenda",
+        "2024-25-special-05-minutes",
+        "2024-25-special-05-resolution-01"
+      ],
+      "notes": null,
+      "relatedAcademicYear": null,
+      "publicationReviewRequired": true
+    },
+    {
+      "id": "2024-25-special-04",
+      "academicYear": "2024-25",
+      "type": "Special",
+      "number": 4,
+      "title": "4th (Special) Meeting of the Students’ Senate",
+      "meetingDate": "2024-09-26",
+      "scheduledTimeIST": "21:30",
+      "actualStartTimeIST": "21:32",
+      "venue": "Senate Hall, New SAC",
+      "meetingStatus": "held_documented",
+      "continuations": [],
+      "noticeSourceIds": [
+        73,
+        72,
+        71,
+        70
+      ],
+      "agendaSourceId": 70,
+      "supportingDocumentsFolder": null,
+      "recordIds": [
+        "2024-25-special-04-notice",
+        "2024-25-special-04-agenda",
+        "2024-25-special-04-minutes"
+      ],
+      "notes": "Originally announced for 9 Sept and postponed; reconvened announcement 26 Sept.",
+      "relatedAcademicYear": null,
+      "publicationReviewRequired": true
+    },
+    {
+      "id": "2024-25-regular-02",
+      "academicYear": "2024-25",
+      "type": "Regular",
+      "number": 2,
+      "title": "2nd (Regular) Meeting of the Students’ Senate",
+      "meetingDate": "2024-08-18",
+      "scheduledTimeIST": "21:00",
+      "actualStartTimeIST": "21:30",
+      "venue": "Senate Hall, New SAC",
+      "meetingStatus": "held_documented",
+      "continuations": [
+        {
+          "date": "2024-08-22",
+          "scheduledTimeIST": "21:30",
+          "venue": "Senate Hall, New SAC",
+          "status": "held_documented"
+        }
+      ],
+      "noticeSourceIds": [
+        77,
+        76,
+        75,
+        74
+      ],
+      "agendaSourceId": 75,
+      "supportingDocumentsFolder": "https://drive.google.com/drive/folders/1zTvVLzr2C3nZpWJx6vVJ_eIAKrSqIJvp",
+      "recordIds": [
+        "2024-25-regular-02-notice",
+        "2024-25-regular-02-agenda",
+        "2024-25-regular-02-minutes"
+      ],
+      "notes": "Originally announced for 17 Aug, moved to 18 Aug; adjourned and reconvened 22 Aug. Date and actual start from minutes.",
+      "relatedAcademicYear": null,
+      "publicationReviewRequired": true
+    },
+    {
+      "id": "2024-25-special-03",
+      "academicYear": "2024-25",
+      "type": "Special",
+      "number": 3,
+      "title": "3rd (Special) Meeting of the Students’ Senate",
+      "meetingDate": "2024-08-10",
+      "scheduledTimeIST": null,
+      "actualStartTimeIST": "21:29",
+      "venue": "Offline (venue not independently verified)",
+      "meetingStatus": "held_documented",
+      "continuations": [],
+      "noticeSourceIds": [],
+      "agendaSourceId": null,
+      "supportingDocumentsFolder": null,
+      "recordIds": [
+        "2024-25-special-03-minutes"
+      ],
+      "notes": "Date and time recovered from minutes in the sixth special meeting folder; no full announcement located in the selected 79 emails.",
+      "relatedAcademicYear": null,
+      "publicationReviewRequired": true
+    },
+    {
+      "id": "2024-25-regular-01",
+      "academicYear": "2024-25",
+      "type": "Regular",
+      "number": 1,
+      "title": "1st (Regular) Meeting of the Students’ Senate",
+      "meetingDate": "2024-07-22",
+      "scheduledTimeIST": "21:30",
+      "actualStartTimeIST": "21:30",
+      "venue": "Online",
+      "meetingStatus": "held_documented",
+      "continuations": [],
+      "noticeSourceIds": [
+        78
+      ],
+      "agendaSourceId": 78,
+      "supportingDocumentsFolder": "https://drive.google.com/drive/folders/1kXcR3gQAIOY4_FiqRd0t0zKif9Sv5biI",
+      "recordIds": [
+        "2024-25-regular-01-notice",
+        "2024-25-regular-01-agenda",
+        "2024-25-regular-01-minutes"
+      ],
+      "notes": null,
+      "relatedAcademicYear": null,
+      "publicationReviewRequired": true
+    }
+  ],
+  "records": [
+    {
+      "id": "2026-27-regular-03-notice",
+      "meetingId": "2026-27-regular-03",
+      "academicYear": "2026-27",
+      "meetingDate": "2026-11-09",
+      "title": "3rd (Regular) Meeting of the Students’ Senate",
+      "type": "Notice",
+      "status": "announced",
+      "publishedDate": "2026-11-05",
+      "url": null,
+      "localFile": null,
+      "sourceIds": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "publicationReviewRequired": true,
+      "summary": "Originally announced for 7 Nov. A 6 Nov update had a day/date inconsistency; the 8 and 9 Nov reminders consistently announce Monday, 9 Nov 2026, 9 PM. No minutes found.",
+      "latestNoticeDate": "2026-11-09"
+    },
+    {
+      "id": "2026-27-regular-03-agenda",
+      "meetingId": "2026-27-regular-03",
+      "academicYear": "2026-27",
+      "meetingDate": "2026-11-09",
+      "title": "3rd (Regular) Meeting of the Students’ Senate",
+      "type": "Agenda",
+      "status": "circulated",
+      "publishedDate": "2026-11-09",
+      "url": "https://drive.google.com/drive/folders/1a1DkZ-hpT8pfIcRIfiDBRX1FOOsykmBu",
+      "localFile": null,
+      "sourceIds": [
+        0
+      ],
+      "publicationReviewRequired": true,
+      "urlKind": "supporting_documents_folder",
+      "agendaItems": [
+        "Announcements and Remarks, if any.",
+        "Ratification of the Minutes of the 2nd (Regular) Meeting of the Students' Senate 2026–27.",
+        "Selection of nominees to RPC",
+        "To Ratify Post Conduction Report of Mid Term Elections",
+        "To consider Pre Conduction Report of Mid Term Elections 2026-27",
+        "Charge Transfer of of newly elected Executives and senator",
+        "To consider a proposal to consider the Initiation and Hosting of the inaugural Inter-IIT Academic & Innovation Summit (IAIS) 2026–27",
+        "To consider the proposal for the Appointment of an Additional Institute Secretary (Clubs and Other Entities), Academics and Career Council (UG)",
+        "To consider the proposal for inclusion of International Finance Student Association (IFSA) as a Chapter under the Academics and Career Council (AnC), Students’ Gymkhana.",
+        "To consider a proposal for the supernumerary addition of a female student nominee to the Standing Committees of the Academic Senate",
+        "To consider a proposal for EXTENSION OF INSTITUTE MOSQUITO MANAGEMENT.",
+        "Any additional item(s) with the permission of the Chairperson, Students' Senate."
+      ],
+      "summary": "Agenda from latest substantive student-wide meeting notice. Linked folder contains supporting material, not necessarily an official standalone agenda PDF."
+    },
+    {
+      "id": "2026-27-regular-02-notice",
+      "meetingId": "2026-27-regular-02",
+      "academicYear": "2026-27",
+      "meetingDate": "2026-09-27",
+      "title": "2nd (Regular) Meeting of the Students’ Senate",
+      "type": "Notice",
+      "status": "announced",
+      "publishedDate": "2026-09-24",
+      "url": null,
+      "localFile": null,
+      "sourceIds": [
+        6,
+        5,
+        4
+      ],
+      "publicationReviewRequired": true,
+      "summary": "Meeting announced in student-wide Senate correspondence.",
+      "latestNoticeDate": "2026-09-27"
+    },
+    {
+      "id": "2026-27-regular-02-minutes",
+      "meetingId": "2026-27-regular-02",
+      "academicYear": "2026-27",
+      "meetingDate": "2026-09-27",
+      "title": "2nd (Regular) Meeting of the Students’ Senate",
+      "type": "Minutes",
+      "status": "minutes_circulated_confirmation_unverified",
+      "publishedDate": null,
+      "url": "https://drive.google.com/file/d/1paV7s46gLRNWnUFpH7UNmuzS3a_LCjEv/view",
+      "localFile": null,
+      "sourceIds": [],
+      "publicationReviewRequired": true,
+      "urlKind": "drive_pdf",
+      "versions": [
+        {
+          "status": "minutes_circulated_confirmation_unverified",
+          "note": "Minutes located in the third regular meeting’s supporting folder; its agenda listed ratification, but the result of ratification was not verified.",
+          "url": "https://drive.google.com/file/d/1paV7s46gLRNWnUFpH7UNmuzS3a_LCjEv/view",
+          "urlKind": "drive_pdf",
+          "driveFileName": "Minutes of 2nd (Regular) Meeting of Students' Senate.pdf",
+          "linkVerification": "viewer_opened"
+        }
+      ],
+      "summary": "Minutes located in the third regular meeting’s supporting folder; its agenda listed ratification, but the result of ratification was not verified."
+    },
+    {
+      "id": "2026-27-regular-02-agenda",
+      "meetingId": "2026-27-regular-02",
+      "academicYear": "2026-27",
+      "meetingDate": "2026-09-27",
+      "title": "2nd (Regular) Meeting of the Students’ Senate",
+      "type": "Agenda",
+      "status": "circulated",
+      "publishedDate": "2026-09-27",
+      "url": "https://drive.google.com/drive/folders/1Qio5DsXXKCTCrMWf72Astb8aUvg3xa9-",
+      "localFile": null,
+      "sourceIds": [
+        4
+      ],
+      "publicationReviewRequired": true,
+      "urlKind": "supporting_documents_folder",
+      "agendaItems": [
+        "Announcements and Remarks, if any.",
+        "Ratification of the Minutes of the 1st (Regular) Meeting of the Students' Senate 2026–27.",
+        "To present Show Cause Notice to senators",
+        "To Selection of nominees to standing Councils and committees of students' senate",
+        "To consider Pre Conduction Report of Mid Term Elections 2026-27",
+        "To Consider Pre Conduction Report of Udghosh 25",
+        "To Consider Proposal for formation Gymkhana Review Committee",
+        "To Consider Proposal for recognition of Noor as a Club under MnC Council",
+        "To Consider Proposal for extension of Institute Mosquito Fogging to Halls of Residences",
+        "To Consider Proposal to increase participation of Female Representatives in the Students’ Senate through a structured mechanism",
+        "Any additional item(s) with the permission of the Chairperson, Students' Senate."
+      ],
+      "summary": "Agenda from latest substantive student-wide meeting notice. Linked folder contains supporting material, not necessarily an official standalone agenda PDF."
+    },
+    {
+      "id": "2026-27-regular-01-notice",
+      "meetingId": "2026-27-regular-01",
+      "academicYear": "2026-27",
+      "meetingDate": "2026-08-08",
+      "title": "1st (Regular) Meeting of the Students’ Senate",
+      "type": "Notice",
+      "status": "announced",
+      "publishedDate": "2026-08-05",
+      "url": null,
+      "localFile": null,
+      "sourceIds": [
+        10,
+        9,
+        8,
+        7
+      ],
+      "publicationReviewRequired": true,
+      "summary": "Continuation on 9 August, confirmed in the draft minutes.",
+      "latestNoticeDate": "2026-08-09"
+    },
+    {
+      "id": "2026-27-regular-01-minutes",
+      "meetingId": "2026-27-regular-01",
+      "academicYear": "2026-27",
+      "meetingDate": "2026-08-08",
+      "title": "1st (Regular) Meeting of the Students’ Senate",
+      "type": "Minutes",
+      "status": "draft",
+      "publishedDate": null,
+      "url": "https://drive.google.com/file/d/1Wf8RcTdmQQSu9xqcEpdzdtcEhvXTzMQQ/view",
+      "localFile": null,
+      "sourceIds": [],
+      "publicationReviewRequired": true,
+      "urlKind": "drive_pdf",
+      "versions": [
+        {
+          "status": "draft",
+          "note": "Explicitly titled Draft Minutes. The second regular agenda calls for ratification; a final approved version was not located.",
+          "url": "https://drive.google.com/file/d/1Wf8RcTdmQQSu9xqcEpdzdtcEhvXTzMQQ/view",
+          "urlKind": "drive_pdf",
+          "driveFileName": "Draft Minutes of 1st (Regular) Meeting of Students' Senate-2.pdf",
+          "linkVerification": "viewer_opened"
+        }
+      ],
+      "summary": "Explicitly titled Draft Minutes. The second regular agenda calls for ratification; a final approved version was not located."
+    },
+    {
+      "id": "2026-27-regular-01-agenda",
+      "meetingId": "2026-27-regular-01",
+      "academicYear": "2026-27",
+      "meetingDate": "2026-08-08",
+      "title": "1st (Regular) Meeting of the Students’ Senate",
+      "type": "Agenda",
+      "status": "circulated",
+      "publishedDate": "2026-08-08",
+      "url": "https://drive.google.com/drive/folders/14RsqJcW_ieAkMbVd6oZ_DMXiftM4ARuG",
+      "localFile": null,
+      "sourceIds": [
+        8
+      ],
+      "publicationReviewRequired": true,
+      "urlKind": "supporting_documents_folder",
+      "agendaItems": [
+        "Announcements and Remarks, if any.",
+        "Ratification of the Minutes of the 1st (Special) Meeting of the Students' Senate 2026–27.",
+        "Ratification of the Minutes of CoSHA",
+        "General Championship (GC) Pre Conduction Reports.",
+        "Galaxy Post Conduction Report",
+        "Anweshan 2026 Pre Conduction Reports.",
+        "Freshers' Inferno 2026 Pre Conduction Reports.",
+        "Takneek 2026 Pre Conduction Reports.",
+        "Proposal to dissolve the Undergraduate Students' Affairs Council (UG SAC).",
+        "Proposal for the formation of the Pragaman.",
+        "Proposal for the formation of the Gymkhana Review Committee (GRC).",
+        "Selection of Academic Mentors by AnC Council.",
+        "Proposal for the formation of the Students' Gymkhana Level Anti-Ragging Committee.",
+        "Proposal for the formation of the Institute Mental Health Committee (IMHC).",
+        "To Consider proposal of Think India",
+        "Any additional item(s) with the permission of the Chairperson, Students' Senate."
+      ],
+      "summary": "Agenda from latest substantive student-wide meeting notice. Linked folder contains supporting material, not necessarily an official standalone agenda PDF."
+    },
+    {
+      "id": "2026-27-special-01-notice",
+      "meetingId": "2026-27-special-01",
+      "academicYear": "2026-27",
+      "meetingDate": "2026-05-31",
+      "title": "1st (Special) Meeting of the Students’ Senate",
+      "type": "Notice",
+      "status": "announced",
+      "publishedDate": "2026-05-30",
+      "url": null,
+      "localFile": null,
+      "sourceIds": [
+        12,
+        11
+      ],
+      "publicationReviewRequired": true,
+      "summary": "Meeting announced in student-wide Senate correspondence.",
+      "latestNoticeDate": "2026-05-31"
+    },
+    {
+      "id": "2026-27-special-01-minutes",
+      "meetingId": "2026-27-special-01",
+      "academicYear": "2026-27",
+      "meetingDate": "2026-05-31",
+      "title": "1st (Special) Meeting of the Students’ Senate",
+      "type": "Minutes",
+      "status": "minutes_circulated_confirmation_unverified",
+      "publishedDate": null,
+      "url": "https://drive.google.com/file/d/1Ng84QzCn7lX7jiXud9ulvcK-4_lXKAFj/view",
+      "localFile": null,
+      "sourceIds": [],
+      "publicationReviewRequired": true,
+      "urlKind": "drive_pdf",
+      "versions": [
+        {
+          "status": "minutes_circulated_confirmation_unverified",
+          "url": "https://drive.google.com/file/d/1Ng84QzCn7lX7jiXud9ulvcK-4_lXKAFj/view",
+          "urlKind": "drive_pdf",
+          "driveFileName": "minutes of 1st Senate(Special) meet (1).pdf",
+          "linkVerification": "viewer_opened"
+        }
+      ],
+      "summary": "Source minutes recovered; verify final ratification status before publishing."
+    },
+    {
+      "id": "2026-27-special-01-agenda",
+      "meetingId": "2026-27-special-01",
+      "academicYear": "2026-27",
+      "meetingDate": "2026-05-31",
+      "title": "1st (Special) Meeting of the Students’ Senate",
+      "type": "Agenda",
+      "status": "circulated",
+      "publishedDate": "2026-05-31",
+      "url": "https://drive.google.com/drive/folders/1tBXKu7-SIlLgry8FSEGMyjddAmXTNeyI",
+      "localFile": null,
+      "sourceIds": [
+        11
+      ],
+      "publicationReviewRequired": true,
+      "urlKind": "supporting_documents_folder",
+      "agendaItems": [
+        "Announcements and Remarks, if any (including discussion on the GnS Council).",
+        "Presentation of the C1 Bracket Subcommittee Report.",
+        "To consider the Pre-Term Report of Councils and Cells, Students’ Gymkhana 2026–27.",
+        "To consider the proposal for inclusion of the Structure of Governance of Student Chapters in the Students’ Gymkhana.",
+        "To consider the proposal for augmenting student representation in the Academic Senate.",
+        "To consider the proposal for inclusion of ShARE IITK as a Chapter under the Academics and Career Council (AnC), Students’ Gymkhana.",
+        "To consider the proposal for inclusion of IGTS as a Chapter under the Academics and Career Council (AnC), Students’ Gymkhana.",
+        "To consider the proposal for institutionalising leaves and credits for internships in the Postgraduate Manual.",
+        "To consider the proposal for instituting the IIT Kanpur Research Fellowship (IITKRF) for meritorious PhD scholars.",
+        "To consider the proposal for restructuring the President’s Office.",
+        "To consider the proposal for restructuring the Council of Festival Affairs (CoFA).",
+        "To consider the Guidelines for Appointment and Functioning of Officiating Executives.",
+        "Any additional items with the permission of the Chairperson, Students’ Senate."
+      ],
+      "summary": "Agenda from latest substantive student-wide meeting notice. Linked folder contains supporting material, not necessarily an official standalone agenda PDF."
+    },
+    {
+      "id": "2026-27-joint-notice",
+      "meetingId": "2026-27-joint",
+      "academicYear": "2026-27",
+      "meetingDate": "2026-05-10",
+      "title": "Joint Meeting of the Students’ Senate",
+      "type": "Notice",
+      "status": "announced",
+      "publishedDate": "2026-05-09",
+      "url": null,
+      "localFile": null,
+      "sourceIds": [
+        13
+      ],
+      "publicationReviewRequired": true,
+      "summary": "Joint meeting of incoming and outgoing tenures for charge handover.",
+      "latestNoticeDate": "2026-05-09"
+    },
+    {
+      "id": "2026-27-joint-agenda",
+      "meetingId": "2026-27-joint",
+      "academicYear": "2026-27",
+      "meetingDate": "2026-05-10",
+      "title": "Joint Meeting of the Students’ Senate",
+      "type": "Agenda",
+      "status": "circulated",
+      "publishedDate": "2026-05-09",
+      "url": null,
+      "localFile": null,
+      "sourceIds": [
+        13
+      ],
+      "publicationReviewRequired": true,
+      "urlKind": null,
+      "agendaItems": [
+        "Charge handover to incoming incumbents of the Students’ Senate and Students’ Gymkhana."
+      ],
+      "summary": "Agenda from latest substantive student-wide meeting notice. Linked folder contains supporting material, not necessarily an official standalone agenda PDF."
+    },
+    {
+      "id": "2025-26-emergency-01-notice",
+      "meetingId": "2025-26-emergency-01",
+      "academicYear": "2025-26",
+      "meetingDate": "2026-03-13",
+      "title": "1st (Emergency) Meeting of the Students’ Senate",
+      "type": "Notice",
+      "status": "announced",
+      "publishedDate": "2026-03-12",
+      "url": null,
+      "localFile": null,
+      "sourceIds": [
+        14
+      ],
+      "publicationReviewRequired": true,
+      "summary": "Meeting announced in student-wide Senate correspondence.",
+      "latestNoticeDate": "2026-03-12"
+    },
+    {
+      "id": "2025-26-emergency-01-agenda",
+      "meetingId": "2025-26-emergency-01",
+      "academicYear": "2025-26",
+      "meetingDate": "2026-03-13",
+      "title": "1st (Emergency) Meeting of the Students’ Senate",
+      "type": "Agenda",
+      "status": "circulated",
+      "publishedDate": "2026-03-12",
+      "url": null,
+      "localFile": null,
+      "sourceIds": [
+        14
+      ],
+      "publicationReviewRequired": true,
+      "urlKind": null,
+      "agendaItems": [
+        "Discussion on the way forward for GE’26"
+      ],
+      "summary": "Agenda from latest substantive student-wide meeting notice. Linked folder contains supporting material, not necessarily an official standalone agenda PDF."
+    },
+    {
+      "id": "2025-26-regular-05-notice",
+      "meetingId": "2025-26-regular-05",
+      "academicYear": "2025-26",
+      "meetingDate": "2026-03-10",
+      "title": "5th (Regular) Meeting of the Students’ Senate",
+      "type": "Notice",
+      "status": "announced",
+      "publishedDate": "2026-03-06",
+      "url": null,
+      "localFile": null,
+      "sourceIds": [
+        17,
+        15
+      ],
+      "publicationReviewRequired": true,
+      "summary": "Meeting announced in student-wide Senate correspondence.",
+      "latestNoticeDate": "2026-03-09"
+    },
+    {
+      "id": "2025-26-regular-05-agenda",
+      "meetingId": "2025-26-regular-05",
+      "academicYear": "2025-26",
+      "meetingDate": "2026-03-10",
+      "title": "5th (Regular) Meeting of the Students’ Senate",
+      "type": "Agenda",
+      "status": "circulated",
+      "publishedDate": "2026-03-09",
+      "url": "https://drive.google.com/drive/folders/1VVDsuQ204XzNQgP1cFidPWKyM_ntrJRZ",
+      "localFile": null,
+      "sourceIds": [
+        15
+      ],
+      "publicationReviewRequired": true,
+      "urlKind": "supporting_documents_folder",
+      "agendaItems": [
+        "Announcements and Remarks, if any.",
+        "Show Cause notice to Senate Members",
+        "Ratification of the Minutes:",
+        "4th (Regular) Meeting of the Students' Senate",
+        "2nd (Regular) Meeting of the CoSHA",
+        "3rd (Regular) Meeting of the CoSHA",
+        "To consider a proposal for Implementation of the IITK Research Fellowship",
+        "To consider a proposal to start Convocation Awards for Excellence in Science and Technology",
+        "To consider a proposal to release grading cutoffs for courses",
+        "To consider a proposal to update the SSPC rules for UGP-based Convocation Awards (UGARC 2021)",
+        "To consider a proposal to constitute an ad-hoc subcommittee to examine mechanisms for CPI calculation under the Exit Option Degree.",
+        "To consider a proposal to constitute an ad-hoc subcommittee to review the implementation of the C1 bracket (UGARC 2021)",
+        "Any additional agenda item with the permission of the Chairperson"
+      ],
+      "summary": "Agenda from latest substantive student-wide meeting notice. Linked folder contains supporting material, not necessarily an official standalone agenda PDF."
+    },
+    {
+      "id": "2025-26-special-04-notice",
+      "meetingId": "2025-26-special-04",
+      "academicYear": "2025-26",
+      "meetingDate": "2026-01-23",
+      "title": "4th (Special) Meeting of the Students’ Senate",
+      "type": "Notice",
+      "status": "announced",
+      "publishedDate": "2026-01-22",
+      "url": null,
+      "localFile": null,
+      "sourceIds": [
+        20,
+        19
+      ],
+      "publicationReviewRequired": true,
+      "summary": "Student concerns ahead of the institute Open House on 24 January; Open House minutes are separately indexed.",
+      "latestNoticeDate": "2026-01-23"
+    },
+    {
+      "id": "2025-26-special-04-agenda",
+      "meetingId": "2025-26-special-04",
+      "academicYear": "2025-26",
+      "meetingDate": "2026-01-23",
+      "title": "4th (Special) Meeting of the Students’ Senate",
+      "type": "Agenda",
+      "status": "circulated",
+      "publishedDate": "2026-01-22",
+      "url": null,
+      "localFile": null,
+      "sourceIds": [
+        20
+      ],
+      "publicationReviewRequired": true,
+      "urlKind": null,
+      "agendaItems": [
+        "Gather student feedback and concerns for the institute Open House."
+      ],
+      "summary": "Agenda from latest substantive student-wide meeting notice. Linked folder contains supporting material, not necessarily an official standalone agenda PDF."
+    },
+    {
+      "id": "2025-26-regular-04-notice",
+      "meetingId": "2025-26-regular-04",
+      "academicYear": "2025-26",
+      "meetingDate": "2025-12-20",
+      "title": "4th (Regular) Meeting of the Students’ Senate",
+      "type": "Notice",
+      "status": "announced",
+      "publishedDate": "2025-12-15",
+      "url": null,
+      "localFile": null,
+      "sourceIds": [
+        26,
+        24,
+        23,
+        22,
+        21
+      ],
+      "publicationReviewRequired": true,
+      "summary": "Reconvening announced for 24 December to complete the pending General Elections pre-conduction report.",
+      "latestNoticeDate": "2025-12-24"
+    },
+    {
+      "id": "2025-26-regular-04-minutes",
+      "meetingId": "2025-26-regular-04",
+      "academicYear": "2025-26",
+      "meetingDate": "2025-12-20",
+      "title": "4th (Regular) Meeting of the Students’ Senate",
+      "type": "Minutes",
+      "status": "draft",
+      "publishedDate": "2026-03-09",
+      "url": "https://docs.google.com/document/d/1OC9lSBdMzi7kSrxENp20i8KbOd9GONxpEfFxCGbDvfw/edit?tab=t.0#heading=h.nualqvs4rl29",
+      "localFile": "documents/2025-12-20_4th_Regular_Senate_Draft_Minutes.pdf",
+      "sourceIds": [
+        16
+      ],
+      "publicationReviewRequired": true,
+      "urlKind": "google_doc",
+      "versions": [
+        {
+          "status": "draft",
+          "note": "Fourth regular minutes circulated as draft on 9 March 2026.",
+          "sourceIds": [
+            16
+          ],
+          "publishedDate": "2026-03-09",
+          "localFile": "documents/2025-12-20_4th_Regular_Senate_Draft_Minutes.pdf",
+          "url": "https://docs.google.com/document/d/1OC9lSBdMzi7kSrxENp20i8KbOd9GONxpEfFxCGbDvfw/edit?tab=t.0#heading=h.nualqvs4rl29",
+          "urlKind": "google_doc"
+        }
+      ],
+      "summary": "Fourth regular minutes circulated as draft on 9 March 2026."
+    },
+    {
+      "id": "2025-26-regular-04-agenda",
+      "meetingId": "2025-26-regular-04",
+      "academicYear": "2025-26",
+      "meetingDate": "2025-12-20",
+      "title": "4th (Regular) Meeting of the Students’ Senate",
+      "type": "Agenda",
+      "status": "circulated",
+      "publishedDate": "2025-12-19",
+      "url": "https://drive.google.com/drive/folders/15mrAdT6UIymn__wo8D3aRcx-6ej9RvnV",
+      "localFile": null,
+      "sourceIds": [
+        24
+      ],
+      "publicationReviewRequired": true,
+      "urlKind": "supporting_documents_folder",
+      "agendaItems": [
+        "Announcements and Remarks, if any.",
+        "Show Cause notice to Senators",
+        "Ratification of the Minutes:",
+        "3rd (Regular) Meeting of the Students' Senate",
+        "Mid-Term Report of the Executive Councils",
+        "Defence presented against Deratification by Coordinator and Leaders of GnS Council",
+        "To consider the proposal for the establishment of BIS student chapter",
+        "To consider a proposal to revise the Day Scholar Guidelines & HRA Eligibility",
+        "To consider a proposal for the Introduction of Institute Arts and Cultural Scholarships",
+        "Any additional items with the permission of the Chairperson, Students' Senate."
+      ],
+      "summary": "Agenda from latest substantive student-wide meeting notice. Linked folder contains supporting material, not necessarily an official standalone agenda PDF."
+    },
+    {
+      "id": "2025-26-regular-03-notice",
+      "meetingId": "2025-26-regular-03",
+      "academicYear": "2025-26",
+      "meetingDate": "2025-10-26",
+      "title": "3rd (Regular) Meeting of the Students’ Senate",
+      "type": "Notice",
+      "status": "announced",
+      "publishedDate": "2025-10-22",
+      "url": null,
+      "localFile": null,
+      "sourceIds": [
+        29,
+        27
+      ],
+      "publicationReviewRequired": true,
+      "summary": "Call for agenda originally specified 9 PM; the later meeting notice specified 3 PM. Minutes confirm date and venue but omit actual start time.",
+      "latestNoticeDate": "2025-10-25"
+    },
+    {
+      "id": "2025-26-regular-03-minutes",
+      "meetingId": "2025-26-regular-03",
+      "academicYear": "2025-26",
+      "meetingDate": "2025-10-26",
+      "title": "3rd (Regular) Meeting of the Students’ Senate",
+      "type": "Minutes",
+      "status": "ratification_recorded_in_draft",
+      "publishedDate": "2025-12-19",
+      "url": "https://docs.google.com/document/d/1eUfAdNMjxHJQ1rXippnbRLo_E8mdYOfRgL5iqtdl5P8/edit?usp=sharing",
+      "localFile": "documents/2025-10-26_3rd_Regular_Senate_Draft_Minutes.pdf",
+      "sourceIds": [
+        25
+      ],
+      "publicationReviewRequired": true,
+      "urlKind": "google_doc",
+      "versions": [
+        {
+          "status": "ratification_recorded_in_draft",
+          "note": "Circulated as draft; later fourth regular draft minutes report that the third regular minutes were considered ratified.",
+          "sourceIds": [
+            25
+          ],
+          "publishedDate": "2025-12-19",
+          "localFile": "documents/2025-10-26_3rd_Regular_Senate_Draft_Minutes.pdf",
+          "url": "https://docs.google.com/document/d/1eUfAdNMjxHJQ1rXippnbRLo_E8mdYOfRgL5iqtdl5P8/edit?usp=sharing",
+          "urlKind": "google_doc"
+        }
+      ],
+      "summary": "Circulated as draft; later fourth regular draft minutes report that the third regular minutes were considered ratified."
+    },
+    {
+      "id": "2025-26-regular-03-agenda",
+      "meetingId": "2025-26-regular-03",
+      "academicYear": "2025-26",
+      "meetingDate": "2025-10-26",
+      "title": "3rd (Regular) Meeting of the Students’ Senate",
+      "type": "Agenda",
+      "status": "circulated",
+      "publishedDate": "2025-10-25",
+      "url": "https://drive.google.com/drive/folders/18UA212XRkmh1pQuZPyByYWttZ2eA4DB_",
+      "localFile": null,
+      "sourceIds": [
+        27
+      ],
+      "publicationReviewRequired": true,
+      "urlKind": "supporting_documents_folder",
+      "agendaItems": [
+        "Announcements and Remarks, if any.",
+        "Ratification of the Minutes:",
+        "2nd (Regular) Meeting of the Students' Senate",
+        "Charge Assumption of Senators elected in Mid-Term Elections 2025",
+        "Show Cause Notice to Senators",
+        "Discussion on possible expenditure from Senate Seed Fund (SSF)",
+        "To consider the proposal for modification in the Sports Scholarship",
+        "Any additional items with the permission of the Chairperson, Students' Senate."
+      ],
+      "summary": "Agenda from latest substantive student-wide meeting notice. Linked folder contains supporting material, not necessarily an official standalone agenda PDF."
+    },
+    {
+      "id": "2025-26-regular-02-notice",
+      "meetingId": "2025-26-regular-02",
+      "academicYear": "2025-26",
+      "meetingDate": "2025-09-26",
+      "title": "2nd (Regular) Meeting of the Students’ Senate",
+      "type": "Notice",
+      "status": "announced",
+      "publishedDate": "2025-09-22",
+      "url": null,
+      "localFile": null,
+      "sourceIds": [
+        32,
+        30
+      ],
+      "publicationReviewRequired": true,
+      "summary": "Originally announced for 25 September; later postponed to 26 September.",
+      "latestNoticeDate": "2025-09-25"
+    },
+    {
+      "id": "2025-26-regular-02-minutes",
+      "meetingId": "2025-26-regular-02",
+      "academicYear": "2025-26",
+      "meetingDate": "2025-09-26",
+      "title": "2nd (Regular) Meeting of the Students’ Senate",
+      "type": "Minutes",
+      "status": "ratification_recorded_in_draft",
+      "publishedDate": "2025-10-25",
+      "url": "https://docs.google.com/document/d/1ZdY5V1rg5KqhrpU6UA9TKn7QWlE7GYBO5PmbsmRGjkM/edit?usp=sharing",
+      "localFile": "documents/2025-09-26_2nd_Regular_Senate_Draft_Minutes.pdf",
+      "sourceIds": [
+        28
+      ],
+      "publicationReviewRequired": true,
+      "urlKind": "google_doc",
+      "versions": [
+        {
+          "status": "ratification_recorded_in_draft",
+          "note": "Original draft circulated 25 October; third regular draft minutes record ratification with amendments.",
+          "sourceIds": [
+            28
+          ],
+          "publishedDate": "2025-10-25",
+          "localFile": "documents/2025-09-26_2nd_Regular_Senate_Draft_Minutes.pdf",
+          "url": "https://docs.google.com/document/d/1ZdY5V1rg5KqhrpU6UA9TKn7QWlE7GYBO5PmbsmRGjkM/edit?usp=sharing",
+          "urlKind": "google_doc"
+        },
+        {
+          "status": "minutes_circulated_confirmation_unverified",
+          "note": "Later folder copy, viewer verified; compare versions for the approved text.",
+          "url": "https://drive.google.com/file/d/1VJ8chCz4slKHtpmVZwxcemRwrtcxYEF3/view",
+          "urlKind": "drive_pdf",
+          "driveFileName": "Minutes _ 2nd (Regular) Meeting of the Students' Senate (2025-26).pdf",
+          "linkVerification": "viewer_opened"
+        }
+      ],
+      "summary": "Original draft circulated 25 October; third regular draft minutes record ratification with amendments."
+    },
+    {
+      "id": "2025-26-regular-02-agenda",
+      "meetingId": "2025-26-regular-02",
+      "academicYear": "2025-26",
+      "meetingDate": "2025-09-26",
+      "title": "2nd (Regular) Meeting of the Students’ Senate",
+      "type": "Agenda",
+      "status": "circulated",
+      "publishedDate": "2025-09-25",
+      "url": "https://drive.google.com/drive/folders/1UIRGV-FwpNb0mCs_NT-OeAGzqLtylB4n",
+      "localFile": null,
+      "sourceIds": [
+        30
+      ],
+      "publicationReviewRequired": true,
+      "urlKind": "supporting_documents_folder",
+      "agendaItems": [
+        "Announcements and Remarks, if any.",
+        "Action Taken Report - Students' Senate 2025-26",
+        "Show Cause notice to Senators.",
+        "Ratification of the Minutes:",
+        "3rd (Special) Meeting of the Students' Senate",
+        "1st (Regular) Meeting of CoSHA",
+        "5th (Special) Meeting of CoFA",
+        "2nd (Special) Meeting of CoCA",
+        "Elections for the Nominees to the Rules and Procedures Committee (RPC)",
+        "End-Term Reports for Academic Senate Sub-Committees 2024-25",
+        "Discussion on the New Festival Guidelines - DoSA Office Order",
+        "Proposal forwarded by the Associate Dean, Students' Affairs for Eligibility for external competitions",
+        "To consider the Proposal by Convener, CoSHA for CoSHA Sub-committees",
+        "To consider the Proposal to form Semester Exchange Program subcommittee",
+        "To consider the Proposal for making FCH Release mandatory for all courses",
+        "Any additional items with the permission of Chairperson, Students' Senate."
+      ],
+      "summary": "Agenda from latest substantive student-wide meeting notice. Linked folder contains supporting material, not necessarily an official standalone agenda PDF."
+    },
+    {
+      "id": "2025-26-special-03-notice",
+      "meetingId": "2025-26-special-03",
+      "academicYear": "2025-26",
+      "meetingDate": "2025-08-23",
+      "title": "3rd (Special) Meeting of the Students’ Senate",
+      "type": "Notice",
+      "status": "announced",
+      "publishedDate": "2025-08-22",
+      "url": null,
+      "localFile": null,
+      "sourceIds": [
+        33
+      ],
+      "publicationReviewRequired": true,
+      "summary": "Meeting announced in student-wide Senate correspondence.",
+      "latestNoticeDate": "2025-08-22"
+    },
+    {
+      "id": "2025-26-special-03-minutes",
+      "meetingId": "2025-26-special-03",
+      "academicYear": "2025-26",
+      "meetingDate": "2025-08-23",
+      "title": "3rd (Special) Meeting of the Students’ Senate",
+      "type": "Minutes",
+      "status": "ratification_recorded_in_draft",
+      "publishedDate": "2025-09-24",
+      "url": "https://docs.google.com/document/d/1oqh-JgcXNi9ttUz9_TgwtMSoB9ooeBQDpl1nhY98uHA/edit?usp=sharing",
+      "localFile": "documents/2025-08-23_3rd_Special_Senate_Draft_Minutes.pdf",
+      "sourceIds": [
+        31
+      ],
+      "publicationReviewRequired": true,
+      "urlKind": "google_doc",
+      "versions": [
+        {
+          "status": "ratification_recorded_in_draft",
+          "note": "Circulated 24 September as draft. The second regular draft minutes report ratification without contention.",
+          "sourceIds": [
+            31
+          ],
+          "publishedDate": "2025-09-24",
+          "localFile": "documents/2025-08-23_3rd_Special_Senate_Draft_Minutes.pdf",
+          "url": "https://docs.google.com/document/d/1oqh-JgcXNi9ttUz9_TgwtMSoB9ooeBQDpl1nhY98uHA/edit?usp=sharing",
+          "urlKind": "google_doc"
+        },
+        {
+          "status": "minutes_circulated_confirmation_unverified",
+          "note": "Additional PDF identified by filename in the second regular meeting folder.",
+          "url": "https://drive.google.com/file/d/1mg_hC3q8WWAxRtQ-OXJ-FPx9SzssamYd/view",
+          "urlKind": "drive_pdf",
+          "driveFileName": "3rd (Special) Meeting of the Students' Senate (2025-26) .pdf",
+          "linkVerification": "file_listed_in_shared_folder"
+        }
+      ],
+      "summary": "Circulated 24 September as draft. The second regular draft minutes report ratification without contention."
+    },
+    {
+      "id": "2025-26-special-03-agenda",
+      "meetingId": "2025-26-special-03",
+      "academicYear": "2025-26",
+      "meetingDate": "2025-08-23",
+      "title": "3rd (Special) Meeting of the Students’ Senate",
+      "type": "Agenda",
+      "status": "circulated",
+      "publishedDate": "2025-08-22",
+      "url": "https://drive.google.com/drive/folders/1drqFkCvFJmg3EC9i2gETJE0SlN8NBaQg",
+      "localFile": null,
+      "sourceIds": [
+        33
+      ],
+      "publicationReviewRequired": true,
+      "urlKind": "supporting_documents_folder",
+      "agendaItems": [
+        "Announcements and Remarks, if any.",
+        "To conduct elections for Convener, Council of Festival Affairs (CoFA)",
+        "To conduct elections for Convener, Undergraduate Student Affairs Council (UG-SAC)",
+        "To conduct elections for the Nominees of carious Standing Committees and Councils of the Students' Senate.",
+        "To consider the Pre-Conduction Report of General Championship 2025-26",
+        "To consider the Pre-Conduction Report of Takneek'25",
+        "To consider the Pre-Conduction Report of Freshers' Inferno'25",
+        "To consider the proposal for formation of \"Animal Allies Club\""
+      ],
+      "summary": "Agenda from latest substantive student-wide meeting notice. Linked folder contains supporting material, not necessarily an official standalone agenda PDF."
+    },
+    {
+      "id": "2025-26-regular-01-notice",
+      "meetingId": "2025-26-regular-01",
+      "academicYear": "2025-26",
+      "meetingDate": "2025-08-02",
+      "title": "1st (Regular) Meeting of the Students’ Senate",
+      "type": "Notice",
+      "status": "announced",
+      "publishedDate": "2025-07-28",
+      "url": null,
+      "localFile": null,
+      "sourceIds": [
+        36,
+        35
+      ],
+      "publicationReviewRequired": true,
+      "summary": "Meeting announced in student-wide Senate correspondence.",
+      "latestNoticeDate": "2025-08-01"
+    },
+    {
+      "id": "2025-26-regular-01-minutes",
+      "meetingId": "2025-26-regular-01",
+      "academicYear": "2025-26",
+      "meetingDate": "2025-08-02",
+      "title": "1st (Regular) Meeting of the Students’ Senate",
+      "type": "Minutes",
+      "status": "minutes_circulated_confirmation_unverified",
+      "publishedDate": "2025-08-22",
+      "url": null,
+      "localFile": "documents/2025-08-02_1st_Regular_Senate_Minutes.pdf",
+      "sourceIds": [
+        34
+      ],
+      "publicationReviewRequired": true,
+      "urlKind": null,
+      "versions": [
+        {
+          "status": "minutes_circulated_confirmation_unverified",
+          "note": "Email and PDF heading identify the first regular meeting; the PDF’s first-page narrative mistakenly says second special meeting. Verify corrected version before publishing.",
+          "sourceIds": [
+            34
+          ],
+          "publishedDate": "2025-08-22",
+          "localFile": "documents/2025-08-02_1st_Regular_Senate_Minutes.pdf"
+        },
+        {
+          "status": "minutes_circulated_confirmation_unverified",
+          "note": "Folder copy identified by filename.",
+          "url": "https://drive.google.com/file/d/1aCIYjsGntVs-rI1UFWGXkA_g-PIntEFn/view",
+          "urlKind": "drive_pdf",
+          "driveFileName": "1st (Regular) Meeting of the Students' Senate (2025-26) .pdf",
+          "linkVerification": "file_listed_in_shared_folder"
+        }
+      ],
+      "summary": "Email and PDF heading identify the first regular meeting; the PDF’s first-page narrative mistakenly says second special meeting. Verify corrected version before publishing."
+    },
+    {
+      "id": "2025-26-regular-01-agenda",
+      "meetingId": "2025-26-regular-01",
+      "academicYear": "2025-26",
+      "meetingDate": "2025-08-02",
+      "title": "1st (Regular) Meeting of the Students’ Senate",
+      "type": "Agenda",
+      "status": "circulated",
+      "publishedDate": "2025-08-01",
+      "url": "https://drive.google.com/drive/folders/1DDz6rvv-_r0NEBSYHbT_iITekmB018nx",
+      "localFile": null,
+      "sourceIds": [
+        35
+      ],
+      "publicationReviewRequired": true,
+      "urlKind": "supporting_documents_folder",
+      "agendaItems": [
+        "Announcements and Remarks, if any.",
+        "Show Cause notice to Senators.",
+        "To ratify the minutes of the following meetings:",
+        "1st (Special) Meeting of the CoCA 2025-26",
+        "2nd (Special) Meeting of the Students' Senate 2025-26",
+        "2nd (Special) Meeting of the CoSHA 2025-26",
+        "Changes in the Constitution and Appendices suggested by the Science and Technology Council and the Election Commission",
+        "Display of New EC Voting Portal",
+        "To note the deratification of the Head, MnP - E-Cell 2025-26",
+        "Proposal to form a Separate Female Senators group",
+        "Proposal to convert Ultimate Frisbee Society into Ultimate Frisbee Club",
+        "Proposal to reintroduce \"Best Senator Award\"",
+        "Any additional items with the permission of Chairperson, Students' Senate."
+      ],
+      "summary": "Agenda from latest substantive student-wide meeting notice. Linked folder contains supporting material, not necessarily an official standalone agenda PDF."
+    },
+    {
+      "id": "2025-26-special-02-notice",
+      "meetingId": "2025-26-special-02",
+      "academicYear": "2025-26",
+      "meetingDate": "2025-06-15",
+      "title": "2nd (Special) Meeting of the Students’ Senate",
+      "type": "Notice",
+      "status": "announced",
+      "publishedDate": "2025-06-14",
+      "url": null,
+      "localFile": null,
+      "sourceIds": [
+        39,
+        38
+      ],
+      "publicationReviewRequired": true,
+      "summary": "Meeting announced in student-wide Senate correspondence.",
+      "latestNoticeDate": "2025-06-15"
+    },
+    {
+      "id": "2025-26-special-02-minutes",
+      "meetingId": "2025-26-special-02",
+      "academicYear": "2025-26",
+      "meetingDate": "2025-06-15",
+      "title": "2nd (Special) Meeting of the Students’ Senate",
+      "type": "Minutes",
+      "status": "ratification_recorded_in_minutes",
+      "publishedDate": "2025-07-23",
+      "url": null,
+      "localFile": "documents/2025-06-15_2nd_Special_Senate_Draft_Minutes.pdf",
+      "sourceIds": [
+        37
+      ],
+      "publicationReviewRequired": true,
+      "urlKind": null,
+      "versions": [
+        {
+          "status": "ratification_recorded_in_minutes",
+          "note": "Email explicitly describes attachment as draft. The first regular minutes report the second special minutes were ratified; later folder copy differs in attendance totals, so compare versions.",
+          "sourceIds": [
+            37
+          ],
+          "publishedDate": "2025-07-23",
+          "localFile": "documents/2025-06-15_2nd_Special_Senate_Draft_Minutes.pdf"
+        },
+        {
+          "status": "minutes_circulated_confirmation_unverified",
+          "note": "Later folder copy, viewer verified. Attendance numbers differ from the attached draft; prefer the approved version after review.",
+          "url": "https://drive.google.com/file/d/1NZKMlreftH6_6Msu0m4V0nV7ScXVDFYj/view",
+          "urlKind": "drive_pdf",
+          "driveFileName": "Minutes _ 2nd (Special) Meeting of the Students' Senate (2025-26) .pdf",
+          "linkVerification": "viewer_opened"
+        }
+      ],
+      "summary": "Email explicitly describes attachment as draft. The first regular minutes report the second special minutes were ratified; later folder copy differs in attendance totals, so compare versions."
+    },
+    {
+      "id": "2025-26-special-02-agenda",
+      "meetingId": "2025-26-special-02",
+      "academicYear": "2025-26",
+      "meetingDate": "2025-06-15",
+      "title": "2nd (Special) Meeting of the Students’ Senate",
+      "type": "Agenda",
+      "status": "circulated",
+      "publishedDate": "2025-06-14",
+      "url": "https://drive.google.com/drive/folders/1SqxTOZWdRoOinuIYOZueCc0N19SsAwEu",
+      "localFile": null,
+      "sourceIds": [
+        39
+      ],
+      "publicationReviewRequired": true,
+      "urlKind": "supporting_documents_folder",
+      "agendaItems": [
+        "Announcements and Remarks, if any",
+        "Ratification of the minutes of the 1st (Special) Meeting of the CoSHA 2025-26.",
+        "To consider the proposal for conducting Mid-Semester Review of Courses",
+        "To consider the proposal of starting an in-campus delivery system.",
+        "To consider the proposal of expanding the VendiHalt vending machines to other strategic locations across the campus",
+        "Any additional items with the permission of Chairperson, Students' Senate."
+      ],
+      "summary": "Agenda from latest substantive student-wide meeting notice. Linked folder contains supporting material, not necessarily an official standalone agenda PDF."
+    },
+    {
+      "id": "2025-26-special-01-notice",
+      "meetingId": "2025-26-special-01",
+      "academicYear": "2025-26",
+      "meetingDate": "2025-05-24",
+      "title": "1st (Special) Meeting of the Students’ Senate",
+      "type": "Notice",
+      "status": "announced",
+      "publishedDate": "2025-05-23",
+      "url": null,
+      "localFile": null,
+      "sourceIds": [
+        42,
+        41
+      ],
+      "publicationReviewRequired": true,
+      "summary": "Meeting announced in student-wide Senate correspondence.",
+      "latestNoticeDate": "2025-05-24"
+    },
+    {
+      "id": "2025-26-special-01-minutes",
+      "meetingId": "2025-26-special-01",
+      "academicYear": "2025-26",
+      "meetingDate": "2025-05-24",
+      "title": "1st (Special) Meeting of the Students’ Senate",
+      "type": "Minutes",
+      "status": "ratification_recorded_in_draft",
+      "publishedDate": "2025-06-14",
+      "url": null,
+      "localFile": "documents/2025-05-24_1st_Special_Senate_Draft_Minutes.pdf",
+      "sourceIds": [
+        40
+      ],
+      "publicationReviewRequired": true,
+      "urlKind": null,
+      "versions": [
+        {
+          "status": "ratification_recorded_in_draft",
+          "note": "Attachment explicitly described as draft; next special meeting draft minutes record the first special minutes as considered ratified.",
+          "sourceIds": [
+            40
+          ],
+          "publishedDate": "2025-06-14",
+          "localFile": "documents/2025-05-24_1st_Special_Senate_Draft_Minutes.pdf"
+        }
+      ],
+      "summary": "Attachment explicitly described as draft; next special meeting draft minutes record the first special minutes as considered ratified."
+    },
+    {
+      "id": "2025-26-special-01-agenda",
+      "meetingId": "2025-26-special-01",
+      "academicYear": "2025-26",
+      "meetingDate": "2025-05-24",
+      "title": "1st (Special) Meeting of the Students’ Senate",
+      "type": "Agenda",
+      "status": "circulated",
+      "publishedDate": "2025-05-23",
+      "url": "https://drive.google.com/drive/folders/1b67tQahD-UNCsER7T2DNaI9sJrucE20T",
+      "localFile": null,
+      "sourceIds": [
+        42
+      ],
+      "publicationReviewRequired": true,
+      "urlKind": "supporting_documents_folder",
+      "agendaItems": [
+        "Announcements and Remarks, if any.",
+        "To discuss the Hall Allocation Policy (HAP) 2025-26.",
+        "To consider the Pre-Term Report of Councils and Cells, Students’ Gymkhana 2025-26.",
+        "To consider the proposal for increasing advanced amenities in Health Centre.",
+        "To consider the proposal to increase the Seating Benches across the campus.",
+        "Any additional items with the permission of Chairperson, Students' Senate."
+      ],
+      "summary": "Agenda from latest substantive student-wide meeting notice. Linked folder contains supporting material, not necessarily an official standalone agenda PDF."
+    },
+    {
+      "id": "2025-26-joint-notice",
+      "meetingId": "2025-26-joint",
+      "academicYear": "2025-26",
+      "meetingDate": "2025-04-24",
+      "title": "Joint Meeting of the Students’ Senate",
+      "type": "Notice",
+      "status": "announced",
+      "publishedDate": "2025-04-22",
+      "url": null,
+      "localFile": null,
+      "sourceIds": [
+        45,
+        44,
+        43
+      ],
+      "publicationReviewRequired": true,
+      "summary": "Joint meeting and charge handover rescheduled from earlier dates; latest announcement specifies 24 April, 6:30 PM. Supporting folder contains end-term reports.",
+      "latestNoticeDate": "2025-04-23"
+    },
+    {
+      "id": "2025-26-joint-agenda",
+      "meetingId": "2025-26-joint",
+      "academicYear": "2025-26",
+      "meetingDate": "2025-04-24",
+      "title": "Joint Meeting of the Students’ Senate",
+      "type": "Agenda",
+      "status": "circulated",
+      "publishedDate": "2025-04-22",
+      "url": "https://drive.google.com/drive/folders/145svx-B_EEmlrCjkIo42JtJN2QyGlaQ_",
+      "localFile": null,
+      "sourceIds": [
+        45
+      ],
+      "publicationReviewRequired": true,
+      "urlKind": "supporting_documents_folder",
+      "agendaItems": [
+        "To consider the End-Term Report Presentation and Charge Handover of the Chairperson, Students' Senate",
+        "To consider the End-Term Report Presentation and Charge Handover of the President, Students' Gymkhana",
+        "To consider the End-Term Report Presentation and Charge Handover of the General Secretary, Games and Sports",
+        "To consider the End-Term Report Presentation and Charge Handover of the General Secretary, Media and Culture",
+        "To consider the End-Term Report Presentation and Charge Handover of the General Secretary, Science and Technology",
+        "To consider the End-Term Report Presentation and Charge Handover of the General Secretary (UG), Academics and Career",
+        "To consider the End-Term Report Presentation and Charge Handover of the General Secretary (PG), Academics and Career",
+        "To consider the End-Term Report Presentation and Charge Handover of the Parliamentarian, Students' Senate",
+        "To consider the End-Term Report Presentation and Charge Handover of the Finance Convener, Students' Senate",
+        "To consider the End-Term Report Presentation and Charge Handover of the Convener, CoSHA"
+      ],
+      "summary": "Agenda from latest substantive student-wide meeting notice. Linked folder contains supporting material, not necessarily an official standalone agenda PDF."
+    },
+    {
+      "id": "2024-25-special-12-notice",
+      "meetingId": "2024-25-special-12",
+      "academicYear": "2024-25",
+      "meetingDate": "2025-04-23",
+      "title": "12th (Special) Meeting of the Students’ Senate",
+      "type": "Notice",
+      "status": "announced",
+      "publishedDate": "2025-04-22",
+      "url": null,
+      "localFile": null,
+      "sourceIds": [
+        46
+      ],
+      "publicationReviewRequired": true,
+      "summary": "Venue was not specified in the recovered notice.",
+      "latestNoticeDate": "2025-04-22"
+    },
+    {
+      "id": "2024-25-special-12-agenda",
+      "meetingId": "2024-25-special-12",
+      "academicYear": "2024-25",
+      "meetingDate": "2025-04-23",
+      "title": "12th (Special) Meeting of the Students’ Senate",
+      "type": "Agenda",
+      "status": "circulated",
+      "publishedDate": "2025-04-22",
+      "url": "https://drive.google.com/drive/folders/1WSJ7LeU_5rMqfujIcv8PIbsZDDiH0DWd",
+      "localFile": null,
+      "sourceIds": [
+        46
+      ],
+      "publicationReviewRequired": true,
+      "urlKind": "supporting_documents_folder",
+      "agendaItems": [
+        "Announcements and Remarks, if any.",
+        "To consider the Post-Conduction Report of Galaxy '25",
+        "To consider the Post-Conduction Report of General Championship 2024-25",
+        "Any additional items with the permission of Chairperson, Students' Senate"
+      ],
+      "summary": "Agenda from latest substantive student-wide meeting notice. Linked folder contains supporting material, not necessarily an official standalone agenda PDF."
+    },
+    {
+      "id": "2024-25-special-11-notice",
+      "meetingId": "2024-25-special-11",
+      "academicYear": "2024-25",
+      "meetingDate": "2025-04-20",
+      "title": "11th (Special) Meeting of the Students’ Senate",
+      "type": "Notice",
+      "status": "announced",
+      "publishedDate": "2025-04-19",
+      "url": null,
+      "localFile": null,
+      "sourceIds": [
+        47
+      ],
+      "publicationReviewRequired": true,
+      "summary": "Venue was not specified in the recovered notice.",
+      "latestNoticeDate": "2025-04-19"
+    },
+    {
+      "id": "2024-25-special-11-agenda",
+      "meetingId": "2024-25-special-11",
+      "academicYear": "2024-25",
+      "meetingDate": "2025-04-20",
+      "title": "11th (Special) Meeting of the Students’ Senate",
+      "type": "Agenda",
+      "status": "circulated",
+      "publishedDate": "2025-04-19",
+      "url": "https://drive.google.com/drive/folders/1cNCEcKPeGbQTszpmx2AqZfFgvrOdXvQ7",
+      "localFile": null,
+      "sourceIds": [
+        47
+      ],
+      "publicationReviewRequired": true,
+      "urlKind": "supporting_documents_folder",
+      "agendaItems": [
+        "Announcements and Remarks, if any.",
+        "To consider the show cause notice issued to Senators",
+        "To consider the Censure Motion proposed against the Festival Coordinators, Techkriti '25",
+        "To consider the Proposal to restructure Science Coffee House",
+        "To consider the Post-Conduction Report of OOSC '24",
+        "To consider the Post-Conduction Report of By-Elections '25",
+        "To consider the Post-Conduction Report of Galaxy '25",
+        "To consider the Post-Conduction Report of Inferno '25",
+        "To consider the Post-Conduction Report of Engineer's Conclave '25",
+        "To consider the Post-Conduction Report of General Championship 2023-24",
+        "To consider the Post-Conduction Report of General Championship 2024-25",
+        "Any additional items with the permission of Chairperson, Students' Senate"
+      ],
+      "summary": "Agenda from latest substantive student-wide meeting notice. Linked folder contains supporting material, not necessarily an official standalone agenda PDF."
+    },
+    {
+      "id": "2024-25-emergency-01-notice",
+      "meetingId": "2024-25-emergency-01",
+      "academicYear": "2024-25",
+      "meetingDate": "2025-04-15",
+      "title": "1st (Emergency) Meeting of the Students’ Senate",
+      "type": "Notice",
+      "status": "announced",
+      "publishedDate": "2025-04-15",
+      "url": null,
+      "localFile": null,
+      "sourceIds": [
+        48
+      ],
+      "publicationReviewRequired": true,
+      "summary": "Meeting announced in student-wide Senate correspondence.",
+      "latestNoticeDate": "2025-04-15"
+    },
+    {
+      "id": "2024-25-emergency-01-agenda",
+      "meetingId": "2024-25-emergency-01",
+      "academicYear": "2024-25",
+      "meetingDate": "2025-04-15",
+      "title": "1st (Emergency) Meeting of the Students’ Senate",
+      "type": "Agenda",
+      "status": "circulated",
+      "publishedDate": "2025-04-15",
+      "url": null,
+      "localFile": null,
+      "sourceIds": [
+        48
+      ],
+      "publicationReviewRequired": true,
+      "urlKind": null,
+      "agendaItems": [
+        "Deliberate on the proceedings and way forward pertaining to the election of the Institute Secretary (Performing Arts), Media and Cultural Council."
+      ],
+      "summary": "Agenda from latest substantive student-wide meeting notice. Linked folder contains supporting material, not necessarily an official standalone agenda PDF."
+    },
+    {
+      "id": "2024-25-special-10-notice",
+      "meetingId": "2024-25-special-10",
+      "academicYear": "2024-25",
+      "meetingDate": "2025-03-13",
+      "title": "10th (Special) Meeting of the Students’ Senate",
+      "type": "Notice",
+      "status": "announced",
+      "publishedDate": "2025-03-12",
+      "url": null,
+      "localFile": null,
+      "sourceIds": [
+        51,
+        50
+      ],
+      "publicationReviewRequired": true,
+      "summary": "Meeting announced in student-wide Senate correspondence.",
+      "latestNoticeDate": "2025-03-13"
+    },
+    {
+      "id": "2024-25-special-10-agenda",
+      "meetingId": "2024-25-special-10",
+      "academicYear": "2024-25",
+      "meetingDate": "2025-03-13",
+      "title": "10th (Special) Meeting of the Students’ Senate",
+      "type": "Agenda",
+      "status": "circulated",
+      "publishedDate": "2025-03-12",
+      "url": "https://drive.google.com/drive/folders/1mTxc1Fp-ajnw4M_hA1Vs_2f9ShJDcmrN",
+      "localFile": null,
+      "sourceIds": [
+        51
+      ],
+      "publicationReviewRequired": true,
+      "urlKind": "supporting_documents_folder",
+      "agendaItems": [
+        "Announcements and Remarks, if any.",
+        "To consider a proposal for Space Audit in the Central Library.",
+        "To consider a proposal for Space Expansion of the Electromechanical Energy Conversion (EMEC) Laboratory, Department of Electrical Engineering.",
+        "To consider the Post-Conduction Report of General Elections '25.",
+        "To consider the Pre-Conduction Report of By-Elections '25.",
+        "Any additional items with the permission of Chairperson, Students' Senate."
+      ],
+      "summary": "Agenda from latest substantive student-wide meeting notice. Linked folder contains supporting material, not necessarily an official standalone agenda PDF."
+    },
+    {
+      "id": "2024-25-special-09-notice",
+      "meetingId": "2024-25-special-09",
+      "academicYear": "2024-25",
+      "meetingDate": "2025-02-17",
+      "title": "9th (Special) Meeting of the Students’ Senate",
+      "type": "Notice",
+      "status": "announced",
+      "publishedDate": "2025-02-16",
+      "url": null,
+      "localFile": null,
+      "sourceIds": [
+        52
+      ],
+      "publicationReviewRequired": true,
+      "summary": "Meeting announced in student-wide Senate correspondence.",
+      "latestNoticeDate": "2025-02-16"
+    },
+    {
+      "id": "2024-25-special-09-agenda",
+      "meetingId": "2024-25-special-09",
+      "academicYear": "2024-25",
+      "meetingDate": "2025-02-17",
+      "title": "9th (Special) Meeting of the Students’ Senate",
+      "type": "Agenda",
+      "status": "circulated",
+      "publishedDate": "2025-02-16",
+      "url": "https://drive.google.com/drive/folders/1pMSW3HjY-4njQEgNR4INwvJksl3gPrQ-",
+      "localFile": null,
+      "sourceIds": [
+        52
+      ],
+      "publicationReviewRequired": true,
+      "urlKind": "supporting_documents_folder",
+      "agendaItems": [
+        "Announcements, Questions and Remarks, if any",
+        "To ratify the minutes of the following meetings: 7th (Special) Meeting of the Students' Senate 2024-25",
+        "7th (Special) Meeting of the Students' Senate 2024-25",
+        "To consider the show cause notice issued to Senators",
+        "To consider the proposal for formalization of department open houses",
+        "To consider the proposal for Council Coordinators and Secretaries in the Science and Technology Council",
+        "To consider the Post Conduction Report of Antaragni '24",
+        "To consider the Pre Conduction Report of Engineer's Conclave '25",
+        "To consider the Post Conduction Report of Takneek '24",
+        "Additional agenda items, if any, with permission"
+      ],
+      "summary": "Agenda from latest substantive student-wide meeting notice. Linked folder contains supporting material, not necessarily an official standalone agenda PDF."
+    },
+    {
+      "id": "2024-25-regular-04-notice",
+      "meetingId": "2024-25-regular-04",
+      "academicYear": "2024-25",
+      "meetingDate": "2025-01-30",
+      "title": "4th (Regular) Meeting of the Students’ Senate",
+      "type": "Notice",
+      "status": "announced",
+      "publishedDate": "2025-01-23",
+      "url": null,
+      "localFile": null,
+      "sourceIds": [
+        55,
+        54
+      ],
+      "publicationReviewRequired": true,
+      "summary": "Meeting announced in student-wide Senate correspondence.",
+      "latestNoticeDate": "2025-01-30"
+    },
+    {
+      "id": "2024-25-regular-04-agenda",
+      "meetingId": "2024-25-regular-04",
+      "academicYear": "2024-25",
+      "meetingDate": "2025-01-30",
+      "title": "4th (Regular) Meeting of the Students’ Senate",
+      "type": "Agenda",
+      "status": "circulated",
+      "publishedDate": "2025-01-30",
+      "url": "https://drive.google.com/drive/folders/16kcRzZQ1b6f-DrsggqBn54l2zlpPL_ZH",
+      "localFile": null,
+      "sourceIds": [
+        54
+      ],
+      "publicationReviewRequired": true,
+      "urlKind": "supporting_documents_folder",
+      "agendaItems": [
+        "Announcements, remarks and queries, if any",
+        "To present the Action Taken Report of the Students' Senate 2024-25",
+        "To consider a proposal for provisional conversion to Dual Degree Category-A",
+        "To consider a proposal for the conduction of an Accessibility Survey Across Campus",
+        "To consider a proposal for the issuance of an Accessibility Card",
+        "To consider the Pre-Conduction Report of Policy Conclave",
+        "Additional agenda items, if any, with the permission of the Chairperson"
+      ],
+      "summary": "Agenda from latest substantive student-wide meeting notice. Linked folder contains supporting material, not necessarily an official standalone agenda PDF."
+    },
+    {
+      "id": "2024-25-special-08-notice",
+      "meetingId": "2024-25-special-08",
+      "academicYear": "2024-25",
+      "meetingDate": "2025-01-05",
+      "title": "8th (Special) Meeting of the Students’ Senate",
+      "type": "Notice",
+      "status": "announced",
+      "publishedDate": "2025-01-04",
+      "url": null,
+      "localFile": null,
+      "sourceIds": [
+        57,
+        56
+      ],
+      "publicationReviewRequired": true,
+      "summary": "Meeting announced in student-wide Senate correspondence.",
+      "latestNoticeDate": "2025-01-05"
+    },
+    {
+      "id": "2024-25-special-08-minutes",
+      "meetingId": "2024-25-special-08",
+      "academicYear": "2024-25",
+      "meetingDate": "2025-01-05",
+      "title": "8th (Special) Meeting of the Students’ Senate",
+      "type": "Minutes",
+      "status": "draft",
+      "publishedDate": "2025-04-14",
+      "url": "https://docs.google.com/document/d/1Jh1iV9bkLkNP9RUBA--Z2aKs-vcGk2rHQ3naAW2N2X0/edit?usp=sharing",
+      "localFile": "documents/2025-01-05_8th_Special_Senate_Draft_Minutes.pdf",
+      "sourceIds": [
+        49
+      ],
+      "publicationReviewRequired": true,
+      "urlKind": "google_doc",
+      "versions": [
+        {
+          "status": "draft",
+          "sourceIds": [
+            49
+          ],
+          "publishedDate": "2025-04-14",
+          "localFile": "documents/2025-01-05_8th_Special_Senate_Draft_Minutes.pdf",
+          "url": "https://docs.google.com/document/d/1Jh1iV9bkLkNP9RUBA--Z2aKs-vcGk2rHQ3naAW2N2X0/edit?usp=sharing",
+          "urlKind": "google_doc"
+        }
+      ],
+      "summary": "Source minutes recovered; verify final ratification status before publishing."
+    },
+    {
+      "id": "2024-25-special-08-agenda",
+      "meetingId": "2024-25-special-08",
+      "academicYear": "2024-25",
+      "meetingDate": "2025-01-05",
+      "title": "8th (Special) Meeting of the Students’ Senate",
+      "type": "Agenda",
+      "status": "circulated",
+      "publishedDate": "2025-01-04",
+      "url": "https://drive.google.com/drive/folders/1ev58Zm5JYaz0xc-lBoElsOKp_K3iVOe9",
+      "localFile": null,
+      "sourceIds": [
+        57
+      ],
+      "publicationReviewRequired": true,
+      "urlKind": "supporting_documents_folder",
+      "agendaItems": [
+        "Announcements, Questions and Remarks, if any",
+        "To ratify the minutes of the following meetings: 6th (Special) Meeting of the Students' Senate 2024-25 3rd (Regular) Meeting of the Students' Senate 2024-25",
+        "6th (Special) Meeting of the Students' Senate 2024-25",
+        "3rd (Regular) Meeting of the Students' Senate 2024-25",
+        "To note the minutes of the following meetings: 5th (Special) Meeting of the Council of Festival Affairs",
+        "5th (Special) Meeting of the Council of Festival Affairs",
+        "To consider the show cause notice issued to Senators unable to present their defense in the 7th (Special) Meeting",
+        "To consider the Pre Conduction Report of the General Elections '25",
+        "To consider the proposal for providing academic support in Hindi for first year UG courses",
+        "To consider the proposal for revision in M.Tech. students' stipend",
+        "Additional agenda items, if any, with permission"
+      ],
+      "summary": "Agenda from latest substantive student-wide meeting notice. Linked folder contains supporting material, not necessarily an official standalone agenda PDF."
+    },
+    {
+      "id": "2024-25-special-07-notice",
+      "meetingId": "2024-25-special-07",
+      "academicYear": "2024-25",
+      "meetingDate": "2024-12-28",
+      "title": "7th (Special) Meeting of the Students’ Senate",
+      "type": "Notice",
+      "status": "announced",
+      "publishedDate": "2024-12-27",
+      "url": null,
+      "localFile": null,
+      "sourceIds": [
+        61,
+        60
+      ],
+      "publicationReviewRequired": true,
+      "summary": "Meeting announced in student-wide Senate correspondence.",
+      "latestNoticeDate": "2024-12-28"
+    },
+    {
+      "id": "2024-25-special-07-minutes",
+      "meetingId": "2024-25-special-07",
+      "academicYear": "2024-25",
+      "meetingDate": "2024-12-28",
+      "title": "7th (Special) Meeting of the Students’ Senate",
+      "type": "Minutes",
+      "status": "draft",
+      "publishedDate": "2025-02-06",
+      "url": "https://docs.google.com/document/d/18-omKTdJQYW1H-A7SQomQbnryi17Cd3csXYOFoqNIa4/edit?usp=sharing",
+      "localFile": "documents/2024-12-28_7th_Special_Senate_Draft_Minutes.pdf",
+      "sourceIds": [
+        53
+      ],
+      "publicationReviewRequired": true,
+      "urlKind": "google_doc",
+      "versions": [
+        {
+          "status": "draft",
+          "sourceIds": [
+            53
+          ],
+          "publishedDate": "2025-02-06",
+          "localFile": "documents/2024-12-28_7th_Special_Senate_Draft_Minutes.pdf",
+          "url": "https://docs.google.com/document/d/18-omKTdJQYW1H-A7SQomQbnryi17Cd3csXYOFoqNIa4/edit?usp=sharing",
+          "urlKind": "google_doc"
+        }
+      ],
+      "summary": "Source minutes recovered; verify final ratification status before publishing."
+    },
+    {
+      "id": "2024-25-special-07-agenda",
+      "meetingId": "2024-25-special-07",
+      "academicYear": "2024-25",
+      "meetingDate": "2024-12-28",
+      "title": "7th (Special) Meeting of the Students’ Senate",
+      "type": "Agenda",
+      "status": "circulated",
+      "publishedDate": "2024-12-27",
+      "url": "https://drive.google.com/drive/folders/1J-AUvezku5JzED1-nUj81KMBlphvr6nz",
+      "localFile": null,
+      "sourceIds": [
+        61
+      ],
+      "publicationReviewRequired": true,
+      "urlKind": "supporting_documents_folder",
+      "agendaItems": [
+        "Announcements, Questions and Remarks, if any",
+        "Ratify the minutes of the following meetings: 5th (Special) Meeting of the Students' Senate 2024-25 2nd (Special) Meeting of the Rules and Procedures Committee 1st (Special) Meeting of the Cells Affairs Committee",
+        "5th (Special) Meeting of the Students' Senate 2024-25",
+        "2nd (Special) Meeting of the Rules and Procedures Committee",
+        "1st (Special) Meeting of the Cells Affairs Committee",
+        "To consider the show cause notice issued to Senators for the 3rd (Regular) Meeting",
+        "To consider the Post Conduction Report of Riwayat '24",
+        "To consider the Post Conduction Report of the Mid-Term and By-Elections '24",
+        "To consider the Pre Conduction Report of the Prospective Period of General Elections '25",
+        "Additional agenda items, if any, with permission"
+      ],
+      "summary": "Agenda from latest substantive student-wide meeting notice. Linked folder contains supporting material, not necessarily an official standalone agenda PDF."
+    },
+    {
+      "id": "2024-25-regular-03-notice",
+      "meetingId": "2024-25-regular-03",
+      "academicYear": "2024-25",
+      "meetingDate": "2024-10-16",
+      "title": "3rd (Regular) Meeting of the Students’ Senate",
+      "type": "Notice",
+      "status": "announced",
+      "publishedDate": "2024-10-07",
+      "url": null,
+      "localFile": null,
+      "sourceIds": [
+        67,
+        66,
+        65,
+        64,
+        63
+      ],
+      "publicationReviewRequired": true,
+      "summary": "Rescheduled twice; final notice specified 16 October at 9:30 PM.",
+      "latestNoticeDate": "2024-10-16"
+    },
+    {
+      "id": "2024-25-regular-03-minutes",
+      "meetingId": "2024-25-regular-03",
+      "academicYear": "2024-25",
+      "meetingDate": "2024-10-16",
+      "title": "3rd (Regular) Meeting of the Students’ Senate",
+      "type": "Minutes",
+      "status": "draft",
+      "publishedDate": "2024-12-30",
+      "url": "https://docs.google.com/document/d/10e-a4pOR8rg5h-wTyWUetnDIY8jesy1L5PB-okVxnBI/edit?usp=sharing",
+      "localFile": "documents/2024-10-16_3rd_Regular_Senate_Draft_Minutes.pdf",
+      "sourceIds": [
+        59
+      ],
+      "publicationReviewRequired": true,
+      "urlKind": "google_doc",
+      "versions": [
+        {
+          "status": "draft",
+          "sourceIds": [
+            59
+          ],
+          "publishedDate": "2024-12-30",
+          "localFile": "documents/2024-10-16_3rd_Regular_Senate_Draft_Minutes.pdf",
+          "url": "https://docs.google.com/document/d/10e-a4pOR8rg5h-wTyWUetnDIY8jesy1L5PB-okVxnBI/edit?usp=sharing",
+          "urlKind": "google_doc"
+        }
+      ],
+      "summary": "Source minutes recovered; verify final ratification status before publishing."
+    },
+    {
+      "id": "2024-25-regular-03-agenda",
+      "meetingId": "2024-25-regular-03",
+      "academicYear": "2024-25",
+      "meetingDate": "2024-10-16",
+      "title": "3rd (Regular) Meeting of the Students’ Senate",
+      "type": "Agenda",
+      "status": "circulated",
+      "publishedDate": "2024-10-15",
+      "url": "https://drive.google.com/drive/folders/16Q7bJhrE-XN8ANCmwtjaM_XUp3b8Imd_",
+      "localFile": null,
+      "sourceIds": [
+        65
+      ],
+      "publicationReviewRequired": true,
+      "urlKind": "supporting_documents_folder",
+      "agendaItems": [
+        "Announcements, remarks and queries, if any",
+        "To ratify the minutes of the following meetings: 1st (Regular) Meeting of the Students' Senate 2024-25 2nd (Regular) Meeting of the Students' Senate 2024-25 4th (Special) Meeting of the Students' Senate 2024-25 1st (Special) Meeting of the Rules and Procedures Committee",
+        "1st (Regular) Meeting of the Students' Senate 2024-25",
+        "2nd (Regular) Meeting of the Students' Senate 2024-25",
+        "4th (Special) Meeting of the Students' Senate 2024-25",
+        "1st (Special) Meeting of the Rules and Procedures Committee",
+        "To present the Action Taken Report of the Students' Senate 2024-25",
+        "Show cause Notice to Senators/Conveners of standing committees",
+        "To consider the proposal for the formation of an ad-hoc subcommittee to address persistent issues of postgraduate students",
+        "To consider the proposal for reforming the appointment process of DPGC/DUGC Conveners",
+        "To consider the Pre-Conduction Report for Antaragni '24",
+        "To consider the Pre-Conduction Report for Riwayat '24",
+        "To consider the proposal for Inclusion of DAP student representatives in the Students' Senate",
+        "To consider the End-Term Reports of Students' Senate Nominees to the Academic Senate Subcommittees 2023-24",
+        "To consider the Mid-Term Reports of all Councils",
+        "Additional agenda items, if any, with the permission of the Chairperson"
+      ],
+      "summary": "Agenda from latest substantive student-wide meeting notice. Linked folder contains supporting material, not necessarily an official standalone agenda PDF."
+    },
+    {
+      "id": "2024-25-special-06-notice",
+      "meetingId": "2024-25-special-06",
+      "academicYear": "2024-25",
+      "meetingDate": "2024-10-02",
+      "title": "6th (Special) Meeting of the Students’ Senate",
+      "type": "Notice",
+      "status": "announced",
+      "publishedDate": "2024-10-02",
+      "url": null,
+      "localFile": null,
+      "sourceIds": [
+        68
+      ],
+      "publicationReviewRequired": true,
+      "summary": "Meeting announced in student-wide Senate correspondence.",
+      "latestNoticeDate": "2024-10-02"
+    },
+    {
+      "id": "2024-25-special-06-minutes",
+      "meetingId": "2024-25-special-06",
+      "academicYear": "2024-25",
+      "meetingDate": "2024-10-02",
+      "title": "6th (Special) Meeting of the Students’ Senate",
+      "type": "Minutes",
+      "status": "ratification_recorded_in_draft",
+      "publishedDate": "2024-12-30",
+      "url": "https://docs.google.com/document/d/1UUmnxFX6Ab80JC3y2n5FcWcGiyTtUESbbzIWNs2VLV4/edit?usp=sharing",
+      "localFile": "documents/2024-10-02_6th_Special_Senate_Draft_Minutes.pdf",
+      "sourceIds": [
+        58
+      ],
+      "publicationReviewRequired": true,
+      "urlKind": "google_doc",
+      "versions": [
+        {
+          "status": "ratification_recorded_in_draft",
+          "note": "Date and actual time from exported minutes. Subsequent eighth special draft minutes report ratification.",
+          "sourceIds": [
+            58
+          ],
+          "publishedDate": "2024-12-30",
+          "localFile": "documents/2024-10-02_6th_Special_Senate_Draft_Minutes.pdf",
+          "url": "https://docs.google.com/document/d/1UUmnxFX6Ab80JC3y2n5FcWcGiyTtUESbbzIWNs2VLV4/edit?usp=sharing",
+          "urlKind": "google_doc"
+        }
+      ],
+      "summary": "Date and actual time from exported minutes. Subsequent eighth special draft minutes report ratification."
+    },
+    {
+      "id": "2024-25-special-06-agenda",
+      "meetingId": "2024-25-special-06",
+      "academicYear": "2024-25",
+      "meetingDate": "2024-10-02",
+      "title": "6th (Special) Meeting of the Students’ Senate",
+      "type": "Agenda",
+      "status": "circulated",
+      "publishedDate": "2024-10-02",
+      "url": "https://drive.google.com/drive/folders/1A-SHgzDZ89HNID3GiZJJhna4guy7Q31G",
+      "localFile": null,
+      "sourceIds": [
+        68
+      ],
+      "publicationReviewRequired": true,
+      "urlKind": "supporting_documents_folder",
+      "agendaItems": [
+        "Announcements, Questions and Remarks, if any",
+        "Ratify the minutes of the following meetings: 1st (Regular) Meeting of the Students' Senate 3rd (Special) Meeting of the Students' Senate 2nd (Regular) Meeting of the Students' Senate",
+        "1st (Regular) Meeting of the Students' Senate",
+        "3rd (Special) Meeting of the Students' Senate",
+        "2nd (Regular) Meeting of the Students' Senate",
+        "Note the minutes of the following meetings: 3rd (Special) Meeting of the Council of Festival Affairs (CoFA) 4th (Special) Meeting of the Council of Festival Affairs (CoFA)",
+        "3rd (Special) Meeting of the Council of Festival Affairs (CoFA)",
+        "4th (Special) Meeting of the Council of Festival Affairs (CoFA)",
+        "Pre-Conduction Report of Udghosh '24",
+        "To consider a proposal for the formation of Team Leaders in Inter IIT Cultural Meet 7.0"
+      ],
+      "summary": "Agenda from latest substantive student-wide meeting notice. Linked folder contains supporting material, not necessarily an official standalone agenda PDF."
+    },
+    {
+      "id": "2024-25-special-05-resolution-01",
+      "meetingId": "2024-25-special-05",
+      "academicYear": "2024-25",
+      "meetingDate": "2024-09-27",
+      "title": "Resolution concerning student expression and the cancellation of a Dramatics Club performance",
+      "type": "Resolution",
+      "status": "ratification_recorded_in_draft",
+      "publishedDate": "2024-11-01",
+      "url": "https://docs.google.com/document/d/1BxeoejKTCsik4VnGKzalZD65P9BWc7IjD5JwTXefFmI/edit?usp=sharing",
+      "urlKind": "minutes_document_not_standalone_resolution",
+      "localFile": "documents/2024-09-27_5th_Special_Senate_Draft_Minutes.pdf",
+      "sourceIds": [
+        62
+      ],
+      "summary": "Draft minutes record that the Senate ratified a resolution supporting responsible student expression, opposing censorship of Gymkhana activities, and expressing support for the Dramatics Club following cancellation of a Nukkad performance. The proposed amendment asserting that the performance should take place was withdrawn. This is a summary, not the verbatim adopted text.",
+      "publicationReviewRequired": true
+    },
+    {
+      "id": "2024-25-special-05-notice",
+      "meetingId": "2024-25-special-05",
+      "academicYear": "2024-25",
+      "meetingDate": "2024-09-27",
+      "title": "5th (Special) Meeting of the Students’ Senate",
+      "type": "Notice",
+      "status": "announced",
+      "publishedDate": "2024-09-27",
+      "url": null,
+      "localFile": null,
+      "sourceIds": [
+        69
+      ],
+      "publicationReviewRequired": true,
+      "summary": "Meeting announced in student-wide Senate correspondence.",
+      "latestNoticeDate": "2024-09-27"
+    },
+    {
+      "id": "2024-25-special-05-minutes",
+      "meetingId": "2024-25-special-05",
+      "academicYear": "2024-25",
+      "meetingDate": "2024-09-27",
+      "title": "5th (Special) Meeting of the Students’ Senate",
+      "type": "Minutes",
+      "status": "ratification_recorded_in_draft",
+      "publishedDate": "2024-11-01",
+      "url": "https://docs.google.com/document/d/1BxeoejKTCsik4VnGKzalZD65P9BWc7IjD5JwTXefFmI/edit?usp=sharing",
+      "localFile": "documents/2024-09-27_5th_Special_Senate_Draft_Minutes.pdf",
+      "sourceIds": [
+        62
+      ],
+      "publicationReviewRequired": true,
+      "urlKind": "google_doc",
+      "versions": [
+        {
+          "status": "ratification_recorded_in_draft",
+          "note": "Seventh special draft minutes report ratification.",
+          "sourceIds": [
+            62
+          ],
+          "publishedDate": "2024-11-01",
+          "localFile": "documents/2024-09-27_5th_Special_Senate_Draft_Minutes.pdf",
+          "url": "https://docs.google.com/document/d/1BxeoejKTCsik4VnGKzalZD65P9BWc7IjD5JwTXefFmI/edit?usp=sharing",
+          "urlKind": "google_doc"
+        }
+      ],
+      "summary": "Seventh special draft minutes report ratification."
+    },
+    {
+      "id": "2024-25-special-05-agenda",
+      "meetingId": "2024-25-special-05",
+      "academicYear": "2024-25",
+      "meetingDate": "2024-09-27",
+      "title": "5th (Special) Meeting of the Students’ Senate",
+      "type": "Agenda",
+      "status": "circulated",
+      "publishedDate": "2024-09-27",
+      "url": null,
+      "localFile": null,
+      "sourceIds": [
+        69
+      ],
+      "publicationReviewRequired": true,
+      "urlKind": null,
+      "agendaItems": [
+        "To consider a proposal to modify the criteria for various convocation, awards, medals and prizes.",
+        "To continue the discussion for the resolution brought up in the 4th (Special) Meeting of the Students' Senate."
+      ],
+      "summary": "Agenda from latest substantive student-wide meeting notice. Linked folder contains supporting material, not necessarily an official standalone agenda PDF."
+    },
+    {
+      "id": "2024-25-special-04-notice",
+      "meetingId": "2024-25-special-04",
+      "academicYear": "2024-25",
+      "meetingDate": "2024-09-26",
+      "title": "4th (Special) Meeting of the Students’ Senate",
+      "type": "Notice",
+      "status": "announced",
+      "publishedDate": "2024-09-06",
+      "url": null,
+      "localFile": null,
+      "sourceIds": [
+        73,
+        72,
+        71,
+        70
+      ],
+      "publicationReviewRequired": true,
+      "summary": "Originally announced for 9 Sept and postponed; reconvened announcement 26 Sept.",
+      "latestNoticeDate": "2024-09-26"
+    },
+    {
+      "id": "2024-25-special-04-minutes",
+      "meetingId": "2024-25-special-04",
+      "academicYear": "2024-25",
+      "meetingDate": "2024-09-26",
+      "title": "4th (Special) Meeting of the Students’ Senate",
+      "type": "Minutes",
+      "status": "ratification_recorded_in_draft",
+      "publishedDate": null,
+      "url": "https://drive.google.com/file/d/1qCfH1Ti9NQbbsqY6m0w4P8v5CHQTlDAM/view",
+      "localFile": null,
+      "sourceIds": [],
+      "publicationReviewRequired": true,
+      "urlKind": "drive_pdf",
+      "versions": [
+        {
+          "status": "ratification_recorded_in_draft",
+          "note": "Third regular draft minutes report ratification; document title and meeting date verified.",
+          "url": "https://drive.google.com/file/d/1qCfH1Ti9NQbbsqY6m0w4P8v5CHQTlDAM/view",
+          "urlKind": "drive_pdf",
+          "driveFileName": "2.c. 2024-25_4th (Special) Meeting Minutes",
+          "linkVerification": "viewer_opened"
+        }
+      ],
+      "summary": "Third regular draft minutes report ratification; document title and meeting date verified."
+    },
+    {
+      "id": "2024-25-special-04-agenda",
+      "meetingId": "2024-25-special-04",
+      "academicYear": "2024-25",
+      "meetingDate": "2024-09-26",
+      "title": "4th (Special) Meeting of the Students’ Senate",
+      "type": "Agenda",
+      "status": "circulated",
+      "publishedDate": "2024-09-26",
+      "url": null,
+      "localFile": null,
+      "sourceIds": [
+        70
+      ],
+      "publicationReviewRequired": true,
+      "urlKind": null,
+      "agendaItems": [
+        "Announcements/Questions/Remarks, if any.",
+        "Show cause notice to Senators.",
+        "Discussion on the cancellation of the Nukkad on Dramatics Eve.",
+        "Any additional agenda items with the permission of the Chairperson, Students' Senate."
+      ],
+      "summary": "Agenda from latest substantive student-wide meeting notice. Linked folder contains supporting material, not necessarily an official standalone agenda PDF."
+    },
+    {
+      "id": "2024-25-regular-02-notice",
+      "meetingId": "2024-25-regular-02",
+      "academicYear": "2024-25",
+      "meetingDate": "2024-08-18",
+      "title": "2nd (Regular) Meeting of the Students’ Senate",
+      "type": "Notice",
+      "status": "announced",
+      "publishedDate": "2024-08-10",
+      "url": null,
+      "localFile": null,
+      "sourceIds": [
+        77,
+        76,
+        75,
+        74
+      ],
+      "publicationReviewRequired": true,
+      "summary": "Originally announced for 17 Aug, moved to 18 Aug; adjourned and reconvened 22 Aug. Date and actual start from minutes.",
+      "latestNoticeDate": "2024-08-21"
+    },
+    {
+      "id": "2024-25-regular-02-minutes",
+      "meetingId": "2024-25-regular-02",
+      "academicYear": "2024-25",
+      "meetingDate": "2024-08-18",
+      "title": "2nd (Regular) Meeting of the Students’ Senate",
+      "type": "Minutes",
+      "status": "ratification_recorded_in_draft",
+      "publishedDate": null,
+      "url": "https://drive.google.com/file/d/13JCNPUU8mbuECAjGgW0M77FNwfs_IAga/view",
+      "localFile": null,
+      "sourceIds": [],
+      "publicationReviewRequired": true,
+      "urlKind": "drive_pdf",
+      "versions": [
+        {
+          "status": "ratification_recorded_in_draft",
+          "note": "Third regular draft minutes report ratification; viewer confirms both meeting dates.",
+          "url": "https://drive.google.com/file/d/13JCNPUU8mbuECAjGgW0M77FNwfs_IAga/view",
+          "urlKind": "drive_pdf",
+          "driveFileName": "2.b. 2024-25_2nd (Regular) Meeting Minutes",
+          "linkVerification": "viewer_opened"
+        }
+      ],
+      "summary": "Third regular draft minutes report ratification; viewer confirms both meeting dates."
+    },
+    {
+      "id": "2024-25-regular-02-agenda",
+      "meetingId": "2024-25-regular-02",
+      "academicYear": "2024-25",
+      "meetingDate": "2024-08-18",
+      "title": "2nd (Regular) Meeting of the Students’ Senate",
+      "type": "Agenda",
+      "status": "circulated",
+      "publishedDate": "2024-08-18",
+      "url": "https://drive.google.com/drive/folders/1zTvVLzr2C3nZpWJx6vVJ_eIAKrSqIJvp",
+      "localFile": null,
+      "sourceIds": [
+        75
+      ],
+      "publicationReviewRequired": true,
+      "urlKind": "supporting_documents_folder",
+      "agendaItems": [
+        "Announcements and Remarks, if any.",
+        "Show cause notice to Senators.",
+        "To consider the elections for Members of/Nominees to Students' Senate Standing Committees/Councils.",
+        "To consider the formation of an ad hoc subcommittee for a comprehensive review of IC courses under UGARC2020.",
+        "To consider the charge handover of Chairperson, Students' Senate.",
+        "To consider the election of Convener of the Council of Festival Affairs (CoFA) 2024-25.",
+        "To consider the regular report on the status of Gymkhana Finances.",
+        "To consider the request of Coordinator and PI, CDAP for replacement of President's nominees to CDAP.",
+        "To consider a proposal for increasing bag racks in the P. K. Kelkar Library.",
+        "To consider the conversion of E-Sports Society to E-Sports Club.",
+        "To consider the Pre-Conduction Report of the General Championship '24.",
+        "To consider the Pre-Conduction Report of Takneek '24.",
+        "Any additional items with the permission of Chairperson, Students' Senate."
+      ],
+      "summary": "Agenda from latest substantive student-wide meeting notice. Linked folder contains supporting material, not necessarily an official standalone agenda PDF."
+    },
+    {
+      "id": "2024-25-special-03-minutes",
+      "meetingId": "2024-25-special-03",
+      "academicYear": "2024-25",
+      "meetingDate": "2024-08-10",
+      "title": "3rd (Special) Meeting of the Students’ Senate",
+      "type": "Minutes",
+      "status": "ratification_recorded_in_draft",
+      "publishedDate": null,
+      "url": "https://drive.google.com/file/d/1XP7HFe57yZnGQ17fIUX1rXXmX-3yTm_R/view",
+      "localFile": null,
+      "sourceIds": [],
+      "publicationReviewRequired": true,
+      "urlKind": "drive_pdf",
+      "versions": [
+        {
+          "status": "ratification_recorded_in_draft",
+          "note": "Sixth special draft minutes report ratification.",
+          "url": "https://drive.google.com/file/d/1XP7HFe57yZnGQ17fIUX1rXXmX-3yTm_R/view",
+          "urlKind": "drive_pdf",
+          "driveFileName": "2.b. 2024-25_3rd (Special) Meeting Minutes.pdf",
+          "linkVerification": "viewer_opened"
+        }
+      ],
+      "summary": "Sixth special draft minutes report ratification."
+    },
+    {
+      "id": "2024-25-regular-01-notice",
+      "meetingId": "2024-25-regular-01",
+      "academicYear": "2024-25",
+      "meetingDate": "2024-07-22",
+      "title": "1st (Regular) Meeting of the Students’ Senate",
+      "type": "Notice",
+      "status": "announced",
+      "publishedDate": "2024-07-22",
+      "url": null,
+      "localFile": null,
+      "sourceIds": [
+        78
+      ],
+      "publicationReviewRequired": true,
+      "summary": "Meeting announced in student-wide Senate correspondence.",
+      "latestNoticeDate": "2024-07-22"
+    },
+    {
+      "id": "2024-25-regular-01-minutes",
+      "meetingId": "2024-25-regular-01",
+      "academicYear": "2024-25",
+      "meetingDate": "2024-07-22",
+      "title": "1st (Regular) Meeting of the Students’ Senate",
+      "type": "Minutes",
+      "status": "ratification_recorded_in_draft",
+      "publishedDate": null,
+      "url": "https://drive.google.com/file/d/15BYDoblSSTdPdTl1X1-J-XF1D4f-edQ5/view",
+      "localFile": null,
+      "sourceIds": [],
+      "publicationReviewRequired": true,
+      "urlKind": "drive_pdf",
+      "versions": [
+        {
+          "status": "ratification_recorded_in_draft",
+          "note": "Sixth special and third regular draft minutes report ratification.",
+          "url": "https://drive.google.com/file/d/15BYDoblSSTdPdTl1X1-J-XF1D4f-edQ5/view",
+          "urlKind": "drive_pdf",
+          "driveFileName": "2.a. 2024-25_1st (Regular) Meeting Minutes",
+          "linkVerification": "viewer_opened"
+        }
+      ],
+      "summary": "Sixth special and third regular draft minutes report ratification."
+    },
+    {
+      "id": "2024-25-regular-01-agenda",
+      "meetingId": "2024-25-regular-01",
+      "academicYear": "2024-25",
+      "meetingDate": "2024-07-22",
+      "title": "1st (Regular) Meeting of the Students’ Senate",
+      "type": "Agenda",
+      "status": "circulated",
+      "publishedDate": "2024-07-22",
+      "url": "https://drive.google.com/drive/folders/1kXcR3gQAIOY4_FiqRd0t0zKif9Sv5biI",
+      "localFile": null,
+      "sourceIds": [
+        78
+      ],
+      "publicationReviewRequired": true,
+      "urlKind": "supporting_documents_folder",
+      "agendaItems": [
+        "Announcements and Remarks, if any.",
+        "To ratify the minutes of the following meetings: 1st (Special) Meeting of the Students' Senate 2024-25. 2nd (Special) Meeting of the Students' Senate 2024-25. 1st (Special) Meeting of CoFA 2024-25.",
+        "1st (Special) Meeting of the Students' Senate 2024-25.",
+        "2nd (Special) Meeting of the Students' Senate 2024-25.",
+        "1st (Special) Meeting of CoFA 2024-25.",
+        "To consider the conversion of Brain and Cognitive Society to Brain and Cognitive Club.",
+        "To consider a proposal to Revise Students' Gymkhana Eligibility Criteria w.r.t PG students.",
+        "To consider a proposal to Reduce Rent for Various Community Centres at IIT Kanpur.",
+        "To consider the issue of Post 5-year PhD Stipend Increment.",
+        "To consider the elections for Members of/Nominees to Students' Senate Standing Committees/Councils.",
+        "To consider the charge assumption of Parliamentarian, Students' Senate.",
+        "Show cause notice to Senators.",
+        "Any additional items with the permission of Chairperson, Students' Senate."
+      ],
+      "summary": "Agenda from latest substantive student-wide meeting notice. Linked folder contains supporting material, not necessarily an official standalone agenda PDF."
+    }
+  ],
+  "relatedRecords": [
+    {
+      "id": "2025-26-open-house-2026-01-24",
+      "academicYear": "2025-26",
+      "type": "Open House",
+      "title": "Open House with the Director and other institute officials",
+      "meetingDate": "2026-01-24",
+      "actualStartTimeIST": "11:05",
+      "venue": "OAT, New SAC",
+      "relatedMeetingId": "2025-26-special-04",
+      "status": "minutes_and_decisions_circulated",
+      "recordType": "Related record",
+      "publishedDate": "2026-01-29",
+      "url": "https://docs.google.com/document/d/1nFiamjvi_PB8tm_nTy_Z5uR0OqFnnASHQvb62VnCZeM/edit?usp=sharing",
+      "localFile": "documents/2026-01-24_Open_House_Minutes_and_Decisions.pdf",
+      "sourceIds": [
+        18
+      ],
+      "publicationReviewRequired": true
+    }
+  ],
+  "knownGaps": [
+    {
+      "academicYear": "2024-25",
+      "meeting": "1st (Special)",
+      "reason": "Mentioned in later agenda, but the meeting date/notice and independent minutes were not found."
+    },
+    {
+      "academicYear": "2024-25",
+      "meeting": "2nd (Special)",
+      "reason": "Mentioned in later agenda, but the meeting date/notice and independent minutes were not found."
+    }
+  ],
+  "sourceIndex": [
+    {
+      "sourceId": 0,
+      "subject": "[students] 3rd regular meet of students senate",
+      "sentAtIST": "2026-11-09 16:26",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 1,
+      "subject": "Re: [students] 3rd (Regular) Meeting of the Students' Senate",
+      "sentAtIST": "2026-11-08 14:20",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 2,
+      "subject": "Re: [students] 3rd (Regular) Meeting of the Students' Senate",
+      "sentAtIST": "2026-11-06 19:09",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 3,
+      "subject": "[students] 3rd (Regular) Meeting of the Students' Senate",
+      "sentAtIST": "2026-11-05 15:18",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 4,
+      "subject": "Re: [students] 2nd (Regular) Meeting of the Students' Senate 2026–27",
+      "sentAtIST": "2026-09-27 18:44",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 5,
+      "subject": "[students] 2nd (Regular) Meeting of the Students' Senate 2026–27",
+      "sentAtIST": "2026-09-27 00:02",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 6,
+      "subject": "[students] Call for Agenda | 2nd regular meeting of Students' Senate",
+      "sentAtIST": "2026-09-24 18:11",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 7,
+      "subject": "[students] Continuation of 1st regular meet",
+      "sentAtIST": "2026-08-09 01:06",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 8,
+      "subject": "Re: [students] 1st regular meet of students' senate 2026-27",
+      "sentAtIST": "2026-08-08 14:07",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 9,
+      "subject": "[students] 1st regular meet of students' senate 2026-27",
+      "sentAtIST": "2026-08-07 23:52",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 10,
+      "subject": "[students] 1st (Regular) Meeting of the Students' Senate 2026–27",
+      "sentAtIST": "2026-08-05 19:34",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 11,
+      "subject": "[students] Reminder:1st (Special) Meet of Students' Senate 2026-27",
+      "sentAtIST": "2026-05-31 15:43",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 12,
+      "subject": "[students] 1st (Special) Meet of Students' Senate 2026-27",
+      "sentAtIST": "2026-05-30 00:26",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 13,
+      "subject": "[students] Joint Meeting of the Students' Senate",
+      "sentAtIST": "2026-05-09 15:25",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 14,
+      "subject": "[students] 1st (Emergency) Meeting of the Students' Senate 2025-26",
+      "sentAtIST": "2026-03-12 22:31",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 15,
+      "subject": "[students] 5th (Regular) Meeting of the Students' Senate 2025-26",
+      "sentAtIST": "2026-03-09 21:23",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 16,
+      "subject": "[students] Draft Minutes | 4th (Regular) Meeting of the Students' Senate (2025-26)",
+      "sentAtIST": "2026-03-09 20:51",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 17,
+      "subject": "[students] Call for Agenda | 5th (Regular) Meeting of the Students' Senate 2025-26",
+      "sentAtIST": "2026-03-06 21:46",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 18,
+      "subject": "[students] Minutes and Decisions - Open House at OAT (24/01/2026)",
+      "sentAtIST": "2026-01-29 22:23",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": [
+        "Open House with Director, Deans, SPO Chair (24-01-2026).pdf"
+      ]
+    },
+    {
+      "sourceId": 19,
+      "subject": "Re: [students] 4th (Special) Meeting of the Students' Senate - Voice your Concerns !",
+      "sentAtIST": "2026-01-23 19:48",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 20,
+      "subject": "[students] 4th (Special) Meeting of the Students' Senate - Voice your Concerns !",
+      "sentAtIST": "2026-01-22 20:09",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 21,
+      "subject": "Re: [students] Reconvening | 4th (Regular) Meeting of the Students' Senate 2025-26",
+      "sentAtIST": "2025-12-24 20:37",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 22,
+      "subject": "[students] Reconvening | 4th (Regular) Meeting of the Students' Senate 2025-26",
+      "sentAtIST": "2025-12-23 21:36",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 23,
+      "subject": "Re: [students] 4th (Regular) Meeting of the Students' Senate 2025-26",
+      "sentAtIST": "2025-12-20 19:46",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 24,
+      "subject": "[students] 4th (Regular) Meeting of the Students' Senate 2025-26",
+      "sentAtIST": "2025-12-19 21:12",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 25,
+      "subject": "[students] Draft Minutes | 3rd (Regular) Meeting of the Students' Senate (2025-26)",
+      "sentAtIST": "2025-12-19 20:09",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 26,
+      "subject": "[students] Call for Agenda | 4th (Regular) Meeting of the Students' Senate 2025-26",
+      "sentAtIST": "2025-12-15 20:13",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 27,
+      "subject": "[students] 3rd (Regular) Meeting of the Students' Senate 2025-26",
+      "sentAtIST": "2025-10-25 14:54",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 28,
+      "subject": "[students] Draft Minutes | 2nd (Regular) Meeting of the Students' Senate (2025-26)",
+      "sentAtIST": "2025-10-25 13:05",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 29,
+      "subject": "[students] Call for Agenda | 3rd (Regular) Meeting of the Students' Senate 2025-26",
+      "sentAtIST": "2025-10-22 16:01",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 30,
+      "subject": "[students] 2nd (Regular) Meeting of the Students' Senate 2025-26",
+      "sentAtIST": "2025-09-25 19:50",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 31,
+      "subject": "[students] Draft Minutes | 3rd (Special) Meeting of the Students' Senate (2025-26)",
+      "sentAtIST": "2025-09-24 12:27",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 32,
+      "subject": "[students] Call for Agenda | 2nd (Regular) Meeting of the Students' Senate 2025-26",
+      "sentAtIST": "2025-09-22 19:26",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 33,
+      "subject": "[students] 3rd (Special) Meeting of the Students' Senate 2025-26",
+      "sentAtIST": "2025-08-22 22:07",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 34,
+      "subject": "[students] Minutes | 1st (Regular) Meeting of the Students' Senate (2025-26)",
+      "sentAtIST": "2025-08-22 21:27",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": [
+        "1st (Regular) Meeting of the Students' Senate (2025-26) .pdf"
+      ]
+    },
+    {
+      "sourceId": 35,
+      "subject": "[students] 1st (Regular) Meeting of the Students' Senate 2025-26",
+      "sentAtIST": "2025-08-01 21:50",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 36,
+      "subject": "[students] Call for Agenda | 1st (Regular) Meeting of the Students' Senate 2025-26",
+      "sentAtIST": "2025-07-28 12:41",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 37,
+      "subject": "[students] Minutes | 2nd (Special) Meeting of the Students' Senate (2025-26)",
+      "sentAtIST": "2025-07-23 13:50",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": [
+        "Minutes _ 2nd (Special) Meeting of the Students' Senate (2025-26) .pdf"
+      ]
+    },
+    {
+      "sourceId": 38,
+      "subject": "Re: [students] 2nd (Special) Meeting of the Students' Senate 2025-26",
+      "sentAtIST": "2025-06-15 20:56",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 39,
+      "subject": "[students] 2nd (Special) Meeting of the Students' Senate 2025-26",
+      "sentAtIST": "2025-06-14 22:03",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 40,
+      "subject": "[students] Minutes | 1st (Special) Meeting of the Students' Senate (2025-26)",
+      "sentAtIST": "2025-06-14 15:47",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": [
+        "1st (Special) Meeting of the Students' Senate 2025-26_Minutes.pdf"
+      ]
+    },
+    {
+      "sourceId": 41,
+      "subject": "[students] Meeting Link | 1st (Special) Meeting of the Students' Senate 2025-26",
+      "sentAtIST": "2025-05-24 21:02",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 42,
+      "subject": "[students] 1st (Special) Meeting of the Students' Senate 2025-26",
+      "sentAtIST": "2025-05-23 19:33",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 43,
+      "subject": "Re: [students] Joint Meeting of the Students' Senate 2025",
+      "sentAtIST": "2025-04-23 01:53",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 44,
+      "subject": "Re: [students] Joint Meeting of the Students' Senate 2025",
+      "sentAtIST": "2025-04-22 21:34",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 45,
+      "subject": "[students] Joint Meeting of the Students' Senate 2025",
+      "sentAtIST": "2025-04-22 21:22",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 46,
+      "subject": "[students] [Notice] 2024-25/12th (Special) Meeting of the Students’ Senate",
+      "sentAtIST": "2025-04-22 21:00",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 47,
+      "subject": "[students] [Notice] 2024-25/11th (Special) Meeting of the Students' Senate",
+      "sentAtIST": "2025-04-19 15:49",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 48,
+      "subject": "[students] [Notice] 2024-25/1st (Emergency) Meeting of the Students' Senate",
+      "sentAtIST": "2025-04-15 14:58",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 49,
+      "subject": "[students] Draft Minutes | 8th (Special) Meeting of the Students' Senate 2024-25",
+      "sentAtIST": "2025-04-14 23:55",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 50,
+      "subject": "Re: [students] 10th (Special) Meeting of the Students' Senate 2024-25",
+      "sentAtIST": "2025-03-13 20:57",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 51,
+      "subject": "[students] 10th (Special) Meeting of the Students' Senate 2024-25",
+      "sentAtIST": "2025-03-12 19:58",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 52,
+      "subject": "[students] 9th (Special) Meeting of the Students' Senate 2024-25",
+      "sentAtIST": "2025-02-16 19:23",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 53,
+      "subject": "[students] Draft Minutes | 7th (Special) Meeting of the Students' Senate 2024-25",
+      "sentAtIST": "2025-02-06 15:41",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 54,
+      "subject": "Re: [students] Call for Agenda | 4th (Regular) Meeting of the Students' Senate 2024-25",
+      "sentAtIST": "2025-01-30 20:14",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 55,
+      "subject": "[students] Call for Agenda | 4th (Regular) Meeting of the Students' Senate 2024-25",
+      "sentAtIST": "2025-01-23 15:21",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 56,
+      "subject": "Re: [students] 8th (Special) Meeting of the Students' Senate 2024-25",
+      "sentAtIST": "2025-01-05 20:51",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 57,
+      "subject": "[students] 8th (Special) Meeting of the Students' Senate 2024-25",
+      "sentAtIST": "2025-01-04 18:23",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 58,
+      "subject": "[students] Draft Minutes | 6th (Special) Meeting of the Students' Senate 2024-25",
+      "sentAtIST": "2024-12-30 19:48",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 59,
+      "subject": "[students] Draft Minutes | 3rd (Regular) Meeting of the Students' Senate 2024-25",
+      "sentAtIST": "2024-12-30 18:58",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 60,
+      "subject": "Re: [students] 7th (Special) Meeting of the Students' Senate 2024-25",
+      "sentAtIST": "2024-12-28 20:54",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 61,
+      "subject": "[students] 7th (Special) Meeting of the Students' Senate 2024-25",
+      "sentAtIST": "2024-12-27 20:29",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 62,
+      "subject": "[students] Draft Minutes | 5th (Special) Meeting of the Students' Senate 2024-25",
+      "sentAtIST": "2024-11-01 23:09",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 63,
+      "subject": "Re: [students] Call for Agenda | 3rd (Regular) Meeting of the Students' Senate 2024-25",
+      "sentAtIST": "2024-10-16 14:23",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 64,
+      "subject": "Re: [students] Call for Agenda | 3rd (Regular) Meeting of the Students' Senate 2024-25",
+      "sentAtIST": "2024-10-15 17:44",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 65,
+      "subject": "Re: [students] Call for Agenda | 3rd (Regular) Meeting of the Students' Senate 2024-25",
+      "sentAtIST": "2024-10-15 02:56",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 66,
+      "subject": "Re: [students] Call for Agenda | 3rd (Regular) Meeting of the Students' Senate 2024-25",
+      "sentAtIST": "2024-10-12 23:22",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 67,
+      "subject": "[students] Call for Agenda | 3rd (Regular) Meeting of the Students' Senate 2024-25",
+      "sentAtIST": "2024-10-07 22:21",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 68,
+      "subject": "[students] Re: 6th (Special) Meeting of the Students' Senate 2024-25",
+      "sentAtIST": "2024-10-02 14:24",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 69,
+      "subject": "[students] 5th (Special) Meeting of the Students' Senate 2024-25",
+      "sentAtIST": "2024-09-27 02:42",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 70,
+      "subject": "[students] Re: 4th (Special) Meeting of the Students' Senate 2024-25",
+      "sentAtIST": "2024-09-26 20:06",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 71,
+      "subject": "[students] 4th (Special) Meeting of the Students' Senate 2024-25",
+      "sentAtIST": "2024-09-25 21:39",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 72,
+      "subject": "[students] Re: 4th (Special) Meeting of the Students' Senate 2024-25",
+      "sentAtIST": "2024-09-09 20:03",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 73,
+      "subject": "[students] 4th (Special) Meeting of the Students' Senate 2024-25",
+      "sentAtIST": "2024-09-06 17:21",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 74,
+      "subject": "[students] Re: Call for Agenda | 2nd (Regular) Meeting of the Students' Senate 2024-25",
+      "sentAtIST": "2024-08-21 21:00",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 75,
+      "subject": "[students] Re: Call for Agenda | 2nd (Regular) Meeting of the Students' Senate 2024-25",
+      "sentAtIST": "2024-08-18 18:18",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 76,
+      "subject": "[students] Re: Call for Agenda | 2nd (Regular) Meeting of the Students' Senate 2024-25",
+      "sentAtIST": "2024-08-17 00:15",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 77,
+      "subject": "[students] Call for Agenda | 2nd (Regular) Meeting of the Students' Senate 2024-25",
+      "sentAtIST": "2024-08-10 19:12",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    },
+    {
+      "sourceId": 78,
+      "subject": "[students] Re: Call for Agenda | 1st (Regular) Meeting of the Students' Senate 2024-25",
+      "sentAtIST": "2024-07-22 20:33",
+      "source": "Chairperson/official student-wide email correspondence",
+      "attachmentNames": []
+    }
+  ],
+  "publicationGuidance": [
+    "Keep this dataset private until reviewed and authorized for publication.",
+    "The student-wide mailing list is not necessarily permission for unrestricted internet republication.",
+    "Review draft minutes, attendance records, any internal supporting material and personal data before publishing.",
+    "Do not infer adoption of proposals from an agenda. Ratification notes are sourced from circulated minutes, sometimes drafts; verify the final version.",
+    "Links to folders are supporting-document links, not official agenda PDFs. Link access can change.",
+    "No standalone resolution PDF was located. One resolution is indexed from draft minutes; verify its exact adopted text."
+  ]
+}
