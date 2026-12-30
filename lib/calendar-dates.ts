@@ -1,7 +1,6 @@
 /** Dates for the events calendar. Days are written as 2027-01-09 and months as 2027-01, so they compare as text and no time zone can shift them. */
-export type CalendarGroup = { id: string; label: string; name: string; href: string };
-export type CalendarType = { id: string; label: string };
-export type CalendarEvent = { id: string; title: string; group: string; type?: string; start: string; end: string; /** Replaces the dates when only a rough time is known. */ when?: string; /** 24-hour, such as 15:00. */ time?: string; note?: string; by: string; href: string };
+export type CalendarGroup = { id: string; label: string; name: string; href: string; /** Its events' colour in the calendar. */ color: string };
+export type CalendarEvent = { id: string; title: string; group: string; start: string; end: string; /** Replaces the dates when only a rough time is known. */ when?: string; /** 24-hour, such as 15:00. */ time?: string; note?: string; by: string; href: string; /** Its group's. */ color: string };
 
 export const monthNames = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 export const weekdays = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
@@ -33,8 +32,8 @@ export function timeTitle(time: string, space = "") {
   return `${hour % 12 || 12}${minute ? `:${String(minute).padStart(2, "0")}` : ""}${space}${hour < 12 ? "am" : "pm"}`;
 }
 
-/** "9 Jan". */
-export const shortDay = (day: string) => `${dayNumber(day)} ${monthNames[Number(day.slice(5, 7)) - 1].slice(0, 3)}`;
+/** The months a stretch of days touches: "January 2027" or "Dec 2026 – Jan 2027". */
+export const monthsTitle = (first: string, last: string) => first.slice(0, 7) === last.slice(0, 7) ? monthTitle(first) : [first, last].map(day => `${monthTitle(day).slice(0, 3)} ${day.slice(0, 4)}`).join(" – ");
 
 /** When an event is, in words. */
 export function datesOf({ start, end, when, time }: Pick<CalendarEvent, "start" | "end" | "when" | "time">) {
@@ -42,18 +41,31 @@ export function datesOf({ start, end, when, time }: Pick<CalendarEvent, "start" 
   return time ? `${days}, ${timeTitle(time, " ")}${start === end ? "" : " each day"}` : days;
 }
 
+/** A day as Google Calendar writes it: "December 1, 2026". */
+export const googleDay = (day: string) => `${monthNames[Number(day.slice(5, 7)) - 1]} ${dayNumber(day)}, ${day.slice(0, 4)}`;
+/** The same for an event: "December 1 – 31, 2026", "November 28 – December 5, 2026", "Saturday, December 5, 2026 ⋅ 10am". */
+export function googleDates({ start, end, when, time }: Pick<CalendarEvent, "start" | "end" | "when" | "time">) {
+  const first = start.slice(0, 4) === end.slice(0, 4) ? googleDay(start).slice(0, -6) : googleDay(start);
+  const days = when ?? (start === end ? `${weekdayOf(start)}, ${googleDay(start)}` : `${first} – ${start.slice(0, 7) === end.slice(0, 7) ? `${dayNumber(end)}, ${end.slice(0, 4)}` : googleDay(end)}`);
+  return time ? `${days} ⋅ ${timeTitle(time)}${start === end ? "" : " each day"}` : days;
+}
+
 /** An event with a time on a single day: a line in the month, a block among the hours of a week or day. */
 export const isTimed = (event: CalendarEvent) => Boolean(event.time) && event.start === event.end;
 
-/** Runs for more than two weeks, such as a term-long project. Listed once under the calendar: as a strip through every week it would hide which day is which. */
+/** Runs for more than two weeks, such as a term-long project. The cards list these after the rest. */
 export const isLong = (event: CalendarEvent) => daysBetween(event.start, event.end) >= 14;
+
+/** Earlier events first; of those that start together the longer first, and those with a time last. */
+const inOrder = (a: CalendarEvent, b: CalendarEvent) => a.start.localeCompare(b.start) || Number(isTimed(a)) - Number(isTimed(b)) || b.end.localeCompare(a.end) || (a.time ?? "").localeCompare(b.time ?? "");
+export const eventsOn = (events: CalendarEvent[], day: string) => events.filter(event => event.start <= day && event.end >= day).sort(inOrder);
 
 export type Bar = { event: CalendarEvent; from: number; span: number; lane: number; starts: boolean; ends: boolean };
 
 /** Places events in rows across `count` days, so that no two overlap. */
 export function barsFor(first: string, count: number, events: CalendarEvent[]): Bar[] {
   const last = addDays(first, count - 1), full: number[] = [];
-  return events.filter(event => event.start <= last && event.end >= first).map(event => {
+  return events.filter(event => event.start <= last && event.end >= first).sort(inOrder).map(event => {
     const from = Math.max(0, daysBetween(first, event.start)), to = Math.min(count - 1, daysBetween(first, event.end));
     let lane = full.findIndex(until => until < from);
     if (lane < 0) lane = full.length;

@@ -14,10 +14,10 @@ const pages = [
 
 export type CampusStat = Stat;
 
-/** `banner` takes the place of the usual photo banner (the Events page has the calendar there). */
+/** `banner` takes the place of the usual photo banner (the Events page has the calendar there). Without children the page ends there. */
 export function CampusShell({ title = "", description = "", image, imageAlt, imageFit = "cover", current, stats, cta, banner, children }: {
   title?: string; eyebrow?: string; description?: string; image?: string; imageAlt?: string; banner?: React.ReactNode; imageFit?: "cover" | "contain";
-  current: string; stats?: CampusStat[]; cta?: { label: string; href: string }; children: React.ReactNode;
+  current: string; stats?: CampusStat[]; cta?: { label: string; href: string }; children?: React.ReactNode;
 }) {
   const index = pages.findIndex(page => page.href === current);
   const more = [1, 2].map(step => pages[(index + step) % pages.length]);
@@ -25,13 +25,13 @@ export function CampusShell({ title = "", description = "", image, imageAlt, ima
     <SiteHeader />
     <main id="campus-content" className="campus-main">
       {banner ?? <PageBanner title={title} description={description} image={image} imageAlt={imageAlt} fit={imageFit} stats={stats} cta={cta} />}
-      <div className="campus-body">
+      {children && <div className="campus-body">
         {children}
         <aside className="campus-more" aria-label="Keep exploring">
           <div className="campus-section-title"><h2>More from campus life</h2></div>
           <div className="campus-more-grid">{more.map(({ label, href, Icon, blurb }) => <Link key={href} href={href}><Icon /><span><b>{label}</b>{blurb}</span><ArrowIcon /></Link>)}</div>
         </aside>
-      </div>
+      </div>}
     </main>
     <SiteFooter />
   </div>;

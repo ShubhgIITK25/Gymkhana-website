@@ -1,13 +1,12 @@
 "use client";
 
-import Link from "next/link";
-import { useEffect, useRef, useState, type ReactNode } from "react";
-import { CalendarIcon, ChevronDownIcon, ChevronLeftIcon, ChevronRightIcon, InfoIcon, UsersIcon } from "@/components/icons";
-import { addDays, addMonths, dayNumber, dayTitle, datesOf, monthNames, weekdays, weekOf, type CalendarEvent, type CalendarGroup, type CalendarType } from "@/lib/calendar-dates";
-import { saveCalendar } from "@/lib/calendar-file";
+import { useEffect, useRef, useState, type MouseEvent, type ReactNode } from "react";
+import { CalendarIcon, CaretIcon, ChevronLeftIcon, ChevronRightIcon, PlusIcon, UsersIcon } from "@/components/icons";
+import { colored } from "@/components/calendar-grid";
+import { addDays, addMonths, dayNumber, dayTitle, datesOf, monthTitle, weekdays, weekOf, type CalendarEvent, type CalendarGroup } from "@/lib/calendar-dates";
 
-/** A filter's button with its panel. It closes on Escape and on a click elsewhere. */
-export function Dropdown({ label, active, children }: { label: string; active: boolean; children: (close: () => void) => ReactNode }) {
+/** A button with its panel, one of the calendar's menus (`look` is its class; `name` when its label is only an icon; `active` when it filters). It closes on Escape and on a click elsewhere. */
+export function Dropdown({ label, active = false, look, name, children }: { label: ReactNode; active?: boolean; look: string; name?: string; children: (close: () => void) => ReactNode }) {
   const [open, setOpen] = useState(false);
   const box = useRef<HTMLDivElement>(null);
   const button = useRef<HTMLButtonElement>(null);
@@ -23,43 +22,56 @@ export function Dropdown({ label, active, children }: { label: string; active: b
     };
   }, [open]);
   const close = () => setOpen(false);
-  return <div ref={box} className="cal-drop" data-open={open || undefined} onKeyDown={event => { if (event.key === "Escape" && open) close(); }}>
-    <button ref={button} type="button" className="cal-drop-button" aria-expanded={open} data-active={active || undefined} onClick={() => setOpen(!open)}><ChevronDownIcon />{label}</button>
+  return <div ref={box} className={`cal-drop ${look}`} data-open={open || undefined} onKeyDown={event => { if (event.key === "Escape" && open) close(); }}>
+    <button ref={button} type="button" className="cal-menu-button" aria-expanded={open} aria-label={name} title={name} data-active={active || undefined} onClick={() => setOpen(!open)}>{label}{!name && <CaretIcon />}</button>
     {open && <div className="cal-drop-panel">{children(close)}</div>}
   </div>;
 }
 
-/** The choices inside a filter. The first one clears it. */
-export function Choices({ all, items, value, onPick }: { all: string; items: { id: string; label: string }[]; value: string | null; onPick: (id: string | null) => void }) {
-  return <ul className="cal-choices">{[{ id: null, label: all }, ...items].map(item => <li key={item.id ?? "all"}><button type="button" aria-pressed={value === item.id} onClick={() => onPick(item.id)}>{item.label}</button></li>)}</ul>;
-}
-
-/** A small month to pick a day from. */
-export function DayPicker({ value, start, now, onPick, onCancel }: { value: string | null; start: string; now: string | null; onPick: (day: string | null) => void; onCancel: () => void }) {
-  const [day, setDay] = useState(value ?? start);
-  const [month, setMonth] = useState(addMonths(value ?? start, 0));
+/** The days of a month in six weeks, to pick one from. */
+export function MonthDays({ month, value, now, onPick }: { month: string; value?: string; now: string | null; onPick: (day: string, click: MouseEvent<HTMLElement>) => void }) {
   const first = weekOf(month);
-  return <div className="cal-picker">
-    <div className="cal-picker-head">
-      <button type="button" aria-label="Previous month" onClick={() => setMonth(addMonths(month, -1))}><ChevronLeftIcon /></button>
-      <b aria-live="polite">{monthNames[Number(month.slice(5, 7)) - 1]}</b><b>{month.slice(0, 4)}</b>
-      <button type="button" aria-label="Next month" onClick={() => setMonth(addMonths(month, 1))}><ChevronRightIcon /></button>
-    </div>
-    <div className="cal-picker-days">
-      {weekdays.map(name => <span key={name} aria-hidden="true">{name.slice(0, 2)}</span>)}
-      {Array.from({ length: 42 }, (_, index) => addDays(first, index)).map(date => <button type="button" key={date} aria-label={dayTitle(date)} aria-pressed={date === day}
-        data-outside={date.slice(0, 7) !== month.slice(0, 7) || undefined} data-today={date === now || undefined} onClick={() => setDay(date)}>{dayNumber(date)}</button>)}
-    </div>
-    <div className="cal-picker-foot">
-      <button type="button" onClick={() => onPick(null)}>Clear</button><span />
-      <button type="button" onClick={onCancel}>Cancel</button><button type="button" onClick={() => onPick(day)}>OK</button>
-    </div>
+  return <div className="cal-picker-days">
+    {weekdays.map(name => <span key={name} aria-hidden="true">{name[0]}</span>)}
+    {Array.from({ length: 42 }, (_, index) => addDays(first, index)).map(date => <button type="button" key={date} aria-label={dayTitle(date)} aria-pressed={date === value && date.slice(0, 7) === month.slice(0, 7) || undefined}
+      data-outside={date.slice(0, 7) !== month.slice(0, 7) || undefined} data-today={date === now && date.slice(0, 7) === month.slice(0, 7) || undefined} onClick={click => onPick(date, click)}>{dayNumber(date)}</button>)}
   </div>;
 }
 
-/** The events as cards. */
+/** A small month to pick a day from: a click picks it. With `onClear` a picked day can be let go again. */
+export function DayPicker({ value, start, now, onPick, onClear }: { value: string | null; start: string; now: string | null; onPick: (day: string) => void; onClear?: () => void }) {
+  const [month, setMonth] = useState(addMonths(value ?? start, 0));
+  return <div className="cal-picker">
+    <div className="cal-picker-head">
+      <b aria-live="polite">{monthTitle(month)}</b>
+      <button type="button" aria-label="Previous month" onClick={() => setMonth(addMonths(month, -1))}><ChevronLeftIcon /></button>
+      <button type="button" aria-label="Next month" onClick={() => setMonth(addMonths(month, 1))}><ChevronRightIcon /></button>
+    </div>
+    <MonthDays month={month} value={value ?? undefined} now={now} onPick={onPick} />
+    {value && onClear && <button type="button" className="cal-picker-clear" onClick={onClear}>Clear date</button>}
+  </div>;
+}
+
+/** Adds the whole calendar to the visitor's own, which then follows every change (app/events/calendar.ics). */
+export function Subscribe() {
+  return <Dropdown look="cal-subscribe" name="Subscribe" label={<><PlusIcon />Subscribe</>}>{close => {
+    // The calendar services fetch the file themselves, so they need its full address.
+    const file = `${location.host}${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/events/calendar.ics`;
+    const services = [
+      ["Google Calendar", `https://calendar.google.com/calendar/r?cid=${encodeURIComponent(`webcal://${file}`)}`],
+      ["Apple Calendar", `webcal://${file}`],
+      ["Outlook", `https://outlook.live.com/calendar/0/addfromweb?url=${encodeURIComponent(`https://${file}`)}&name=${encodeURIComponent("Students’ Gymkhana, IIT Kanpur")}`],
+    ];
+    return <>
+      <ul>{services.map(([name, href]) => <li key={name}><a href={href} {...(href.startsWith("https") && { target: "_blank", rel: "noopener noreferrer" })} onClick={close}>{name}</a></li>)}</ul>
+      <p>New events and changes show up in your calendar by themselves.</p>
+    </>;
+  }}</Dropdown>;
+}
+
+/** The events as cards, to read: they open nothing. */
 export function EventCards({ events, groupOf }: { events: CalendarEvent[]; groupOf: (event: CalendarEvent) => CalendarGroup }) {
-  return <ul className="cal-cards">{events.map(event => <li key={event.id}><a href={`#${event.id}`} className="cal-card">
+  return <ul className="cal-cards">{events.map(event => <li key={event.id} className="cal-card" style={colored(event)}>
     <span className="cal-card-mark" aria-hidden="true"><CalendarIcon /></span>
     <span className="cal-card-copy">
       <span className="cal-label">{groupOf(event).label}</span>
@@ -67,26 +79,5 @@ export function EventCards({ events, groupOf }: { events: CalendarEvent[]; group
       <span className="cal-fact"><CalendarIcon />{datesOf(event)}</span>
       <span className="cal-fact"><UsersIcon />{event.by}</span>
     </span>
-  </a></li>)}</ul>;
-}
-
-/** One event, in place of the calendar. */
-export function EventDetails({ event, group, type, onBack, onGroup, onType }: { event: CalendarEvent; group: CalendarGroup; type?: CalendarType; onBack: () => void; onGroup: () => void; onType: () => void }) {
-  const title = useRef<HTMLHeadingElement>(null);
-  useEffect(() => { title.current?.focus({ preventScroll: true }); }, [event]);
-  return <article className="cal-detail">
-    <div className="cal-detail-side">
-      <div className="cal-fact"><CalendarIcon /><div>{datesOf(event)}<button type="button" onClick={() => saveCalendar([event], event.id)}>Add to my calendar</button></div></div>
-      <div className="cal-fact"><UsersIcon /><div><Link href={event.href}>{event.by}</Link></div></div>
-      <span className="cal-detail-mark" aria-hidden="true"><InfoIcon /></span>
-    </div>
-    <div className="cal-detail-copy">
-      <span className="cal-label">{group.label}</span>
-      <h2 ref={title} tabIndex={-1}>{event.title}</h2>
-      <p>Organised by {event.by}</p>
-      <p className="cal-detail-note">{event.note ?? "The organisers have not shared more details yet."}</p>
-      <div className="cal-related"><span>Related</span><button type="button" onClick={onGroup}>{group.label}</button>{type && <button type="button" onClick={onType}>{type.label}</button>}</div>
-      <button type="button" className="cal-return" onClick={onBack}><ChevronLeftIcon />Back to the calendar</button>
-    </div>
-  </article>;
+  </li>)}</ul>;
 }

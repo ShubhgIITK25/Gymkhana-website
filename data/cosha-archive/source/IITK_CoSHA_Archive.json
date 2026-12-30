@@ -1,0 +1,666 @@
+{
+  "title": "Council of Students’ Hostel Affairs (CoSHA)",
+  "institution": "Indian Institute of Technology Kanpur",
+  "parent_body": "Students’ Gymkhana",
+  "research_date": "2026-12-29",
+  "contact_email": "cosha@iitk.ac.in",
+  "about": "CoSHA brings together representatives from the halls of residence to deliberate on hostel-related matters and articulate collective student concerns. Its meetings address accommodation and hall allocation, mess services, hostel infrastructure, maintenance and sanitation, hall finances and administrative coordination. It works with hall representatives and relevant institute bodies to discuss proposals and pursue student welfare.",
+  "about_qualification": "Editorial synthesis of circulated notices and minutes, not a verbatim constitutional mandate.",
+  "scope_areas": [
+    {
+      "title": "Hall allocation and accommodation",
+      "description": "Reviews allocation proposals and occupancy concerns and discusses student movement."
+    },
+    {
+      "title": "Mess and dining services",
+      "description": "Discusses mess operations, vendor empanelment, tenders, food services and related student concerns."
+    },
+    {
+      "title": "Infrastructure and maintenance",
+      "description": "Coordinates hostel infrastructure concerns, maintenance complaints, safety, sanitation and escalation."
+    },
+    {
+      "title": "Hall finances and administration",
+      "description": "Deliberates on hall account procedures, funding, procurement and HEC governance."
+    },
+    {
+      "title": "Student representation",
+      "description": "Brings hall representatives together to coordinate collective concerns and represent them to relevant institute authorities."
+    }
+  ],
+  "conveners": [
+    {
+      "term": "2026-27",
+      "name": "Avinav Alankar",
+      "status": "Named in May/June 2026 notices; current occupancy beyond those records not verified"
+    },
+    {
+      "term": "2025-26",
+      "name": "Divyaman Pal",
+      "status": "Confirmed from minutes"
+    },
+    {
+      "term": "2024-25",
+      "name": "Chiranshu Kataria",
+      "status": "Confirmed from notice and minutes"
+    }
+  ],
+  "meetings": [
+    {
+      "id": "2026-27-special-02",
+      "term": "2026-27",
+      "type": "Special",
+      "number": 2,
+      "title": "2nd Special Meeting",
+      "date": "2026-06-18",
+      "date_status": "scheduled in notice; occurrence not independently confirmed",
+      "notice_date": "2026-06-18",
+      "venue": "Online",
+      "mode": "Online",
+      "scheduled_time": "18:00",
+      "minutes_opening_time": null,
+      "convener": "Avinav Alankar",
+      "topic": "Hall Development Fund and establishment charges",
+      "agenda": [
+        "Discuss proposed changes in HDF / establishment charges across all halls."
+      ],
+      "summary": "Notice for a meeting to discuss changes in hostel charges and funding.",
+      "recorded_outcomes_or_next_steps": [],
+      "minutes_available": false,
+      "minutes_path": null,
+      "minutes_circulated": null,
+      "notes": "Minutes not found. Do not imply an approved increase or new rate.",
+      "notice_sources": [
+        {
+          "date": "2026-06-18 04:09",
+          "subject": "[students] Fwd: Notice - 2nd Special Meeting of CoSHA 2026-27"
+        },
+        {
+          "date": "2026-06-18 18:25",
+          "subject": "[students] Fwd: Re: Notice - 2nd Special Meeting of CoSHA 2026-27"
+        }
+      ]
+    },
+    {
+      "id": "2026-27-special-01",
+      "term": "2026-27",
+      "type": "Special",
+      "number": 1,
+      "title": "1st Special Meeting",
+      "date": "2026-05-31",
+      "date_status": "scheduled in notice; occurrence not independently confirmed",
+      "notice_date": "2026-05-30",
+      "venue": "Senate Hall, New SAC",
+      "mode": "Hybrid",
+      "scheduled_time": "17:30",
+      "minutes_opening_time": null,
+      "convener": "Avinav Alankar",
+      "topic": "Hall Allocation Policy 2026–27",
+      "agenda": [
+        "Discuss HAP 2026–27; policy to be presented during the meeting."
+      ],
+      "summary": "Notice for consideration of the Hall Allocation Policy for the 2026–27 term.",
+      "recorded_outcomes_or_next_steps": [],
+      "minutes_available": false,
+      "minutes_path": null,
+      "minutes_circulated": null,
+      "notes": "Minutes and final HAP document not found.",
+      "notice_sources": [
+        {
+          "date": "2026-05-30 21:44",
+          "subject": "[students] Fwd: Notice - 1st Special Meeting of CoSHA 2026-27"
+        },
+        {
+          "date": "2026-05-31 17:41",
+          "subject": "[students] Fwd: Re: Notice - 1st Special Meeting of CoSHA 2026-27"
+        }
+      ]
+    },
+    {
+      "id": "2025-26-special-03",
+      "term": "2025-26",
+      "type": "Special",
+      "number": 3,
+      "title": "3rd Special Meeting",
+      "date": "2026-03-03",
+      "date_status": "confirmed by minutes",
+      "notice_date": "2026-03-03",
+      "venue": "Online",
+      "mode": "Online",
+      "scheduled_time": "19:00",
+      "minutes_opening_time": "19:00",
+      "convener": "Divyaman Pal",
+      "topic": "Vendor empanelment and procurement",
+      "agenda": [
+        "Review draft EOI for mess commodity vendors (IITK/DOSA/EOI/2026/01).",
+        "Discuss draft non-GFR purchase manual (notice); minutes focus on vendor empanelment."
+      ],
+      "summary": "Members raised vendor-payment delays, monopoly risk, eligibility, transparent pricing, penalty and termination mechanisms, commodity categories, vendor replacement and HEC involvement.",
+      "recorded_outcomes_or_next_steps": [
+        "Feedback to be shared with the relevant committee for revision.",
+        "A further meeting with HECs was planned before final formalisation.",
+        "A digital portal for vendor verification and complaints was suggested."
+      ],
+      "minutes_available": true,
+      "minutes_path": "documents/2025-26_special-03_minutes.pdf",
+      "minutes_circulated": "2026-05-10",
+      "notes": "Consultation and suggestions, not an approved final procurement policy.",
+      "notice_sources": [
+        {
+          "date": "2026-03-03 10:01",
+          "subject": "[students] Notice - 3rd Special Meeting of CoSHA 2025-26"
+        },
+        {
+          "date": "2026-03-03 18:47",
+          "subject": "Re: [students] Notice - 3rd Special Meeting of CoSHA 2025-26"
+        }
+      ]
+    },
+    {
+      "id": "2025-26-regular-03",
+      "term": "2025-26",
+      "type": "Regular",
+      "number": 3,
+      "title": "3rd Regular Meeting",
+      "date": null,
+      "date_status": "conflicting sources",
+      "notice_date": "2026-02-04",
+      "venue": "MPR, New SAC (notice); Senate Hall (minutes)",
+      "mode": "In person",
+      "scheduled_time": "20:00",
+      "minutes_opening_time": "20:20",
+      "convener": "Divyaman Pal",
+      "topic": "HMC agenda preparation",
+      "agenda": [
+        "Finalise agenda for the upcoming Hall Management Committee meeting."
+      ],
+      "summary": "The minutes record discussions on procurement, payment, maintenance responsibilities, water and sanitation, electrical repairs, security, fogging, warden selection and nutrition testing.",
+      "recorded_outcomes_or_next_steps": [
+        "Minutes record plans to route minor maintenance directly to halls and major work through IWD common funding from the next financial year.",
+        "Issues to be raised at HMC include safety, sanitation, wardens and campus animal management."
+      ],
+      "minutes_available": true,
+      "minutes_path": "documents/2025-26_regular-03_minutes.pdf",
+      "minutes_circulated": "2026-03-03",
+      "notes": "Notice says 4 February 2026 at MPR, New SAC; minutes say 4 January 2026 at Senate Hall. Same meeting number and agenda, but source discrepancy must be resolved before publication. Do not infer the date.",
+      "notice_sources": [
+        {
+          "date": "2026-02-04 12:24",
+          "subject": "[students] Notice - 3rd Regular Meeting of CoSHA 2025-26"
+        }
+      ],
+      "meeting_date_in_notice": "2026-02-04",
+      "meeting_date_in_minutes": "2026-01-04"
+    },
+    {
+      "id": "2025-26-regular-02",
+      "term": "2025-26",
+      "type": "Regular",
+      "number": 2,
+      "title": "2nd Regular Meeting",
+      "date": "2025-11-03",
+      "date_status": "confirmed by minutes",
+      "notice_date": "2025-11-03",
+      "venue": "Senate Hall, New SAC",
+      "mode": "In person",
+      "scheduled_time": "19:00",
+      "minutes_opening_time": "19:20",
+      "convener": "Divyaman Pal",
+      "topic": "Hall account merger, SBRA and maintenance",
+      "agenda": [
+        "Hall account merger guidelines.",
+        "IWD functioning and Pingala complaint portal restoration.",
+        "Proposed fogging-contract additions.",
+        "Proposed warden search and selection committee.",
+        "SBRA concerns.",
+        "Model hall constitution for next HMC."
+      ],
+      "summary": "Minutes also record announcements on HEC email/mailing lists, the HEC Guide, Hall 14 HEC formation and Hall 4 UG HEC formation in progress.",
+      "recorded_outcomes_or_next_steps": [
+        "HEC webmail and resident mailing-list proposal was reported as approved by Students’ Senate and to be forwarded to DDIA.",
+        "CoSHA called for an early HMC meeting on account merger.",
+        "Members supported restoration of SBRA student representation and existing common/guest-room arrangements; concerns to be taken to DoSA.",
+        "Requested restoration of Pingala complaint portal and more responsive IWD maintenance."
+      ],
+      "minutes_available": true,
+      "minutes_path": "documents/2025-26_regular-02_minutes.pdf",
+      "minutes_circulated": "2026-02-04",
+      "notes": "Notice lists six agenda items; minutes explicitly develop only four, including announcements. Do not mark the remaining proposed items as decided.",
+      "notice_sources": [
+        {
+          "date": "2025-11-03 00:23",
+          "subject": "[students] Notice - 2nd Regular Meeting of CoSHA 2025-26"
+        }
+      ]
+    },
+    {
+      "id": "2025-26-regular-01",
+      "term": "2025-26",
+      "type": "Regular",
+      "number": 1,
+      "title": "1st Regular Meeting",
+      "date": "2025-09-07",
+      "date_status": "confirmed by minutes",
+      "notice_date": "2025-09-07",
+      "venue": "Senate Hall, New SAC",
+      "mode": "In person",
+      "scheduled_time": "18:00 (revised from 20:00)",
+      "minutes_opening_time": "18:20",
+      "convener": "Divyaman Pal",
+      "topic": "Hall accounts, maintenance and mess operations",
+      "agenda": [
+        "Hall account merger.",
+        "DoIP matters and complaints.",
+        "Mess tender updates.",
+        "Revision of purchase procedure for non-government research grants.",
+        "Minutes also record proposed mess and maintenance subcommittees."
+      ],
+      "summary": "Members discussed hall updates, infrastructure complaints, independent accounts, procurement constraints and a proposal for dedicated mess and maintenance subcommittees.",
+      "recorded_outcomes_or_next_steps": [
+        "Escalate water-pipeline repairs and missing mess manager through the responsible offices.",
+        "Seek clarity from DoSA on merger policy and preserve hall-level autonomy.",
+        "Temporary continuation of previous account system proposed pending final policy.",
+        "Consider sanitary-pad vending machines in female halls.",
+        "Subcommittee proposal to be forwarded to Students’ Senate."
+      ],
+      "minutes_available": true,
+      "minutes_path": "documents/2025-26_regular-01_minutes.pdf",
+      "minutes_circulated": "2025-09-15",
+      "notes": "Venue and revised time confirmed from notice; subcommittees were proposals, not verified operational bodies.",
+      "notice_sources": [
+        {
+          "date": "2025-09-07 12:14",
+          "subject": "[students] 1st Regular Meeting of CoSHA 2025-26"
+        }
+      ]
+    },
+    {
+      "id": "2025-26-special-02",
+      "term": "2025-26",
+      "type": "Special",
+      "number": 2,
+      "title": "2nd Special Meeting",
+      "date": "2025-07-12",
+      "date_status": "confirmed by minutes",
+      "notice_date": "2025-07-11",
+      "venue": "Senate Hall, New SAC",
+      "mode": "Hybrid (revised)",
+      "scheduled_time": "20:00",
+      "minutes_opening_time": "20:15",
+      "convener": "Divyaman Pal",
+      "topic": "Hall 14 mess model, infrastructure and campus animal safety",
+      "agenda": [
+        "Review proposed new Hall 14 mess model.",
+        "Minutes also discuss infrastructure, sanitation and campus animal management."
+      ],
+      "summary": "Hall representatives debated the proposed mess contract, staffing and service quality, alongside hostel maintenance, construction issues and campus safety.",
+      "recorded_outcomes_or_next_steps": [
+        "All hall representatives present unanimously opposed the proposed Hall 14 mess model.",
+        "Minutes report maintenance form rejection dispute resolved and MEC corpus redistributed through HDF allocations.",
+        "Convener planned a proposal incorporating the recommendations for administration consideration."
+      ],
+      "minutes_available": true,
+      "minutes_path": "documents/2025-26_special-02_minutes.pdf",
+      "minutes_circulated": "2025-07-27",
+      "notes": "PDF calls 12 July 2025 Sunday; the date is retained, without the inconsistent weekday.",
+      "notice_sources": [
+        {
+          "date": "2025-07-11 23:21",
+          "subject": "[students] Notice - 2nd Special Meeting of CoSHA 2025-26"
+        },
+        {
+          "date": "2025-07-12 20:05",
+          "subject": "[students] Notice - 2nd Special Meeting of CoSHA 2025-26"
+        }
+      ]
+    },
+    {
+      "id": "2025-26-special-01",
+      "term": "2025-26",
+      "type": "Special",
+      "number": 1,
+      "title": "1st Special Meeting",
+      "date": "2025-05-20",
+      "date_status": "confirmed by minutes",
+      "notice_date": "2025-05-19",
+      "venue": "Senate Hall, New SAC",
+      "mode": "Hybrid",
+      "scheduled_time": "21:30 (revised from 20:30)",
+      "minutes_opening_time": "21:35",
+      "convener": "Divyaman Pal",
+      "topic": "Hall Allocation Policy 2025–26",
+      "agenda": [
+        "Discuss Hall Allocation Policy 2025–26."
+      ],
+      "summary": "Batch-wise allocation proposals were discussed, including MBA, MSc, M.Tech and PhD accommodation; concerns were raised over capacity and triple occupancy.",
+      "recorded_outcomes_or_next_steps": [
+        "CoSHA agreed to re-evaluate feasibility of proposed triple occupancy and explore alternatives if needed.",
+        "Hall 10 and Hall 12 requested to report space availability for Phase 2 of in-hall cycle repair shops."
+      ],
+      "minutes_available": true,
+      "minutes_path": "documents/2025-26_special-01_minutes.pdf",
+      "minutes_circulated": "2025-06-19",
+      "notes": "Minutes describe proposals and concerns, not the final allocation schedule.",
+      "notice_sources": [
+        {
+          "date": "2025-05-19 01:04",
+          "subject": "[students] Notice - 1st Special Meeting of CoSHA 2025-26"
+        },
+        {
+          "date": "2025-05-20 13:47",
+          "subject": "[students] Fwd: Re: Notice - 1st Special Meeting of CoSHA 2025-26"
+        },
+        {
+          "date": "2025-05-20 21:29",
+          "subject": "[students] Notice - 1st Special Meeting of CoSHA 2025-26"
+        }
+      ]
+    },
+    {
+      "id": "2024-25-emergency-02",
+      "term": "2024-25",
+      "type": "Emergency",
+      "number": 2,
+      "title": "2nd Emergency Meeting",
+      "date": "2025-02-19",
+      "date_status": "confirmed by minutes",
+      "notice_date": "2025-02-19",
+      "venue": "Senate Hall, New SAC",
+      "mode": "In person",
+      "scheduled_time": "22:00",
+      "minutes_opening_time": "22:20",
+      "convener": "Chiranshu Kataria",
+      "topic": "Campus washerman services and Dhobi Ghat",
+      "agenda": [
+        "Discussion on the Dhobi issue."
+      ],
+      "summary": "Members discussed the proposed displacement of campus washerman services and adopted a collective representation position.",
+      "recorded_outcomes_or_next_steps": [
+        "Unanimously called for student–washerman consultation and a joint open house with the Director.",
+        "Requested written records, a suitable alternate workspace and resolution of accommodation concerns before demolition.",
+        "Opposed replacing existing services in the near term without student consultation."
+      ],
+      "minutes_available": true,
+      "minutes_path": "documents/2024-25_emergency-02_minutes.pdf",
+      "minutes_circulated": "2025-03-05",
+      "notes": "These are historical meeting positions and requests; no claim about current policy or administrative implementation.",
+      "notice_sources": [
+        {
+          "date": "2025-02-19 19:15",
+          "subject": "[students] Fwd: Notice - 2nd Emergency Meeting of CoSHA 2024-25"
+        }
+      ]
+    },
+    {
+      "id": "2024-25-emergency-01",
+      "term": "2024-25",
+      "type": "Emergency",
+      "number": 1,
+      "title": "1st Emergency Meeting",
+      "date": "2024-09-05",
+      "date_status": "scheduled in notice; occurrence not independently confirmed",
+      "notice_date": "2024-09-05",
+      "venue": "Senate Hall, New SAC",
+      "mode": "In person",
+      "scheduled_time": "20:00",
+      "minutes_opening_time": null,
+      "convener": "Chiranshu Kataria",
+      "topic": "Transfer of hall managers",
+      "agenda": [
+        "Discuss the transfer of Hall Managers."
+      ],
+      "summary": "Notice for an emergency discussion on hall-manager transfers.",
+      "recorded_outcomes_or_next_steps": [],
+      "minutes_available": false,
+      "minutes_path": null,
+      "minutes_circulated": null,
+      "notes": "Minutes not found. No outcome verified.",
+      "notice_sources": [
+        {
+          "date": "2024-09-05 18:27",
+          "subject": "[students] Fwd: Notice - 1st Emergency Meeting of CoSHA 2024-25"
+        }
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "id": "2025-26-regular-01-minutes",
+      "title": "1st (Regular) CoSHA Meeting 2025-26",
+      "type": "Meeting minutes",
+      "path": "documents/2025-26_regular-01_minutes.pdf",
+      "pages": 4,
+      "circulated_date": "2025-09-15",
+      "original_filename": "1st (Regular) CoSHA Meeting 2025-26.pdf",
+      "source": "IITK students mailing list via webmail",
+      "public_url": null,
+      "publication_note": "Circulated to the students mailing list; confirm permission before publishing original PDF."
+    },
+    {
+      "id": "2025-26-special-03-minutes",
+      "title": "Minutes of 3rd (Special) Meeting of CoSHA 2025-26",
+      "type": "Meeting minutes",
+      "path": "documents/2025-26_special-03_minutes.pdf",
+      "pages": 4,
+      "circulated_date": "2026-05-10",
+      "original_filename": "3rd_Special_Meeting_CoSHA.pdf",
+      "source": "IITK students mailing list via webmail",
+      "public_url": null,
+      "publication_note": "Circulated to the students mailing list; confirm permission before publishing original PDF."
+    },
+    {
+      "id": "2025-26-regular-03-minutes",
+      "title": "Minutes of 3rd (Regular) Meeting of CoSHA 2025-26",
+      "type": "Meeting minutes",
+      "path": "documents/2025-26_regular-03_minutes.pdf",
+      "pages": 2,
+      "circulated_date": "2026-03-03",
+      "original_filename": "Minutes_3rd_Regular.pdf",
+      "source": "IITK students mailing list via webmail",
+      "public_url": null,
+      "publication_note": "Circulated to the students mailing list; confirm permission before publishing original PDF."
+    },
+    {
+      "id": "2025-26-regular-02-minutes",
+      "title": "Minutes of 2nd (Regular) Meeting of CoSHA 2025-26",
+      "type": "Meeting minutes",
+      "path": "documents/2025-26_regular-02_minutes.pdf",
+      "pages": 4,
+      "circulated_date": "2026-02-04",
+      "original_filename": "2nd_Regular_CoSHA_Minutes.pdf",
+      "source": "IITK students mailing list via webmail",
+      "public_url": null,
+      "publication_note": "Circulated to the students mailing list; confirm permission before publishing original PDF."
+    },
+    {
+      "id": "2025-26-special-02-minutes",
+      "title": "Minutes of 2nd (Special) Meeting of CoSHA 2025-26",
+      "type": "Meeting minutes",
+      "path": "documents/2025-26_special-02_minutes.pdf",
+      "pages": 5,
+      "circulated_date": "2025-07-27",
+      "original_filename": "Minutes_ 2nd Special Meeting of CoSHA 2025-26 (1).pdf",
+      "source": "IITK students mailing list via webmail",
+      "public_url": null,
+      "publication_note": "Circulated to the students mailing list; confirm permission before publishing original PDF."
+    },
+    {
+      "id": "2025-26-special-01-minutes",
+      "title": "Minutes of 1st (Special) Meeting of CoSHA 2025-26",
+      "type": "Meeting minutes",
+      "path": "documents/2025-26_special-01_minutes.pdf",
+      "pages": 2,
+      "circulated_date": "2025-06-19",
+      "original_filename": "Minutes_ 1st Special Meeting of CoSHA 2025-26.pdf",
+      "source": "IITK students mailing list via webmail",
+      "public_url": null,
+      "publication_note": "Circulated to the students mailing list; confirm permission before publishing original PDF."
+    },
+    {
+      "id": "2024-25-emergency-02-minutes",
+      "title": "Minutes of the 2nd (Emergency) Meeting of the CoSHA",
+      "type": "Meeting minutes",
+      "path": "documents/2024-25_emergency-02_minutes.pdf",
+      "pages": 4,
+      "circulated_date": "2025-03-05",
+      "original_filename": "2nd Emergency Meeting of CoSHA 2024-25.pdf",
+      "source": "IITK students mailing list via webmail",
+      "public_url": null,
+      "publication_note": "Circulated to the students mailing list; confirm permission before publishing original PDF."
+    },
+    {
+      "id": "hec-guide",
+      "title": "HEC Guide",
+      "type": "Guide",
+      "description": "Guide to general guidelines, hall constitution, HEC structure, mess, finance, maintenance, sanitation and purchase procedures.",
+      "path": "documents/HEC_Guide.pdf",
+      "pages": 31,
+      "source": "Linked from page 1 of 2025-26 2nd Regular meeting minutes",
+      "public_url": "https://docs.google.com/document/d/1ZEyZ3GC4Z00y5Xou1ehYZLLJ5VI-0Gn1swPo5J2EJmk/edit",
+      "access_status": "Opened without signing in; anyone with link access confirmed on 2026-12-29",
+      "publication_note": "Source link is shareable; check current policy before presenting guidance as binding."
+    },
+    {
+      "id": "hec-webmail-proposal",
+      "title": "Dedicated Hall HEC Webmail IDs and Static Mailing Lists",
+      "type": "Proposal",
+      "description": "Proposal for role-based HEC mailboxes and static resident lists. Senate approval was reported in the 2nd Regular meeting minutes; implementation is not verified.",
+      "path": "documents/HEC_Webmail_ID_Proposal.pdf",
+      "pages": 3,
+      "source": "Linked from page 1 of 2025-26 2nd Regular meeting minutes",
+      "public_url": "https://docs.google.com/document/d/17lDLLg8ijG2e7rRnxpa4kz-yrV1b5Hoi/edit",
+      "access_status": "Opened without signing in; anyone with link access confirmed on 2026-12-29",
+      "publication_note": "Source link is shareable; check current policy before presenting guidance as binding."
+    }
+  ],
+  "resource_links": [
+    {
+      "title": "CoSHA official role email",
+      "url": "mailto:cosha@iitk.ac.in",
+      "category": "Contact",
+      "access_status": "Confirmed in official notices"
+    },
+    {
+      "title": "HEC Guide",
+      "url": "https://docs.google.com/document/d/1ZEyZ3GC4Z00y5Xou1ehYZLLJ5VI-0Gn1swPo5J2EJmk/edit",
+      "category": "Governance and operations",
+      "access_status": "Verified accessible without sign-in"
+    },
+    {
+      "title": "HEC dedicated webmail and resident mailing lists proposal",
+      "url": "https://docs.google.com/document/d/17lDLLg8ijG2e7rRnxpa4kz-yrV1b5Hoi/edit",
+      "category": "Communication and governance",
+      "access_status": "Verified accessible without sign-in"
+    },
+    {
+      "title": "The Minimum Wages (Central) Rules, 1950",
+      "url": "https://labour.gov.in/sites/default/files/TheMinimumWages_Central_Rules1950_0.pdf",
+      "category": "Mess worker references",
+      "access_status": "Extracted from HEC Guide; not independently verified for availability or currency"
+    },
+    {
+      "title": "General Financial Rules (GFR 2017)",
+      "url": "https://www.iitk.ac.in/centralstores/data/GFR-2017-06-10-23.pdf",
+      "category": "Purchase manual",
+      "access_status": "Extracted from HEC Guide; not independently verified for availability or currency"
+    },
+    {
+      "title": "P01-A purchase form",
+      "url": "https://www.iitk.ac.in/centralstores/data/P01A.pdf",
+      "category": "Purchase forms",
+      "access_status": "Extracted from HEC Guide; not independently verified for availability or currency"
+    },
+    {
+      "title": "P01-B purchase form",
+      "url": "https://www.iitk.ac.in/centralstores/data/P01B.pdf",
+      "category": "Purchase forms",
+      "access_status": "Extracted from HEC Guide; not independently verified for availability or currency"
+    },
+    {
+      "title": "Delegation of Financial Powers Rules (DFPRs)",
+      "url": "https://www.iitk.ac.in/centralstores/data/DFPRs-2022-11-10-23.pdf",
+      "category": "Purchase manual",
+      "access_status": "Extracted from HEC Guide; not independently verified for availability or currency"
+    },
+    {
+      "title": "P05-A form",
+      "url": "https://www.iitk.ac.in/centralstores/data/P05A.pdf",
+      "category": "Purchase forms",
+      "access_status": "Extracted from HEC Guide; not independently verified for availability or currency"
+    },
+    {
+      "title": "P05-B form",
+      "url": "https://www.iitk.ac.in/centralstores/data/P05B.pdf",
+      "category": "Purchase forms",
+      "access_status": "Extracted from HEC Guide; not independently verified for availability or currency"
+    },
+    {
+      "title": "P02 local purchase committee form",
+      "url": "https://www.iitk.ac.in/centralstores/data/P-%2002-25-07-19.pdf",
+      "category": "Purchase forms",
+      "access_status": "Extracted from HEC Guide; not independently verified for availability or currency"
+    },
+    {
+      "title": "Technical evaluation form",
+      "url": "https://www.iitk.ac.in/centralstores/data/TechEva.pdf",
+      "category": "Purchase forms",
+      "access_status": "Extracted from HEC Guide; not independently verified for availability or currency"
+    },
+    {
+      "title": "Financial evaluation form",
+      "url": "https://www.iitk.ac.in/centralstores/data/Fin_Eva.pdf",
+      "category": "Purchase forms",
+      "access_status": "Extracted from HEC Guide; not independently verified for availability or currency"
+    },
+    {
+      "title": "Non-GeM indent (P03-A)",
+      "url": "https://www.iitk.ac.in/centralstores/data/P-03A-Non-Gem.pdf",
+      "category": "Purchase forms",
+      "access_status": "Extracted from HEC Guide; not independently verified for availability or currency"
+    },
+    {
+      "title": "GeM indent (P03-B)",
+      "url": "https://www.iitk.ac.in/centralstores/data/P-03B-GeM.pdf",
+      "category": "Purchase forms",
+      "access_status": "Extracted from HEC Guide; not independently verified for availability or currency"
+    },
+    {
+      "title": "Non-GFR Director’s Office Order",
+      "url": "https://web.iitk.ac.in/july14iitkn/data/directorateoff_orders/DIR-IITK-2018-OO-117-on-26-12-18.pdf",
+      "category": "Purchase manual",
+      "access_status": "Extracted from HEC Guide; not independently verified for availability or currency"
+    },
+    {
+      "title": "P01-C purchase form",
+      "url": "https://www.iitk.ac.in/centralstores/data/P01C.pdf",
+      "category": "Purchase forms",
+      "access_status": "Extracted from HEC Guide; not independently verified for availability or currency"
+    },
+    {
+      "title": "P01-D purchase form",
+      "url": "https://www.iitk.ac.in/centralstores/data/P01D.pdf",
+      "category": "Purchase forms",
+      "access_status": "Extracted from HEC Guide; not independently verified for availability or currency"
+    },
+    {
+      "title": "IITK e-procurement",
+      "url": "https://www.iitk.ac.in/centralstores/e-procurement",
+      "category": "Purchase manual",
+      "access_status": "Extracted from HEC Guide; not independently verified for availability or currency"
+    },
+    {
+      "title": "Asset form P04",
+      "url": "https://www.iitk.ac.in/centralstores/data/P-04-Asset-Form.pdf",
+      "category": "Purchase forms",
+      "access_status": "Extracted from HEC Guide; not independently verified for availability or currency"
+    }
+  ],
+  "limitations": [
+    "Inbox search for CoSHA yielded 23 messages; this is not necessarily the complete historic record.",
+    "The 2025–26 3rd Regular meeting date and venue are inconsistent across the notice and minutes.",
+    "No minutes were located for the 2026–27 first and second Special meetings or the 2024–25 first Emergency meeting.",
+    "Full CoSHA constitutional composition, named chairperson and current hall representatives were not verified.",
+    "Original mailing-list PDFs require a publication suitability/permission check; role contact published, personal email/phone and expired video links omitted.",
+    "No final Hall Allocation Policy document or final decision on 2026–27 charges was located."
+  ]
+}

@@ -65,9 +65,13 @@ function SeatList({ seats }: { seats: Seat[] }) {
   return <ul>{seats.map(({ seat, note }) => <li key={seat}>{seat}{note && <em> ({note})</em>}</li>)}</ul>;
 }
 
+/** A post with no holder yet, shown in a lighter tone. */
+const vacant = "To be updated";
+const toneOf = (name: string) => name === vacant ? "committee-vacant" : undefined;
+
 function CommitteePanel({ committee }: { committee: Committee }) {
   const held = committee.seats.filter(seat => seat.officer)
-    .map(seat => ({ role: seat.role ?? "", note: seat.note, name: officerById(seat.officer!)?.name || "To be updated" }));
+    .map(seat => ({ role: seat.role ?? "", note: seat.note, name: officerById(seat.officer!)?.name || vacant }));
   const leads = held.filter(seat => isLead(seat.role)).sort((a, b) => Number(isConvener(b.role)) - Number(isConvener(a.role)));
   const others = held.filter(seat => !isLead(seat.role));
   const composition = committee.seats.filter(seat => seat.seat);
@@ -78,26 +82,28 @@ function CommitteePanel({ committee }: { committee: Committee }) {
         <b>{committee.name}</b>
       </span>
       <span className="committee-about">{committee.about}</span>
-      {leads[0] && <span className="committee-lead"><small>{leads[0].role}</small><span>{leads[0].name}</span></span>}
+      {leads[0] && <span className="committee-lead"><small>{leads[0].role}</small><span className={toneOf(leads[0].name)}>{leads[0].name}</span></span>}
     </summary>
-    <div className="committee-body">
+    <div className="committee-drawer"><div className="committee-body">
       <div>
         <h3 className="committee-kicker">Primary Leadership</h3>
         <dl>
-          {leads.map(lead => <div key={lead.role}><dt>{lead.role}</dt><dd>{lead.name}{lead.note && <small>{lead.note}</small>}</dd></div>)}
+          {leads.map(lead => <div key={lead.role}><dt>{lead.role}</dt><dd className={toneOf(lead.name)}>{lead.name}{lead.note && <small>{lead.note}</small>}</dd></div>)}
           {others.length > 0 && <ExOfficioMembers roles={others.map(seat => seat.role)} />}
         </dl>
       </div>
       <div>
-        <h3 className="committee-kicker">Composition</h3>
-        <SeatList seats={composition} />
-        {committee.invitees && <>
+        <div className="committee-block">
+          <h3 className="committee-kicker">Composition</h3>
+          <SeatList seats={composition} />
+        </div>
+        {committee.invitees && <div className="committee-block">
           <h3 className="committee-kicker">{committee.invitees.label}</h3>
           <SeatList seats={committee.invitees.seats} />
-        </>}
+        </div>}
         {committee.note && <p className="committee-also">{committee.note}</p>}
       </div>
-    </div>
+    </div></div>
   </details>;
 }
 

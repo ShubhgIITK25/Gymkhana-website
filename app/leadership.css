@@ -32,9 +32,6 @@
 .ld .senate-social { padding-top: .625rem; justify-content: center; gap: clamp(.125rem, .4vw, .5rem); max-width: 100%; }
 .ld .senate-social > * { flex: 0 1 1.75rem; min-width: 0; }
 .ld .senate-social svg { max-width: 100%; }
-/* One colour for every icon; a profile that is not known yet is a lighter tint of it */
-.ld .senate-profile .senate-social > * { color: var(--navy); }
-.ld .senate-profile .senate-social > span { opacity: .4; }
 /* Upright 4:5 photos, the shape they are saved in. Without one, the figure stands at the foot of the frame */
 .ld .ld-row .avatar[data-shape="square"] { aspect-ratio: 4 / 5; }
 .ld .avatar[data-placeholder] svg { position: absolute; inset: auto 0 0; inline-size: 100%; block-size: auto; aspect-ratio: 1; }
@@ -43,12 +40,11 @@
 
 
 /* The President and the Chairperson: the same card, a little wider, the pair centred */
-.ld-apex { display: grid; grid-template-columns: repeat(2, minmax(0, 21.5rem)); justify-content: center; gap: 1rem; margin-top: 1rem; }
+.ld-apex { display: grid; grid-template-columns: repeat(2, minmax(0, 21.5rem)); justify-content: center; gap: 1rem; margin-top: 1.75rem; }
 .ld #president-title { text-align: center; }
 .ld .ld-apex .avatar[data-shape="square"] { aspect-ratio: 10 / 11; }
 /* Room for a two-line post, as in the council rows, so the icons sit at the same distance */
 .ld .ld-apex .senate-profile p { min-height: 2.9em; }
-.ld .ld-apex .senate-profile .copy-email__note { min-height: 0; }
 
 .ld-council { margin-top: .75rem; }
 .ld-council + .ld-council { margin-top: 1.75rem; padding-top: 1.5rem; border-top: 1px solid #d3d7dd; }
@@ -76,6 +72,13 @@
 .ld-field :is(select, input) { width: 100%; height: 3.25rem; padding: 0 1rem; border: 1px solid #a9b39f; border-radius: 0; background-color: #f9f9f1; color: #303434; font: 400 1rem/1.5 var(--font-family-primary); }
 .ld-field :is(select, input):focus-visible { outline: 2px solid var(--color-primary-usfgreen); outline-offset: 2px; }
 .ld-field select { appearance: none; padding-right: 2.75rem; background: #f9f9f1 url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="%23005432" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>') right .9rem center / 1.15rem no-repeat; }
+/* The archive's own fields: a darker border when in use, and an arrow that turns over while the list is open */
+.ld-tools .ld-field :is(select, input):focus-visible { border-color: #466069; outline: none; }
+.ld-select { position: relative; display: block; }
+.ld-field .ld-select select { background-image: none; cursor: pointer; }
+.ld-select svg { position: absolute; top: 50%; right: .9rem; width: 1.15rem; height: 1.15rem; margin-top: -.575rem; fill: none; stroke: #005432; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; pointer-events: none; }
+.ld-select select:open + svg { transform: rotate(180deg); }
+@media (prefers-reduced-motion: no-preference) { .ld-select svg { transition: transform .2s ease; } }
 .ld-field--search span { position: relative; display: block; }
 .ld-field--search svg { position: absolute; top: 50%; left: 1rem; width: 1.25rem; height: 1.25rem; translate: 0 -50%; fill: none; stroke: #466069; stroke-width: 1.8; stroke-linecap: round; pointer-events: none; }
 .ld-field--search input { padding-left: 2.9rem; }

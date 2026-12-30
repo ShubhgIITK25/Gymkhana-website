@@ -78,7 +78,7 @@ function useCardOrder(groups: { group: Batch; members: Senator[] }[]) {
 
 export function SenatorList({ batches, senators }: { batches: readonly Batch[]; senators: readonly Senator[] }) {
   const dialog = useRef<HTMLDialogElement>(null);
-  const [profile, setProfile] = useState<{ senator: Senator; role: string } | null>(null);
+  const [profile, setProfile] = useState<{ senator: Senator } | null>(null);
   useEffect(() => {
     if (profile) dialog.current?.showModal();
   }, [profile]);
@@ -121,7 +121,7 @@ export function SenatorList({ batches, senators }: { batches: readonly Batch[]; 
             <span className="senator-count">{members.length} {members.length === 1 ? "Member" : "Members"}</span>
           </header>
           <ul>{members.map(senator => <li key={senator.id}>
-            <button type="button" aria-haspopup="dialog" onClick={() => setProfile({ senator, role: group.full })}>
+            <button type="button" aria-haspopup="dialog" onClick={() => setProfile({ senator })}>
               {senator.name}
             </button>
           </li>)}</ul>
@@ -135,10 +135,7 @@ export function SenatorList({ batches, senators }: { batches: readonly Batch[]; 
         {profile && <>
           <header>
             <span className="senator-initials" aria-hidden="true">{initials(profile.senator.name)}</span>
-            <div>
-              <h3 id="senator-name">{profile.senator.name}</h3>
-              <p>{profile.role}</p>
-            </div>
+            <h3 id="senator-name">{profile.senator.name}</h3>
           </header>
           <SenatorContacts email={profile.senator.email} phone={profile.senator.phone} />
         </>}

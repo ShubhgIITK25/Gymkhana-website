@@ -34,12 +34,6 @@ nav.campus-tabs::-webkit-scrollbar { display: none; }
 .campus-note small { color: var(--c-muted); }
 
 /* ───────── Spotlight (events) ───────── */
-.campus-spotlight { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); margin-bottom: 72px; overflow: hidden; border: 1px solid var(--c-line); border-radius: 22px; background: var(--c-surface); box-shadow: var(--c-shadow); }
-.campus-spotlight-media { position: relative; min-height: 340px; }
-.campus-spotlight-copy { display: flex; flex-direction: column; justify-content: center; padding: clamp(28px, 4vw, 56px); }
-.campus-spotlight-copy h2 { margin-top: 18px; }
-.campus-spotlight-copy > p { margin-top: 18px; max-width: 52ch; color: var(--c-muted); }
-.campus-spotlight-copy .campus-card-meta { margin: 0; }
 
 /* ───────── Search & filters ───────── */
 .campus-toolbar { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 16px; margin-bottom: 18px; }
@@ -78,7 +72,6 @@ nav.campus-tabs::-webkit-scrollbar { display: none; }
 .campus-meta svg { margin-top: 2px; color: var(--c-accent); }
 .campus-meta span { display: flex; flex-wrap: wrap; gap: 2px 8px; color: var(--c-muted); }
 .campus-meta b { min-width: 3.4em; color: var(--c-text); }
-.campus-meta-inline { border: 0; padding-top: 6px; }
 .campus-action { display: inline-flex; align-items: center; align-self: flex-start; gap: 8px; margin-top: 22px; color: var(--c-accent); }
 .campus-action svg { transition: transform .2s; }
 .campus-action:hover svg { transform: translate(3px, -2px); }
@@ -233,9 +226,9 @@ nav.campus-tabs::-webkit-scrollbar { display: none; }
   .campus-tabs-wrap { position: static; }
   .campus-guide-layout { grid-template-columns: 1fr; gap: 28px; }
   .campus-guide-intro { position: static; }
-  .campus-spotlight, .campus-feature { grid-template-columns: 1fr; }
+  .campus-feature { grid-template-columns: 1fr; }
   .campus-feature[data-flip] .campus-card-image { order: 0; }
-  .campus-feature .campus-card-image, .campus-spotlight-media { min-height: 280px; }
+  .campus-feature .campus-card-image { min-height: 280px; }
 }
 @media (max-width: 760px) {
   .campus-body { padding-top: 38px; }

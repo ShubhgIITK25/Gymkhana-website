@@ -1,5 +1,4 @@
 import { Avatar } from "@/components/avatar";
-import { CopyEmail } from "@/components/copy-email";
 import { GitHubIcon, InstagramIcon, LinkedInIcon, MailIcon } from "@/components/icons";
 import type { Holder } from "@/lib/holders";
 
@@ -12,6 +11,7 @@ export function OfficerProfile({ officer, post = officer.post, heading: Heading 
     { label: "LinkedIn", href: officer.linkedin, Icon: LinkedInIcon },
     { label: "Instagram", href: officer.instagram, Icon: InstagramIcon },
     { label: "GitHub", href: officer.github, Icon: GitHubIcon },
+    { label: "Email", href: officer.email && `mailto:${officer.email}`, Icon: MailIcon },
   ];
   return <article className="senate-profile">
     <Avatar id={officer.id ?? officer.post} name={name} image={officer.image} sizes="300px" />
@@ -22,9 +22,6 @@ export function OfficerProfile({ officer, post = officer.post, heading: Heading 
         {profiles.map(({ label, href, Icon }) => href
           ? <a key={label} href={href} aria-label={`${label} for ${name}`} title={label}><Icon /></a>
           : <span key={label} role="img" aria-label={`${label} unavailable`} title={`${label} unavailable`}><Icon /></span>)}
-        {officer.email
-          ? <CopyEmail email={officer.email} name={name} />
-          : <span role="img" aria-label="Email unavailable" title="Email unavailable"><MailIcon /></span>}
       </div>
     </div>
   </article>;

@@ -19,7 +19,7 @@
 .campus-filters button small { border-radius: .25rem; }
 .campus-toolbar input, .campus-toolbar select { border-radius: .4rem; }
 .campus-status { border-radius: .25rem; }
-.campus-spotlight, .campus-card, .campus-event, .campus-feature, .campus-note { border-radius: var(--radius); }
+.campus-card, .campus-event, .campus-feature, .campus-note { border-radius: var(--radius); }
 
 @media (max-width: 900px) {
   .campus-tabs-wrap { position: static; }

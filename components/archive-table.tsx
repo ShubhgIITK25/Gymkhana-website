@@ -19,7 +19,8 @@ export function ArchiveTable({ years }: { years: readonly ArchiveYear[] }) {
   return <div className="ld-archive">
     <div className="ld-tools">
       <div className="ld-field"><label htmlFor="archive-year">Tenure year</label>
-        <select id="archive-year" value={year} onChange={event => { setYear(event.target.value); setQuery(""); }}>{years.map(item => <option key={item.year} value={item.year}>{item.year}</option>)}</select></div>
+        <span className="ld-select"><select id="archive-year" value={year} onChange={event => { setYear(event.target.value); setQuery(""); }}>{years.map(item => <option key={item.year} value={item.year}>{item.year}</option>)}</select>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></span></div>
       <div className="ld-field ld-field--search"><label htmlFor="archive-search">Search</label>
         <span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" /><path d="m16 16 4.5 4.5" /></svg>
           <input id="archive-search" type="search" value={query} onChange={event => setQuery(event.target.value)} placeholder="Name or post" autoComplete="off" /></span></div>

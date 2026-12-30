@@ -23,20 +23,21 @@
 /* Intro: a few photographs of real halls, dropped on the page like prints */
 .cosha .senate-overview { gap: 2.5rem clamp(2rem, 5vw, 4.5rem); }
 .cosha h1 { display: grid; gap: .1em; text-transform: none; }
-.cosha h1 span { font-size: .52em; }
-.cosha .senate-prose { max-width: 38rem; text-wrap: pretty; }
-.cosha-photos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); width: 100%; max-width: 35rem; margin-inline: auto; padding-bottom: 1rem; }
-.cosha #about .overview-photo { top: 0; width: 100%; height: auto; aspect-ratio: auto; padding: 10px 10px 16px; }
-.cosha #about .overview-photo:first-child { --polaroid-tilt: 2deg; grid-column: 1 / -1; width: 88%; justify-self: end; padding: 12px 12px 22px; }
-.cosha #about .overview-photo:nth-child(2) { --polaroid-tilt: -5deg; z-index: 1; margin-top: -1.25rem; }
-.cosha #about .overview-photo:nth-child(3) { --polaroid-tilt: 4deg; width: 92%; justify-self: end; margin-top: .25rem; }
-.cosha .overview-photo .polaroid-picture { position: relative; aspect-ratio: 3 / 2; }
-.cosha .overview-photo:first-child .polaroid-picture { aspect-ratio: 16 / 9; }
+.cosha h1 span { font-size: .52em; text-transform: uppercase; }
+.cosha .senate-prose { max-width: 38rem; font-size: 1.125rem; text-wrap: pretty; }
+/* Two prints side by side, leaning apart, and a third below them. Everything is a share of the width, so the pile keeps its shape at any size. */
+.cosha-photos { position: relative; justify-self: center; width: min(100% + 16px, 37rem); aspect-ratio: 486 / 575; }
+.cosha #about .overview-photo { position: absolute; width: 45%; max-width: none; height: auto; aspect-ratio: auto; margin: 0; padding: 1.7% 1.7% 8%; }
+.cosha #about .overview-photo:nth-child(1) { --polaroid-tilt: -18deg; z-index: 3; inset: 4.9% auto auto 6%; }
+.cosha #about .overview-photo:nth-child(2) { --polaroid-tilt: 15deg; z-index: 2; inset: 15.5% auto auto 50.5%; }
+.cosha #about .overview-photo:nth-child(3) { --polaroid-tilt: -3deg; z-index: 1; inset: 55.8% auto auto 24%; }
+.cosha .overview-photo .polaroid-picture { position: relative; aspect-ratio: 416 / 412; }
 .cosha .polaroid-picture img { object-fit: cover; }
-.cosha figcaption { padding-top: 12px; color: #4a4438; font: 400 1.25rem/1.2 var(--display); text-align: center; }
 @media (min-width: 1024px) {
   .cosha .senate-overview { grid-template-columns: minmax(0, 36rem) minmax(0, 1fr); }
-  .cosha .senate-overview .overview-photo { translate: 0; scale: 1; }
+  .cosha .senate-overview .overview-photo { translate: 0; scale: 1; transform-origin: center; }
+  /* The photos hang 75px out into the margin, or as far as the screen has room */
+  .cosha-photos { width: min(100% + 40px, 37rem); translate: clamp(0px, (100vw - 75rem) / 2 - 93px, 75px); }
 }
 
 /* The board: one enamelled plate for each hall, like the number on its gate */
@@ -204,8 +205,7 @@
 .paper-list a { display: grid; grid-template-columns: 1.5rem minmax(0, 1fr); align-items: center; gap: .15rem 1rem; padding: 1.1rem .25rem; border-bottom: 1px solid var(--line); }
 .cosha .paper-list a:hover { background: var(--sand-tint); text-decoration: none; }
 .paper-list b { font-size: 1.125rem; font-weight: 600; }
-.paper-list :is(span, em) { grid-column: 2; }
-.paper-list span { color: var(--muted); }
+.paper-list em { grid-column: 2; }
 .paper-list em { color: var(--green); font-style: normal; font-weight: 600; white-space: nowrap; }
 .paper-list em svg { display: inline; width: .8em; height: .8em; margin-left: .15em; }
 .paper-list a:hover em { text-decoration: underline; text-underline-offset: .2em; }
@@ -225,8 +225,8 @@
   .cosha .council-table li:first-child { padding-left: 0; }
   .cosha .council-table li + li { border-left: 1px solid rgb(255 255 255 / 22%); }
   #meetings dl > div { grid-template-columns: minmax(0, 4fr) minmax(0, 6fr); align-items: baseline; }
-  .paper-list a { grid-template-columns: 1.5rem minmax(0, 5fr) minmax(0, 6fr) auto; padding-inline: .75rem; }
-  .paper-list :is(span, em) { grid-column: auto; }
+  .paper-list a { grid-template-columns: 1.5rem minmax(0, 1fr) auto; padding-inline: .75rem; }
+  .paper-list em { grid-column: auto; }
 }
 @media (min-width: 800px) { .cosha .president-roll { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
 @media (min-width: 900px) {

@@ -30,8 +30,7 @@ export function CoshaPage() {
             {cosha.introduction.map(text => <p key={text}><Bold>{text}</Bold></p>)}
           </div>
           <div className="cosha-photos">{cosha.photos.map((photo, index) => <figure className="overview-photo animate animate--slide-in" key={photo.src}>
-            <div className="polaroid-picture"><Image src={photo.src} alt={photo.alt} fill sizes={index ? "(min-width: 1024px) 18vw, 45vw" : "(min-width: 1024px) 36vw, 90vw"} style={{ objectPosition: photo.focus }} priority={index === 0} /></div>
-            <figcaption>{photo.caption}</figcaption>
+            <div className="polaroid-picture"><Image src={photo.src} alt={photo.alt} fill sizes="(min-width: 1024px) 400px, 75vw" style={{ objectPosition: photo.focus }} priority={index === 0} /></div>
           </figure>)}</div>
         </div>
         <SlideInScripts />
@@ -98,9 +97,8 @@ export function CoshaPage() {
       <section className="senate-band" id="papers">
         <h2>Documents</h2>
         <ul className="paper-list">{coshaDocuments.map(item => <li key={item.href}><a href={item.href} target="_blank" rel="noopener">
-          <PdfIcon /><b>{item.label}</b><span>{item.text}</span><em>Open PDF <ExternalArrow /></em>
+          <PdfIcon /><b>{item.label}</b><em>Open PDF <ExternalArrow /></em>
         </a></li>)}</ul>
-        <p className="cosha-source">CoSHA’s minutes are not on this site yet. Every document of the Gymkhana is on the <Link href="/senate#documents">Senate page</Link>.</p>
       </section>
     </div>
   </BodiesShell>;

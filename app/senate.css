@@ -110,8 +110,9 @@
   border: 1px solid var(--line);
   font: 500 11px/1.5 var(--mono);
 }
-#leaders, #sessions { background: var(--ivory); }
-#leaders { padding-top: 2rem; text-align: center; }
+#leaders { background: var(--ivory); }
+#sessions { background: white; }
+#leaders { padding-top: 2.75rem; text-align: center; }
 .senate-officers, .senate-groups, .senate-handbooks, .senate-docs { display: grid; gap: 1rem; }
 .senate-officers {
   max-width: 65rem;
@@ -131,6 +132,8 @@
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
   .senate-profile { transition: transform .25s ease, box-shadow .25s ease; }
   .senate-profile:hover { transform: translateY(-4px); }
+  .senate-profile .avatar > * { transition: transform .35s ease; }
+  .senate-profile:hover .avatar > * { transform: scale(1.06); }
 }
 .senate-profile .avatar[data-shape="square"] { aspect-ratio: 235 / 180; }
 .senate-profile .avatar[data-placeholder] { background: #eef0f3; color: #87929d; }
@@ -146,17 +149,11 @@
 .senate-social { display: flex; align-items: center; gap: .5rem; margin-top: auto; padding-top: 1rem; }
 .senate-social > * { display: grid; place-items: center; width: 1.75rem; height: 1.75rem; }
 .senate-social svg { width: 1.75rem; height: 1.75rem; }
-.senate-social > :first-child { color: #0a66c2; }
-.senate-social > :nth-child(2) { color: #c13584; }
-.senate-social > :nth-child(3) { color: #182433; }
+/* One colour for every icon; a profile that is not known yet is a lighter tint of it */
+.senate-social > * { color: #14213d; }
 .senate-social > :nth-child(3) svg { width: 1.25rem; height: 1.25rem; }
 .senate-social > :last-child svg { width: 1.625rem; height: 1.625rem; }
-.senate-social span { opacity: .55; }
-/* The email icon copies the address; the note shows above it */
-.copy-email { position: relative; }
-.copy-email button { display: grid; place-items: center; width: 100%; height: 100%; padding: 0; border: 0; background: none; color: inherit; cursor: pointer; }
-.senate-profile .senate-social .copy-email__note { position: absolute; right: -.25rem; bottom: calc(100% + .375rem); margin: 0; padding: .3rem .6rem; border-radius: 4px; background: #14213d; color: #fff; font: 600 .8125rem/1.3 var(--font-family-primary); white-space: nowrap; pointer-events: none; }
-.senate-profile .senate-social .copy-email__note:empty { padding: 0; }
+.senate-social > span { opacity: .4; }
 #senators {
   --forest: #243b5a;
   --line: #e2e8f0;
@@ -328,7 +325,7 @@
   width: min(26rem, 100% - 2rem);
   padding: 0;
   border: 1px solid #e2e8f0;
-  border-radius: 1.25rem;
+  border-radius: .625rem;
   box-shadow: 0 20px 25px -5px rgb(15 23 42 / 10%), 0 8px 10px -6px rgb(15 23 42 / 5%);
 }
 .senator-profile::backdrop { background: rgb(15 23 42 / 40%); backdrop-filter: blur(4px); }
@@ -341,7 +338,6 @@
   border-bottom: 1px solid #edf2f7;
 }
 .senator-profile h3 { font-size: 1.125rem; font-weight: 600; line-height: 1.35; }
-.senator-profile p { margin-top: .25rem; font-size: .8125rem; font-weight: 400; color: #64748b; }
 .senator-profile button:focus-visible { outline-color: #2563eb; }
 .senator-close {
   position: absolute;
@@ -372,7 +368,6 @@
   overflow-wrap: anywhere;
 }
 .senator-contacts svg { width: 1.25rem; height: 1.25rem; color: #475569; }
-.senator-contacts a:hover { color: var(--senator-accent); }
 @media (prefers-reduced-motion: no-preference) {
   .senate-group button:hover { transform: translateY(-2px); }
   .senator-profile[open] { animation: senator-appear .2s ease; }
@@ -392,6 +387,23 @@
 .senate-bands summary::-webkit-details-marker { display: none; }
 .senate-bands summary::after { float: right; content: "▾"; color: var(--forest); }
 .senate-bands details[open] > summary::after { rotate: 180deg; }
+/* Office Bearers and Elected Senators: the home page's fonts, with headings as large as in the sections below */
+:is(#leaders, #senators) h2 { margin-bottom: 24px; font: 600 clamp(2.4rem, 4.1vw, 3.25rem)/1.2 var(--display); letter-spacing: normal; }
+#leaders h2 { margin-bottom: 36px; }
+#leaders .senate-profile h3 { font: 600 1.125rem/1.35 var(--sans); }
+#leaders .senate-profile-body > p { font: 400 .9375rem/1.45 var(--sans); }
+.senate-groups, .senator-profile { font-family: var(--sans); font-weight: 400; }
+.senate-group h3 { font: 600 1.375rem/1.25 var(--display); letter-spacing: normal; }
+.senate-group p { font-size: .875rem; }
+.senate-group .senator-count { font-size: .8125rem; font-weight: 600; }
+.senate-group button { font-size: .9375rem; font-weight: 400; }
+.senator-filters { font-size: .9375rem; }
+.senator-profile h3 { font: 600 1.75rem/1.25 var(--display); letter-spacing: normal; }
+.senator-initials { color: #4b5563; font: 600 1.5rem/1 var(--display); }
+#senators :is(.senator-filters, .senate-group) { border-radius: .625rem; }
+#senators :is(.senator-trigger, .senator-clear, .senator-menu, .senate-group button, .senator-contacts > div) { border-radius: .5rem; }
+#senators .senator-menu button { border-radius: .375rem; }
+
 /* Councils, committees and nominees: a single-column ledger, in the home page’s fonts:
    Barlow Condensed 600 for the heading and labels, Open Sans 400 and 600 for the rest. */
 #committees {
@@ -401,13 +413,13 @@
   --muted: #6b7280;
   --line: #e5e7eb;
   --panel: #fafaf8;
-  /* Wider than the other sections, to give the larger text room. */
-  --inset: max(1.25rem, calc((100% - 82.25rem) / 2));
-  --columns: minmax(220px, .98fr) minmax(240px, 2.17fr) minmax(136px, .45fr) 20px;
+  --columns: minmax(0, .93fr) minmax(0, 2fr) 144px 36px;
+  --edge: 24px;
+  --gap: 24px;
   position: relative;
   isolation: isolate;
   padding-block: 48px;
-  background: white;
+  background: var(--ivory);
   color: var(--ink);
   font: 400 16px/1.5 var(--sans);
 }
@@ -417,9 +429,9 @@
   position: absolute;
   inset: 0;
   z-index: -1;
-  /* "screen" keeps the white and turns the grey lines turquoise. */
-  background: #0fb5ae url("../public/content/images/maze-lines.avif") top center / 996.5px 1280px;
-  background-blend-mode: screen;
+  background: url("../public/content/images/maze-lines.avif") top center / 996.5px 1280px;
+  /* The white of the picture takes the section's cream; the lines keep their own colour. */
+  mix-blend-mode: darken;
   opacity: .8;
   pointer-events: none;
 }
@@ -437,62 +449,103 @@
   border: 0;
   background: none;
   color: var(--muted);
-  font: 600 16.5px/normal var(--sans);
+  font: 600 15.25px/normal var(--sans);
   white-space: nowrap;
   cursor: pointer;
 }
 .committee-tabs button:is(:hover, [aria-pressed="true"]) { color: var(--ink); }
 #committees :is(button, summary, a):focus-visible { outline: 2px solid var(--green); outline-offset: -2px; }
-#committees .committee-kicker { margin: 0; color: var(--muted); font: 600 18.5px/1.5 var(--display); letter-spacing: .05em; text-transform: uppercase; }
-.committee-list { border-top: 1px solid var(--line); background: white; }
-#senate-committee { --columns: minmax(220px, .83fr) minmax(240px, 2.3fr) minmax(140px, .47fr) 20px; }
-.committee-row { border-bottom: 1px solid var(--line); }
+#committees .committee-kicker { margin: 0; color: var(--muted); font: 600 17px/1.5 var(--display); letter-spacing: .05em; text-transform: uppercase; }
+/* Each council is a card of its own. The open one has a green edge and a tinted header above a plain white panel. */
+.committee-list { display: grid; gap: 10px; }
+.committee-row { position: relative; border: 1px solid #dce3dc; border-radius: 4px; background: white; overflow: hidden; }
+.committee-row[open] { border-color: #b9ccbe; }
+.committee-row::before { content: ""; position: absolute; z-index: 1; inset: 0 auto 0 0; width: 3px; background: var(--green); scale: 1 0; transform-origin: top; }
+.committee-row[open]::before { scale: 1; }
 #committees summary {
   display: grid;
   grid-template-columns: var(--columns);
   align-items: center;
-  gap: 16px;
-  padding: 23px 8px;
-  font: 400 15.4px/normal var(--sans);
+  gap: var(--gap);
+  min-height: 6.25rem;
+  padding: 18px var(--edge);
+  font: 400 14.25px/1.55 var(--sans);
   cursor: pointer;
 }
-#committees summary:hover { background: var(--panel); text-decoration: none; }
-#committees summary::after { content: "+"; float: none; rotate: none; color: inherit; }
-#committees [open] > summary::after { content: "−"; }
-.committee-code { display: block; color: var(--green); font-size: 14.9px; font-weight: 600; }
-.committee-title b { font-size: 17.15px; font-weight: 600; }
-.committee-about { color: var(--soft); font-size: 15.5px; }
-.committee-lead { display: flex; flex-direction: column; text-align: right; font-size: 15.5px; font-weight: 600; }
-#committees .committee-lead small { color: var(--muted); font: 600 16px/1.35 var(--display); letter-spacing: .05em; text-transform: uppercase; }
-.committee-body { display: grid; grid-template-columns: var(--columns); gap: 16px; padding: 26px 8px; border-top: 1px solid var(--line); background: var(--panel); }
-.committee-body > :first-child { padding-left: 16px; }
-.committee-body > :last-child { grid-column: 2; }
-#committees dl { display: flex; flex-direction: column; gap: 12px; margin-top: 10px; }
-#committees dt { color: var(--muted); font: 400 13.9px/1.5 var(--sans); }
-#committees dd { margin-top: 2px; color: var(--ink); font: 600 16.65px/1.5 var(--sans); }
-#committees dd small { display: block; color: var(--muted); font-size: 14.4px; font-weight: 400; }
-#committees em { color: var(--muted); font-size: 14.4px; font-weight: 400; }
-#committees ul + .committee-kicker { margin-top: 20px; }
-#committees .committee-also { margin-top: 14px; color: var(--muted); font: 400 14.4px/1.5 var(--sans); }
-#committees ul { display: flex; flex-direction: column; gap: 8px; margin-top: 10px; }
-#committees li { position: relative; margin: 0; padding-left: 14px; color: var(--soft); font: 400 16px/1.5 var(--sans); }
-#committees li::before { content: ""; position: absolute; left: 0; top: 10px; width: 4px; height: 4px; border-radius: 50%; background: var(--green); }
-.nominee-columns { display: grid; grid-template-columns: 1.45fr 1fr; gap: 48px; }
-.nominee-rows { margin-top: 14px; border-top: 1px solid var(--line); background: white; }
-#committees .nominee-rows a { display: flex; align-items: center; padding: 16px 6px; border-bottom: 1px solid var(--line); color: var(--ink); font-size: 18.5px; text-decoration: none; }
-#committees .nominee-rows a:hover { background: var(--panel); }
+#committees summary:hover, #committees [open] > summary { background: #f4f7f3; text-decoration: none; }
+/* A round button with an arrow, which turns over when the card opens */
+#committees summary::after {
+  content: "";
+  float: none;
+  width: 36px;
+  height: 36px;
+  border: 1px solid #dfe7df;
+  border-radius: 50%;
+  background: #f7f9f6 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%230a4d38' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m3.5 6 4.5 4.5L12.5 6'/%3E%3C/svg%3E") center / 16px no-repeat;
+}
+/* The panel is a grid row that grows from nothing to its full height */
+.committee-row::details-content { display: grid; grid-template-rows: 0fr; overflow: clip; opacity: 0; }
+.committee-row[open]::details-content { grid-template-rows: 1fr; opacity: 1; }
+.committee-drawer { min-height: 0; }
+@media (prefers-reduced-motion: no-preference) {
+  .committee-row { transition: border-color .35s ease; }
+  .committee-row::before { transition: scale .35s ease; }
+  #committees summary { transition: background-color .2s ease; }
+  #committees summary::after { transition: rotate .35s ease; }
+  .committee-row::details-content { transition: grid-template-rows .35s ease, opacity .35s ease, content-visibility .35s allow-discrete; }
+}
+.committee-code { display: block; margin-bottom: 2px; color: var(--green); font-size: 13.75px; font-weight: 600; }
+.committee-title b { display: block; margin-right: -10px; font-size: 15.75px; line-height: 1.4; font-weight: 600; }
+.committee-about { color: var(--soft); }
+.committee-lead { display: flex; flex-direction: column; min-width: 0; font-weight: 600; line-height: 1.4; }
+#committees .committee-lead small { color: var(--muted); font: 600 15px/1.35 var(--display); letter-spacing: .05em; text-transform: uppercase; }
+/* The same columns as the header, so the lists start under the description */
+.committee-body { display: grid; grid-template-columns: var(--columns); column-gap: var(--gap); padding-inline: var(--edge); border-top: 1px solid #dce3dc; background: white; }
+.committee-body > * { padding-block: 24px 28px; }
+.committee-body > :first-child { padding-right: 16px; }
+.committee-body > :last-child { grid-column: 2 / -1; margin-left: calc(-1 * var(--gap)); padding-left: calc(var(--gap) - 1px); border-left: 1px solid #dce3dc; }
+#committees .committee-body .committee-kicker { color: var(--green); font-size: 18px; line-height: 1.3; }
+.committee-block + .committee-block { margin-top: 20px; padding-top: 18px; border-top: 1px solid #dce3dc; }
+#committees .committee-vacant { color: var(--muted); font-weight: 400; }
+#committees dl { margin-top: 14px; }
+#committees dl > div + div { margin-top: 13px; padding-top: 13px; border-top: 1px solid #dce3dc; }
+#committees dt { color: var(--muted); font: 400 13px/1.5 var(--sans); }
+#committees dd { margin-top: 2px; color: var(--ink); font: 600 15.25px/1.5 var(--sans); }
+#committees dd small { display: block; color: var(--muted); font-size: 13.25px; font-weight: 400; }
+#committees em { color: var(--muted); font-size: 13.25px; font-weight: 400; }
+#committees .committee-also { margin-top: 14px; color: var(--muted); font: 400 13.25px/1.5 var(--sans); }
+#committees ul { display: flex; flex-direction: column; gap: 9px; max-width: 88ch; margin-top: 14px; }
+#committees li { position: relative; margin: 0; padding-left: 14px; color: var(--soft); font: 400 14.75px/1.5 var(--sans); }
+#committees li::before { content: ""; position: absolute; left: 0; top: 9px; width: 4px; height: 4px; border-radius: 50%; background: var(--green); }
+.nominee-columns { display: grid; grid-template-columns: 1.3fr 1fr; gap: 48px; }
+/* Each list is a card, like the councils */
+.nominee-rows { display: grid; gap: 4px; margin-top: 14px; }
+#committees .nominee-rows a { display: flex; align-items: center; padding: 15px 6px 15px 20px; border: 1px solid #dce3dc; border-radius: 4px; background: white; color: var(--ink); font-size: 17px; text-decoration: none; }
+#committees .nominee-rows a:hover { border-color: #b9ccbe; background: #f4f7f3; }
 #committees .nominee-rows a > span { padding-right: 12px; }
-.nominee-rows b { flex: none; min-width: 68px; color: var(--green); font-size: 14.9px; font-weight: 600; }
+.nominee-rows b { flex: none; min-width: 68px; color: var(--green); font-size: 13.75px; font-weight: 600; }
 #committees .nominee-rows svg { flex: none; width: .9375rem; height: .9375rem; margin: 0 14px 0 auto; opacity: .55; transition: opacity 150ms ease; }
 #committees .nominee-rows a:is(:hover, :focus-visible) svg { opacity: .85; }
 @media (max-width: 900px) {
-  #committees summary { grid-template-columns: 1fr auto; }
+  #committees { --edge: 18px; }
+  #committees summary { grid-template-columns: minmax(0, 1fr) minmax(100px, auto) 34px; gap: 10px 16px; }
+  #committees summary::after { grid-area: 1 / 3 / 3; width: 34px; height: 34px; }
+  .committee-about { grid-area: 2 / 1 / auto / 3; }
+  .committee-lead { grid-area: 1 / 2; }
+  .committee-body { grid-template-columns: minmax(0, 34%) minmax(0, 1fr); }
+  .committee-body > :first-child { padding-right: 14px; }
+  .nominee-columns { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  #committees { --edge: 16px; }
+  #committees summary { grid-template-columns: minmax(0, 1fr) 34px; gap: 10px 12px; }
   #committees summary::after { grid-area: 1 / 2; }
-  .committee-about, .committee-lead { grid-column: 1 / -1; text-align: left; }
-  .committee-body, .nominee-columns { grid-template-columns: 1fr; }
-  .committee-body { gap: 36px; padding: 24px; }
-  .committee-body > :first-child { padding-left: 0; }
-  .committee-body > :last-child { grid-column: auto; }
+  .committee-about { grid-area: 2 / 1 / auto / -1; }
+  .committee-lead { grid-area: 3 / 1 / auto / -1; flex-flow: row wrap; align-items: baseline; gap: 0 8px; }
+  .committee-body { grid-template-columns: minmax(0, 1fr); }
+  .committee-body > :first-child { padding-right: 0; }
+  .committee-body > * { padding-block: 18px; }
+  .committee-body > :last-child { grid-column: 1; margin-left: 0; padding-left: 0; border-left: 0; border-top: 1px solid #dce3dc; }
 }
 .senate-handbooks a { display: grid; gap: .75rem; align-content: space-between; font-size: .875rem; }
 .senate-handbooks small { justify-self: start; align-self: end; }
@@ -502,17 +555,17 @@
   --ink: #111827;
   --soft: #4b5563;
   --muted: #5a645f;
-  --line: #dcd8c4;
+  --line: #e4e0d2;
   --tint: #ecefe9;
   color: var(--ink);
   font: 400 14.5px/1.5 var(--sans);
 }
 #sessions h2 { margin-bottom: 0; color: var(--evergreen); font: 600 3.25rem/1.2 var(--display); letter-spacing: normal; }
 #sessions p { margin: 0; }
-.session-layout { display: grid; gap: 32px; align-items: start; margin-top: 32px; padding: clamp(16px, 2.2vw, 28px); border: 1px solid #ddd8bd; border-radius: 6px; background: #f0eddc; }
+.session-layout { display: grid; gap: 32px; align-items: start; margin-top: 32px; padding: clamp(16px, 2.2vw, 28px); border: 1px solid #e9e5d6; border-radius: 6px; background: var(--ivory); }
 .session-layout > * { min-width: 0; }
 .session-rail { padding-bottom: 24px; border-bottom: 1px solid var(--line); }
-#sessions .session-label { margin: 0; color: var(--muted); font: 600 22px/1.3 var(--display); letter-spacing: .05em; text-transform: uppercase; }
+#sessions .session-label { display: flex; align-items: center; box-sizing: border-box; height: 53px; margin: 0; padding-bottom: 12px; border-bottom: 1px solid #e1d9c4; color: #2b3431; font: 600 29.5px/1.3 var(--display); letter-spacing: .05em; text-transform: uppercase; }
 .notice-list { margin-top: 18px; }
 .notice { padding-block: 16px; }
 .notice + .notice { border-top: 1px solid var(--line); }
@@ -522,20 +575,39 @@
 #sessions .notice a { display: inline-flex; align-items: center; gap: 4px; margin-top: 8px; font-size: 14px; }
 #sessions .notice a svg { width: 13px; height: 13px; margin: 0; }
 @media (prefers-reduced-motion: no-preference) {
-  .notice a svg { transition: transform .15s ease; }
-  .notice a:hover svg { transform: translate(2px, -2px); }
+  :is(.notice, .session-links) a svg { transition: transform .15s ease; }
+  :is(.notice, .session-links) a:is(:hover, :focus-visible) svg { transform: translate(2px, -2px); }
 }
 #sessions time { color: var(--soft); font: 400 13px/1.5 var(--sans); white-space: nowrap; }
 #sessions a { color: var(--navy); font-weight: 600; text-underline-offset: 3px; }
 #sessions :is(a, button, input, select, summary):focus-visible { outline: 2px solid var(--navy); outline-offset: 2px; }
-.session-card { border: 1px solid var(--line); border-radius: 4px; background: white; overflow: hidden; }
-#sessions .senator-filters { --senator-accent: var(--navy); --senator-tint: #eaf1fb; margin-bottom: 16px; }
-#sessions :is(.senator-filters, .senator-trigger, .senator-menu, .senator-menu button) { border-radius: 4px; }
+.session-card { display: grid; gap: 10px; }
+:is(.session-row, .session-empty) { border: 1px solid #e1d9c4; border-radius: 4px; background: white; }
+/* A plain search line, ruled below, with framed menus at its end */
+#sessions .senator-filters { border-radius: 0; --senator-accent: var(--ink); --senator-tint: #f5f0e4; margin-bottom: 16px; padding: 0 0 12px 8px; border: 0; border-bottom: 1px solid #e1d9c4; background: none; box-shadow: none; }
+#sessions .senator-search svg { color: var(--soft); }
+#sessions .senator-search input::placeholder { color: #757b84; opacity: 1; }
+#sessions .senator-options { gap: 12px; }
+#sessions .senator-trigger { gap: 12px; height: 40px; padding-inline: 16px 10px; border: 1px solid #e1d9c4; background: none; color: var(--ink); font-size: 15px; font-weight: 600; }
+#sessions .senator-trigger:hover { border-color: #c9bfa4; }
+#sessions .senator-trigger svg { color: var(--ink); stroke-width: 2.5; }
+#sessions .senator-menu svg { color: var(--ink); }
+@media (max-width: 639px) {
+  #sessions .senator-filters { padding-left: 0; }
+  #sessions .senator-options { gap: 8px; }
+  #sessions .senator-trigger { gap: 8px; padding-inline: 12px 8px; }
+}
+#sessions :is(.senator-trigger, .senator-menu, .senator-menu button) { border-radius: 4px; }
 #sessions .senator-search input:focus-visible { outline: none; }
 .session-row { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: start; gap: 16px; padding: 18px 20px; }
-.session-row + .session-row { border-top: 1px solid var(--line); }
-#sessions .session-date { display: flex; flex: none; flex-direction: column; align-items: center; justify-content: center; width: 62px; height: 62px; background: var(--gold); color: var(--navy); font: 600 18px/1.1 var(--display); letter-spacing: .05em; text-transform: uppercase; }
-.session-date b { font-size: 26px; font-weight: 600; line-height: 1; letter-spacing: 0; }
+/* A calendar leaf: the month on a band, the day below */
+#sessions .session-date { display: grid; grid-template-rows: 23px 1fr; width: 64px; height: 66px; border: 1px solid #e1d9c4; border-radius: 4px; background: white; color: var(--evergreen); text-align: center; overflow: hidden; }
+.session-date span { background: var(--evergreen); color: white; font: 600 15px/23px var(--display); letter-spacing: .06em; text-transform: uppercase; }
+.session-date b { align-self: center; font: 600 28px/1 var(--display); }
+@media (max-width: 639px) {
+  .session-row { gap: 12px; padding: 14px 12px; }
+  #sessions .session-date { width: 54px; height: 62px; }
+}
 #sessions .session-row h3 { margin: 0; color: var(--ink); font: 600 17px/1.4 var(--sans); }
 .session-row p { color: var(--soft); }
 #sessions .session-meta { display: flex; flex-wrap: wrap; gap: 2px 16px; margin-top: 4px; font-size: 15px; }
@@ -563,7 +635,11 @@ body:has(.agenda-popup[open]) { overflow: hidden; }
 .session-empty { padding: 44px 20px; color: var(--muted); text-align: center; }
 .session-empty button { margin-top: 10px; color: var(--navy); font-weight: 600; text-decoration: underline; }
 @media (min-width: 1024px) {
-  .session-layout { grid-template-columns: 26% minmax(0, 1fr); gap: 32px; }
+  /* The middle column is the line between the announcements and the meetings */
+  .session-layout { grid-template-columns: 26% 1px minmax(0, 1fr); column-gap: 20px; }
+  .session-layout::before { content: ""; grid-area: 1 / 2; align-self: stretch; border-left: 1px solid #e1d9c4; }
+  .session-layout > :first-child { grid-area: 1 / 1; }
+  .session-layout > :last-child { grid-area: 1 / 3; }
   .session-rail { border: 0; }
 }
 #documents {
