@@ -9,11 +9,11 @@
     { "id": "riwayat", "name": "Riwayat", "field": "To be announced", "text": "Details of this event will be added soon.", "about": "", "colour": "#cfc493", "image": "", "focus": "", "href": "", "link": "" }
   ],
   "pools": [
-    { "name": "Nawabs", "logo": "/content/images/pools/nawabs.png", "colour": "#14523f" },
-    { "name": "Kshatriyas", "logo": "/content/images/pools/kshatriyas.png", "colour": "#8c1f1f" },
+    { "name": "Nawabs", "logo": "/content/images/pools/nawabs.webp", "colour": "#14523f" },
+    { "name": "Kshatriyas", "logo": "/content/images/pools/kshatriyas.webp", "colour": "#8c1f1f" },
     { "name": "Aryans", "logo": "/content/images/pools/aryans.png", "colour": "#1f3a78" },
-    { "name": "Peshwas", "logo": "/content/images/pools/peshwas.png", "colour": "#a34e0b" },
+    { "name": "Peshwas", "logo": "/content/images/pools/peshwas.webp", "colour": "#a34e0b" },
     { "name": "Shauryas", "logo": "/content/images/pools/shauryas.png", "colour": "#55226b" },
-    { "name": "Bhishmas", "logo": "", "colour": "#23262d" }
+    { "name": "Bhishmas", "logo": "/content/images/pools/bhishmas.webp", "colour": "#23262d" }
   ]
 }
