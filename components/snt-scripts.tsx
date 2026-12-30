@@ -1,12 +1,18 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { startCouncil } from "@/lib/original-scripts";
+import { startCouncil, startInitiativeStrip } from "@/lib/original-scripts";
 import { whileMounted } from "@/lib/while-mounted";
 
 /** The home page's own movement on the council page: the banner, the slide-in cards and the filmstrip. */
 export function CouncilScripts() {
   useEffect(() => whileMounted(startCouncil), []);
+  return null;
+}
+
+/** The arrows beside a strip of initiative cards. */
+export function InitiativeScripts() {
+  useEffect(() => whileMounted(startInitiativeStrip), []);
   return null;
 }
 

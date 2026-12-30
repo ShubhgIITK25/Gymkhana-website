@@ -1,10 +1,11 @@
 {
- "_help": "The Students’ Senate: office bearers, conveners of the standing councils, senators, and nominees to the Academic Senate and department committees. Nominees come from the published lists the Senate page links to. Fill in \"name\" when the post is decided; until then the Leadership page shows a placeholder card. \"image\" is only ever the path of a file, such as /content/images/people/full-name.jpg; never paste the picture itself (base64). Or save the photo as public/content/images/people/<id>.jpg and leave it empty. Use institute emails. Never add phone or roll numbers.",
+ "_help": "The Students’ Senate: office bearers, conveners of the standing councils, senators, and nominees to the Academic Senate and department committees. \"previousSenators\" keeps senators replaced during the year; they are not shown on the site. Nominees come from the published lists the Senate page links to. Fill in \"name\" when the post is decided; until then the Leadership page shows a placeholder card. \"image\" is only ever the path of a file, such as /content/images/people/full-name.jpg; never paste the picture itself (base64). Or save the photo as public/content/images/people/<id>.jpg and leave it empty. Use institute emails. Never add phone or roll numbers.",
  "term": "2026-27",
  "strength": 51,
  "source": {
   "title": "Draft Minutes of the 1st (Regular) Meeting of the Students’ Senate, 2026-27",
-  "held": "2026-08-08"
+  "held": "2026-08-08",
+  "also": "Mid-Term & By-Elections results, 2026-27"
  },
  "officers": [
   { "id": "senate-chairperson", "name": "Aarnav Gupta", "post": "Chairperson", "unit": "Students’ Senate", "image": "", "email": "aarnavg23@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
@@ -20,6 +21,15 @@
   { "id": "coca-convener", "name": "Khush Maheshwari", "post": "Convener", "unit": "CoCA", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" }
  ],
  "batches": [
+  {
+   "id": "phd-y26",
+   "programmes": [
+    "PhD"
+   ],
+   "filter": "Y26",
+   "label": "PhD Y26",
+   "full": "Senator PhD Y26 (Including MSc-PhD Y24)"
+  },
   {
    "id": "phd-y25",
    "programmes": [
@@ -57,6 +67,15 @@
    "full": "Senator MSR"
   },
   {
+   "id": "msc-y26",
+   "programmes": [
+    "MSc"
+   ],
+   "filter": "Y26",
+   "label": "MSc Y26",
+   "full": "Senator MSc Y26 (Including MSc-PhD Y26)"
+  },
+  {
    "id": "msc-y25",
    "programmes": [
     "MSc"
@@ -66,6 +85,15 @@
    "full": "Senator MSc Y25 (Including MSc-PhD Y25)"
   },
   {
+   "id": "two-year-y26",
+   "programmes": [
+    "MBA / MDes"
+   ],
+   "filter": "Y26",
+   "label": "MBA, MDes and other two-year programmes Y26",
+   "full": "Senator MBA, MDes and other two-year programmes Y26"
+  },
+  {
    "id": "two-year-y25",
    "programmes": [
     "MBA / MDes"
@@ -73,6 +101,15 @@
    "filter": "Y25",
    "label": "MBA, MDes and other two-year programmes Y25",
    "full": "Senator MBA, MDes and other two-year programmes Y25"
+  },
+  {
+   "id": "mtech-y26",
+   "programmes": [
+    "M.Tech"
+   ],
+   "filter": "Y26",
+   "label": "M.Tech (2 Year) Y26",
+   "full": "Senator M.Tech (2 Year) Y26"
   },
   {
    "id": "mtech-y25",
@@ -91,6 +128,15 @@
    "filter": "Y24",
    "label": "M.Tech (2 Year) Y24",
    "full": "Senator M.Tech (2 Year) Y24"
+  },
+  {
+   "id": "btbs-y26",
+   "programmes": [
+    "UG (BT/BS)"
+   ],
+   "filter": "Y26",
+   "label": "BT/BS Y26",
+   "full": "Senator BT/BS Y26"
   },
   {
    "id": "btbs-y25",
@@ -132,26 +178,42 @@
   }
  ],
  "senators": [
+  { "id": "senator-rishi-sachan", "name": "Rishi Sachan", "batch": "phd-y26" },
   { "id": "senator-sourov-paul", "name": "Sourov Paul", "batch": "phd-y25" },
   { "id": "senator-srinjoy-sarkar", "name": "Srinjoy Sarkar", "batch": "phd-y25" },
   { "id": "senator-vivek-kumar", "name": "Vivek Kumar", "batch": "phd-y25" },
-  { "id": "senator-avanish-pandey", "name": "Avanish Pandey", "batch": "phd-y25" },
+  { "id": "senator-avanish-pandey", "name": "Avanish Pandey", "batch": "phd-y24" },
   { "id": "senator-sharad-yadav", "name": "Sharad Yadav", "batch": "phd-y24" },
   { "id": "senator-sudhakar-matia", "name": "Sudhakar Matia", "batch": "phd-y24" },
-  { "id": "senator-a-shivnag-sharma", "name": "A Shivnag Sharma", "batch": "phd-y23" },
-  { "id": "senator-akhouri-prateek-sinha", "name": "Akhouri Prateek Sinha", "batch": "phd-y23" },
-  { "id": "senator-ankan-majumdar", "name": "Ankan Majumdar", "batch": "phd-y23" },
-  { "id": "senator-anupam-roy", "name": "Anupam Roy", "batch": "phd-y23" },
-  { "id": "senator-himanshu-yadav", "name": "Himanshu Yadav", "batch": "phd-y23" },
+  { "id": "senator-harshit-goel", "name": "Harshit Goel", "batch": "phd-y23" },
+  { "id": "senator-saket-kumar-gupta", "name": "Saket Kumar Gupta", "batch": "phd-y23" },
+  { "id": "senator-sandeep-kumar-rajput", "name": "Sandeep Kumar Rajput", "batch": "phd-y23" },
+  { "id": "senator-shivam-mishra", "name": "Shivam Mishra", "batch": "phd-y23" },
+  { "id": "senator-somya-mishra", "name": "Somya Mishra", "batch": "phd-y23" },
   { "id": "senator-kshitiz-gupta", "name": "Kshitiz Gupta", "batch": "msr" },
+  { "id": "senator-ayush-patel", "name": "Ayush Patel", "batch": "msc-y26" },
+  { "id": "senator-vishnu-palve", "name": "Vishnu Palve", "batch": "msc-y26" },
   { "id": "senator-sameet", "name": "Sameet", "batch": "msc-y25" },
+  { "id": "senator-akshat-garg", "name": "Akshat Garg", "batch": "two-year-y26" },
   { "id": "senator-ravi-parkash-sharma", "name": "Ravi Parkash Sharma", "batch": "two-year-y25" },
+  { "id": "senator-aditya-narayan", "name": "Aditya Narayan", "batch": "mtech-y26" },
+  { "id": "senator-krishna-kautuk-chaturvedi", "name": "Krishna Kautuk Chaturvedi", "batch": "mtech-y26" },
+  { "id": "senator-meet-dixit", "name": "Meet Dixit", "batch": "mtech-y26" },
+  { "id": "senator-umesh-tupdale", "name": "Umesh Tupdale", "batch": "mtech-y26" },
   { "id": "senator-dharmesh-charde", "name": "Dharmesh Charde", "batch": "mtech-y25" },
   { "id": "senator-manveer", "name": "Manveer", "batch": "mtech-y25" },
   { "id": "senator-niranjan-p-shankar", "name": "Niranjan P Shankar", "batch": "mtech-y25" },
   { "id": "senator-rajdatta-g-kohale", "name": "Rajdatta G Kohale", "batch": "mtech-y25" },
   { "id": "senator-vishal-dixit", "name": "Vishal Dixit", "batch": "mtech-y25" },
   { "id": "senator-thutta-mohan", "name": "Thutta Mohan", "batch": "mtech-y24" },
+  { "id": "senator-guramrit-singh-soni", "name": "Guramrit Singh Soni", "batch": "btbs-y26" },
+  { "id": "senator-m-aditya", "name": "M Aditya", "batch": "btbs-y26" },
+  { "id": "senator-mohit-shankar-pawar", "name": "Mohit Shankar Pawar", "batch": "btbs-y26" },
+  { "id": "senator-parth-jayesh-krishnani", "name": "Parth Jayesh Krishnani", "batch": "btbs-y26" },
+  { "id": "senator-pavuluri-yoga-lakshmi-dhan", "name": "Pavuluri Yoga Lakshmi Dhan", "batch": "btbs-y26" },
+  { "id": "senator-saad-akhter", "name": "Saad Akhter", "batch": "btbs-y26" },
+  { "id": "senator-shaurya-pratap-singh", "name": "Shaurya Pratap Singh", "batch": "btbs-y26" },
+  { "id": "senator-vivek-singh", "name": "Vivek Singh", "batch": "btbs-y26" },
   { "id": "senator-arush-jain", "name": "Arush Jain", "batch": "btbs-y25" },
   { "id": "senator-atharv-upadhyay", "name": "Atharv Upadhyay", "batch": "btbs-y25" },
   { "id": "senator-gauri-singh", "name": "Gauri Singh", "batch": "btbs-y25" },
@@ -163,16 +225,23 @@
   { "id": "senator-chitrank-singh-shekhawat", "name": "Chitrank Singh Shekhawat", "batch": "btbs-y24" },
   { "id": "senator-dwij-sukhadiya", "name": "Dwij Sukhadiya", "batch": "btbs-y24" },
   { "id": "senator-eklavya-pratap-singh", "name": "Eklavya Pratap Singh", "batch": "btbs-y24" },
-  { "id": "senator-madhur-kumar", "name": "Madhur Kumar", "batch": "btbs-y23" },
-  { "id": "senator-paveet-singh-saluja", "name": "Paveet Singh Saluja", "batch": "btbs-y23" },
-  { "id": "senator-utkarsh-aman", "name": "Utkarsh Aman", "batch": "btbs-y23" },
-  { "id": "senator-vishvas-patel", "name": "Vishvas Patel", "batch": "btbs-y23" },
+  { "id": "senator-madhur-kumar", "name": "Madhur Kumar", "batch": "btbs-y24" },
+  { "id": "senator-paveet-singh-saluja", "name": "Paveet Singh Saluja", "batch": "btbs-y24" },
+  { "id": "senator-utkarsh-aman", "name": "Utkarsh Aman", "batch": "btbs-y24" },
+  { "id": "senator-vishvas-patel", "name": "Vishvas Patel", "batch": "btbs-y24" },
   { "id": "senator-aditya-sati", "name": "Aditya Sati", "batch": "btbs-y23" },
   { "id": "senator-arihant-satpathy", "name": "Arihant Satpathy", "batch": "btbs-y23" },
   { "id": "senator-atishay-jain", "name": "Atishay Jain", "batch": "btbs-y23" },
   { "id": "senator-jaiveer-deepak-sabharwal", "name": "Jaiveer Deepak Sabharwal", "batch": "btbs-y23" },
   { "id": "senator-parth-arya-bhat", "name": "Parth Arya Bhat", "batch": "btbs-y23" },
   { "id": "senator-naman-tyagi", "name": "Naman Tyagi", "batch": "btbs-y22" }
+ ],
+ "previousSenators": [
+  { "id": "senator-a-shivnag-sharma", "name": "A Shivnag Sharma", "batch": "phd-y23" },
+  { "id": "senator-akhouri-prateek-sinha", "name": "Akhouri Prateek Sinha", "batch": "phd-y23" },
+  { "id": "senator-ankan-majumdar", "name": "Ankan Majumdar", "batch": "phd-y23" },
+  { "id": "senator-anupam-roy", "name": "Anupam Roy", "batch": "phd-y23" },
+  { "id": "senator-himanshu-yadav", "name": "Himanshu Yadav", "batch": "phd-y23" }
  ],
  "nominees": {
   "ssac": [

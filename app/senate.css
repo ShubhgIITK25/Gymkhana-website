@@ -69,6 +69,9 @@
   height: auto;
   aspect-ratio: 828 / 466;
 }
+/* A faint dark tint over the photograph of the lit Activity Centre sign, on the Senate and President's Office pages */
+:is(.senate-bands:not(.cosha), #office-overview) .polaroid-picture { position: relative; }
+:is(.senate-bands:not(.cosha), #office-overview) .polaroid-picture::after { content: ""; position: absolute; inset: 0; background: rgb(10 15 25 / 16%); pointer-events: none; }
 .senate-jump {
   position: sticky;
   top: 0;
@@ -475,6 +478,7 @@
 #committees summary:hover, #committees [open] > summary { background: #f4f7f3; text-decoration: none; }
 /* A round button with an arrow, which turns over when the card opens */
 #committees summary::after {
+  grid-area: 1 / 4;
   content: "";
   float: none;
   width: 36px;
@@ -506,7 +510,6 @@
 .committee-body > :last-child { grid-column: 2 / -1; margin-left: calc(-1 * var(--gap)); padding-left: calc(var(--gap) - 1px); border-left: 1px solid #dce3dc; }
 #committees .committee-body .committee-kicker { color: var(--green); font-size: 18px; line-height: 1.3; }
 .committee-block + .committee-block { margin-top: 20px; padding-top: 18px; border-top: 1px solid #dce3dc; }
-#committees .committee-vacant { color: var(--muted); font-weight: 400; }
 #committees dl { margin-top: 14px; }
 #committees dl > div + div { margin-top: 13px; padding-top: 13px; border-top: 1px solid #dce3dc; }
 #committees dt { color: var(--muted); font: 400 13px/1.5 var(--sans); }
@@ -517,15 +520,21 @@
 #committees ul { display: flex; flex-direction: column; gap: 9px; max-width: 88ch; margin-top: 14px; }
 #committees li { position: relative; margin: 0; padding-left: 14px; color: var(--soft); font: 400 14.75px/1.5 var(--sans); }
 #committees li::before { content: ""; position: absolute; left: 0; top: 9px; width: 4px; height: 4px; border-radius: 50%; background: var(--green); }
+#committees .committee-nominees { display: inline-flex; align-items: center; gap: 8px; margin-top: 20px; padding: 7px 14px; border: 1px solid #dce3dc; border-radius: 4px; color: var(--ink); font: 600 14.75px/1.5 var(--sans); text-decoration: none; transition: background-color .2s ease, border-color .2s ease; }
+#committees .committee-nominees:hover { border-color: #b9ccbe; background: #f4f7f3; }
+.committee-nominees svg { width: .875rem; height: .875rem; opacity: .6; }
 .nominee-columns { display: grid; grid-template-columns: 1.3fr 1fr; gap: 48px; }
 /* Each list is a card, like the councils */
 .nominee-rows { display: grid; gap: 4px; margin-top: 14px; }
-#committees .nominee-rows a { display: flex; align-items: center; padding: 15px 6px 15px 20px; border: 1px solid #dce3dc; border-radius: 4px; background: white; color: var(--ink); font-size: 17px; text-decoration: none; }
-#committees .nominee-rows a:hover { border-color: #b9ccbe; background: #f4f7f3; }
-#committees .nominee-rows a > span { padding-right: 12px; }
+:is(#committees, #institute-committees) .nominee-rows a { display: flex; align-items: center; padding: 15px 6px 15px 20px; border: 1px solid #dce3dc; border-radius: 4px; background: white; color: var(--ink); font-size: 17px; text-decoration: none; }
+:is(#committees, #institute-committees) .nominee-rows a:hover { border-color: #b9ccbe; background: #f4f7f3; }
+:is(#committees, #institute-committees) .nominee-rows a > span { padding-right: 12px; }
 .nominee-rows b { flex: none; min-width: 68px; color: var(--green); font-size: 13.75px; font-weight: 600; }
-#committees .nominee-rows svg { flex: none; width: .9375rem; height: .9375rem; margin: 0 14px 0 auto; opacity: .55; transition: opacity 150ms ease; }
-#committees .nominee-rows a:is(:hover, :focus-visible) svg { opacity: .85; }
+:is(#committees, #institute-committees) .nominee-rows svg { flex: none; width: .9375rem; height: .9375rem; margin: 0 14px 0 auto; opacity: .55; transition: opacity 150ms ease; }
+:is(#committees, #institute-committees) .nominee-rows a:is(:hover, :focus-visible) svg { opacity: .85; }
+/* The same rows on the President's Office page, in two columns */
+#institute-committees { --ink: #111827; }
+#institute-committees .nominee-rows { grid-template-columns: repeat(auto-fit, minmax(min(28rem, 100%), 1fr)); gap: 6px 12px; }
 @media (max-width: 900px) {
   #committees { --edge: 18px; }
   #committees summary { grid-template-columns: minmax(0, 1fr) minmax(100px, auto) 34px; gap: 10px 16px; }
@@ -689,7 +698,7 @@ body:has(.agenda-popup[open]) { overflow: hidden; }
 .senate-featured a { display: inline-flex; align-items: center; gap: .5rem; background: var(--forest); color: white; padding: .625rem 1rem; border-radius: 8px; }
 .senate-featured a:hover { background: #334f73; }
 .senate-docs { gap: 14px; }
-.senate-docs a, .senate-archive a {
+.senate-doc, .senate-archive a {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -699,7 +708,8 @@ body:has(.agenda-popup[open]) { overflow: hidden; }
   line-height: 1.5;
   color: #1e293b;
 }
-.senate-docs a {
+.senate-doc {
+  position: relative;
   padding: 1rem;
   border: 1px solid #e2e8f0;
   border-radius: 12px;
@@ -708,6 +718,11 @@ body:has(.agenda-popup[open]) { overflow: hidden; }
 }
 .senate-appendix-code { display: block; color: #64748b; font-size: .8rem; text-transform: uppercase; }
 .senate-docs a:hover { text-decoration: none; }
+/* A card with a website too: the PDF link still covers the card, and the website button lies over it. */
+.senate-doc > span:first-child { margin-right: auto; }
+.senate-doc-pdf::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
+:is(.senate-doc > a:not(.senate-doc-pdf), .senate-doc-pdf small) { position: relative; z-index: 1; }
+@media (max-width: 479px) { div.senate-doc { flex-wrap: wrap; justify-content: flex-start; } div.senate-doc > span:first-child { width: 100%; } }
 .senate-archive a:hover { color: #1d4ed8; text-decoration: none; }
 #documents small {
   display: inline-flex;
@@ -736,9 +751,10 @@ body:has(.agenda-popup[open]) { overflow: hidden; }
 #documents a svg { width: .8125rem; height: .8125rem; opacity: .55; transition: opacity 150ms ease; }
 #documents .senate-featured a:hover svg,
 #documents small:hover svg, #documents a:focus-visible svg { opacity: .85; }
+#documents a .senate-globe { width: 1.25rem; height: 1.25rem; opacity: 1; }
 .senate-handbooks a { font-size: inherit; font-weight: 600; }
 .senate-handbooks b { font-weight: inherit; }
-.senate-docs a:hover, .senate-handbooks a.senate-card:hover {
+.senate-doc:hover, .senate-handbooks a.senate-card:hover {
   border-color: #94a3b8;
   box-shadow: 0 8px 24px -10px rgb(36 59 90 / 18%);
 }

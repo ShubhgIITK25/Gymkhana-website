@@ -1,18 +1,21 @@
+import Image from "next/image";
 import Link from "next/link";
-import { Avatar } from "@/components/avatar";
+import { OfficerProfile } from "@/components/officer-profile";
 import { PersonGrid } from "@/components/person-card";
+import { Bold } from "@/components/rich-text";
+import { SlideInScripts } from "@/components/home-scripts";
+import { InitiativeScripts } from "@/components/snt-scripts";
 import { SenateNavigation } from "@/components/senate-navigation";
 import { SenatorList } from "@/components/senator-list";
-import { About, Committees, GoverningDocuments, Sessions, SenateOfficers } from "@/components/senate-sections";
+import { About, Committees, ExternalArrow, GoverningDocuments, Sessions, SenateOfficers } from "@/components/senate-sections";
 import { BodiesShell } from "@/components/bodies-shell";
 import { CampusSectionTitle } from "@/components/campus-shell";
 import { ExternalIcon } from "@/components/icons";
 import gov from "@/content/governance/content.json";
 import sup from "@/content/support/content.json";
-import homeContent from "@/content/home/content.json";
 import presidentOffice from "@/content/governance/presidents-office.json";
-import { named, presidentsMembers, profiles } from "@/lib/holders";
-import { batches, officerById, senators } from "@/lib/office-holders";
+import { presidentsMembers } from "@/lib/holders";
+import { batches, senators } from "@/lib/office-holders";
 
 const tel = (value: string) => `tel:${value.replace(/[^\d+]/g, "")}`;
 const isExternal = (href: string) => /^https?:/.test(href);
@@ -64,21 +67,41 @@ export function SenatePage() {
 }
 
 export function PresidentsOfficePage() {
-  const president = officerById("president")!;
-  const members = named(presidentsMembers).map(holder => ({ id: holder.id, name: holder.name, role: holder.post, email: holder.email, links: profiles(holder) }));
-  const unnamedMembers = presidentsMembers.filter(holder => !holder.name);
-  return <BodiesShell title="The President’s Office" description="The President heads the Students’ Gymkhana and represents students across the Institute." crumbs={govCrumbs("President’s Office")}>
-    <nav className="svc-contents" aria-label="On this page"><p>On this page</p><ul><li><a href="#office-overview">Overview</a></li><li><a href="#office-members">Office members</a></li><li><a href="#institute-committees">Institute committees</a></li><li><a href="#office-initiatives">Initiatives</a></li><li><a href="#office-forms">Forms</a></li></ul></nav>
-    <div className="svc-section bodies-detail" id="office-overview"><div className="info-lead"><h2>Overview</h2></div><div className="bodies-detail-copy"><p>The President heads the Students’ Gymkhana. The President and nominees also represent students on Institute committees.</p></div></div>
-    <div className="info-president">
-      <Avatar id={president.id} name={president.name} shape="portrait" sizes="(max-width: 900px) 50vw, 20rem" />
-      <div><p className="info-name">{president.name}</p>
-        <blockquote><p>“{homeContent.presidentQuote}”</p><p>{homeContent.presidentBody}</p></blockquote></div>
+  return <BodiesShell title="The President’s Office" description="" hideBanner>
+    <div id="office-overview"><div className="senate-bands cosha"><section className="senate-band senate-about">
+      <div className="senate-overview">
+        <div className="senate-prose">
+          <h1>President’s Office</h1>
+          {presidentOffice.introduction.text.map(text => <p key={text}><Bold>{text}</Bold></p>)}
+        </div>
+        <div className="overview-photo animate animate--slide-in">
+          <div className="polaroid-picture"><Image src={presidentOffice.introduction.photo.src} alt={presidentOffice.introduction.photo.alt} width={1440} height={810} sizes="(min-width: 1024px) 40vw, 90vw" priority /></div>
+        </div>
+      </div>
+      <SlideInScripts />
+    </section></div></div>
+    <div className="bodies-more ld" id="office-members"><CampusSectionTitle eyebrow="" title="Office members" />
+      <div className="ld-row">{presidentsMembers.map(holder => <OfficerProfile key={holder.id} officer={holder} />)}</div>
     </div>
-    <div className="bodies-more" id="office-members"><CampusSectionTitle eyebrow="" title="Office members" />{members.length > 0 && <PersonGrid people={members} />}{unnamedMembers.length > 0 && <><p>Names for the following office roles have not yet been provided.</p><ul className="info-chips">{unnamedMembers.map(holder => <li key={holder.id}>{holder.post}</li>)}</ul></>}</div>
-    <div className="bodies-more" id="institute-committees"><CampusSectionTitle eyebrow="" title="Institute committees and cells" description="Student nominees for 2026–27, where provided." /><ul className="president-committees">{presidentOffice.committees.map(committee => <li key={committee.name}><h3>{committee.name}</h3>{committee.nominees.length > 0 && <ul>{committee.nominees.map(person => <li key={person.name}><span>{person.name}</span>{person.email && <a href={`mailto:${person.email}`}>{person.email}</a>}</li>)}</ul>}</li>)}</ul><p className="bodies-source">Names are from the <Ext href={presidentOffice.source}>President’s Office 2026–27 list</Ext>. Committees without names in the supplied list are shown without nominees.</p></div>
-    <div className="bodies-more" id="office-initiatives"><CampusSectionTitle eyebrow="" title="Key works and initiatives" description={presidentOffice.initiativesStatus} /><ul className="president-initiatives">{presidentOffice.initiatives.map(initiative => <li key={initiative.name}><h3>{initiative.name}</h3><p>{initiative.description}</p></li>)}</ul><p>Feedback QR details will be added when available.</p></div>
-    <div className="bodies-more" id="office-forms"><CampusSectionTitle eyebrow="" title="Gymkhana forms" description="Forms for events, bookings and payments." /><p><Link className="campus-button" href="/services/gymkhana-forms">Browse Gymkhana forms</Link></p><p><Ext href="https://www.iitk.ac.in/dosa/students-gymkhana-forms">Open the DoSA forms page</Ext></p></div>
+    <div className="original" id="office-initiatives"><section className="section section--usfgreen section--dark section--gradient-left section--initiatives" aria-labelledby="office-initiatives-title">
+      <div className="initiatives__inner">
+        <div className="initiatives__header"><h2 className="section__heading" id="office-initiatives-title">Key works and initiatives</h2></div>
+        <div className="initiatives__strip">
+          <ul className="initiatives__grid" id="initiatives-cards">{presidentOffice.initiatives.map(item => <li className="initiatives__card" key={item.name}>
+            <div className="initiatives__image"><Image className="initiatives__photo" src={item.image} alt={item.alt} width={800} height={600} sizes="(min-width: 768px) 24rem, 90vw" style={{ objectPosition: item.focus }} /></div>
+            <div className="initiatives__content"><h3 className="initiatives__title">{item.name}</h3><p className="initiatives__summary">{item.description}</p></div>
+          </li>)}</ul>
+          <div className="initiatives__controls">
+            {([[-1, "left", "M19 12H5m6-6-6 6 6 6"], [1, "right", "M5 12h14m-6-6 6 6-6 6"]] as const).map(([step, side, path]) =>
+              <button key={side} className="initiatives__control" type="button" data-initiative-step={step} aria-controls="initiatives-cards" aria-label={`Scroll initiatives ${side}`} aria-disabled={step < 0}><svg viewBox="0 0 24 24" aria-hidden="true"><path d={path} fill="none" stroke="currentColor" strokeWidth="2" /></svg></button>)}
+          </div>
+        </div>
+      </div>
+      <InitiativeScripts />
+    </section></div>
+    <div className="bodies-more" id="institute-committees"><CampusSectionTitle eyebrow="" title="Student nominees" />
+      <div className="nominee-rows">{presidentOffice.committees.map(name => <a key={name} href={presidentOffice.source} target="_blank" rel="noopener"><span>{name}</span><ExternalArrow /></a>)}</div>
+    </div>
   </BodiesShell>;
 }
 

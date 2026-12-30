@@ -35,7 +35,7 @@ function Section({ section }: { section: ServiceSection }) {
   const headingId = `${section.id}-title`;
   return <div className="svc-section bodies-detail" id={section.id} role="region" aria-labelledby={headingId}>
     <div className="info-lead"><h2 id={headingId}>{section.heading}</h2>
-      {section.lead && <p className="svc-lead">{section.lead.label}<Phones phones={section.lead.phones} /></p>}
+      {section.lead && <p className="svc-lead">{section.lead.label}{section.lead.phones.length > 0 && <Phones phones={section.lead.phones} />}{section.lead.email && <span className="info-numbers"><a href={`mailto:${section.lead.email}`}>{section.lead.email}</a></span>}</p>}
     </div>
     <div className="bodies-detail-copy">
       {section.text?.map(text => <p key={text}><RichText>{text}</RichText></p>)}

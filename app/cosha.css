@@ -1,6 +1,5 @@
-/* The CoSHA page (components/cosha-page.tsx). It takes its intro, bar of links and bands from the Senate page (senate.css),
-   the layout of its meetings from the About page (about.css), and everything else from the home page:
-   the green band, Barlow Condensed and Open Sans, evergreen, sand and gold. */
+/* The CoSHA page (components/cosha-page.tsx). It takes its intro and bands from the Senate page (senate.css),
+   and everything else from the home page: Barlow Condensed and Open Sans, evergreen, sand and gold. */
 .cosha {
   --forest: var(--evergreen);
   --ink: var(--softblack);
@@ -12,35 +11,42 @@
 .cosha h3 { color: var(--evergreen); font: 600 1.75rem/1.2 var(--display); }
 .cosha h4 { color: inherit; font: 600 1.125rem/1.4 var(--sans); }
 .cosha :is(dl, dd, figure) { margin: 0; }
-/* A link to a section stops right under the bar of links. */
-.cosha > section[id] { scroll-margin-top: 3rem; }
+/* A link to a section stops right at its top. */
+.cosha > section[id] { scroll-margin-top: 0; }
 .cosha small { padding: 0; border: 0; background: none; color: inherit; font: inherit; }
-.cosha .senate-band > p a, .raise-due a, .matter-hint a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; }
-.cosha .senate-band > p a:hover, .raise-due a:hover, .matter-hint a:hover { text-decoration-thickness: 2px; }
-.cosha-lead { font-size: 1.125rem; text-wrap: pretty; }
-.cosha .cosha-source { max-width: 96ch; text-wrap: pretty; margin-top: 1.75rem; color: var(--muted); font-size: .875rem; }
 
-/* Intro: a few photographs of real halls, dropped on the page like prints */
-.cosha .senate-overview { gap: 2.5rem clamp(2rem, 5vw, 4.5rem); }
-.cosha h1 { display: grid; gap: .1em; text-transform: none; }
-.cosha h1 span { font-size: .52em; text-transform: uppercase; }
-.cosha .senate-prose { max-width: 38rem; font-size: 1.125rem; text-wrap: pretty; }
-/* Two prints side by side, leaning apart, and a third below them. Everything is a share of the width, so the pile keeps its shape at any size. */
-.cosha-photos { position: relative; justify-self: center; width: min(100% + 16px, 37rem); aspect-ratio: 486 / 575; }
-.cosha #about .overview-photo { position: absolute; width: 45%; max-width: none; height: auto; aspect-ratio: auto; margin: 0; padding: 1.7% 1.7% 8%; }
-.cosha #about .overview-photo:nth-child(1) { --polaroid-tilt: -18deg; z-index: 3; inset: 4.9% auto auto 6%; }
-.cosha #about .overview-photo:nth-child(2) { --polaroid-tilt: 15deg; z-index: 2; inset: 15.5% auto auto 50.5%; }
-.cosha #about .overview-photo:nth-child(3) { --polaroid-tilt: -3deg; z-index: 1; inset: 55.8% auto auto 24%; }
-.cosha .overview-photo .polaroid-picture { position: relative; aspect-ratio: 416 / 412; }
-.cosha .polaroid-picture img { object-fit: cover; }
-@media (min-width: 1024px) {
-  .cosha .senate-overview { grid-template-columns: minmax(0, 36rem) minmax(0, 1fr); }
-  .cosha .senate-overview .overview-photo { translate: 0; scale: 1; transform-origin: center; }
-  /* The photos hang 75px out into the margin, or as far as the screen has room */
-  .cosha-photos { width: min(100% + 40px, 37rem); translate: clamp(0px, (100vw - 75rem) / 2 - 93px, 75px); }
-}
+/* Intro: the text beside one framed photograph, as on the Senate page */
+/* The short name sits between semi-bold and bold. The font has no such weight, so a fine outline thickens the semi-bold. */
+.cosha h1 { display: grid; gap: .06em; font-size: var(--font-size-h1); font-weight: 600; line-height: 1.1; text-transform: none; -webkit-text-stroke: .006em; }
+.cosha h1 span { font-size: .7em; line-height: 1.15; -webkit-text-stroke: 0; text-transform: uppercase; text-wrap: balance; }
+.cosha .senate-prose { position: relative; top: 6px; font-size: 1.125rem; text-wrap: pretty; }
+/* On smaller laptops the tilted photograph reaches over the column, so the lines stop sooner */
+@media (min-width: 1024px) and (max-width: 1439px) { .cosha .senate-prose { max-width: 38rem; } }
+.cosha #about .overview-photo { top: 32px; }
+.cosha .polaroid-picture img { object-fit: cover; object-position: 62% 50%; }
 
-/* The board: one enamelled plate for each hall, like the number on its gate */
+/* A short message from the Convener. The words are in cosha.json, and the photograph goes in images/people/cosha-convener.jpg */
+.cosha-message { position: relative; display: grid; align-items: center; gap: clamp(2rem, 4vw, 3rem); padding: clamp(1.75rem, 4vw, 3rem); border-radius: 4px; background: #22343c; color: #fff; overflow: hidden; }
+.cosha .message-mark { position: absolute; top: 0; right: clamp(1.25rem, 4vw, 3.25rem); width: clamp(4.75rem, 8vw, 7.375rem); height: auto; color: rgb(217 201 158 / 10%); pointer-events: none; }
+/* The photograph, with two lines stepping out from two of its corners */
+.message-portrait { position: relative; display: grid; place-items: center; justify-self: center; width: min(100%, 15.25rem); aspect-ratio: 312 / 382; }
+.cosha .message-lines { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; color: rgb(255 255 255 / 45%); }
+.message-portrait .avatar { width: 89.75%; max-width: none; aspect-ratio: 4 / 5; border-radius: 2px; background-color: #dfe4e6; color: var(--slate); }
+.message-text { position: relative; min-width: 0; }
+.cosha .message-text h2 { width: fit-content; margin-bottom: 1.25rem; padding: .3rem .75rem; border-radius: 2px; background: #dfe4e6; color: #22343c; font: 700 clamp(.75rem, 3.4vw, .875rem)/1.5 var(--sans); letter-spacing: .05em; text-transform: uppercase; }
+.message-text blockquote { margin: 0; padding: 0; border: 0; color: rgb(255 255 255 / 95%); font: 400 clamp(1.375rem, 2.1vw, 1.75rem)/1.4 "Newsreader", Georgia, serif; text-wrap: pretty; }
+.message-person { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: .5rem 2rem; margin-top: 1.75rem; padding-top: 1rem; border-top: 1px solid rgb(255 255 255 / 15%); }
+.message-person b { display: block; font-size: 1.25rem; font-weight: 600; }
+.message-person span { color: rgb(255 255 255 / 75%); font-size: 1.0625rem; }
+.message-contacts { display: flex; gap: .625rem; }
+.cosha .message-contacts > * { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border: 1px solid rgb(255 255 255 / 30%); border-radius: 4px; color: #fff; transition: background-color 150ms ease, color 150ms ease; }
+.campus-main .cosha .message-contacts > * > svg { width: 1.5rem; height: 1.5rem; margin: 0; }
+.campus-main .cosha .message-contacts > * > svg:has(path:only-child) { width: 1.25rem; height: 1.25rem; }
+.cosha .message-contacts > span { opacity: .4; }
+.cosha .message-contacts a:hover { background: #fff; color: #22343c; }
+.message-contacts a:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+
+/* The halls directory */
 #halls { position: relative; isolation: isolate; background: var(--sand-tint); }
 /* The Senate page's lines, in gold */
 #halls::before {
@@ -54,236 +60,152 @@
   opacity: .75;
   pointer-events: none;
 }
-.cosha .hall-board { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .625rem; margin-top: 1.75rem; }
-.hall-plate, .hall-sign {
-  --plate: var(--evergreen);
-  --edge: rgb(255 255 255 / 34%);
-  background: var(--plate);
-  box-shadow: inset 0 0 0 3px var(--plate), inset 0 0 0 4px var(--edge);
-  color: #fff;
-  text-align: center;
-}
-.hall-plate {
-  /* Held to the bottom, so the numbers line up when a label takes two lines. */
-  display: grid;
-  align-content: end;
-  justify-items: center;
-  width: 100%;
-  min-height: 6.25rem;
-  padding: .5rem .25rem 1.2rem;
-  border-radius: 6px;
-  filter: drop-shadow(0 3px 4px rgb(0 47 34 / 22%));
-}
-.cosha .hall-plate:hover { --plate: var(--green-950); --edge: var(--gold); text-decoration: none; }
-.cosha .hall-plate[aria-pressed="true"] { --plate: var(--gold); --edge: var(--evergreen); color: var(--evergreen); }
-.cosha .hall-plate:focus-visible { outline: 3px solid var(--teal); outline-offset: 2px; }
-.hall-plate b { font: 600 2.75rem/1 var(--display); font-variant-numeric: tabular-nums; }
-.hall-plate[data-long] b { font-size: 2.1rem; line-height: 1.31; }
-.hall-plate span { font-size: .8125rem; font-weight: 600; line-height: 1.3; }
-
-/* The picked hall: its sign, on a photograph where there is one */
-.hall-card { display: grid; margin-top: 1rem; scroll-margin-top: 4.25rem; border-radius: 8px; background: #fff; box-shadow: 0 2px 5px rgb(0 47 34 / 8%), 0 18px 36px -18px rgb(0 47 34 / 34%); overflow: hidden; }
-.hall-view { position: relative; display: grid; min-height: 15rem; background: var(--evergreen); }
+/* The card's measures all follow its width. The round: every card lies in the same cell, so the tallest sets the height, and --place moves it aside */
+#halls { container-type: inline-size; overflow-x: clip; }
+.cosha #halls { padding-top: 2rem; }
+.hall-round { --card: min(24rem, 100cqw - 2.75rem); --photo: calc(var(--card) * .731); --shift: calc(var(--card) * .84); --arrow: max(2.75rem, var(--card) * .137); --out: 0rem; position: relative; margin-top: 2.25rem; }
+.cosha .hall-round > ul { display: grid; justify-items: center; touch-action: pan-y; }
+.cosha .hall-round li { grid-area: 1 / 1; display: grid; width: var(--card); min-height: calc(var(--card) * 1.15); margin: 0; transform: translateX(calc(var(--place) * var(--shift))) scale(.785); }
+.cosha .hall-round li[data-place="0"] { z-index: 2; transform: none; }
+.hall-round li:is([data-place="1"], [data-place="-1"]) { z-index: 1; cursor: pointer; }
+.hall-round li:is([data-place="1"], [data-place="-1"]) .hall-card { opacity: .6; }
+.hall-round li[data-place="away"] { visibility: hidden; opacity: 0; }
+.hall-card { position: relative; display: grid; grid-template-rows: auto 1fr; border-radius: 4px; background: #fff; box-shadow: 0 2px 5px rgb(15 23 42 / 7%), 0 16px 32px -18px rgb(15 23 42 / 34%); overflow: hidden; }
+.hall-view { position: relative; display: grid; height: var(--photo); background: #e5e7eb; }
 .hall-view img { object-fit: cover; }
-.hall-sign { --edge: var(--gold); position: relative; display: grid; align-content: center; justify-items: center; }
-.hall-sign span { font: 600 1.75rem/1.1 var(--display); }
-.hall-sign b { font: 600 clamp(9rem, 20vw, 15rem)/.95 var(--display); }
-.hall-sign[data-long] b { font-size: clamp(6rem, 12vw, 9rem); }
-[data-photo] .hall-sign { place-self: end start; margin: 1.25rem; padding: .75rem 1.5rem .9rem; border-radius: 6px; filter: drop-shadow(0 6px 10px rgb(0 0 0 / 35%)); }
-[data-photo] .hall-sign span { font-size: 1.125rem; }
-[data-photo] .hall-sign b { font-size: 5rem; }
-.hall-info { padding: clamp(1.25rem, 3vw, 2.5rem); }
-.cosha .hall-info h3 { font-size: clamp(2.25rem, 3.4vw, 2.75rem); line-height: 1.1; }
-.cosha .hall-info h4 { margin-top: 1.75rem; padding-top: 1.75rem; border-top: 1px solid var(--line); color: var(--evergreen); font: 600 1.5rem/1.2 var(--display); }
-.hall-info dl { display: grid; gap: 1.25rem; margin-top: 1rem; }
-.hall-info dt { color: var(--muted); font-size: .875rem; }
-.hall-info dd { font-weight: 600; }
-.hall-info dd + dd { margin-top: .5rem; }
-.hall-info dd :is(a, span) { display: block; width: fit-content; max-width: 100%; font-weight: 400; overflow-wrap: anywhere; }
-.hall-info dd a { padding-block: .1rem; color: var(--green); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; }
-.hall-info dd a:hover { text-decoration-thickness: 2px; }
-.hall-info dd span { color: var(--muted); }
-.hall-info dd .hall-phone { color: var(--evergreen); font: 600 2rem/1.25 var(--display); text-decoration: none; }
-.hall-info dd .hall-phone:hover { text-decoration: underline; }
-.hall-info .hall-none { color: var(--muted); font-weight: 400; }
-.hall-info > p { max-width: 46ch; margin-top: 1rem; }
-.hall-info .campus-button { margin-top: 1.5rem; }
-
-/* Raise a problem: the home page's green band, with its slanted lines above the heading */
-.cosha .cosha-raise { border: 0; background: var(--green) linear-gradient(90deg, #00805f, var(--green) 50%); color: #fff; }
-.cosha-raise :is(h2, h3) { color: #fff; }
-.cosha-raise h2::before { content: ""; display: block; width: 3.5rem; height: .5rem; margin-bottom: .75rem; background: repeating-linear-gradient(-45deg, var(--apple), var(--apple) 1px, transparent 2px, transparent 5px); }
-.cosha .raise-steps { display: grid; gap: 3.25rem; margin-top: 3.5rem; counter-reset: step; }
-.raise-steps li, .raise-first { border: 1px solid rgb(255 255 255 / 12%); border-radius: 8px; background: #053c27; }
-.raise-steps li { position: relative; display: flex; flex-direction: column; padding: 2.75rem clamp(1.25rem, 2vw, 1.75rem) 1.5rem; counter-increment: step; }
-/* The number hangs on the top edge, as a small plate. */
-.raise-steps li::before { content: counter(step); position: absolute; top: -1.75rem; left: clamp(1.25rem, 2vw, 1.75rem); display: grid; place-items: center; width: 3.5rem; height: 3.5rem; border-radius: 6px; background: var(--gold); box-shadow: inset 0 0 0 3px var(--gold), inset 0 0 0 4px var(--evergreen); color: var(--evergreen); font: 600 2.25rem/1 var(--display); }
-/* The way from one step to the next: a light runs along it, as in the diagram below. */
-.raise-steps li:not(:last-child)::after {
-  content: "";
-  position: absolute;
-  top: 100%;
-  left: calc(50% - 1px);
-  width: 2px;
-  height: calc(3.25rem + 1px);
-  background: linear-gradient(var(--gold), var(--gold)) 0 -1.5rem / 2px 1.5rem no-repeat, rgb(207 196 147 / 45%);
+/* A hall without a photograph shows its name */
+.hall-sign { display: grid; align-content: center; justify-items: center; background: var(--slate); color: #fff; font: 600 5.5rem/1 var(--display); }
+.hall-info { display: flex; flex-direction: column; align-items: flex-start; padding: 1.1em 1.4em; font-size: max(.8125rem, var(--card) * .035); }
+.cosha .hall-info h3 { color: var(--softblack); font-size: 1.85em; line-height: 1.15; }
+.hall-info dl { display: grid; gap: .6em; margin-top: .6em; line-height: 1.4; }
+.hall-info dt { color: var(--muted); font-size: .875em; }
+.hall-info dd { font-size: 1.125em; font-weight: 600; }
+/* The corner of the card, with an arrow, opens the hall */
+.cosha .hall-open { position: absolute; right: 0; bottom: 0; width: calc(var(--card) * .16); height: calc(var(--card) * .16); background: var(--slate); color: #fff; clip-path: polygon(100% 0, 100% 100%, 0 100%); }
+.hall-open svg { position: absolute; right: .5rem; bottom: .5rem; width: 1.5rem; height: 1.5rem; }
+.cosha .hall-open:is(:hover, :focus-visible) { background: var(--softblack); }
+.hall-open:focus-visible svg { outline: 2px solid #fff; }
+/* The arrows sit on the edges of the front card, at the foot of its photograph */
+.hall-arrow { position: absolute; z-index: 3; top: calc(var(--card) * .632 - var(--arrow) / 2); left: calc(50% - var(--card) / 2 - var(--out)); display: grid; place-items: center; width: var(--arrow); height: var(--arrow); border: 3px solid #000; background: #fff; color: #000; transform: translateX(-50%); }
+.hall-arrow:last-child { left: calc(50% + var(--card) / 2 + var(--out)); }
+.hall-arrow:hover { background: #000; color: #fff; }
+.hall-arrow svg { width: 1.5rem; height: 1.5rem; fill: none; stroke: currentColor; stroke-width: 3.25; }
+.hall-arrow:focus-visible { outline: 3px solid var(--slate); outline-offset: 2px; }
+/* A hall opened: its name and office stay at the top while the list of people scrolls */
+.hall-popup[open] { --line: #e2e5e9; --muted: #5b6470; display: flex; flex-direction: column; width: min(48rem, calc(100% - 2rem)); }
+.hall-popup > header { flex: none; padding: 1.375rem 1.75rem 1.125rem; border-bottom: 1px solid var(--line); }
+.hall-popup > div { min-height: 0; padding: 1.25rem 1.75rem 1.5rem; }
+.cosha .hall-popup h3 { margin-right: 3rem; color: var(--softblack); font-size: 2.25rem; line-height: 1.15; }
+.hall-popup .agenda-close { top: 1.25rem; right: 1.5rem; border: 1px solid var(--line); background: #fff; }
+.hall-popup .agenda-close:hover { background: #f1f5f9; }
+.campus-main .cosha .hall-popup svg { flex: none; width: 1.125rem; height: 1.125rem; margin: 0; fill: none; stroke: currentColor; stroke-width: 1.7; }
+.hall-popup :is(a, button):focus-visible { outline: 2px solid var(--slate); outline-offset: 2px; }
+.hall-reach { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .875rem; }
+.cosha .hall-reach a { display: inline-flex; align-items: center; gap: .5rem; min-height: 2.25rem; padding: .25rem .75rem; border: 1px solid var(--line); border-radius: 4px; color: var(--softblack); font-size: .9375rem; font-weight: 600; text-decoration: none; overflow-wrap: anywhere; }
+.cosha .hall-popup h4 { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; color: var(--softblack); font: 600 1.5rem/1.2 var(--display); }
+.cosha .hall-popup ul + h4 { margin-top: 1.5rem; }
+.hall-popup h4 span { color: var(--muted); font: 400 .9375rem/1.2 var(--sans); white-space: nowrap; }
+.hall-people { margin-top: .25rem; }
+.cosha .hall-people li { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 0 1rem; margin: 0; padding-block: .625rem; border-bottom: 1px solid var(--line); line-height: 1.45; }
+.cosha .hall-people li:last-child { border-bottom: 0; }
+.hall-people small { display: block; color: var(--muted); font-size: .8125rem; }
+.hall-people b { font-size: 1.0625rem; font-weight: 600; }
+.hall-contact { display: flex; align-items: center; gap: .375rem; }
+.cosha .hall-contact > * { display: grid; place-items: center; width: 2.25rem; height: 2.25rem; border: 1px solid var(--line); border-radius: 4px; color: #475569; }
+/* No number or address yet */
+.cosha .hall-contact > span { opacity: .4; }
+.cosha :is(.hall-reach a, .hall-contact a):hover { background: #f1f5f9; color: var(--softblack); }
+.hall-none { margin-top: .75rem; color: var(--muted); }
+@media (max-width: 559px) {
+  .hall-popup > header, .hall-popup > div { padding-inline: 1.125rem; }
+  .hall-popup .agenda-close { right: 1rem; }
 }
-.raise-steps p { margin-top: .5rem; color: #d4e8de; }
-.cosha .raise-due { margin-top: auto; padding-top: 1.25rem; color: #fff; }
-.raise-due b { display: block; color: var(--gold); font: 600 2.5rem/1.1 var(--display); }
-.raise-first { margin-top: 1.75rem; padding: clamp(1.5rem, 2.5vw, 2.25rem); }
-.cosha .matter-list { display: grid; margin-top: 1.25rem; }
-.matter-list li { display: grid; align-content: start; gap: .25rem; padding: 1.25rem 0; border-top: 1px solid rgb(255 255 255 / 20%); }
-.matter-list h4 { text-wrap: balance; }
-.matter-who { color: var(--gold); }
-.matter-who b { font-weight: 600; }
-.matter-who span { display: block; color: #fff; }
-.matter-text { color: #c6ded3; font-size: .9375rem; }
-.matter-hint { padding-top: 1.25rem; border-top: 1px solid rgb(255 255 255 / 20%); }
-.cosha .cosha-raise .cosha-source { color: #fff; }
-.cosha-raise :focus-visible { outline-color: var(--gold); }
 
-/* The council, drawn as the room it meets in: the halls sit in a half circle, facing the Convener, the Chairperson and the head of the Senate. */
-#council { background: #fff radial-gradient(rgb(100 116 139 / 24%) 1px, transparent 1px) 0 0 / 20px 20px; }
-.council-room { display: flex; flex-direction: column; margin-top: 1.75rem; }
-.cosha .council-table {
-  display: grid;
-  padding: clamp(1.25rem, 3vw, 1.75rem);
-  border-radius: 8px 8px 0 0;
-  background: var(--evergreen);
-  color: #d4e8de;
+/* Minutes and documents, in the same rows */
+:is(#minutes, #papers) { background: #fff; }
+/* The two lists stand close together. */
+.cosha #minutes { padding-block: 1.25rem 2.25rem; }
+.cosha #papers { padding-top: 2rem; }
+.cosha :is(#halls, #minutes) > h2 { font-size: clamp(2.25rem, 4vw, 2.625rem); text-align: center; }
+.cosha #halls > h2 { font-size: clamp(2.25rem, 4vw, 3.125rem); }
+/* The site’s hatch mark, a little wider: the pattern repeats, so it does not stretch */
+#minutes > h2::before { content: ""; display: block; width: 6rem; height: .5rem; margin: 0 auto .375rem; color: var(--green); background: var(--hatch); }
+/* The tenures: a row of tiles between two arrows, which slides when there are more than fit */
+.year-row { display: flex; align-items: center; justify-content: center; gap: .75rem; margin-top: 1.5rem; }
+.cosha .year-strip { position: relative; display: flex; gap: .75rem; min-width: 0; margin-block: -1rem; padding: calc(1rem + 3px) 3px; overflow-x: auto; scrollbar-width: none; }
+.year-strip li { flex: none; }
+.year-tile { position: relative; width: 7rem; height: 3.5rem; border: 1px solid var(--line); border-radius: 4px; background: linear-gradient(var(--slate) 0 0) 50% 100% / 100% 0 no-repeat border-box #fff; color: var(--softblack); font: 600 1.375rem/1 var(--display); font-variant-numeric: tabular-nums; }
+/* Only with a mouse: on a touch screen the hover would stay after a tap. */
+@media (hover: hover) {
+  .cosha .year-tile:hover { border-color: var(--slate); background-size: 100% 100%; color: #fff; text-decoration: none; }
+  /* The lifted tile still reaches the pointer at its edges, so it does not drop and lift again. */
+  .year-tile:hover::after { content: ""; position: absolute; inset: -4px -4px -8px; }
 }
-.council-table li { padding-block: 1.25rem; }
-.council-table li:first-child { padding-top: 0; }
-.council-table li:last-child { padding-bottom: 0; }
-.council-table li + li { border-top: 1px solid rgb(255 255 255 / 22%); }
-.cosha .council-table h3 { color: #fff; font-size: 1.875rem; }
-.council-table p { font-size: .9375rem; text-wrap: balance; }
-.council-table .council-role { color: var(--gold); font-size: 1rem; font-weight: 600; }
-.council-table .council-role + p { margin-bottom: .5rem; }
-.council-table a { color: #fff; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; }
-.council-table a:focus-visible { outline-color: var(--gold); }
-.council-floor { padding: clamp(1.25rem, 3vw, 1.75rem); border-radius: 0 0 8px 8px; background: var(--sand); }
-.council-halls { text-align: center; }
-.council-hub { display: none; }
-.cosha .president-roll { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .25rem; margin-top: .75rem; }
-.president-roll a { display: grid; justify-items: center; align-content: start; gap: .4rem; height: 100%; padding: .625rem 0; border-radius: 8px; text-align: center; }
-.cosha .president-roll a:hover { text-decoration: none; }
-.president-roll a:hover b { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; }
-.president-roll li:last-child:nth-child(odd) { grid-column: 1 / -1; }
-.president-roll a > span { --plate: var(--evergreen); --edge: rgb(255 255 255 / 34%); display: grid; place-items: center; width: 3.5rem; height: 2.75rem; border-radius: 5px; background: var(--plate); box-shadow: inset 0 0 0 2px var(--plate), inset 0 0 0 3px var(--edge), 0 3px 5px rgb(0 47 34 / 24%); color: #fff; font: 600 1.625rem/1 var(--display); }
-.president-roll a:hover > span { --plate: var(--green-950); --edge: var(--gold); }
-.president-roll b { font-size: .9375rem; font-weight: 600; line-height: 1.3; text-wrap: balance; }
-.president-roll em { color: var(--muted); font-style: normal; font-weight: 400; }
-.president-roll small { color: var(--green); font-size: .875rem; font-weight: 600; line-height: 1.2; }
-.president-roll [data-mine] a > span { --plate: #fff; --edge: var(--evergreen); color: var(--evergreen); }
-.cosha .council-others { display: grid; gap: 1.5rem; margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid var(--gold); text-align: center; }
-.council-others li { display: grid; justify-items: center; align-content: start; }
-.council-others b { max-width: 15rem; font-weight: 600; line-height: 1.35; text-wrap: balance; }
-.council-others small { margin-top: .15rem; color: var(--muted); font-size: .9375rem; line-height: 1.35; }
-.council-chairs { display: flex; gap: .3rem; margin-bottom: .5rem; }
-.council-chairs svg { width: 2.5rem; height: 2.5rem; padding: .45rem; border: 2px solid var(--evergreen); border-radius: 5px; background: var(--evergreen); fill: #fff; }
-/* An empty chair, kept for a guest */
-[data-invited] svg { border-style: dashed; background: transparent; fill: var(--evergreen); }
-
-/* Meetings: laid out like the About page's Preamble */
-#meetings { display: grid; gap: 2.5rem; background: #f9f8f3; }
-.meetings-heading { display: flex; flex-direction: column; }
-.meetings-heading > p { margin-bottom: 1.75rem; color: var(--muted); }
-/* The tiger walks along the button, softened like the About page’s peacock. */
-.cosha .meetings-animal { width: 16.25rem; height: auto; opacity: .7; filter: sepia(45%); }
-.meetings-heading .campus-button { justify-content: center; margin-top: 0; text-align: center; }
-#meetings dl > div { display: grid; gap: .15rem 2rem; padding-block: 1.25rem; border-top: 1px solid var(--line); }
-#meetings dl > div:first-child { padding-top: 0; border: 0; }
-#meetings dl > div:last-child { padding-bottom: 0; }
-#meetings dt { color: var(--evergreen); font: 600 1.875rem/1.2 var(--display); }
-#meetings dd { max-width: 48ch; font-size: 1.0625rem; }
-
-/* Documents */
-#papers { background: #fff; }
+.year-arrow { flex: none; display: grid; place-items: center; width: 2.5rem; height: 2.5rem; border-radius: 50%; color: var(--evergreen); }
+.year-arrow svg { width: 1.375rem; height: 1.375rem; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.year-arrow:enabled:hover { background: var(--sand-tint); }
+.year-arrow:disabled { opacity: .3; cursor: default; }
+:is(.year-tile, .year-arrow):focus-visible { outline: 2px solid var(--slate); outline-offset: 1px; }
+/* A tenure opened: the Senate page’s popup, with the meetings in the rows of the documents */
+.cosha .minutes-popup h3 { margin-inline: 2.5rem; color: #000; text-align: center; }
+.minutes-popup .agenda-close svg { width: 1.25rem; height: 1.25rem; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
 .cosha .paper-list { margin-top: 1.5rem; border-top: 1px solid var(--line); }
-.paper-list a { display: grid; grid-template-columns: 1.5rem minmax(0, 1fr); align-items: center; gap: .15rem 1rem; padding: 1.1rem .25rem; border-bottom: 1px solid var(--line); }
+.paper-list :is(a, div) { display: grid; grid-template-columns: 1.5rem minmax(0, 1fr) auto; align-items: center; gap: 1rem; padding: 1.1rem .25rem; border-bottom: 1px solid var(--line); }
 .cosha .paper-list a:hover { background: var(--sand-tint); text-decoration: none; }
 .paper-list b { font-size: 1.125rem; font-weight: 600; }
-.paper-list em { grid-column: 2; }
-.paper-list em { color: var(--green); font-style: normal; font-weight: 600; white-space: nowrap; }
-.paper-list em svg { display: inline; width: .8em; height: .8em; margin-left: .15em; }
-.paper-list a:hover em { text-decoration: underline; text-underline-offset: .2em; }
+.minutes-popup .paper-list li + li { margin-top: 0; }
+.paper-list small { display: block; margin-top: .1rem; color: var(--muted); font-size: .9375rem; line-height: 1.45; }
+.paper-list time { grid-column: 2; margin-top: -.75rem; color: var(--muted); font-size: .9375rem; }
+/* The arrow of the nominee rows on the Senate page */
+.paper-list svg { width: .9375rem; height: .9375rem; color: var(--ink); opacity: .55; }
+.paper-list a:is(:hover, :focus-visible) svg { opacity: .85; }
+.paper-list span ~ svg { grid-area: 1 / 3; }
+/* A meeting whose minutes were not found: nothing to open */
+.paper-list div > img { opacity: .4; }
+.paper-list div > svg { opacity: .2; }
 
 @media (min-width: 560px) {
-  .hall-reach { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .hall-hec { grid-template-columns: repeat(auto-fit, minmax(10.5rem, 1fr)); }
-  .cosha .council-others { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .cosha .president-roll { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .president-roll li:last-child:nth-child(odd) { grid-column: auto; }
+  .hall-round { --shift: calc(var(--card) * 1.027 + 5px); }
+  .year-tile { width: 11.25rem; height: 4rem; }
 }
 @media (min-width: 700px) {
-  .cosha .hall-board { grid-template-columns: repeat(8, minmax(0, 1fr)); }
-  .cosha .matter-list { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 2.5rem; }
-  .cosha .council-table { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .cosha .council-table li { padding: 0 1.5rem; border: 0; }
-  .cosha .council-table li:first-child { padding-left: 0; }
-  .cosha .council-table li + li { border-left: 1px solid rgb(255 255 255 / 22%); }
-  #meetings dl > div { grid-template-columns: minmax(0, 4fr) minmax(0, 6fr); align-items: baseline; }
-  .paper-list a { grid-template-columns: 1.5rem minmax(0, 1fr) auto; padding-inline: .75rem; }
-  .paper-list em { grid-column: auto; }
+  .paper-list :is(a, div) { padding-inline: .75rem; }
+  .minutes-popup .paper-list :is(a, div) { grid-template-columns: 1.5rem minmax(0, 1fr) auto 1rem; }
+  .minutes-popup .paper-list :is(time, svg) { grid-area: auto; margin-top: 0; }
 }
-@media (min-width: 800px) { .cosha .president-roll { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+@media (min-width: 768px) {
+  .cosha-message { grid-template-columns: clamp(15rem, 29vw, 22rem) minmax(0, 1fr); }
+  .message-portrait { width: min(100%, 19.5rem); }
+}
 @media (min-width: 900px) {
-  .hall-card { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
-  .cosha .raise-steps { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .raise-steps li:not(:last-child)::after { inset: 50% auto auto 100%; width: calc(3.25rem + 1px); height: 2px; background: linear-gradient(var(--gold), var(--gold)) -1.5rem 0 / 1.5rem 2px no-repeat, rgb(207 196 147 / 45%); }
+  /* The whole card at nine tenths of its size, in the middle of the page */
+  .cosha-message { zoom: .9; max-width: 75rem; margin-inline: auto; }
+  /* The three cards are 2.8 cards wide together, a little less than the window. */
+  .hall-round { --card: clamp(20rem, 34vw, 29.75rem); --out: calc(var(--card) * .019); }
+  .hall-arrow { border-width: 4px; }
+  .hall-arrow svg { width: 2rem; height: 2rem; }
 }
-@media (min-width: 1024px) {
-  .cosha .matter-list { grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: 0; }
-  .matter-list li { padding: .25rem 1.5rem 1.5rem; border: 0; }
-  .matter-list li:first-child { padding-left: 0; }
-  .matter-list li + li { border-left: 1px solid rgb(255 255 255 / 20%); }
-  #meetings { grid-template-columns: clamp(20rem, 27vw, 23.5rem) minmax(0, 1fr); gap: 7%; }
-  .meetings-heading { padding-right: clamp(1.25rem, 3.5vw, 3.125rem); border-right: 1px solid var(--line); }
-  .cosha .meetings-animal { margin-top: auto; }
-}
-/* The half circle needs a wide screen. Below that the seats stand in rows. */
-@media (min-width: 1200px) {
-  .cosha .council-table { order: 1; padding: 1.75rem 0; border-radius: 8px; box-shadow: inset 0 0 0 4px var(--evergreen), inset 0 0 0 5px var(--gold); text-align: center; }
-  .cosha .council-table li, .cosha .council-table li:first-child { padding: 0 2rem; }
-  .council-floor { position: relative; isolation: isolate; height: 37.75rem; margin-bottom: 1rem; padding: 0; background: none; }
-  .council-floor::before, .council-floor::after { content: ""; position: absolute; z-index: -1; bottom: 0; border-radius: 50% 50% 0 0 / 100% 100% 0 0; }
-  .council-floor::before { inset-inline: 0; height: 100%; background: var(--sand); }
-  .council-floor::after { inset-inline: 16%; height: 62%; border: 2px solid var(--gold); border-bottom: 0; background: var(--sand-tint); }
-  .council-halls { position: absolute; clip-path: inset(50%); }
-  .cosha .president-roll, .cosha .council-others { display: block; margin: 0; padding: 0; border: 0; }
-  .president-roll li, .council-others li { position: absolute; left: calc(50% + var(--x) * var(--across)); }
-  /* The plates keep to the curve, and the names hang below them. */
-  .president-roll li { --across: 42.75%; top: calc(33.5rem - var(--y) * 29rem); height: fit-content; width: 5.9rem; translate: -50% 0; }
-  .president-roll li:last-child { width: 8.25rem; }
-  .president-roll a { gap: .3rem; padding: 0; }
-  .president-roll a > span { width: 3.25rem; height: 2.5rem; }
-  .president-roll b { font-size: .875rem; line-height: 1.2; }
-  .president-roll small { position: absolute; top: 1.25rem; width: min-content; font-size: .8125rem; line-height: 1.1; translate: 0 -50%; }
-  .president-roll [data-side="left"] small { right: calc(50% + 1.95rem); text-align: right; }
-  .president-roll [data-side="right"] small { left: calc(50% + 1.95rem); text-align: left; }
-  .president-roll [data-side="top"] small { top: -.75rem; width: max-content; }
-  .council-others li { --across: 26%; bottom: calc(var(--y) * 15.5rem); width: 12.5rem; translate: -50% 50%; }
-  .council-others small { text-wrap: balance; }
-  .council-hub { position: absolute; inset: auto 35.5% 0; display: grid; justify-items: center; align-content: end; height: 10rem; padding-bottom: 1rem; border-radius: 50% 50% 0 0 / 100% 100% 0 0; background: var(--evergreen); color: #fff; }
-  .council-hub img { width: 4rem; height: 4rem; padding: 3px; border-radius: 8px; background: #fff; }
-  .council-hub b { margin-top: .35rem; font: 600 2.25rem/1 var(--display); }
-}
-@media (max-width: 360px) { .hall-plate[data-long] b { font-size: 1.75rem; line-height: 1.57; } }
 @media (prefers-reduced-motion: no-preference) {
-  .hall-plate { transition: background-color .15s ease, box-shadow .15s ease, color .15s ease, transform .15s ease; }
-  .hall-plate:active { transform: scale(.96); }
-  /* What changed when another plate is picked: its sign swings in, and the details follow. */
-  .hall-view > * { animation: hall-view .45s cubic-bezier(.16, 1, .3, 1); }
-  .hall-info { animation: hall-info .35s cubic-bezier(.16, 1, .3, 1); }
-  @keyframes hall-view { from { clip-path: inset(0 100% 0 0); } }
-  @keyframes hall-info { from { opacity: 0; transform: translateX(-10px); } }
-  .raise-steps li:not(:last-child)::after { animation: raise-down 2.8s linear infinite; }
-  @keyframes raise-down { to { background-position: 0 calc(100% + 1.5rem), 0 0; } }
-  .president-roll a > span { transition: background-color .15s ease, box-shadow .15s ease; }
-}
-@media (prefers-reduced-motion: no-preference) and (min-width: 900px) {
-  .raise-steps li:not(:last-child)::after { animation-name: raise-across; }
-  @keyframes raise-across { to { background-position: calc(100% + 1.5rem) 0, 0 0; } }
+  .year-strip { scroll-behavior: smooth; }
+  /* The colour rises through the tile as it lifts, and a press sets it down. */
+  .year-tile { transition: background-size .55s cubic-bezier(.22, .61, .36, 1), border-color .3s ease, color .15s ease .08s, transform .25s cubic-bezier(.16, 1, .3, 1), box-shadow .25s ease; }
+  @media (hover: hover) { .year-tile:hover { transform: translateY(-4px); box-shadow: 0 8px 14px -6px rgb(15 23 42 / 35%); } }
+  .year-tile:active { transform: scale(.97); box-shadow: none; transition-duration: .1s; }
+  .year-arrow { transition: background-color .15s ease; }
+  .year-arrow svg { transition: transform .2s ease; }
+  .year-arrow:first-child:enabled:hover svg { transform: translateX(-2px); }
+  .year-arrow:last-child:enabled:hover svg { transform: translateX(2px); }
+  /* The arrow lifts the way it points, as in the Senate page’s sessions. */
+  .paper-list svg { transition: opacity .2s ease, transform .25s cubic-bezier(.16, 1, .3, 1); }
+  .paper-list a:is(:hover, :focus-visible) svg { transform: translate(3px, -3px); }
+  .paper-list a:active svg { transform: translate(5px, -5px); }
+  .hall-round li { transition: transform .55s cubic-bezier(.22, .8, .3, 1), opacity .4s ease, visibility .55s; }
+  .hall-card { transition: opacity .4s ease; }
+  .hall-view img { animation: hall-photo .35s ease; }
+  :is(.hall-arrow, .hall-open) { transition: background-color .2s ease, border-color .2s ease, color .2s ease; }
+  :is(.hall-arrow, .hall-open) svg { transition: transform .2s ease; }
+  .hall-open:hover svg { transform: translate(2px, -2px); }
+  .hall-arrow:hover svg { transform: translateX(-2px); }
+  .hall-arrow:last-child:hover svg { transform: translateX(2px); }
+  @keyframes hall-photo { from { opacity: 0; } }
 }

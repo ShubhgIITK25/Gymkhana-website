@@ -28,7 +28,7 @@ Hall Executive Committees are in `public/content/halls/hec.json`.
 - `image`: **only the path of a file, never the picture itself.** No base64 (`data:image/…`), no raw image data and no links to other sites: the build stops and says whose image is wrong. Put the photo in `public/content/images/people/` and write its path, for example `/content/images/people/full-name.jpg`. Upright photos, 4:5, at least 240 × 300 px, look best. Where an entry has an `id`, a photo saved as `<id>.jpg` in that folder is found by itself.
 - Keep each `id` as it is: it belongs to the post, not the person.
 - A post with an empty `name` is a placeholder card (“To be announced”) on the Leadership page. It becomes a real card once `name` is filled in.
-- **Never add phone numbers or roll numbers.** The repository is public.
+- **Never add phone numbers or roll numbers.** The repository is public. The one exception is the Hall Executive Committees’ contact numbers, in `public/content/halls/hec.json` and the CoSHA archive’s lists.
 
 ## Where each file shows up
 
@@ -39,6 +39,8 @@ Hall Executive Committees are in `public/content/halls/hec.json`.
 | `anc` `gns` `mnc` `snt` | Leadership, the council’s page, each club’s own page |
 | `cells.json` | Leadership, each cell’s and wing’s own page |
 | `festivals.json` | Leadership |
+
+`previousSenators` in `senate.json` keeps the senators replaced during the year. They are not shown on the site. The full list is also in `senate-archive/source/IITK_Senate_Senators_and_Nominees_2026-27.xlsx`.
 
 `nominees` in `senate.json` holds the nominees’ names and emails. The Senate page links to the published lists and does not show them yet.
 

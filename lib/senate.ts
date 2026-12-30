@@ -3,7 +3,7 @@ import archive from "@/data/senate-archive/meetings.json";
 
 /** Meeting records are grouped by session in data/senate-archive/meetings.json. */
 export type Seat = { officer?: string; role?: string; seat?: string; note?: string };
-export type Committee = { id: string; kind: "council" | "committee"; short: string; name: string; about: string; note?: string; seats: Seat[]; invitees?: { label: string; seats: Seat[] } };
+export type Committee = { id: string; kind: "council" | "committee"; short: string; name: string; about: string; nominees?: string; note?: string; seats: Seat[]; invitees?: { label: string; seats: Seat[] } };
 export type NomineeBody = { id: string; short: string; name: string; label: string; href: string; department: boolean };
 /** Newest first. The date is when the notice went out; "meeting" is the id of its entry in the archive, which gives the agenda link. */
 export type Announcement = { title: string; date: string; summary: string; meeting?: string; agenda?: string; file?: string };

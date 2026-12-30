@@ -28,7 +28,7 @@ export type ServiceLink = { title: string; text: string; href: string; label?: s
 /** One part of a service page. Every block is optional and they are shown in this order. */
 export type ServiceSection = {
   id: string; heading: string;
-  lead?: { label: string; phones: string[] };
+  lead?: { label: string; phones: string[]; email?: string };
   text?: string[];
   image?: { src: string; alt: string; width: number; height: number; credit?: string };
   facts?: [string, string][];

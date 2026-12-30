@@ -1,131 +1,51 @@
 {
-  "committees": [
-    {
-      "name": "Institute Advisory Committee (IAC)",
-      "nominees": []
-    },
-    {
-      "name": "Health Centre Users’ Committee",
-      "nominees": [
-        {
-          "name": "Aditi Saxena",
-          "email": ""
-        }
-      ]
-    },
-    {
-      "name": "Minimum Wage Monitoring Committee",
-      "nominees": []
-    },
-    {
-      "name": "Women’s Cell",
-      "nominees": []
-    },
-    {
-      "name": "Animal Welfare Cell",
-      "nominees": []
-    },
-    {
-      "name": "Cell for Differently Abled Persons (CDAP)",
-      "nominees": [
-        {
-          "name": "Capriate Yadav",
-          "email": ""
-        },
-        {
-          "name": "Naman Tyagi",
-          "email": ""
-        },
-        {
-          "name": "Mayank Verma",
-          "email": "mayankm24@iitk.ac.in"
-        }
-      ]
-    },
-    {
-      "name": "Waste Management Committee",
-      "nominees": []
-    },
-    {
-      "name": "Security Advisory & Executive Committee",
-      "nominees": []
-    },
-    {
-      "name": "Institute Digital Infrastructure and Automation Committee",
-      "nominees": [
-        {
-          "name": "Manit Kapoor",
-          "email": "manitk23@iitk.ac.in"
-        },
-        {
-          "name": "Utkarsh Tripathi",
-          "email": ""
-        }
-      ]
-    },
-    {
-      "name": "Gender Cell",
-      "nominees": [
-        {
-          "name": "Ajish C Sajayan",
-          "email": ""
-        },
-        {
-          "name": "Akshada Bhagwat",
-          "email": ""
-        },
-        {
-          "name": "Manan Jain",
-          "email": ""
-        }
-      ]
-    },
-    {
-      "name": "Internal Complaints Committee",
-      "nominees": [
-        {
-          "name": "Manit Kapoor",
-          "email": "manitk23@iitk.ac.in"
-        }
-      ]
-    },
-    {
-      "name": "Commercial Establishment Monitoring and Management Committee",
-      "nominees": [
-        {
-          "name": "Mandar Keche",
-          "email": ""
-        }
-      ]
-    },
-    {
-      "name": "Institute-level Anti-Ragging Committee",
-      "nominees": [
-        {
-          "name": "Divyansh Singh Mertia",
-          "email": ""
-        }
-      ]
+  "_about": "The committees and cells are the ones with student nominees in the 2025-26 and 2026-27 tabs of the source sheet, read on 30 December 2026. The sheet holds the names.",
+  "source": "https://docs.google.com/spreadsheets/d/15w32jYPX8GdDET7dWSSJhIWxJfDaVym_6-8h-LwsTvY/edit?gid=0#gid=0",
+  "introduction": {
+    "text": [
+      "The President’s Office assists the President, the **elected Chief Executive** of the Students’ Gymkhana, in coordinating the general affairs of the student body at IIT Kanpur. It handles executive proposals and Senate directives, coordinates student nominees across Institute committees and cells, oversees sponsorship guidelines and student-faculty initiatives, and manages the **New Student Activity Centre (New SAC)**.",
+      "The President also represents students in Institute forums, as a special invitee to the **Academic Senate** and, when student matters are discussed, to the **Board of Governors**. The President chairs the Senate’s **Standing Councils**, convenes the Nominations Committee, and supervises clubs, societies and hobby groups outside the four Executive Councils."
+    ],
+    "photo": {
+      "src": "/content/images/gallery/campus-sac-dusk.webp",
+      "alt": "The Student Activity Centre at dusk"
     }
+  },
+  "committees": [
+    "Health Centre Users’ Committee",
+    "Institute Digital Infrastructure and Automation Committee",
+    "Gender Cell",
+    "Cell for Differently Abled Persons",
+    "Internal Complaints Committee",
+    "Commercial Establishments Monitoring and Management Committee",
+    "Animal Welfare Cell",
+    "Institute-level Anti-Ragging Committee"
   ],
   "initiatives": [
     {
       "name": "Passport drive",
-      "description": "A sample drive to help students understand passport applications, required documents and appointment steps."
+      "description": "Helps students with passport applications, the documents they need and the appointment steps.",
+      "image": "/content/images/gallery/campus-sac-tower.webp",
+      "alt": "The SAC tower behind red gulmohar flowers"
     },
     {
       "name": "Suit drive",
-      "description": "A sample collection and sharing initiative to make formal clothing more accessible for interviews and events."
+      "description": "Collects and shares formal clothing, so it is easier to dress for interviews and events.",
+      "image": "/content/images/gallery/campus-lecture-hall.jpg",
+      "alt": "A full lecture hall facing speakers on a stage"
     },
     {
       "name": "Cycle auction",
-      "description": "A sample campus auction where students can find affordable pre-owned bicycles and give unused cycles a new life."
+      "description": "Gives unused cycles a new life and helps students find an affordable pre-owned one.",
+      "image": "/content/images/gallery/campus-lecture-complex.webp",
+      "alt": "Cycles parked outside the Lecture Hall Complex",
+      "focus": "50% 100%"
     },
     {
       "name": "Anjaneya",
-      "description": "A sample community initiative bringing students together for volunteering and local outreach."
+      "description": "Brings students together for volunteering and local outreach.",
+      "image": "/content/images/gallery/campus-from-above.webp",
+      "alt": "Trees and red-brick buildings on campus from above"
     }
-  ],
-  "source": "https://docs.google.com/spreadsheets/d/15w32jYPX8GdDET7dWSSJhIWxJfDaVym_6-8h-LwsTvY/edit?gid=0#gid=0",
-  "initiativesStatus": "Sample descriptions for illustration only; programme details have not been verified."
+  ]
 }

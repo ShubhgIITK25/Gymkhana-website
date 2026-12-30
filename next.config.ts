@@ -18,6 +18,8 @@ const nextConfig: NextConfig = {
         // Short links redirect on a real server. Static hosting cannot redirect.
         async redirects() {
           return [
+            // The halls had pages of their own before the directory's popup.
+            { source: "/cosha/halls/:slug", destination: "/cosha#halls", statusCode: 302 },
             ...["snt", "anc", "mnc", "gns"].map((council) => ({
               source: `/councils/${council}`,
               destination: `/${council}`,

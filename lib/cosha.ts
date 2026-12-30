@@ -1,61 +1,66 @@
 import content from "@/content/governance/cosha.json";
-import { halls, hecTerm } from "@/lib/halls";
-import { officerById } from "@/lib/office-holders";
-import { committees, documents } from "@/lib/senate";
+import photos from "@/content/halls/photos.json";
+import websites from "@/content/halls/websites.json";
+import archive from "@/data/cosha-archive/source/IITK_CoSHA_Archive.json";
+import { halls } from "@/lib/halls";
+import { documents } from "@/lib/senate";
 
-export type HallPerson = { name: string; role: string; email?: string };
-export type HallRole = "president" | "mess" | "maintenance" | "finance" | "sports";
-/** One plate on the board. "plate" is the large mark on it and "over" the small word above. */
+/** The credit records who took the photograph and its licence. The site does not show it. */
+type HallPhoto = { src: string; alt: string; focus?: string; credit?: string };
+/** One hall in the directory. "plate" is the large name on its card where it has no photograph. */
 export type HallPlate = {
-  id: string; name: string; plate: string; over: string;
+  id: string; name: string; plate: string;
   office: string[];
-  warden: { name: string; department: string; phone: string; email: string };
-  people: Record<HallRole, HallPerson[]>;
-  members: number;
-  photo?: { src: string; alt: string; focus?: string };
+  officeEmail?: string;
+  /** The warden in charge comes first. A warden who looks after one thing, such as the mess, has it in "post". */
+  wardens: { name: string; post: string; phone: string; email: string }[];
+  /** The Hall Executive Committee, with the President first. A phone number is there where the hall gave one. */
+  committee: { name: string; role: string; email?: string; phone?: string }[];
+  /** The committee’s year. */
+  term: string;
+  photo?: HallPhoto;
+  /** The hall's own website, where it has one that opens. */
+  website?: string;
 };
 
-const roleOf = (role: string): HallRole | null =>
-  /^president/i.test(role) ? "president"
-  : /mess/i.test(role) ? "mess"
-  : /maintenance/i.test(role) ? "maintenance"
-  : /finance|account/i.test(role) ? "finance"
-  : /sports/i.test(role) ? "sports" : null;
-
-const special: Record<string, Pick<HallPlate, "name" | "plate" | "over">> = {
-  "hall-6-and-gh-tower": { name: "Hall 6 and GH Tower", plate: "6", over: "Hall, GH Tower" },
-  "girls-hall-1-gh1": { name: "Girls’ Hall 1", plate: "GH1", over: "Girls’ Hall" },
-  "single-bedroom-apartments-sbra": { name: "Single Bedroom Apartments", plate: "SBRA", over: "Flats" },
+const special: Record<string, Pick<HallPlate, "name" | "plate">> = {
+  "hall-6-and-gh-tower": { name: "Hall 6", plate: "Hall 6" },
+  "girls-hall-1-gh1": { name: "GH 1", plate: "GH 1" },
+  "single-bedroom-apartments-sbra": { name: "Single Bedroom Apartments", plate: "SBRA" },
 };
 
-export const hallPlates: HallPlate[] = halls.map(hall => {
-  const people: HallPlate["people"] = { president: [], mess: [], maintenance: [], finance: [], sports: [] };
-  for (const { name, role, email } of hall.members) {
-    const group = roleOf(role);
-    if (group) people[group].push({ name, role, email });
-  }
-  // The first row of each table is the warden in charge.
-  const [name, department, phone, email] = hall.table!.rows[0];
-  return {
-    id: hall.id,
-    ...(special[hall.id] ?? { name: hall.heading, plate: hall.heading.replace("Hall ", ""), over: "Hall" }),
-    office: hall.lead?.phones ?? [],
-    warden: { name: name.replace(", in charge", ""), department, phone, email },
-    people,
-    members: hall.members.length,
-    photo: hall.details?.image ? { src: hall.details.image, alt: hall.details.imageAlt ?? "", focus: hall.details.imageFocus } : undefined,
-  };
-});
+/** "Dr. A, in charge" and "Dr. B, mess" on the Council of Wardens page are a name and what that warden looks after. */
+function wardenPost(entry: string) {
+  const [name, duty = ""] = entry.split(", ");
+  const post = duty === "in charge" ? "Warden in charge" : duty === "faculty in charge" ? "Faculty in charge" : duty ? `${duty[0].toUpperCase()}${duty.slice(1)} warden` : "Warden";
+  return { name, post };
+}
 
-/** Members come from the Senate's list, so both pages always agree. */
-const council = committees.find(committee => committee.id === "cosha")!;
-export const officeSeats = council.seats.filter(seat => seat.officer).map(seat => ({
-  role: seat.officer === "senate-chairperson" ? "Member" : seat.role!.replace("Ex-officio ", ""),
-  name: officerById(seat.officer!)?.name || "To be updated",
-  post: seat.officer === "senate-chairperson" ? "Chairperson, Students’ Senate" : seat.note!.replace(/^Ex-officio /, ""),
+export const hallPlates: HallPlate[] = halls.map(hall => ({
+  id: hall.id,
+  ...(special[hall.id] ?? { name: hall.heading, plate: hall.heading }),
+  office: hall.lead?.phones ?? [],
+  officeEmail: hall.lead && "email" in hall.lead ? hall.lead.email : undefined,
+  wardens: hall.table!.rows.map(([entry, , phone, email]) => ({ ...wardenPost(entry), phone, email })),
+  committee: hall.members.map(({ name, role, email, phone }) => ({ name, role: role.replace(" (HEC)", ""), email, phone })),
+  term: hall.term,
+  photo: (photos as Record<string, HallPhoto>)[hall.id],
+  website: (websites as Record<string, string>)[hall.id],
 }));
-export const invitees = council.invitees!.seats;
 
-export const coshaDocuments = content.documents.map(item => ({ ...item, href: documents.current.find(file => file.title === item.title)!.href }));
+/** PDFs from the Senate's list, then documents and pages kept elsewhere. */
+export const coshaDocuments = [
+  ...content.documents.map(({ title, label }) => ({ label, href: documents.current.find(file => file.title === title)!.href, open: "Open PDF" })),
+  ...content.links,
+];
+/** The tenures, oldest first, each with its latest meeting first. The PDFs are copies of the ones in data/cosha-archive, or links to Google Drive (minutes_url). A meeting whose minutes were not found has no link. */
+const meetings = archive.meetings.map(({ id, term, title, topic, date, minutes_path, minutes_url }) => ({
+  id,
+  term: term.replace("-", "–"),
+  title,
+  topic,
+  date,
+  href: minutes_path ? `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}${minutes_path.replace("documents/", "/documents/cosha/")}` : minutes_url,
+})).sort((a, b) => a.date.localeCompare(b.date));
+export const meetingsByTerm = [...new Set(meetings.map(item => item.term))].map(term => ({ term, items: meetings.filter(item => item.term === term).reverse() }));
 export const cosha = content;
-export const committeeTerm = hecTerm;

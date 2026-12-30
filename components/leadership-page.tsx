@@ -23,8 +23,6 @@ const council = (slug: string) => {
 };
 const councils = ["mnc", "gns", "snt", "anc"].map(council);
 
-/** The Acting President of May to July is on the President's Office page only. */
-const officeMembers = presidentsMembers.filter(holder => holder.id !== "po-acting-president");
 const festivals = ["Antaragni", "Udghosh", "Techkriti"].map(name => ({ name, heads: festivalHeads.filter(holder => holder.unit === name) }));
 
 /** The President and the Senate's Chairperson lead the page. */
@@ -101,7 +99,7 @@ export function LeadershipPage() {
         <section className="section section--white" id="presidents-office" aria-labelledby="office-title">
           <div className="section__inner container">
             <h2 className="section__heading" id="office-title">President’s Office</h2>
-            <Row people={officeMembers} heading="h3" />
+            <Row people={presidentsMembers} heading="h3" />
           </div>
         </section>
 
@@ -129,7 +127,7 @@ export function LeadershipPage() {
 
         <section className="section ld-ivory" id="archive" aria-labelledby="archive-title">
           <div className="section__inner container">
-            <h2 className="section__heading" id="archive-title">Office bearers archive</h2>
+            <h2 className="section__heading" id="archive-title">Archive</h2>
             <ArchiveTable years={archiveYears} />
           </div>
         </section>

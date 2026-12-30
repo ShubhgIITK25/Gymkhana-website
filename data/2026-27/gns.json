@@ -2,7 +2,7 @@
  "_help": "People of the Games & Sports Council this year. \"generalSecretaries\" and \"instituteSecretaries\" also appear on the Leadership page. \"groups\" holds the coordinators, leaders or captains of each club, society or team, under its slug from public/content/bodies/content.json; they appear on that group’s page. Fill in \"name\" when the post is decided; until then the Leadership page shows a placeholder card. \"image\" is only ever the path of a file, such as /content/images/people/full-name.jpg; never paste the picture itself (base64). Or save the photo as public/content/images/people/<id>.jpg and leave it empty. Use institute emails. Never add phone or roll numbers.",
  "term": "2026-27",
  "generalSecretaries": [
-  { "id": "gs-gns", "name": "Vedant Shekhar Tiwari", "post": "Officiating General Secretary", "unit": "Games & Sports Council", "council": "gns", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" }
+  { "id": "gs-gns", "name": "Amanpreet Singh", "post": "General Secretary", "unit": "Games & Sports Council", "council": "gns", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" }
  ],
  "instituteSecretaries": [
   { "name": "", "post": "Institute Secretary, Teams", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" },

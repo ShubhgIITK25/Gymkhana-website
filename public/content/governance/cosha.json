@@ -5,36 +5,20 @@
   "The **Council of Students for Hostel Affairs (CoSHA)** is a **Standing Council of the Students’ Senate** that supervises and coordinates student matters across all Halls of Residence at IIT Kanpur. Bringing together Hall Presidents alongside Gymkhana and Senate leadership, it serves as the **common forum for student opinion** on hostel administration and residential life.",
   "Acting as the **bridge between students and the Institute**, CoSHA advises the Students’ Senate and takes up hostel-wide issues raised by residents, the Senate, or the administration. Through open sessions, it keeps the General Body informed and forwards recommendations directly to the **Hall Wardens** and the **Chief Counsellor**."
  ],
- "photos": [
-  { "src": "/content/images/gallery/campus-hall-13.webp", "alt": "Hall 13 with its windows lit across a dark lawn under a blue evening sky", "focus": "62% 50%" },
-  { "src": "/content/images/gallery/campus-hall-3-gate.webp", "alt": "The blue gatehouse of Hall 3, with its name painted on the front", "focus": "40% 62%" },
-  { "src": "/content/images/cosha/hall-2-lawn.jpg", "alt": "Two peacocks on the wide green lawn of Hall 2", "focus": "42% 62%" }
- ],
- "route": [
-  { "title": "Tell the person in charge of it", "text": "Go to the secretary or committee that handles it. If you object to a decision, say so within 48 hours of it being announced.", "due": { "time": "48 hours", "text": "to get an answer" } },
-  { "title": "Take it to your Hall Executive Committee", "text": "Not happy with the answer? Send it on to the HEC. If your complaint is about one of its members, they take no part in the decision.", "due": { "time": "7 days", "text": "to act, normally" } },
-  { "title": "Take it to CoSHA or the Senate", "text": "Still not settled? Your hall’s Gymkhana Representative can forward it to CoSHA or the Students’ Senate." }
- ],
- "duties": {
-  "Chairperson": "Runs the meetings and sees that decisions are carried out.",
-  "Convener": "Keeps the records and speaks for CoSHA in the Senate."
+ "photo": { "src": "/content/images/gallery/campus-hall-13.webp", "alt": "Hall 13 with its windows lit across a dark lawn under a blue evening sky" },
+ "message": {
+  "title": "A message to incoming residents",
+  "text": "Hostel life has a charm of its own, and before you know it, your hall will feel like a second home. The first few weeks may take some getting used to, with a big campus to explore and the Kanpur heat to get through. Give it time, and you will find friends, late-night conversations and plenty to look back on. Welcome to IIT Kanpur!",
+  "email": "cosha@iitk.ac.in",
+  "phone": ""
  },
- "matters": [
-  { "matter": "Food, the menu and the mess bill", "role": "mess", "who": "Mess Secretary", "text": "The mess committee sets the menu, confirms the final bill and answers complaints every day." },
-  { "matter": "Toilets, common rooms, gardens and cleaning", "role": "maintenance", "who": "Maintenance Secretary", "text": "Also the reading room, computer centre, TV room and guest rooms." },
-  { "matter": "How the hall spends its money", "role": "finance", "who": "Finance Secretary", "text": "Prepares the hall’s budget and keeps a public record of its spending." },
-  { "matter": "Sports equipment and the first-aid box", "role": "sports", "who": "Sports Secretary", "text": "Gives out the hall’s equipment and arranges the first-aid box." }
- ],
- "meetings": [
-  { "title": "You can walk in", "text": "Meetings are ordinarily open to every student. Ask the Chairperson if you want to speak." },
-  { "title": "You can suggest an item", "text": "Before a regular meeting, the call for agenda goes to all students." },
-  { "title": "You are told in time", "text": "The notice, agenda and papers go out at least 24 hours before a regular or special meeting." },
-  { "title": "You see what was said", "text": "The Convener sends the draft minutes to all students." },
-  { "title": "You can call one", "text": "If a third of all students ask for a meeting, it has to be called within 48 hours." }
- ],
  "documents": [
   { "title": "Appendix C: CoSHA Manual", "label": "CoSHA Manual" },
-  { "title": "Model Constitution for Halls", "label": "Model Constitution for Halls" },
-  { "title": "Constitution of the Students’ Gymkhana", "label": "Constitution of the Students’ Gymkhana" }
+  { "title": "Model Constitution for Halls", "label": "Model Constitution for Halls" }
+ ],
+ "links": [
+  { "label": "HEC Guide", "href": "https://docs.google.com/document/d/1ZEyZ3GC4Z00y5Xou1ehYZLLJ5VI-0Gn1swPo5J2EJmk/edit", "open": "Open Google Doc" },
+  { "label": "Purchase forms", "href": "https://www.iitk.ac.in/centralstores/forms", "open": "Open IITK page" },
+  { "label": "Purchase rules", "href": "https://www.iitk.ac.in/centralstores/gfr-2017", "open": "Open IITK page" }
  ]
 }

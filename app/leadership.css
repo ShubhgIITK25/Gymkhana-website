@@ -10,6 +10,11 @@
 /* The patterned strip that closes the banner: a 200 x 32px tile, with the banner's navy above and below so it does not run into the section */
 .ld-border { box-sizing: content-box; height: 32px; border-block: 4px solid #14213d; background: url("../public/content/images/patterns/triangle-border.svg") repeat-x center / 200px 32px; }
 .ld { --navy: #243b5a; }
+/* The office members on the President's Office page are the same cards, outside the page that names these fonts */
+#office-members { --font-family-primary: var(--sans); --font-family-secondary: var(--display); }
+/* ... with slightly shorter photos and more room above the icons */
+#office-members .ld-row .avatar[data-shape="square"] { aspect-ratio: 1; }
+#office-members .senate-social { padding-top: 1.125rem; }
 .ld-ivory { background: #fafaf5; }
 .ld .section__inner { padding-block: 2.25rem; }
 .ld .section__heading { padding-top: 0; font-size: 3rem; }

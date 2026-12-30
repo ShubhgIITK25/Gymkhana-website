@@ -30,18 +30,18 @@ Official contact: **cosha@iitk.ac.in**.
 Recommended filters: academic term, Regular/Special/Emergency, minutes availability and subject. Each card can show meeting date, topic, agenda, minutes PDF and recorded next steps.
 
 ### 2026-27 · 2nd Special Meeting
-- **Date:** 2026-06-18 (scheduled in notice; occurrence not independently confirmed)
+- **Date:** 2026-06-18 (confirmed by minutes)
 - **Topic:** Hall Development Fund and establishment charges
-- **Summary:** Notice for a meeting to discuss changes in hostel charges and funding.
-- **Minutes:** Not located
-- **Source note:** Minutes not found. Do not imply an approved increase or new rate.
+- **Summary:** Members discussed keeping each hall’s discretion over its Hall Development Fund, and a hall constitution for Hall 14.
+- **Minutes:** [Google Drive](https://drive.google.com/file/d/1MbbD3DWMLh1KEdCpHldEUQ8YA-vBI3ga/view)
+- **Source note:** The minutes record views, not an approved increase or new rate.
 
 ### 2026-27 · 1st Special Meeting
-- **Date:** 2026-05-31 (scheduled in notice; occurrence not independently confirmed)
+- **Date:** 2026-05-31 (confirmed by minutes)
 - **Topic:** Hall Allocation Policy 2026–27
-- **Summary:** Notice for consideration of the Hall Allocation Policy for the 2026–27 term.
-- **Minutes:** Not located
-- **Source note:** Minutes and final HAP document not found.
+- **Summary:** The Hall Allocation Policy was presented and discussed batch by batch; members raised concerns about capacity in Halls 2, 3 and 10.
+- **Minutes:** [Google Drive](https://drive.google.com/file/d/1pQJE5Oa7ZK-t1HadqqMRYKnebWdmcvE8/view)
+- **Source note:** The minutes record discussion; the final HAP document was not found.
 
 ### 2025-26 · 3rd Special Meeting
 - **Date:** 2026-03-03 (confirmed by minutes)
@@ -55,14 +55,14 @@ Recommended filters: academic term, Regular/Special/Emergency, minutes availabil
 - **Source note:** Consultation and suggestions, not an approved final procurement policy.
 
 ### 2025-26 · 3rd Regular Meeting
-- **Date:** Unresolved: 4 Jan vs 4 Feb 2026 (conflicting sources)
+- **Date:** 2026-01-04 (taken from the minutes; the notice gives another date)
 - **Topic:** HMC agenda preparation
 - **Summary:** The minutes record discussions on procurement, payment, maintenance responsibilities, water and sanitation, electrical repairs, security, fogging, warden selection and nutrition testing.
 - **Recorded outcomes / next steps:**
   - Minutes record plans to route minor maintenance directly to halls and major work through IWD common funding from the next financial year.
   - Issues to be raised at HMC include safety, sanitation, wardens and campus animal management.
 - **Minutes:** [2025-26_regular-03_minutes.pdf](documents/2025-26_regular-03_minutes.pdf)
-- **Source note:** Notice says 4 February 2026 at MPR, New SAC; minutes say 4 January 2026 at Senate Hall. Same meeting number and agenda, but source discrepancy must be resolved before publication. Do not infer the date.
+- **Source note:** Notice says 4 February 2026 at MPR, New SAC; minutes say 4 January 2026 at Senate Hall. Same meeting number and agenda, so the date and venue in the minutes are used.
 
 ### 2025-26 · 2nd Regular Meeting
 - **Date:** 2025-11-03 (confirmed by minutes)
@@ -137,8 +137,8 @@ Recommended filters: academic term, Regular/Special/Emergency, minutes availabil
 ## Gaps and publication checks
 
 - Inbox search for CoSHA yielded 23 messages; this is not necessarily the complete historic record.
-- The 2025–26 3rd Regular meeting date and venue are inconsistent across the notice and minutes.
-- No minutes were located for the 2026–27 first and second Special meetings or the 2024–25 first Emergency meeting.
+- The 2025–26 3rd Regular meeting date and venue differ between the notice and the minutes; the minutes are followed.
+- No minutes were located for the 2024–25 first Emergency meeting.
 - Full CoSHA constitutional composition, named chairperson and current hall representatives were not verified.
 - Original mailing-list PDFs require a publication suitability/permission check; role contact published, personal email/phone and expired video links omitted.
 - No final Hall Allocation Policy document or final decision on 2026–27 charges was located.

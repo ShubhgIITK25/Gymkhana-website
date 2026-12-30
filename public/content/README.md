@@ -39,7 +39,7 @@ Open the JSON file, find the entry, edit the text, save. Examples:
 - A club: `bodies/content.json` → `clubs`. Set `"placement": "listed"` once the council confirms it. What it does, where it meets and who to ask are in `bodies/club-details.json`.
 
 ## No links to iitk.ac.in
-One exception: the nominee rows on the Senate page open the published lists directly (`nominees` → `href` in `governance/senate.json`).
+One exception: the nominee rows on the Senate page open the published lists directly (`nominees` → `href` in `governance/senate.json`). “Nominees” under each standing council and committee (`nominees` in `committees`) opens `public/documents/senate/2026-27_Council_and_Committee_Nominees.html`; edit the names there.
 
 The site does not link to IIT Kanpur’s website. When readers need something from there, put it on a page here (usually a Campus services page) and link to that. `source` fields may hold an iitk.ac.in address: they record where the facts came from and are not shown as links.
 
@@ -95,4 +95,4 @@ Each photo in `gallery/content.json` can also have:
 - Slugs are in `bodies/content.json` (the `slug` of each club, and of each cell).
 - Logos belong to the groups that made them.
 
-- Hall Executive Committees: `halls/hec.json` → update the term and each hall’s list of names, roles, email addresses and phone numbers. The hall keys match the IDs in `services/council-of-wardens.json`. Hall descriptions and photographs are currently configured in `lib/halls.ts`. Add a photograph under `public/content/images/` and set the hall’s `image` and descriptive `imageAlt`; a description or website is optional. Landscape images around 1600 × 1000 pixels work well in the 16:10 photo area. Images are cropped to fill; use `imageFocus` (for example `"50% 65%"`) to keep the subject visible, then check desktop and mobile.
+- Hall Executive Committees: `halls/hec.json` → update the term and each hall’s list of names, roles, institute email addresses and phone numbers (`phone`, ten digits as `"98765 43210"`). This repository is public, so add only numbers the hall’s committee has given out for contact. In a spreadsheet keep numbers as text: `+91-…` can be worked out as a sum and come out 91 too low. The sheet it comes from is linked in the file, and a copy is in `data/cosha-archive/source/IITK_CoSHA_HEC_Members_2026-27.csv`; the 2025–26 lists for Halls 9 and 13 are beside it. The hall keys match the IDs in `services/council-of-wardens.json`. A hall that still shows last year’s committee is named with that year in `earlierTerms`; take it out when its new list goes in. Each hall’s one photograph is in `halls/photos.json` and its website in `halls/websites.json`. Add a photograph under `public/content/images/halls/` and describe it in `alt`. Landscape images around 1300 × 950 pixels work well. Images are cropped to fill; use `focus` (for example `"50% 65%"`) to keep the subject visible, then check desktop and mobile.

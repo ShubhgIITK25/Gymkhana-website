@@ -1,0 +1,66 @@
+{
+  "hall-1": {
+    "src": "/content/images/halls/hall-1-courtyard.webp",
+    "alt": "The courtyard of Hall 1 with a large mango tree"
+  },
+  "hall-2": {
+    "src": "/content/images/gallery/campus-hall-2.jpg",
+    "alt": "Peacocks on the lawn of Hall 2",
+    "credit": "Vaibhav.jndl, CC BY-SA 4.0"
+  },
+  "hall-3": {
+    "src": "/content/images/gallery/campus-hall-3-gate.webp",
+    "alt": "The gate of Hall 3",
+    "focus": "50% 62%"
+  },
+  "hall-4": {
+    "src": "/content/images/halls/hall-4-entrance.webp",
+    "alt": "The entrance of Hall 4"
+  },
+  "hall-6-and-gh-tower": {
+    "src": "/content/images/halls/hall-6-and-gh-tower-entrance.webp",
+    "alt": "The entrance of Hall 6"
+  },
+  "hall-7": {
+    "src": "/content/images/halls/hall-7-from-the-roof.webp",
+    "alt": "The view from Hall 7",
+    "credit": "Vineeth Ajayan Kuruvath, CC BY-SA 3.0"
+  },
+  "hall-8": {
+    "src": "/content/images/halls/hall-8-garden.webp",
+    "alt": "The garden of Hall 8, with the hall’s name laid out on the grass"
+  },
+  "hall-9": {
+    "src": "/content/images/halls/hall-9-front.webp",
+    "alt": "The front of Hall 9"
+  },
+  "hall-10": {
+    "src": "/content/images/halls/hall-10-sports-room.webp",
+    "alt": "The table tennis room of Hall 10"
+  },
+  "hall-11": {
+    "src": "/content/images/gallery/campus-hall-11.webp",
+    "alt": "Hall 11 behind its flower beds"
+  },
+  "hall-12": {
+    "src": "/content/images/halls/hall-12-front.webp",
+    "alt": "The front of Hall 12"
+  },
+  "hall-13": {
+    "src": "/content/images/halls/hall-13-building.webp",
+    "alt": "Hall 13 across the open ground",
+    "focus": "40% 50%"
+  },
+  "girls-hall-1-gh1": {
+    "src": "/content/images/halls/girls-hall-1-gh1-lights.webp",
+    "alt": "Festival lights outside Girls’ Hall 1"
+  },
+  "hall-5": {
+    "src": "/content/images/halls/hall-5-lawn.webp",
+    "alt": "The lawn and palm trees in front of Hall 5"
+  },
+  "hall-14": {
+    "src": "/content/images/halls/hall-14-building.webp",
+    "alt": "An artist’s view of Hall 14"
+  }
+}
