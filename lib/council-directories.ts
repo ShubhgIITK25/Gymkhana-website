@@ -20,15 +20,6 @@ export type CouncilDirectory = {
 };
 
 export const councilDirectories: Record<string, CouncilDirectory> = {
-  // The cells with wings use the same card deck.
-  cwc: {
-    tag: "CWC", label: "Community Welfare Cell wings", placeholder: "", toned: false,
-    monograms: { prakriti: "PK", prayas: "PY", raktarpan: "RT", unmukt: "UM", "vivekananda-samiti": "VS" },
-  },
-  outreach: {
-    tag: "Outreach", label: "Outreach Cell wings", placeholder: "", toned: false,
-    monograms: { alumni: "AL", creative: "CR", campus: "CA" },
-  },
   snt: {
     tag: "S&T",
     label: "Science and Technology clubs",

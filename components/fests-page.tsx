@@ -1,18 +1,15 @@
 import Image from "next/image";
-import Link from "next/link";
 import { BodiesShell } from "@/components/bodies-shell";
 import { FestLink, TicketStub } from "@/components/fest-countdown";
 import { FestPasses } from "@/components/fest-passes";
 import { FestPhotos } from "@/components/fest-photos";
-import { ArrowIcon, CompassIcon, HeartIcon } from "@/components/icons";
 import { PoolBanners } from "@/components/interhall";
 import { InterhallEvents } from "@/components/interhall-events";
-import { LuckyDip } from "@/components/lucky-dip";
 import { SenateNavigation } from "@/components/senate-navigation";
 import interhall from "@/content/events/interhall.json";
-import { festDraws, festHeads, festPage, fests, festTips, type Fest } from "@/lib/fests";
+import { festHeads, festPage, fests, type Fest } from "@/lib/fests";
 
-const sections: [string, string][] = [...fests.map(({ id, title }): [string, string] => [id, title]), ["dip", "Lucky dip"], ["interhall", "Interhall"]];
+const sections: [string, string][] = [...fests.map(({ id, title }): [string, string] => [id, title]), ["interhall", "Interhall"]];
 
 function Festival({ fest }: { fest: Fest }) {
   const heads = festHeads(fest.id);
@@ -45,7 +42,6 @@ export function FestsPage() {
         <div className="fest-hero-copy">
           <h1>{festPage.title}</h1>
           <p>{festPage.description}</p>
-          <p><a className="campus-button" href="#dip">Can’t choose? Try the lucky dip</a></p>
         </div>
         <FestPasses fests={fests} />
       </section>
@@ -53,33 +49,13 @@ export function FestsPage() {
       <SenateNavigation sections={sections} />
       {fests.map(fest => <Festival key={fest.id} fest={fest} />)}
 
-      <section className="senate-band" id="dip">
-        <div className="dip-heading">
-          <h2>Lucky dip</h2>
-          <p>Don’t know where to start? Let the page pick a competition for you. Every one of them is real.</p>
-        </div>
-        <LuckyDip draws={festDraws} />
-      </section>
-
       <section className="senate-band" id="interhall">
         <h2>Interhall events</h2>
         <p className="fest-intro">{interhall.intro}</p>
         <div className="ih">
           <InterhallEvents />
           <PoolBanners />
-          <p className="ih-more"><Link className="campus-button" href="/events/interhall">Open the Interhall page</Link></p>
         </div>
-      </section>
-
-      <section className="senate-band" id="before">
-        <h2>Before you go</h2>
-        <ol className="fest-tips">{festTips.map(tip => <li key={tip.title}><h3>{tip.title}</h3><p>{tip.text}</p></li>)}</ol>
-        <aside className="fest-more" aria-label="More from campus life">
-          <div className="campus-more-grid">
-            <Link href="/initiatives"><HeartIcon /><span><b>Initiatives</b>Programmes that give back to the community.</span><ArrowIcon /></Link>
-            <Link href="/guide"><CompassIcon /><span><b>Student guide</b>Everything you need to settle in.</span><ArrowIcon /></Link>
-          </div>
-        </aside>
       </section>
     </div>
   </BodiesShell>;

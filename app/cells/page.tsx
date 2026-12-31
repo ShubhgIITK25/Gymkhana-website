@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { CellsIndex } from "@/components/bodies-pages";
+import { CellsIndex } from "@/components/cells-page";
 
 export const metadata: Metadata = { title: "Independent Cells" };
 

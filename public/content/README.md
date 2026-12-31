@@ -26,7 +26,7 @@ The full text of the constitution, statutes, ordinances and Senate Manual is in 
 Open the JSON file, find the entry, edit the text, save. Examples:
 - The home page: its four figures are counted from the other files, its events come from `events/content.json` and its initiatives from `initiatives/content.json` (the first four of each). Its other words and pictures are in `components/original-home.tsx`, which is an exact copy of the design file. While `presidentNote` in `home/content.json` has text, the president's message is marked as sample text; empty it when the real message goes in.
 - The events calendar on `/events`: `events/calendar.json`. Copy an entry, give it a new `id`, and set `title`, `group`, `start` and `end` (as 2027-01-09). `_help` at the top explains the optional fields (`time`, `when`, `note`, `type`, `club`). The page’s title and introduction are in `events/content.json`. The layout follows usf.edu/calendar: month, week, day and card views, with a page for each event at `/events#<id>`. Events of more than two weeks are listed once under the calendar instead of running through every day. A wrong date, group or repeated `id` stops the build and says which entry it is in. Leave out personal entries, classes and internal meetings.
-- The interhall events (shown on `/fests` and `/events/interhall`): `events/interhall.json`. Anweshan and Riwayat are placeholders until their `field`, `text`, `about`, `image`, `href` and `link` are filled in.
+- The interhall events (shown on `/fests`): `events/interhall.json`. Anweshan and Riwayat are placeholders until their `field`, `text`, `about`, `image`, `href` and `link` are filled in.
 - The Hall of Fame (`/hall-of-fame`): `hall-of-fame/content.json`. An empty field shows as “To be added”; fill it in and the page updates. `_help` at the top says what each part is. The Tech Meet places, Takneek standings and club achievements come from `councils/snt.json`.
 - A council's colour: `tone` in `bodies/content.json` and `councils/content.json`. It is a thin accent on dark green, so keep it light.
 - **A new President, General Secretary, convener, cell head, coordinator or nominee:** the `data/2026-27/` folder at the top of the project. `data/README.md` says which file holds whom. Change `name` and the other fields, and keep each `id`. Past years are in `data/archive.json`.
@@ -70,8 +70,9 @@ The `id` belongs to the **role**, not the person, so a new officeholder keeps th
 |---|---|
 | President, Senate | `president`, `senate-chairperson` |
 | Council General Secretaries | `gs-snt`, `gs-mnc`, `gs-gns`, `gs-ug-anc`, `gs-pg-anc` |
-| DoSA | `dosa-dean`, `dosa-associate-dean-activities`, `dosa-associate-dean-halls`, `dosa-deputy-registrar-1`, `dosa-deputy-registrar-2`, `dosa-hmo-security`, `dosa-hmo-medical` |
+| DoSA | `dosa-dean`, `dosa-associate-dean-activities`, `dosa-associate-dean-halls`, `dosa-deputy-registrar-1`, `dosa-deputy-registrar-2`, `praveen-yadav`, `dosa-hmo-medical` |
 | DOAA | `doaa-dean`, `doaa-associate-dean` |
+| Faculty advisors, Academic Senate chairpersons | the `id` beside each name in `governance/content.json`, such as `ark-verma` (square photos fit best) |
 
 To show a person who is not listed yet, add an entry with a new `id` to the right list and drop `<id>.jpg` in `images/people/`.
 
@@ -93,6 +94,7 @@ Each photo in `gallery/content.json` can also have:
 - **Logo:** save a picture named after the group's slug as `images/logos/<slug>.png` (`.svg`, `.jpg` and `.webp` also work), for example `images/logos/pclub.png`. It appears by itself on the group's card and page. Square pictures of at least 256 px look best.
 - **Website or GitHub link:** add or edit the group's line in `bodies/identity.json`, using the same slug. Only add an address you have opened and checked.
 - Slugs are in `bodies/content.json` (the `slug` of each club, and of each cell).
+- The photo on a cell’s card (`/cells`) is its `photo` in `bodies/content.json`, with `photoAlt` describing it. They are campus photographs until the cells send their own; use pictures at least 1000 px wide. Its logo, and those of the wings, are `images/about/logos/<Instagram handle>_logo.jpg`, with the handle taken from `instagram` in `bodies/identity.json`.
 - Logos belong to the groups that made them.
 
 - Hall Executive Committees: `halls/hec.json` → update the term and each hall’s list of names, roles, institute email addresses and phone numbers (`phone`, ten digits as `"98765 43210"`). This repository is public, so add only numbers the hall’s committee has given out for contact. In a spreadsheet keep numbers as text: `+91-…` can be worked out as a sum and come out 91 too low. The sheet it comes from is linked in the file, and a copy is in `data/cosha-archive/source/IITK_CoSHA_HEC_Members_2026-27.csv`; the 2025–26 lists for Halls 9 and 13 are beside it. The hall keys match the IDs in `services/council-of-wardens.json`. A hall that still shows last year’s committee is named with that year in `earlierTerms`; take it out when its new list goes in. Each hall’s one photograph is in `halls/photos.json` and its website in `halls/websites.json`. Add a photograph under `public/content/images/halls/` and describe it in `alt`. Landscape images around 1300 × 950 pixels work well. Images are cropped to fill; use `focus` (for example `"50% 65%"`) to keep the subject visible, then check desktop and mobile.

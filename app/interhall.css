@@ -64,5 +64,3 @@ li[data-tilting] .ih-face::before { opacity: .22; }
 }
 @media (prefers-reduced-motion: reduce) { .ih-pools li, .ih-tilt, .ih-card { transition: none; } .ih-tilt { transform: none; } }
 .ih { margin-block: 3.5rem 4.5rem; }
-.ih-more { margin: 0; }
-.ih-more .campus-button { margin-top: 0; }

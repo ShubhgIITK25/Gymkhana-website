@@ -37,7 +37,7 @@ Hall Executive Committees are in `public/content/halls/hec.json`.
 | `presidents-office.json` | Leadership, President’s Office, Senate |
 | `senate.json` | Leadership, Senate, CoSHA |
 | `anc` `gns` `mnc` `snt` | Leadership, the council’s page, each club’s own page |
-| `cells.json` | Leadership, each cell’s and wing’s own page |
+| `cells.json` | Leadership |
 | `festivals.json` | Leadership |
 
 `previousSenators` in `senate.json` keeps the senators replaced during the year. They are not shown on the site. The full list is also in `senate-archive/source/IITK_Senate_Senators_and_Nominees_2026-27.xlsx`.

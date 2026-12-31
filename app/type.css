@@ -21,7 +21,7 @@
 .campus-main :is(.campus-card h3, .campus-event h3, .campus-tip-grid h3, .campus-steps h3, .campus-checklist summary, .campus-more-grid b, .bodies-card b, .bodies-cells b, .info-people b, .info-name, .info-contacts b, .info-numbers a, .person-card h3, .svc-rows b, .svc-faqs summary, .senate-link, .search-results b) { font: 600 1.25rem/1.5 var(--sans); }
 
 /* Small titles, as the names in the events list */
-.campus-main :is(.info-rows b, .bodies-facts dd, .svc-facts dd, .svc-table tbody th, .rules-list li > span, .campus-support-links b, .campus-note span, .campus-meta b, .cth-fest-date, .deck-controls b, .bodies-group-head span) { font-weight: 600; font-size: 1rem; }
+.campus-main :is(.bodies-facts dd, .svc-facts dd, .svc-table tbody th, .rules-list li > span, .campus-support-links b, .campus-note span, .campus-meta b, .cth-fest-date, .deck-controls b, .bodies-group-head span) { font-weight: 600; font-size: 1rem; }
 
 /* Labels, as "President's Office" on the initiative cards */
 .campus-main :is(.campus-eyebrow, .campus-category, .campus-photo-caption small, .search-results small, .tile-top, .card-row, .bodies-card-meta, .cth-fest-copy > p:first-child, .ih-field, .svc-contents p) { font: 600 1rem/1.5 var(--display); letter-spacing: var(--letter-spacing-wider); text-transform: uppercase; }

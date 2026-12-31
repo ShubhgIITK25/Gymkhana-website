@@ -89,10 +89,6 @@
 .info-numbers { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; }
 .info-numbers a { color: var(--c-text); text-decoration: none; }
 .info-numbers a:hover { text-decoration: underline; }
-.info-rows { display: grid; margin: 0; padding: 0; list-style: none; }
-.info-rows li { display: flex; justify-content: space-between; gap: 1.5rem; padding: .9rem 0; }
-.info-rows li + li { border-top: 1px solid var(--c-line); }
-.info-rows b { text-align: end; }
 @media (max-width: 900px) { .info-people, .info-contacts, .info-president { grid-template-columns: minmax(0, 1fr); } .info-president img { max-inline-size: 14rem; } }
 :is(ul, div, ol) + .campus-note { margin-top: 2.5rem; }
 
@@ -271,6 +267,70 @@ nav.campus-tabs { position: relative; }
 /* Section titles carry the hatch mark, as on the home page */
 .campus-section-title { position: relative; padding-top: 1rem; }
 .campus-section-title::before { content: ""; position: absolute; top: 0; left: 0; width: 3.5rem; height: .5rem; color: var(--hatch-ink, var(--green)); background: var(--hatch); }
+/* No stripes over the headings of the Administration page */
+#administration .campus-section-title { margin-bottom: 1.125rem; padding-top: 0; }
+#administration .campus-section-title::before { content: none; }
+#administration .campus-section-title h2 { color: #000; font-size: clamp(2.25rem, 3.8vw, 3rem); }
+/* The capitals sit about .9rem below the top of their line, so the padding is smaller to look equal */
+#administration .bodies-more { margin-top: 2.5rem; padding-top: 1.625rem; border-top: 1px solid #d5d9de; }
+#administration .campus-eyebrow:empty { display: none; }
+.campus-main .campus-body:has(> #administration, > h1 + .cell-cards) { padding-top: 1.625rem; }
+/* Independent cells: one wide card each, the photo on the left, then the right */
+.cell-cards { display: grid; gap: clamp(1.25rem, 2.5vw, 2rem); margin: 0; padding: 0; list-style: none; }
+.cell-card { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: clamp(1.25rem, 3vw, 2.5rem); background: #f1f3f4; scroll-margin-top: 7rem; }
+.cell-photo { position: relative; overflow: hidden; min-block-size: 19rem; background: #d5d9de; }
+.cell-photo img { object-fit: cover; }
+.cell-copy { align-self: center; padding-block: 1.75rem; padding-inline-end: clamp(1.25rem, 3vw, 2.5rem); }
+.cell-name { display: flex; align-items: center; gap: .875rem; margin-bottom: .75rem; }
+.cell-logo { flex: none; inline-size: 3.75rem; block-size: 3.75rem; object-fit: cover; border-radius: 4px; }
+.campus-main .cell-name h2 { margin: 0; color: #000; font: 600 clamp(1.8rem, 2.9vw, 2.25rem)/1.1 var(--display); text-transform: uppercase; }
+.campus-main .cell-copy p { margin: 0; max-inline-size: none; font-size: clamp(1.0625rem, 1.25vw, 1.1875rem); line-height: 1.6; }
+.campus-main .cell-copy .cell-links { display: flex; gap: .5rem; margin-top: .875rem; }
+.campus-main .cell-links a { display: grid; place-items: center; inline-size: 2.5rem; block-size: 2.5rem; background: #fff; color: #111; transition: background-color 150ms ease, color 150ms ease; border-radius: 4px; }
+.campus-main .cell-links a:hover { background: #111; color: #fff; }
+.campus-main .campus-body .cell-links a > svg { inline-size: 1.5rem; block-size: 1.5rem; margin: 0; }
+/* The Instagram drawing has more empty space around it */
+.campus-main .campus-body .cell-links a > svg[viewBox="0 0 640 640"] { inline-size: 1.75rem; block-size: 1.75rem; }
+.cell-wings { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(12.5rem, 100%), 1fr)); gap: .875rem 1.5rem; margin: 1.375rem 0 0; padding: 1.375rem 0 0; border-top: 1px solid #d5d9de; list-style: none; }
+.campus-main .cell-wings a { display: flex; align-items: center; gap: .75rem; color: #000; font-weight: 600; text-decoration: none; }
+.campus-main .cell-wings a:hover { text-decoration: underline 2px #111; text-underline-offset: .25em; }
+.cell-wings .cell-logo { inline-size: 3rem; block-size: 3rem; }
+.cell-wings li { scroll-margin-top: 8rem; }
+@media (min-width: 761px) {
+  .cell-card:nth-child(even) { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); }
+  .cell-card:nth-child(even) .cell-photo { order: 1; }
+  .cell-card:nth-child(even) .cell-copy { padding-inline: clamp(1.25rem, 3vw, 2.5rem) 0; }
+}
+@media (max-width: 760px) {
+  .cell-card { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+  .cell-photo { min-block-size: 0; aspect-ratio: 16 / 9; }
+  .cell-copy { padding: 0 1.125rem 1.375rem; }
+}
+/* Black portrait cards: the photo fades into the text under it */
+.portrait-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(12rem, 100%), 1fr)); gap: 1rem; margin: 0; padding: 0; list-style: none; }
+.portrait-card { position: relative; display: flex; flex-direction: column; overflow: hidden; border: 2px solid #111; border-radius: 10px; background: #111; text-align: center; }
+/* The fade is on the frame, so it stays put while the photo zooms */
+.portrait-card .avatar { position: relative; display: block; overflow: hidden; inline-size: 100%; block-size: auto; aspect-ratio: 1; border: 0; border-radius: 0; background: #111; mask-image: linear-gradient(#000 55%, rgb(0 0 0 / 88%) 66%, rgb(0 0 0 / 50%) 81%, rgb(0 0 0 / 12%) 92%, transparent 97%); }
+.portrait-card .avatar img { object-fit: cover; object-position: top; transform-origin: 50% 40%; }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .portrait-card .avatar img { transition: transform 400ms ease; }
+  .portrait-card:hover .avatar img { transform: scale(1.06); }
+}
+/* The name starts on the faded edge of the photo, which keeps the black part short */
+.campus-main .portrait-card h3 { position: relative; margin: -.9375rem 0 0; padding-inline: .125rem; color: #fff; font-size: .9375rem; font-weight: 600; line-height: 1.25; }
+.campus-main .portrait-card p { margin: .125rem 0 0; padding-inline: .5rem; color: #b5b5b5; font-size: .8125rem; line-height: 1.35; }
+.portrait-contact { display: flex; justify-content: center; gap: .25rem; margin-top: auto; }
+.portrait-contact > * { display: grid; place-items: center; width: 2.5rem; height: 2.25rem; border-radius: 4px; color: #b5b5b5; transition: color 150ms ease; }
+.campus-main .portrait-contact > * > svg { width: 1.25rem; height: 1.25rem; margin: 0; }
+.campus-main .portrait-contact > * > svg:has(path:only-child) { width: 1.0625rem; height: 1.0625rem; }
+.portrait-contact > span { opacity: .35; }
+.portrait-card .avatar[data-placeholder] { color: #8a8a8a; }
+.campus-main .portrait-card[data-empty] h3 { color: #b5b5b5; }
+.portrait-contact a:hover { color: #fff; }
+.portrait-contact a:focus-visible { outline: 2px solid #fff; outline-offset: -4px; }
+/* Four in a row, with wide gaps so that small photos are not enlarged much */
+@media (min-width: 900px) { .portrait-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2.5rem clamp(1.25rem, 4.2vw, 4rem); } }
+@media (max-width: 560px) { .portrait-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; } }
 .campus-main :is(.campus-section-title h2, .campus-feature-band h2) { color: var(--evergreen); }
 .campus-main :is(h2, h3) { color: var(--evergreen); }
 .campus-section-title p { max-width: 65ch; }

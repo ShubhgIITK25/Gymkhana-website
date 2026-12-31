@@ -58,9 +58,11 @@
   {
    "id": "cwc",
    "slug": "cwc",
+   "photo": "/content/images/gallery/campus-kadim-diwan.webp",
+   "photoAlt": "A stepped, tiled fountain between beds of yellow, white and red flowers in front of the H. R. Kadim Diwan Building",
    "name": "Community Welfare Cell",
    "short": "CWC",
-   "description": "A Gymkhana body for the whole campus community: students, faculty, staff, workers and their families. It also aims to take up the institute’s responsibilities towards the city of Kanpur.",
+   "description": "Works for the well-being of the entire campus community (students, faculty, staff, campus workers, and their families) while extending IIT Kanpur’s social outreach to the city of Kanpur. It fosters positive social change through its five wings: Prakriti (environment), Prayas (education), Raktarpan (blood donation), Unmukt (gender and sexual diversity), and Vivekananda Samiti (Swami Vivekananda’s message).",
    "site": null,
    "email": "cwc_sg@iitk.ac.in",
    "wings": [
@@ -232,9 +234,11 @@
   {
    "id": "ecell",
    "slug": "ecell",
+   "photo": "/content/images/gallery/campus-sandstone.webp",
+   "photoAlt": "The corner of a building with red stone upper floors and a glass ground floor, seen from below",
    "name": "Entrepreneurship Cell",
    "short": "E-Cell",
-   "description": "A non-profit student body that aims to build an entrepreneurial mindset on campus. A 2015 newsletter names its Entrepreneurship Summit, a Startup Internship Program, TEDx IIT Kanpur and a memorial lecture series. Check the cell for current programmes.",
+   "description": "Promotes entrepreneurship and startup culture at IIT Kanpur by connecting campus ventures with founders, mentors, incubators, seed funds, and angel investors. It organizes flagship initiatives including the Entrepreneurship Summit (E-Summit), UpStart, the Startup Internship Programme (SIP), and TEDxIITKanpur, alongside year-round workshops, competitions, and speaker sessions.",
    "site": null,
    "wings": [],
    "source": "https://iitk.ac.in/testcse/newsletter/may2015/E-Cell.pdf"
@@ -242,9 +246,11 @@
   {
    "id": "vox-populi",
    "slug": "vox-populi",
+   "photo": "/content/images/gallery/campus-kelkar-library.webp",
+   "photoAlt": "A geometric sculpture on the lawn in front of the red-brick P. K. Kelkar Library",
    "name": "Vox Populi",
    "short": "Vox",
-   "description": "The student journalism body of IIT Kanpur, with the aim of bridging the gap between students and the administration.",
+   "description": "Serves as the students’ journalism body of the Students’ Gymkhana, bridging the gap between students, faculty, alumni, and the administration under its Journalism Ethics and Standards Document. Its Editorial Board covers campus developments and amplifies student voices through reporting, opinion columns, and campus-connect series across writing, design, comics, and video.",
    "site": "https://voxiitk.com",
    "email": "voxiitk@gmail.com",
    "wings": [],
@@ -253,13 +259,15 @@
   {
    "id": "outreach",
    "slug": "outreach",
+   "photo": "/content/images/gallery/campus-hindi-sign.webp",
+   "photoAlt": "A triangular red sign with the name IIT Kanpur in raised Hindi letters",
    "name": "Outreach Cell",
    "short": "Outreach",
-   "description": "Works with the Dean of Resources and Alumni on student–alumni relations, on sharing the institute’s achievements and on outreach programmes. Its three wings are Alumni, Creative and Campus.",
+   "description": "Works with the Office of the Dean of Resources and Alumni (DoRA) to strengthen student–alumni ties and build IIT Kanpur’s reputation among alumni, industry, aspirants, and the wider community. Across its Alumni Relations, Campus, and Creatives wings, it drives mentoring, networking, career guidance, alumni engagement and reunions, student–faculty initiatives, and institute outreach campaigns.",
    "site": null,
    "wings": [
     {
-     "name": "Alumni",
+     "name": "Alumni Relations",
      "text": "The cell’s direct point of contact with alumni and the outside world.",
      "href": null,
      "slug": "alumni",
@@ -330,9 +338,11 @@
   {
    "id": "ppo",
    "slug": "ppo",
+   "photo": "/content/images/gallery/campus-auditorium.webp",
+   "photoAlt": "Students seated among rows of wooden seats in a tiered lecture hall",
    "name": "Public Policy and Opinion Cell",
    "short": "PPO",
-   "description": "Runs discussions on social, economic, political and historical topics. It presents itself as the only student-run public-policy cell among the 23 IITs.",
+   "description": "Fosters informed student discourse on public policy, governance, and social, economic, political, historical, and civic issues at IIT Kanpur. It organizes two flagship events, the Policy Conclave and the Indian Governance Summit, alongside the Policy Innovation Challenge, panel discussions, policy research publications, and mentoring with policymakers, civil servants, and domain experts.",
    "site": null,
    "wings": [],
    "source": "https://students.iitk.ac.in/gymkhana/cells"
@@ -340,9 +350,11 @@
   {
    "id": "election-commission",
    "slug": "election-commission",
+   "photo": "/content/images/gallery/campus-sac-dusk.webp",
+   "photoAlt": "The lit sign of the Students’ Activity Centre at dusk, with its tower behind and motorbikes parked in front",
    "name": "Election Commission",
    "short": "Election Commission",
-   "description": "Runs the Gymkhana’s elections from start to finish, including the mid-term elections, the general elections and hall elections. A Chief Election Officer leads it.",
+   "description": "Independently conducts Students’ Gymkhana elections for all elected Executives and Senators, spanning General Elections, Mid-Term Elections, and By-Elections, as well as General Body referendums, while advising and serving as an external observer for Hall Executive Committee (HEC) elections. Headed by the Chief Election Officer, it sets election norms, enforces the Code of Conduct, and oversees voting.",
    "site": null,
    "wings": [],
    "source": "https://students.iitk.ac.in/gymkhana/cells"

@@ -62,49 +62,76 @@
   "administration": {
     "facultyAdvisors": [
       {
+        "id": "dr-ushasi-roy",
         "name": "Dr. Ushasi Roy",
         "role": "Media and Cultural Council",
         "email": "ushasiroy@iitk.ac.in"
       },
       {
+        "id": "manjesh-kumar-singh",
         "name": "Dr. Manjesh Kumar Singh",
         "role": "Media and Cultural Council",
         "email": "manjesh@iitk.ac.in"
       },
       {
-        "name": "Dr. Thiruvancheril G. Gopakumar",
+        "id": "thiruvancheril-g-gopakumar",
+        "name": "Dr. T. G. Gopakumar",
         "role": "Games and Sports Council",
         "email": "gopan@iitk.ac.in"
       },
       {
+        "id": "ark-verma",
         "name": "Dr. Ark Verma",
         "role": "Academic and Career Council",
         "email": "arkverma@iitk.ac.in"
       },
       {
+        "id": "shubham-sahay",
         "name": "Dr. Shubham Sahay",
         "role": "Science and Technology Council",
         "email": "ssahay@iitk.ac.in"
       },
       {
+        "id": "dr-himanshu-yadav",
         "name": "Dr. Himanshu Yadav",
         "role": "Public Policy and Opinion Cell",
         "email": "himanshu@iitk.ac.in"
       },
       {
+        "id": "ankush-sharma",
         "name": "Dr. Ankush Sharma",
         "role": "Entrepreneurship Cell",
         "email": "ansharma@iitk.ac.in"
       },
       {
+        "id": "amey-karkare",
         "name": "Dr. Amey Karkare",
         "role": "Outreach Cell",
         "email": "karkare@iitk.ac.in"
       },
       {
+        "id": "rajesh-ranjan",
         "name": "Dr. Rajesh Ranjan",
         "role": "Community Welfare Cell",
         "email": "rajeshr@iitk.ac.in"
+      },
+      {
+        "id": "ark-verma",
+        "name": "Dr. Ark Verma",
+        "role": "Festival Chairman, Antaragni",
+        "email": "arkverma@iitk.ac.in"
+      },
+      {
+        "id": "manas-ghorai",
+        "name": "Dr. Manas Ghorai",
+        "role": "Festival Chairman, Udghosh",
+        "email": "mkghorai@iitk.ac.in"
+      },
+      {
+        "id": "amitabha-bandyopadhyay",
+        "name": "Dr. Amitabha Bandyopadhyay",
+        "role": "Festival Chairman, Techkriti",
+        "email": "abandopa@iitk.ac.in"
       }
     ],
     "source": "https://www.iitk.ac.in/dosa/",
@@ -114,24 +141,21 @@
         "name": "Prof. Pratik Sen",
         "email": "dosa@iitk.ac.in",
         "phone": "0512-679-7203",
-        "id": "dosa-dean",
-        "note": "Chemistry. Studies very fast light-driven processes and the chemistry of living things."
+        "id": "dosa-dean"
       },
       {
         "role": "Associate Dean, Student Activities",
         "name": "Prof. Dipin S Pillai",
         "email": "adsa@iitk.ac.in",
         "phone": "0512-679-6451",
-        "id": "dosa-associate-dean-activities",
-        "note": "Chemical Engineering. Studies thin films, droplets and the flow of fluids at surfaces."
+        "id": "dosa-associate-dean-activities"
       },
       {
         "role": "Associate Dean (Hall Affairs)",
         "name": "Prof. Suman Saurabh",
         "email": "adha@iitk.ac.in",
         "phone": "0512-679-7779",
-        "id": "dosa-associate-dean-halls",
-        "note": "Management Sciences. Works on corporate finance, asset pricing and behavioural finance."
+        "id": "dosa-associate-dean-halls"
       },
       {
         "role": "Deputy Registrar (Student Affairs)",
@@ -148,14 +172,16 @@
         "id": "dosa-deputy-registrar-2"
       },
       {
-        "role": "Hall Management Officer (Security)",
-        "name": "Praveen",
+        "role": "HMO (Security)",
+        "roleTitle": "Hall Management Officer (Security)",
+        "name": "Praveen Yadav",
         "email": "hmo_sec@iitk.ac.in",
         "phone": "0512-679-6483",
-        "id": "dosa-hmo-security"
+        "id": "praveen-yadav"
       },
       {
-        "role": "Hall Management Officer (Medical)",
+        "role": "HMO (Medical)",
+        "roleTitle": "Hall Management Officer (Medical)",
         "name": "Pawan Kumar Mishra",
         "email": "hmo_med@iitk.ac.in",
         "phone": "0512-679-2518",
@@ -228,6 +254,65 @@
       }
     ],
     "queriesSource": "https://www.iitk.ac.in/dosa/contact-us",
+    "academicSenate": {
+      "term": "2026-27",
+      "people": [
+        {
+          "id": "ssac",
+          "name": "",
+          "role": "Chairperson, SSAC",
+          "roleTitle": "Senate Students’ Affairs Committee"
+        },
+        {
+          "id": "sagar-chakraborty",
+          "name": "Prof. Sagar Chakraborty",
+          "role": "Chairperson, SUGC",
+          "roleTitle": "Senate Under-Graduate Committee",
+          "email": "sugc@iitk.ac.in",
+          "phone": "0512-259-7954",
+          "source": "https://www.iitk.ac.in/doaa/data/sugcmember.pdf"
+        },
+        {
+          "id": "arnab-samanta-spgc",
+          "name": "Prof. Arnab Samanta",
+          "role": "Chairperson, SPGC",
+          "roleTitle": "Senate Post-Graduate Committee",
+          "email": "spgc@iitk.ac.in",
+          "phone": "0512-259-7952",
+          "source": "https://www.iitk.ac.in/doaa/data/spgcmembers.pdf"
+        },
+        {
+          "id": "tufan-kumar-guha",
+          "name": "Prof. Tufan Kumar Guha",
+          "role": "Chairperson, SLC",
+          "roleTitle": "Senate Library Committee",
+          "email": "tkguha@iitk.ac.in",
+          "phone": "0512-259-2352",
+          "source": "https://pkklib.iitk.ac.in/slc"
+        },
+        {
+          "id": "sepc",
+          "name": "",
+          "role": "Chairperson, SEPC",
+          "roleTitle": "Senate Educational Policy Committee"
+        },
+        {
+          "id": "jishnu-bhattacharya",
+          "name": "Prof. Jishnu Bhattacharya",
+          "role": "Chairperson, SSPC",
+          "roleTitle": "Senate Scholarships and Prizes Committee",
+          "email": "jishnu@iitk.ac.in",
+          "phone": "0512-259-7684",
+          "source": "https://www.iitk.ac.in/sspc/sspc-members-2026-27"
+        },
+        {
+          "id": "scdmc",
+          "name": "",
+          "role": "Chairperson, SCDMC",
+          "roleTitle": "Senate Curriculum Development & Monitoring Committee"
+        }
+      ]
+    },
     "doaa": {
       "source": "https://www.iitk.ac.in/doaa/",
       "people": [
@@ -235,7 +320,6 @@
           "id": "doaa-dean",
           "role": "Dean, Academic Affairs",
           "name": "Prof. Ashoke De",
-          "note": "Aerospace Engineering. Works on combustion, turbulence and high-speed flows.",
           "email": "doaa@iitk.ac.in",
           "phone": "0512-259-7674"
         },
@@ -243,7 +327,6 @@
           "id": "doaa-associate-dean",
           "role": "Associate Dean, Academic Affairs",
           "name": "Prof. Abheejeet Mohapatra",
-          "note": "Electrical Engineering. Works on power system security and renewable energy.",
           "email": "adaa@iitk.ac.in",
           "phone": "0512-259-6559"
         }

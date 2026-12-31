@@ -3,7 +3,6 @@ import { Suspense } from "react";
 import { notFound } from "next/navigation";
 import { BodiesShell } from "@/components/bodies-shell";
 import { CouncilBlocks } from "@/components/council-blocks";
-import { ClubDeck } from "@/components/club-deck";
 import { ClubsDirectory } from "@/components/clubs-directory";
 import { CampusSectionTitle } from "@/components/campus-shell";
 import { GroupLogo } from "@/components/group-logo";
@@ -15,10 +14,10 @@ import { ExternalIcon } from "@/components/icons";
 import { themeFor } from "@/lib/council-themes";
 import { Avatar } from "@/components/avatar";
 import { detailsChecked, detailsFor } from "@/lib/club-details";
-import { councilCoordinators, groupPeople, headsOfCell, instituteSecretaries, managersOfWing, named, profiles, type Holder } from "@/lib/holders";
+import { councilCoordinators, groupPeople, instituteSecretaries, named, profiles, type Holder } from "@/lib/holders";
 import { leadersOfCouncil } from "@/lib/office-holders";
 import { PersonGrid } from "@/components/person-card";
-import { bodies, cells, cellBySlug, clubFor, clubPath, clubsOf, councilBySlug, councils, typeLabels, typePlurals, wingPath, type DeckItem } from "@/lib/bodies";
+import { bodies, cells, clubFor, clubPath, clubsOf, councilBySlug, councils, typeLabels, typePlurals } from "@/lib/bodies";
 
 
 const Ext = ({ href, children }: { href: string; children: React.ReactNode }) => <a href={href} rel="noopener noreferrer">{children}<ExternalIcon /><span className="sr-only"> (opens another site)</span></a>;
@@ -120,83 +119,6 @@ export function ClubPage({ council: councilSlug, slug }: { council: string; slug
     </div>
     <Runners holders={groupPeople(councilSlug, slug)} />
     {related.length > 0 && <div className="bodies-more"><CampusSectionTitle eyebrow="" title={`More in ${council.short}`} /><ul className="bodies-grid">{related.map(item => <li key={item.id} style={{ "--tone": council.tone } as React.CSSProperties}><Link className="bodies-card" href={clubPath(item)}><span className="bodies-card-top"><GroupLogo src={identityFor(item.slug).logo} name={item.name} /><span className="bodies-card-meta"><span>{typeLabels[item.type]}</span></span></span><b>{item.name}</b></Link></li>)}</ul></div>}
-  </BodiesShell>;
-}
-
-/** This site does not link to iitk.ac.in: what readers need from there has a page here. Such sources are named without a link. */
-const onInstituteSite = (url: string) => /(^|\.)iitk\.ac\.in$/.test(new URL(url).hostname);
-
-type Cell = NonNullable<ReturnType<typeof cellBySlug>>;
-
-/** A cell's wings in the shape the club card deck reads. */
-const wingCards = (cell: Cell): DeckItem[] => cell.wings.map(wing => ({
-  id: wing.slug, slug: wing.slug, name: wing.name, council: cell.slug, type: "wing", description: wing.text,
-  placement: "listed", href: wing.href ?? "", ownPage: true, source: wing.sources[0].url, path: wingPath(cell.slug, wing.slug),
-}));
-
-function wingIdentity(wing: Cell["wings"][number]) {
-  const instagram = wing.links.find(link => link.label === "Instagram")?.url;
-  return { ...identityFor(wing.slug), website: wing.href ?? undefined, email: wing.email || undefined, instagram };
-}
-
-export function CellPage({ slug }: { slug: string }) {
-  const cell = cellBySlug(slug);
-  if (!cell) notFound();
-  const others = cells.filter(item => item.slug !== slug);
-  const own = identityFor(cell.slug);
-  const site = cell.site || own.website;
-  return <BodiesShell title={cell.name} description={cell.description} current="/cells" crumbs={[{ label: "Home", href: "/" }, { label: "Cells", href: "/cells" }, { label: cell.short }]}>
-    <div className="bodies-detail">
-      <dl className="bodies-facts">
-        {own.logo && <div className="bodies-logo-row"><GroupLogo src={own.logo} name={cell.name} size="lg" /></div>}
-        <div><dt>Kind</dt><dd>Independent cell of the Students’ Gymkhana</dd></div>
-        {site && <div><dt>Website</dt><dd><Ext href={site}>{prettyUrl(site)}</Ext></dd></div>}
-        {own.github && <div><dt>GitHub</dt><dd><Ext href={own.github}>{own.github.replace("https://github.com/", "")}</Ext></dd></div>}
-        {"email" in cell && cell.email && <div><dt>Email</dt><dd><a href={`mailto:${cell.email}`}>{cell.email}</a></dd></div>}
-      </dl>
-    </div>
-    <Runners holders={headsOfCell(cell.slug)} />
-    {cell.wings.length > 0 && <div className="bodies-more">
-      <CampusSectionTitle eyebrow="" title={`${cell.wings.length} wings`} />
-      <div className="campus-list bodies-directory" data-carousel>
-        <ClubDeck items={wingCards(cell)} serials={Object.fromEntries(cell.wings.map((wing, i) => [wing.slug, i + 1]))} label={`${cell.name} wings`} identities={Object.fromEntries(cell.wings.map(wing => [wing.slug, wingIdentity(wing)]))} />
-      </div>
-    </div>}
-    <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Other cells" /><ul className="bodies-grid">{others.map(item => <li key={item.id}><Link className="bodies-card" href={`/cells/${item.slug}`}><span className="bodies-card-top"><GroupLogo src={identityFor(item.slug).logo} name={item.name} /></span><b>{item.name}</b></Link></li>)}</ul></div>
-  </BodiesShell>;
-}
-
-export function WingPage({ cell: cellSlug, slug }: { cell: string; slug: string }) {
-  const cell = cellBySlug(cellSlug);
-  const wing = cell?.wings.find(item => item.slug === slug);
-  if (!cell || !wing) notFound();
-  const own = identityFor(wing.slug);
-  const others = cell.wings.filter(item => item.slug !== slug);
-  return <BodiesShell title={wing.name} description={wing.text} current="/cells" cta={{ label: `Back to ${cell.short}`, href: `/cells/${cell.slug}` }} cta2={wing.href ? { label: "Wing website", href: wing.href, external: true } : undefined}>
-    <div className="bodies-detail">
-      <dl className="bodies-facts">
-        {own.logo && <div className="bodies-logo-row"><GroupLogo src={own.logo} name={wing.name} size="lg" /></div>}
-        <div><dt>Part of</dt><dd><Link href={`/cells/${cell.slug}`}>{cell.name}</Link></dd></div>
-        {wing.email && <div><dt>Email</dt><dd><a href={`mailto:${wing.email}`}>{wing.email}</a></dd></div>}
-        {wing.links.length > 0 && <div><dt>Find it online</dt>{wing.links.map(link => <dd key={link.url}><Ext href={link.url}>{link.label}</Ext></dd>)}</div>}
-      </dl>
-      <div className="bodies-detail-copy">
-        <h2>About</h2>
-        {wing.about.map(text => <p key={text}>{text}</p>)}
-        <h2>What it does</h2>
-        <ul className="bodies-activities">{wing.activities.map(item => <li key={item}>{item}</li>)}</ul>
-        <p className="bodies-source">Sources: {wing.sources.map((source, index) => <span key={source.url}>{index > 0 && ", "}{onInstituteSite(source.url) ? source.label : <Ext href={source.url}>{source.label}</Ext>}</span>)}.</p>
-      </div>
-    </div>
-    <Runners holders={managersOfWing(cell.slug, wing.slug)} />
-    <div className="bodies-more"><CampusSectionTitle eyebrow="" title={`Other ${cell.short} wings`} /><ul className="bodies-grid">{others.map(item => <li key={item.slug}><Link className="bodies-card" href={wingPath(cell.slug, item.slug)}><span className="bodies-card-top"><GroupLogo src={identityFor(item.slug).logo} name={item.name} /></span><b>{item.name}</b></Link></li>)}</ul></div>
-  </BodiesShell>;
-}
-
-export function CellsIndex() {
-  return <BodiesShell title="Independent cells" description="Cells work apart from the four councils on causes that cut across campus: welfare, enterprise, journalism, outreach, policy and elections." current="/cells" image="/content/images/gallery/campus-from-above.webp" imageAlt="Red-brick buildings, lawns and trees on campus seen from above" stats={[{ value: cells.length, label: "Cells" }, { value: cells.find(c => c.slug === "cwc")!.wings.length, label: "CWC wings" }]}>
-    <CampusSectionTitle eyebrow="" title="Six cells" />
-    <ul className="bodies-cells">{cells.map(cell => <li key={cell.id}><Link href={`/cells/${cell.slug}`}><GroupLogo src={identityFor(cell.slug).logo} name={cell.name} /><b>{cell.name}</b><span>{cell.description}</span><em>{cell.wings.length ? `${cell.wings.length} wings` : "Read more"}</em></Link></li>)}</ul>
   </BodiesShell>;
 }
 

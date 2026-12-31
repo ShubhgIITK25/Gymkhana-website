@@ -1,5 +1,5 @@
 {
- "_help": "The Fests & Flagships page. Dates, editions and competitions were read on each festival's own site on 29 December 2026 (\"source\"). When a new edition is announced, change edition, start, end, when, note and register; the countdown works itself out from start and end. \"lineup\" is three rows of names: large, medium, small. \"dip\" is what the lucky dip can draw: use only competitions the festival has announced. Photographs are smaller copies of the ones in the gallery; keep their credits.",
+ "_help": "The Fests & Flagships page. Dates, editions and competitions were read on each festival's own site on 29 December 2026 (\"source\"). When a new edition is announced, change edition, start, end, when, note and register; the countdown works itself out from start and end. \"lineup\" is three rows of names: large, medium, small. Photographs are smaller copies of the ones in the gallery; keep their credits.",
  "title": "Fests & Flagships",
  "description": "Three festivals, run by students: one to build, one to play, one to perform. Grab a pass.",
  "verifiedOn": "2026-12-29",
@@ -85,48 +85,6 @@
      "Code and Compete",
      "Pitch Premier"
     ]
-   ],
-   "dip": [
-    [
-     "Robowars",
-     "Robots of up to 30 kg fight one against one."
-    ],
-    [
-     "Drone Soccer",
-     "Score goals with a flying drone."
-    ],
-    [
-     "Techkriti Grand Prix",
-     "Race a radio-controlled car your team built."
-    ],
-    [
-     "Hovermania",
-     "Build a hovercraft, then race it."
-    ],
-    [
-     "Robo Race",
-     "Get your robot round the track first."
-    ],
-    [
-     "Manoeuvre",
-     "Make a robot grab and stack blocks on rough ground."
-    ],
-    [
-     "SkySparks",
-     "Fly a model plane, drop its load, land on the spot."
-    ],
-    [
-     "CTF",
-     "Crack codes to find hidden flags, in six hours."
-    ],
-    [
-     "Astro Quiz",
-     "How well do you know the stars?"
-    ],
-    [
-     "Techkriti Tank",
-     "Pitch your startup to investors."
-    ]
    ]
   },
   {
@@ -189,48 +147,6 @@
      "Weightlifting",
      "Ultimate Frisbee",
      "Esports"
-    ]
-   ],
-   "dip": [
-    [
-     "Kabaddi",
-     "Raid, tag and get back in one breath. Seven a side."
-    ],
-    [
-     "Kho-Kho",
-     "Chase, dodge and tag. Nine a side."
-    ],
-    [
-     "Ultimate Frisbee",
-     "Mixed teams of seven and one flying disc."
-    ],
-    [
-     "Chess",
-     "The quietest way to win."
-    ],
-    [
-     "Taekwondo",
-     "Kicks, with rules."
-    ],
-    [
-     "Powerlifting",
-     "You against the bar."
-    ],
-    [
-     "Squash",
-     "Four walls, one small ball."
-    ],
-    [
-     "Aquatics",
-     "Straight into the pool."
-    ],
-    [
-     "Esports",
-     "Play as a squad or on your own."
-    ],
-    [
-     "Football",
-     "Eleven a side on the main ground."
     ]
    ]
   },
@@ -304,63 +220,7 @@
      "Mela Quiz",
      "Nrityangana"
     ]
-   ],
-   "dip": [
-    [
-     "Nukkad Natak",
-     "Street theatre: no stage, no curtain."
-    ],
-    [
-     "Battle of Bands",
-     "Bring the band. Bring everyone."
-    ],
-    [
-     "Mimica",
-     "Tell a whole story without a word."
-    ],
-    [
-     "Mono Act",
-     "One actor, the whole stage."
-    ],
-    [
-     "A Cappella",
-     "Sing it with no instruments at all."
-    ],
-    [
-     "Poetry Slam",
-     "Your poem, out loud."
-    ],
-    [
-     "Cosplay",
-     "Come as someone else."
-    ],
-    [
-     "Turn Coat",
-     "Argue one side, then switch."
-    ],
-    [
-     "Just a Minute",
-     "Talk for a minute. Harder than it sounds."
-    ],
-    [
-     "Antaragni Idol",
-     "It’s your turn at the mic."
-    ]
    ]
-  }
- ],
- "tips": [
-  {
-   "title": "Find your event",
-   "text": "Start with the official programme. Pick something you want to watch, enter, build or help organize."
-  },
-  {
-   "title": "Check the details",
-   "text": "Read the organizer’s eligibility, registration and access requirements for the current edition."
-  },
-  {
-   "title": "Make it a team effort",
-   "text": "Share the programme with friends and check each event’s rules before forming a team."
   }
  ]
 }

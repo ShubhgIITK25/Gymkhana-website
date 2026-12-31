@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { Bold } from "@/components/rich-text";
 import { SlideInScripts } from "@/components/home-scripts";
-import { ChevronDownIcon } from "@/components/icons";
+import { ChevronDownIcon, GlobeIcon } from "@/components/icons";
 import { OfficerProfile } from "@/components/officer-profile";
 import { SenateAnnouncements } from "@/components/senate-announcements";
 import { SenateTabs } from "@/components/senate-navigation";
@@ -157,12 +157,6 @@ export function ExternalArrow() {
   return <svg viewBox="0 0 16 16" aria-hidden="true"><use href="#gymkhana-footer-external-arrow" /></svg>;
 }
 
-function GlobeIcon() {
-  return <svg className="senate-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-    <path d="M12 21a9 9 0 0 0 8.716-6.747M12 21a9 9 0 0 1-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a9 9 0 0 1 7.843 4.582M12 3a9 9 0 0 0-7.843 4.582m15.686 0A11.95 11.95 0 0 1 12 10.5c-2.998 0-5.74-1.1-7.843-2.918m15.686 0A9 9 0 0 1 21 12c0 .778-.099 1.533-.284 2.253m0 0A17.9 17.9 0 0 1 12 16.5a17.9 17.9 0 0 1-8.716-2.247m0 0A9 9 0 0 1 3 12c0-1.605.42-3.113 1.157-4.418" />
-  </svg>;
-}
-
 function PdfLabel() {
   return <small>
     <PdfIcon />
@@ -187,7 +181,7 @@ export function GoverningDocuments() {
       return <li key={item.href}>{item.website
         ? <div className="senate-doc">
           {name}
-          <a href={item.website} target="_blank" rel="noopener" aria-label={`${title} website`}><small><GlobeIcon /> Website <ExternalArrow /></small></a>
+          <a href={item.website} target="_blank" rel="noopener" aria-label={`${title} website`}><small><GlobeIcon className="senate-globe" /> Website <ExternalArrow /></small></a>
           <a className="senate-doc-pdf" href={item.href} target="_blank" rel="noopener" aria-label={`${title} PDF`}><PdfLabel /></a>
         </div>
         : <a className="senate-doc" href={item.href} target="_blank" rel="noopener">{name}<PdfLabel /></a>}

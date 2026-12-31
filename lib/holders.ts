@@ -27,8 +27,6 @@ export const festivalHeads = Object.values(festivals.festivals).flatMap(festival
 
 /** The coordinators, leaders or captains of a club, by its council and slug. */
 export const groupPeople = (council: string, slug: string) => named(councils[council]?.groups[slug]);
-export const headsOfCell = (cell: string) => named(cellList[cell]?.heads);
-export const managersOfWing = (cell: string, wing: string) => named(cellList[cell]?.wings[wing]);
 
 /** Everyone in data/<year>/, for checks. */
 export const everyone: Holder[] = [

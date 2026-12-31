@@ -21,12 +21,12 @@
   ],
   "academics": { "title": "AnC", "href": "/anc", "logo": "anciitk" },
   "cells": [
-   { "title": "E-Cell", "href": "/cells/ecell", "logo": "ecelliitk" },
-   { "title": "CWC", "href": "/cells/cwc", "logo": "cwc.iitk" },
-   { "title": "Outreach Cell", "href": "/cells/outreach", "logo": "outreach.cell.iitk" },
-   { "title": "PPOC", "href": "/cells/ppo", "logo": "ppoc_iitk" },
-   { "title": "Vox Populi", "href": "/cells/vox-populi", "logo": "voxpopuli.iitk" },
-   { "title": "Election Commission", "href": "/cells/election-commission", "logo": "ec_iitk" }
+   { "title": "E-Cell", "href": "/cells#ecell", "logo": "ecelliitk" },
+   { "title": "CWC", "href": "/cells#cwc", "logo": "cwc.iitk" },
+   { "title": "Outreach Cell", "href": "/cells#outreach", "logo": "outreach.cell.iitk" },
+   { "title": "PPOC", "href": "/cells#ppo", "logo": "ppoc_iitk" },
+   { "title": "Vox Populi", "href": "/cells#vox-populi", "logo": "voxpopuli.iitk" },
+   { "title": "Election Commission", "href": "/cells#election-commission", "logo": "ec_iitk" }
   ],
   "festivals": [
    { "title": "Antaragni", "href": "/fests#antaragni", "logo": "antaragni.iitkanpur" },

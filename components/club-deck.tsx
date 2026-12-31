@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useRef, useState, type CSSProperties, type PointerEvent } from "react";
 import { ClubCard, twoDigits } from "@/components/club-card";
 import { ArrowIcon } from "@/components/icons";
-import type { DeckItem } from "@/lib/bodies";
+import type { Club } from "@/lib/bodies";
 import type { GroupIdentity } from "@/lib/identity";
 
 /** Cards this far from the front are hidden. One more than is visible, so a drag never uncovers a gap. */
@@ -19,7 +19,7 @@ type Drag = { id: number; x: number; y: number; time: number; step: number; movi
  * the two buttons, or by picking a side card.
  * Clicking any card turns it over; a side card comes to the front as it turns. Enter and Space flip the front card.
  */
-export function ClubDeck({ items, serials, label, identities }: { items: DeckItem[]; serials: Record<string, number>; label: string; identities: Record<string, GroupIdentity> }) {
+export function ClubDeck({ items, serials, label, identities }: { items: Club[]; serials: Record<string, number>; label: string; identities: Record<string, GroupIdentity> }) {
   const count = items.length;
   const [active, setActive] = useState(0);
   const [flipped, setFlipped] = useState(false);

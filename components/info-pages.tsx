@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { OfficerProfile } from "@/components/officer-profile";
-import { PersonGrid } from "@/components/person-card";
+import { PortraitGrid } from "@/components/person-card";
 import { Bold } from "@/components/rich-text";
 import { SlideInScripts } from "@/components/home-scripts";
 import { InitiativeScripts } from "@/components/snt-scripts";
@@ -31,10 +31,6 @@ function Smart({ href, children }: { href: string; children: React.ReactNode }) 
 function LinkCards({ items }: { items: readonly { title: string; text: string; href: string; label?: string }[] }) {
   return <ul className="bodies-cells">{items.map(item => <li key={item.title}><Smart href={item.href}><b>{item.title}</b><span>{item.text}</span>{item.label && <em>{item.label}</em>}</Smart></li>)}</ul>;
 }
-function People({ people }: { people: readonly { id?: string; name: string; role: string }[] }) {
-  return <PersonGrid people={people} />;
-}
-
 export function GovernanceHub() {
   return <BodiesShell title="How the Gymkhana is run" description="The students’ government, its Senate, its offices and the rules it follows." crumbs={[{ label: "Home", href: "/" }, { label: "Governance" }]} image="/content/images/gallery/campus-red-building.webp" imageAlt="A red-brick campus building with a cyclist and motorcyclists passing in front">
     <CampusSectionTitle eyebrow="" title="Find an office or a document" />
@@ -120,15 +116,15 @@ export function ConstitutionPage() {
 
 export function AdministrationPage() {
   const a = gov.administration;
-  return <BodiesShell title="Faculty advisors and administration" description="The Dean of Student Affairs office looks after student life, halls and the Gymkhana’s paperwork." crumbs={govCrumbs("Administration")} stats={[{ value: a.people.length, label: "Student affairs contacts" }]}>
-    <CampusSectionTitle eyebrow="" title="Faculty advisors" description="Faculty advisors for the Gymkhana’s councils and cells." />
-    <PersonGrid people={a.facultyAdvisors} />
-    <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Student affairs office" /><PersonGrid people={a.people} /></div>
-    
-    <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Academic affairs office" /><People people={a.doaa.people} /></div>
-    <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Call the right desk" /><ul className="info-rows">{a.queries.map(row => <li key={row.topic}><span>{row.topic}</span><b>{row.phone}</b></li>)}</ul></div>
-    <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Help from this office" /><LinkCards items={a.docs} /></div>
-    
+  return <BodiesShell title="Faculty advisors and administration" description="" hideBanner>
+    <div id="administration">
+    <h1 className="sr-only">Faculty advisors and administration</h1>
+    <CampusSectionTitle eyebrow="" title="Office of Student Affairs" />
+    <PortraitGrid people={a.people} />
+    <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Office of Academic Affairs" /><PortraitGrid people={a.doaa.people} /></div>
+    <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Faculty advisors & festival chairmen" /><PortraitGrid people={a.facultyAdvisors} /></div>
+    <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Academic Senate committee chairpersons" /><PortraitGrid people={a.academicSenate.people} /></div>
+    </div>
   </BodiesShell>;
 }
 

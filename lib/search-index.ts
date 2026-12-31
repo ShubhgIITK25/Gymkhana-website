@@ -4,7 +4,7 @@ import governance from "@/content/governance/content.json";
 import cosha from "@/content/governance/cosha.json";
 import initiatives from "@/content/initiatives/content.json";
 import { calendar, datesOf } from "@/lib/calendar";
-import { cells, clubPath, clubs, councils, typeLabels, wingPath } from "@/lib/bodies";
+import { cells, clubPath, clubs, councils, typeLabels } from "@/lib/bodies";
 import { cellHeads, festivalHeads, instituteSecretaries, named, presidentsMembers } from "@/lib/holders";
 import { officers, roleLine, senators, term } from "@/lib/office-holders";
 import { committees, nomineeBodies } from "@/lib/senate";
@@ -34,7 +34,7 @@ const pages: SearchEntry[] = [
   page("Independent cells", "/cells", "Welfare, enterprise, journalism, outreach, policy and elections."),
   page("Clubs directory", "/clubs", "Every club, hobby group, society, team and wing."),
   page("Events", "/events", events.description),
-  page("Interhall events", "/events/interhall", "Takneek, Galaxy, Inferno, Anweshan, Riwayat and the pools."),
+  page("Interhall events", "/fests#interhall", "Takneek, Galaxy, Inferno, Anweshan, Riwayat and the pools."),
   page("Events calendar", "/events#calendar", "What the councils and cells have planned, month by month."),
   page("Fests and flagships", "/fests", fests.description),
   page("Initiatives", "/initiatives", initiatives.description),
@@ -54,8 +54,8 @@ const pages: SearchEntry[] = [
 export const searchIndex: SearchEntry[] = [
   ...pages,
   ...councils.map(council => ({ title: council.name, kind: "Council", text: council.description, href: `/${council.slug}` })),
-  ...cells.map(cell => ({ title: cell.name, kind: "Cell", text: cell.description, href: `/cells/${cell.slug}` })),
-  ...cells.flatMap(cell => cell.wings.map(wing => ({ title: wing.name, kind: `${cell.short} wing`, text: wing.text, href: wingPath(cell.slug, wing.slug) }))),
+  ...cells.map(cell => ({ title: cell.name, kind: "Cell", text: cell.description, href: `/cells#${cell.slug}` })),
+  ...cells.flatMap(cell => cell.wings.map(wing => ({ title: wing.name, kind: `${cell.short} wing`, text: wing.text, href: `/cells#${cell.slug}` }))),
   ...clubs.map(club => ({ title: club.name, kind: typeLabels[club.type], text: club.description, href: clubPath(club) })),
   ...[...snt.executives, snt.advisor, ...snt.coordinators].map(person => ({ title: person.name, kind: "SnT Council", text: person.post, href: "/snt#team" })),
   ...snt.groups.flatMap(group => group.people.map(person => ({ title: person.name, kind: "SnT Council", text: `${person.post}, ${group.name}`, href: `/snt#${group.id}` }))),

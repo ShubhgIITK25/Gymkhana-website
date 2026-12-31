@@ -25,7 +25,7 @@ function settle(event: PointerEvent<HTMLLIElement>) {
 }
 
 /** One contest card, with the club cards' hover lean and flip. */
-function ContestCard({ event, full }: { event: Contest; full: boolean }) {
+function ContestCard({ event }: { event: Contest }) {
   const [flipped, setFlipped] = useState(false);
   const front = useRef<HTMLButtonElement>(null);
   const back = useRef<HTMLButtonElement>(null);
@@ -38,7 +38,7 @@ function ContestCard({ event, full }: { event: Contest; full: boolean }) {
     <span className={event.image ? "ih-photo" : "ih-photo ih-photo-open"}>{event.image && <Image src={event.image} alt="" fill sizes="(max-width: 1000px) 26rem, 32vw" style={{ objectPosition: event.focus }} />}</span>
     <b>{event.name}</b><span className="ih-field">{event.field}</span><span>{event.text}</span>
   </>;
-  return <li id={full ? event.id : undefined} data-flipped={flipped || undefined} style={{ "--pool": event.colour } as CSSProperties} onPointerMove={tilt} onPointerLeave={settle}>
+  return <li id={event.id} data-flipped={flipped || undefined} style={{ "--pool": event.colour } as CSSProperties} onPointerMove={tilt} onPointerLeave={settle}>
     <div className="ih-tilt">
       {/* A placeholder has nothing on its back yet, so it does not turn over. */}
       {!event.about ? <div className="ih-card"><div className="ih-face ih-front ih-open">{words}</div></div> : <div className="ih-card">
@@ -49,7 +49,7 @@ function ContestCard({ event, full }: { event: Contest; full: boolean }) {
         <div className="ih-face ih-back" inert={!flipped}>
           <h3>{event.name}</h3>
           <p>{event.about}</p>
-          {(!full || event.href) && <Link href={full ? event.href : `/events/interhall#${event.id}`}>{full ? event.link : `More on ${event.name}`}<ArrowIcon /></Link>}
+          {event.href && <Link href={event.href}>{event.link}<ArrowIcon /></Link>}
           <button ref={back} type="button" onClick={() => flip(false)}>Flip back</button>
         </div>
       </div>}
@@ -57,7 +57,7 @@ function ContestCard({ event, full }: { event: Contest; full: boolean }) {
   </li>;
 }
 
-/** Takneek, Galaxy, Inferno and the two placeholders. `full` links to the councils (the Interhall page). */
-export function InterhallEvents({ full = false }: { full?: boolean }) {
-  return <ul className="ih-events">{data.events.map(event => <ContestCard key={event.id} event={event} full={full} />)}</ul>;
+/** Takneek, Galaxy, Inferno and the two placeholders. The back of a card links to the council that runs the contest. */
+export function InterhallEvents() {
+  return <ul className="ih-events">{data.events.map(event => <ContestCard key={event.id} event={event} />)}</ul>;
 }
