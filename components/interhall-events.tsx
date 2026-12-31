@@ -1,9 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import Link from "next/link";
-import { useRef, useState, type CSSProperties, type PointerEvent } from "react";
-import { ArrowIcon } from "@/components/icons";
+import type { CSSProperties, PointerEvent } from "react";
 import data from "@/content/events/interhall.json";
 
 type Contest = (typeof data.events)[number];
@@ -24,40 +22,19 @@ function settle(event: PointerEvent<HTMLLIElement>) {
   card.style.setProperty("--tilt-y", "0");
 }
 
-/** One contest card, with the club cards' hover lean and flip. */
+/** One contest card, with the club cards' hover lean. */
 function ContestCard({ event }: { event: Contest }) {
-  const [flipped, setFlipped] = useState(false);
-  const front = useRef<HTMLButtonElement>(null);
-  const back = useRef<HTMLButtonElement>(null);
-  const flip = (next: boolean) => {
-    setFlipped(next);
-    // Keep keyboard users on the side that is now showing.
-    requestAnimationFrame(() => (next ? back : front).current?.focus({ preventScroll: true }));
-  };
-  const words = <>
-    <span className={event.image ? "ih-photo" : "ih-photo ih-photo-open"}>{event.image && <Image src={event.image} alt="" fill sizes="(max-width: 1000px) 26rem, 32vw" style={{ objectPosition: event.focus }} />}</span>
-    <b>{event.name}</b><span className="ih-field">{event.field}</span><span>{event.text}</span>
-  </>;
-  return <li id={event.id} data-flipped={flipped || undefined} style={{ "--pool": event.colour } as CSSProperties} onPointerMove={tilt} onPointerLeave={settle}>
-    <div className="ih-tilt">
-      {/* A placeholder has nothing on its back yet, so it does not turn over. */}
-      {!event.about ? <div className="ih-card"><div className="ih-face ih-front ih-open">{words}</div></div> : <div className="ih-card">
-        <button ref={front} type="button" className="ih-face ih-front" inert={flipped} onClick={() => flip(true)}>
-          {words}
-          <em>Flip for details<ArrowIcon /></em>
-        </button>
-        <div className="ih-face ih-back" inert={!flipped}>
-          <h3>{event.name}</h3>
-          <p>{event.about}</p>
-          {event.href && <Link href={event.href}>{event.link}<ArrowIcon /></Link>}
-          <button ref={back} type="button" onClick={() => flip(false)}>Flip back</button>
-        </div>
-      </div>}
+  return <li id={event.id} style={{ "--pool": event.colour } as CSSProperties} onPointerMove={tilt} onPointerLeave={settle}>
+    <div className="ih-card">
+      <span className={event.image ? "ih-photo" : "ih-photo ih-photo-open"}>{event.image && <Image src={event.image} alt="" fill sizes="(max-width: 1000px) 26rem, 32vw" style={{ objectPosition: event.focus }} />}</span>
+      <h3>{event.name}</h3>
+      <p className="ih-field">{event.field}</p>
+      <p>{event.text}</p>
     </div>
   </li>;
 }
 
-/** Takneek, Galaxy, Inferno and the two placeholders. The back of a card links to the council that runs the contest. */
+/** Takneek, Galaxy, Inferno, Anveshan and Riwayat. */
 export function InterhallEvents() {
   return <ul className="ih-events">{data.events.map(event => <ContestCard key={event.id} event={event} />)}</ul>;
 }

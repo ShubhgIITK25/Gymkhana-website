@@ -34,7 +34,7 @@ const pages: SearchEntry[] = [
   page("Independent cells", "/cells", "Welfare, enterprise, journalism, outreach, policy and elections."),
   page("Clubs directory", "/clubs", "Every club, hobby group, society, team and wing."),
   page("Events", "/events", events.description),
-  page("Interhall events", "/fests#interhall", "Takneek, Galaxy, Inferno, Anweshan, Riwayat and the pools."),
+  page("Interhall events", "/fests#interhall", "Takneek, Galaxy, Inferno, Anveshan, Riwayat and the pools."),
   page("Events calendar", "/events#calendar", "What the councils and cells have planned, month by month."),
   page("Fests and flagships", "/fests", fests.description),
   page("Initiatives", "/initiatives", initiatives.description),
@@ -69,5 +69,5 @@ export const searchIndex: SearchEntry[] = [
   ...councils.filter(council => council.slug !== "snt").flatMap(council => named(instituteSecretaries(council.slug)).map(person => ({ title: person.name, kind: "Office bearer", text: `${person.post}, ${council.name}`, href: `/office-bearers#${council.slug}` }))),
   ...senators.map(person => ({ title: person.name, kind: "Senator", text: `Students’ Senate, ${term}`, href: "/senate" })),
   ...committees.map(item => ({ title: item.name, kind: item.kind === "council" ? "Standing council" : "Standing committee", text: item.about, href: `/senate#${item.id}` })),
-  ...nomineeBodies.map(body => ({ title: `${body.short}: ${body.name}`, kind: body.department ? "Departmental nominees" : "Academic Senate nominees", text: `Students who sit on the ${body.name}.`, href: `/senate#${body.id}` })),
+  ...nomineeBodies.map(body => ({ title: body.short ? `${body.short}: ${body.name}` : body.name, kind: body.group === "department" ? "Departmental nominees" : body.group === "academic" ? "Academic Senate nominees" : "Students’ Senate nominees", text: body.short ? `Students who sit on the ${body.name}.` : "The full list for this session.", href: `/senate#${body.id}` })),
 ];

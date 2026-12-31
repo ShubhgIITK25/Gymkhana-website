@@ -520,10 +520,8 @@
 #committees ul { display: flex; flex-direction: column; gap: 9px; max-width: 88ch; margin-top: 14px; }
 #committees li { position: relative; margin: 0; padding-left: 14px; color: var(--soft); font: 400 14.75px/1.5 var(--sans); }
 #committees li::before { content: ""; position: absolute; left: 0; top: 9px; width: 4px; height: 4px; border-radius: 50%; background: var(--green); }
-#committees .committee-nominees { display: inline-flex; align-items: center; gap: 8px; margin-top: 20px; padding: 7px 14px; border: 1px solid #dce3dc; border-radius: 4px; color: var(--ink); font: 600 14.75px/1.5 var(--sans); text-decoration: none; transition: background-color .2s ease, border-color .2s ease; }
-#committees .committee-nominees:hover { border-color: #b9ccbe; background: #f4f7f3; }
-.committee-nominees svg { width: .875rem; height: .875rem; opacity: .6; }
 .nominee-columns { display: grid; grid-template-columns: 1.3fr 1fr; gap: 48px; }
+.nominee-stack { display: grid; align-content: start; gap: 32px; }
 /* Each list is a card, like the councils */
 .nominee-rows { display: grid; gap: 4px; margin-top: 14px; }
 :is(#committees, #institute-committees) .nominee-rows a { display: flex; align-items: center; padding: 15px 6px 15px 20px; border: 1px solid #dce3dc; border-radius: 4px; background: white; color: var(--ink); font-size: 17px; text-decoration: none; }

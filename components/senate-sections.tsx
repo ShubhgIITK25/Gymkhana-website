@@ -8,7 +8,7 @@ import { SenateTabs } from "@/components/senate-navigation";
 import { SenateRecords } from "@/components/senate-records";
 import { senateOfficers } from "@/lib/holders";
 import { officerById } from "@/lib/office-holders";
-import { announcements, committees, documents, meetings, nomineeBodies, role, type Committee, type Seat } from "@/lib/senate";
+import { announcements, committees, documents, meetings, nomineeBodies, role, type Committee, type NomineeGroup, type Seat } from "@/lib/senate";
 
 const base = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
@@ -100,22 +100,27 @@ function CommitteePanel({ committee }: { committee: Committee }) {
           <SeatList seats={committee.invitees.seats} />
         </div>}
         {committee.note && <p className="committee-also">{committee.note}</p>}
-        {committee.nominees && <a className="committee-nominees" href={`${base}${committee.nominees}`} target="_blank" rel="noopener" aria-label={`Nominees, ${committee.name}`}>Nominees <ExternalArrow /></a>}
       </div>
     </div></div>
   </details>;
 }
 
-function NomineeLists({ department }: { department: boolean }) {
-  const bodies = nomineeBodies.filter(body => body.department === department);
-  return <>
-    <h3 className="committee-kicker">{department ? "Departmental Committee Nominees" : "Academic Senate Nominees"}</h3>
+const nomineeHeadings: Record<NomineeGroup, string> = {
+  academic: "Academic Senate Nominees",
+  department: "Departmental Committee Nominees",
+  standing: "Standing Council & Committee Nominees",
+};
+
+function NomineeList({ group }: { group: NomineeGroup }) {
+  const bodies = nomineeBodies.filter(body => body.group === group);
+  return <div>
+    <h3 className="committee-kicker">{nomineeHeadings[group]}</h3>
     <div className="nominee-rows">
-      {bodies.map(body => <a key={body.id} id={body.id} href={body.href} target="_blank" rel="noopener">
-        <b>{body.short}</b><span>{body.name}</span><ExternalArrow />
+      {bodies.map(body => <a key={body.id} id={body.id} href={body.href.startsWith("/") ? `${base}${body.href}` : body.href} target="_blank" rel="noopener">
+        {body.short && <b>{body.short}</b>}<span>{body.name}</span><ExternalArrow />
       </a>)}
     </div>
-  </>;
+  </div>;
 }
 
 export function Committees() {
@@ -131,8 +136,8 @@ export function Committees() {
         {standing.map(item => <CommitteePanel key={item.id} committee={item} />)}
       </div>
       <div className="nominee-columns" id="nominees">
-        <div><NomineeLists department={false} /></div>
-        <div><NomineeLists department /></div>
+        <NomineeList group="academic" />
+        <div className="nominee-stack"><NomineeList group="department" /><NomineeList group="standing" /></div>
       </div>
     </SenateTabs>
   </section>;

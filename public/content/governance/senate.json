@@ -89,7 +89,6 @@
    "short": "CoSHA",
    "name": "Council of Students for Hostel Affairs",
    "about": "Supervises and coordinates student matters and opinion pertaining to hostel administration across all Halls of Residence, advises the Students’ Senate on hostel affairs, and serves as a bridge between the Institute and the General Body.",
-   "nominees": "/documents/senate/2026-27_Council_and_Committee_Nominees.html#cosha",
    "seats": [
     {
      "officer": "cosha-convener",
@@ -190,7 +189,6 @@
    "short": "CoCA",
    "name": "Council of Cell Affairs",
    "about": "Provides a forum for discourse on matters of common and general interest to the Cells of the Students’ Gymkhana, without interfering in their independent functioning. Subordinate to the Students’ Senate in all decision-making powers.",
-   "nominees": "/documents/senate/2026-27_Council_and_Committee_Nominees.html#coca",
    "seats": [
     {
      "officer": "coca-convener",
@@ -234,7 +232,6 @@
    "short": "CoFA",
    "name": "Council of Festival Affairs",
    "about": "Supervises and coordinates Antaragni, Techkriti, and Udghosh at an implementation and policy level, operating through a dedicated standing Sub-Committee of Festival Affairs (SCoFA) for each festival.",
-   "nominees": "/documents/senate/2026-27_Council_and_Committee_Nominees.html#cofa",
    "seats": [
     {
      "officer": "cofa-convener",
@@ -344,7 +341,6 @@
    "short": "Finance",
    "name": "Finance Committee",
    "about": "Manages the Gymkhana’s finances, prepares the annual budget, and supervises expenditure across the executive branch and festivals.",
-   "nominees": "/documents/senate/2026-27_Council_and_Committee_Nominees.html#finance",
    "seats": [
     {
      "officer": "senate-finance-convenor",
@@ -365,7 +361,6 @@
    "short": "Steering",
    "name": "Steering Committee",
    "about": "Assists the Chairperson in conducting Senate sessions, preparing agendas, recording minutes, and maintaining attendance records.",
-   "nominees": "/documents/senate/2026-27_Council_and_Committee_Nominees.html#steering",
    "seats": [
     {
      "officer": "senate-chairperson",
@@ -383,7 +378,6 @@
    "short": "Rules and Procedures",
    "name": "Rules and Procedures Committee",
    "about": "Reviews constitutional and procedural matters of the Gymkhana and the Senate, and advises on all proposed amendments.",
-   "nominees": "/documents/senate/2026-27_Council_and_Committee_Nominees.html#rules",
    "seats": [
     {
      "officer": "senate-parliamentarian",
@@ -401,7 +395,6 @@
    "short": "Nominations",
    "name": "Nominations Committee",
    "about": "Interviews and recommends student representatives to Academic Senate, departmental, and Institute committees, as well as Cell leadership and Senate-ratified posts.",
-   "nominees": "/documents/senate/2026-27_Council_and_Committee_Nominees.html#nominations",
    "seats": [
     {
      "officer": "president",
@@ -482,6 +475,20 @@
    "name": "Departmental Post-Graduate Committees",
    "label": "Spreadsheet, 2026-27",
    "href": "https://docs.google.com/spreadsheets/d/1yzIJF-U9_Pkv6uE3EbxXZVIEJYvK0j8hlZOGkk02hlI/preview?gid=0"
+  },
+  {
+   "id": "council-nominees",
+   "short": "",
+   "name": "Nominees to Standing Councils",
+   "label": "Web page, 2026-27",
+   "href": "/documents/senate/2026-27_Council_and_Committee_Nominees.html"
+  },
+  {
+   "id": "committee-nominees",
+   "short": "",
+   "name": "Nominees to Standing Committees",
+   "label": "Web page, 2026-27",
+   "href": "/documents/senate/2026-27_Council_and_Committee_Nominees.html#finance"
   }
  ],
  "documents": {

@@ -178,8 +178,8 @@
   .message-portrait { width: min(100%, 19.5rem); }
 }
 @media (min-width: 900px) {
-  /* The whole card at nine tenths of its size, in the middle of the page */
-  .cosha-message { zoom: .9; max-width: 75rem; margin-inline: auto; }
+  /* The whole card at nine tenths of its size, as wide as the rest of the page */
+  .cosha-message { zoom: .9; }
   /* The three cards are 2.8 cards wide together, a little less than the window. */
   .hall-round { --card: clamp(20rem, 34vw, 29.75rem); --out: calc(var(--card) * .019); }
   .hall-arrow { border-width: 4px; }

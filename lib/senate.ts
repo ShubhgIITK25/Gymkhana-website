@@ -3,8 +3,10 @@ import archive from "@/data/senate-archive/meetings.json";
 
 /** Meeting records are grouped by session in data/senate-archive/meetings.json. */
 export type Seat = { officer?: string; role?: string; seat?: string; note?: string };
-export type Committee = { id: string; kind: "council" | "committee"; short: string; name: string; about: string; nominees?: string; note?: string; seats: Seat[]; invitees?: { label: string; seats: Seat[] } };
-export type NomineeBody = { id: string; short: string; name: string; label: string; href: string; department: boolean };
+export type Committee = { id: string; kind: "council" | "committee"; short: string; name: string; about: string; note?: string; seats: Seat[]; invitees?: { label: string; seats: Seat[] } };
+export type NomineeGroup = "academic" | "department" | "standing";
+/** "short" is empty for the lists of nominees to the standing councils and committees. */
+export type NomineeBody = { id: string; short: string; name: string; label: string; href: string; group: NomineeGroup };
 /** Newest first. The date is when the notice went out; "meeting" is the id of its entry in the archive, which gives the agenda link. */
 export type Announcement = { title: string; date: string; summary: string; meeting?: string; agenda?: string; file?: string };
 type Publication = { status: string; publishedDate: string | null };
@@ -43,7 +45,7 @@ export const announcements: Announcement[] = data.announcements.map(item => ({
 export const committees = data.committees as Committee[];
 export const nomineeBodies: NomineeBody[] = data.nominees.map(body => ({
   ...body,
-  department: body.id === "dugc" || body.id === "dpgc",
+  group: body.id === "dugc" || body.id === "dpgc" ? "department" : body.short ? "academic" : "standing",
 }));
 export const documents = data.documents;
 

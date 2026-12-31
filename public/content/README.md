@@ -26,7 +26,7 @@ The full text of the constitution, statutes, ordinances and Senate Manual is in 
 Open the JSON file, find the entry, edit the text, save. Examples:
 - The home page: its four figures are counted from the other files, its events come from `events/content.json` and its initiatives from `initiatives/content.json` (the first four of each). Its other words and pictures are in `components/original-home.tsx`, which is an exact copy of the design file. While `presidentNote` in `home/content.json` has text, the president's message is marked as sample text; empty it when the real message goes in.
 - The events calendar on `/events`: `events/calendar.json`. Copy an entry, give it a new `id`, and set `title`, `group`, `start` and `end` (as 2027-01-09). `_help` at the top explains the optional fields (`time`, `when`, `note`, `type`, `club`). The page’s title and introduction are in `events/content.json`. The layout follows usf.edu/calendar: month, week, day and card views, with a page for each event at `/events#<id>`. Events of more than two weeks are listed once under the calendar instead of running through every day. A wrong date, group or repeated `id` stops the build and says which entry it is in. Leave out personal entries, classes and internal meetings.
-- The interhall events (shown on `/fests`): `events/interhall.json`. Anweshan and Riwayat are placeholders until their `field`, `text`, `about`, `image`, `href` and `link` are filled in.
+- The interhall events (shown on `/fests`): `events/interhall.json`. Anveshan and Riwayat have no picture until their `image` is filled in.
 - The Hall of Fame (`/hall-of-fame`): `hall-of-fame/content.json`. An empty field shows as “To be added”; fill it in and the page updates. `_help` at the top says what each part is. The Tech Meet places, Takneek standings and club achievements come from `councils/snt.json`.
 - A council's colour: `tone` in `bodies/content.json` and `councils/content.json`. It is a thin accent on dark green, so keep it light.
 - **A new President, General Secretary, convener, cell head, coordinator or nominee:** the `data/2026-27/` folder at the top of the project. `data/README.md` says which file holds whom. Change `name` and the other fields, and keep each `id`. Past years are in `data/archive.json`.
@@ -39,7 +39,7 @@ Open the JSON file, find the entry, edit the text, save. Examples:
 - A club: `bodies/content.json` → `clubs`. Set `"placement": "listed"` once the council confirms it. What it does, where it meets and who to ask are in `bodies/club-details.json`.
 
 ## No links to iitk.ac.in
-One exception: the nominee rows on the Senate page open the published lists directly (`nominees` → `href` in `governance/senate.json`). “Nominees” under each standing council and committee (`nominees` in `committees`) opens `public/documents/senate/2026-27_Council_and_Committee_Nominees.html`; edit the names there.
+One exception: the nominee rows on the Senate page open the published lists directly (`nominees` → `href` in `governance/senate.json`). “Nominees to Standing Councils” and “Nominees to Standing Committees” in the same rows both open one full list, `public/documents/senate/2026-27_Council_and_Committee_Nominees.html`; edit the names there.
 
 The site does not link to IIT Kanpur’s website. When readers need something from there, put it on a page here (usually a Campus services page) and link to that. `source` fields may hold an iitk.ac.in address: they record where the facts came from and are not shown as links.
 

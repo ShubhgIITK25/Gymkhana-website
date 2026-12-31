@@ -1,66 +1,63 @@
 /* Interhall events: pool pennants and the three contests */
 .ih-pools, .ih-events { list-style: none; margin: 0; padding: 0; }
-.ih-pools { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: clamp(.5rem, 1.2vw, 1.25rem); padding-top: .55rem; border-top: .55rem solid var(--c-text, #1d1611); margin-bottom: 3rem; }
-.ih-pools li {
-  display: flex; flex-direction: column; align-items: center; justify-content: space-between; gap: 1rem; min-block-size: 19rem; padding: 1.5rem .4rem 3.5rem; color: #fff;
-  background: var(--pool);
-  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% calc(100% - 2.5rem), 0 100%);
-  transform-origin: top; transition: transform 350ms cubic-bezier(.22, 1, .36, 1);
-}
-.ih-pools li:nth-child(even) { min-block-size: 21rem; }
-.ih-pools li { align-self: start; }
-.ih-pools li:hover { transform: scaleY(1.05); }
-.ih-logo { display: grid; place-items: center; inline-size: min(100% - .5rem, 10.5rem); aspect-ratio: 1; margin-block: auto; overflow: hidden; border-radius: 50%; background: #000; font: 600 clamp(2rem, 4vw, 4rem)/1 var(--display, system-ui); }
-.ih-logo img { display: block; inline-size: 100%; block-size: 100%; object-fit: cover; }
-/* Contest cards: separate cards that lean towards the pointer and turn over, like the club cards */
+/* The flags. Everything is measured in --u, so they keep their proportions at every width. */
+.ih-flags { container-type: inline-size; margin-bottom: 3rem; }
+.ih-pools { --u: 1.12cqw; --gap: calc(var(--u) * 1.5); display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: var(--gap); isolation: isolate; }
+.ih-pools li { position: relative; padding-top: calc(var(--u) * 1.15); }
+/* The rail: each flag carries its own length, and the first and last in a row have the ends. */
+.ih-pools li::before { content: ""; position: absolute; z-index: 2; top: 0; left: calc(var(--gap) / -2 - .5px); right: calc(var(--gap) / -2 - .5px); height: calc(var(--u) * .44); background: linear-gradient(#978569, #6c5e49 30%, #35332b 70%, #60513a); box-shadow: 0 calc(var(--u) * .12) calc(var(--u) * .25) -1px rgb(0 0 0 / 25%); }
+.ih-pools li:is(:nth-child(6n + 1), :nth-child(6n))::after { content: ""; position: absolute; z-index: 2; top: calc(var(--u) * -.1); width: calc(var(--u) * .85); height: calc(var(--u) * .64); border-radius: calc(var(--u) * .16); background: linear-gradient(#a08d6e, #4e4737 45%, #6b5b43); }
+.ih-pools li:nth-child(6n + 1)::after { left: calc(var(--gap) / -2 - var(--u) * .45); }
+.ih-pools li:nth-child(6n)::after { right: calc(var(--gap) / -2 - var(--u) * .45); }
+.ih-tabs { position: absolute; top: calc(var(--u) * -.06); left: 8%; right: 8%; display: flex; justify-content: space-between; height: calc(var(--u) * 1.4); }
+.ih-tabs i { width: 13%; border-radius: calc(var(--u) * .11) calc(var(--u) * .11) 0 0; background: linear-gradient(rgb(255 255 255 / 9%), transparent 30% 60%, rgb(0 0 0 / 22%)), var(--cloth); }
+.ih-hang { position: relative; display: block; filter: drop-shadow(calc(var(--u) * .16) calc(var(--u) * .37) calc(var(--u) * .34) rgb(20 24 18 / 24%)); transition: transform .24s ease, filter .24s ease; }
+.ih-pools li:hover .ih-hang { transform: translateY(calc(var(--u) * -.2)); filter: drop-shadow(calc(var(--u) * .16) calc(var(--u) * .57) calc(var(--u) * .5) rgb(0 0 0 / 26%)); }
+.ih-flag { position: relative; isolation: isolate; display: flex; flex-direction: column; align-items: center; gap: calc(var(--u) * .7); aspect-ratio: 1 / 1.48; padding-top: 14%; background: var(--cloth); color: #f8f4e9; clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 84%, 0 100%); }
+/* The weave and the folds, then the hem along the top */
+.ih-flag::before { content: ""; position: absolute; inset: 0; z-index: -1; opacity: .85; background: linear-gradient(96deg, rgb(0 0 0 / 13%), transparent 17%, rgb(255 255 255 / 2%) 32%, rgb(0 0 0 / 7%) 45%, rgb(255 255 255 / 3%) 61%, transparent 78%, rgb(0 0 0 / 20%)), repeating-linear-gradient(rgb(255 255 255 / 5.5%) 0 1px, transparent 1px 3px), repeating-linear-gradient(90deg, rgb(0 0 0 / 6.5%) 0 1px, transparent 1px 3px); }
+.ih-flag::after { content: ""; position: absolute; inset: 0 0 auto; height: calc(var(--u) * .8); border-bottom: 1px solid rgb(0 0 0 / 20%); background: linear-gradient(rgb(255 255 255 / 9%), transparent 42%, rgb(0 0 0 / 15%) 80%, transparent); }
+.ih-seam { position: absolute; inset: calc(var(--u) * .57); border: 1px dashed color-mix(in srgb, var(--thread) 55%, transparent); border-bottom: 0; opacity: .78; }
+/* The logos are drawn on black, which this leaves out. */
+.ih-flag img { display: block; width: 76%; height: auto; mix-blend-mode: screen; }
+.ih-pools b { font: 700 calc(var(--u) * 2.15)/1 var(--display); letter-spacing: .027em; text-transform: uppercase; white-space: nowrap; }
+/* Contest cards: separate cards that lean towards the pointer, like the club cards */
 .ih-events { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: clamp(1.25rem, 2.5vw, 2.25rem); margin-bottom: 3.5rem; }
 .ih-events li { grid-column: span 2; perspective: 80rem; scroll-margin-top: 7rem; }
 /* Three to a row; a last row of two sits in the middle */
 .ih-events li:nth-child(3n + 1):nth-last-child(2) { grid-column: 2 / span 2; }
-/* Only the printed faces take the pointer, so a leaning card is still clickable in Firefox. */
-.ih-tilt, .ih-card { pointer-events: none; }
-.ih-tilt { block-size: 100%; transform-style: preserve-3d; transform: rotateX(calc(var(--tilt-y, 0) * -9deg)) rotateY(calc(var(--tilt-x, 0) * 11deg)); transition: transform 520ms cubic-bezier(.2, .7, .2, 1); }
-li[data-tilting] > .ih-tilt { transition-duration: 120ms; }
-.ih-card { display: grid; block-size: 100%; transform-style: preserve-3d; transition: transform 560ms cubic-bezier(.3, .65, .2, 1); }
-.ih-events li[data-flipped] .ih-card { transform: rotateY(180deg); }
-.ih-face {
-  grid-area: 1 / 1; position: relative; pointer-events: auto; display: flex; flex-direction: column; align-items: flex-start; gap: .75rem; box-sizing: border-box; min-inline-size: 0; min-block-size: 29rem; padding: 2.25rem; border: 0; border-radius: 10px;
-  border-top: 7px solid var(--pool); background: var(--evergreen); color: #fff; text-align: start; backface-visibility: hidden; -webkit-backface-visibility: hidden;
-  box-shadow: 0 2px 4px #0003, 0 28px 44px -22px #002f2280;
+.ih-card {
+  position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: .75rem; box-sizing: border-box; block-size: 100%; min-block-size: 29rem; padding: 2.25rem 1rem 2.25rem 2.25rem; border-radius: 10px; overflow: hidden;
+  border-top: 7px solid var(--pool); isolation: isolate; color: #fff; box-shadow: 0 2px 4px #0003, 0 28px 44px -22px #002f2280;
+  transform: rotateX(calc(var(--tilt-y, 0) * -9deg)) rotateY(calc(var(--tilt-x, 0) * 11deg)); transition: transform 520ms cubic-bezier(.2, .7, .2, 1);
 }
-/* The light that follows the pointer across the card */
-.ih-face::before { content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; opacity: 0; transition: opacity 260ms;
-  background: radial-gradient(18rem circle at calc(50% + var(--tilt-x, 0) * 100%) calc(50% + var(--tilt-y, 0) * 100%), #fff, transparent 70%); }
-li[data-tilting] .ih-face::before { opacity: .22; }
-.ih-front { cursor: pointer; transform: translateZ(1px); }
-.ih-front:hover { color: #fff; }
-.ih-front > *, .ih-back > * { position: relative; z-index: 2; }
-/* The event's picture fills the top of the card and fades into the pool colour, above the light but below the words */
-.ih-front > .ih-photo { position: absolute; inset: 0 0 auto; z-index: 0; block-size: 58%; overflow: hidden; border-radius: 10px 1.25rem 0 0; -webkit-mask: linear-gradient(#000 42%, #0000); mask: linear-gradient(#000 42%, #0000); }
+li[data-tilting] > .ih-card { transition-duration: 120ms; }
+/* Frosted glass, as on the festival cards: soft glows under a black tint, then a fine grain */
+.ih-card::before, .ih-card::after { content: ""; position: absolute; inset: 0; z-index: -1; }
+.ih-card::before { --tint: rgb(0 0 0 / 58%); background: linear-gradient(var(--tint) 0 0), radial-gradient(60% 45% at 15% 55%, var(--glow-1), transparent), radial-gradient(55% 45% at 100% 70%, var(--glow-2), transparent), radial-gradient(75% 35% at 45% 100%, var(--glow-3), transparent), var(--glass); }
+.ih-card::after { background: var(--grain); opacity: .09; pointer-events: none; }
+#takneek { --glass: #0d2630; --glow-1: #14718c; --glow-2: #1fa3b8; --glow-3: #1c5a86; }
+#galaxy { --glass: #21102f; --glow-1: #6a2fb5; --glow-2: #b32c8e; --glow-3: #43309c; }
+#inferno { --glass: #2b100a; --glow-1: #b8371c; --glow-2: #d9771a; --glow-3: #92202c; }
+#anveshan { --glass: #101a3a; --glow-1: #2c50bd; --glow-2: #3f7fd6; --glow-3: #3b3aa6; }
+#riwayat { --glass: #12291a; --glow-1: #2c8049; --glow-2: #7d9a2b; --glow-3: #14705a; }
+.ih-card > * { position: relative; z-index: 2; margin: 0; color: inherit; }
+.ih-events .ih-card > h3 { margin-block: auto -.5rem; color: #fff; }
+/* The event's picture fills the top of the card and fades into the card, below the words */
+.ih-card > .ih-photo { position: absolute; inset: 0 0 auto; z-index: 0; block-size: 66%; overflow: hidden; -webkit-mask: linear-gradient(#000 55%, #0000); mask: linear-gradient(#000 55%, #0000); }
 .ih-photo img { object-fit: cover; }
-/* A placeholder: the hatch pattern where the picture will go */
-.ih-photo-open { color: var(--gold); background: var(--hatch), var(--green-950); opacity: .55; }
-.ih-front.ih-open { cursor: default; }
-.ih-face::before { z-index: 1; }
-.ih-front b { margin-top: auto; }
-.ih-back { transform: rotateY(180deg) translateZ(1px); }
-.ih-back h3 { margin: 0; color: inherit; }
-.ih-back p { margin: 0; color: inherit; }
-.ih-face em, .ih-back a { display: inline-flex; align-items: center; gap: .5rem; font-style: normal; color: inherit; }
-.ih-face em { margin-top: .75rem; }
-.ih-back a { margin-top: auto; text-decoration: underline; text-underline-offset: .25em; }
-.ih-face svg { inline-size: 1.1em; block-size: 1.1em; flex: none; }
-.ih-back button { cursor: pointer; padding: .55em 1.1em; border: 2px solid currentColor; border-radius: .5em; background: transparent; color: inherit; }
-.ih-face:focus-visible, .ih-back :focus-visible { outline: 3px solid var(--c-accent, #006747); outline-offset: 3px; }
-.ih-back :focus-visible { outline-color: #fff; }
+/* No picture yet: the hatch pattern where it will go */
+.ih-card > .ih-photo-open { color: var(--pool); background: var(--hatch); opacity: .55; }
 @media (max-width: 1000px) {
   .ih-events { grid-template-columns: minmax(0, 26rem); justify-content: center; }
   .ih-events li, .ih-events li:nth-child(3n + 1):nth-last-child(2) { grid-column: auto; }
-  .ih-face { min-block-size: 24rem; padding: 1.75rem; }
+  .ih-card { min-block-size: 24rem; padding: 1.75rem; }
 }
 @media (max-width: 900px) {
-  .ih-pools { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 1rem; }
-  .ih-pools li, .ih-pools li:nth-child(even) { min-block-size: 14rem; }
+  .ih-pools { --u: 2.2cqw; --gap: calc(var(--u) * 1.4); grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: calc(var(--u) * 2); }
+  .ih-pools li:nth-child(3n + 1)::after, .ih-pools li:nth-child(3n)::after { content: ""; position: absolute; z-index: 2; top: calc(var(--u) * -.1); width: calc(var(--u) * .85); height: calc(var(--u) * .64); border-radius: calc(var(--u) * .16); background: linear-gradient(#a08d6e, #4e4737 45%, #6b5b43); }
+  .ih-pools li:nth-child(3n + 1)::after { left: calc(var(--gap) / -2 - var(--u) * .45); }
+  .ih-pools li:nth-child(3n)::after { right: calc(var(--gap) / -2 - var(--u) * .45); }
 }
-@media (prefers-reduced-motion: reduce) { .ih-pools li, .ih-tilt, .ih-card { transition: none; } .ih-tilt { transform: none; } }
+@media (prefers-reduced-motion: reduce) { .ih-hang, .ih-card { transition: none; } .ih-card, .ih-pools li:hover .ih-hang { transform: none; } }
 .ih { margin-block: 3.5rem 4.5rem; }

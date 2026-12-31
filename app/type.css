@@ -5,16 +5,16 @@
 .campus-main .campus-hero h1 { font: 600 calc(clamp(2.25rem, 4.6vw, 4rem) + .25rem)/1.08 var(--display); letter-spacing: -.025em; }
 
 /* Section headings, as "Overview" and "Councils" */
-.campus-main :is(.campus-section-title h2, .campus-feature-band h2, .tiles-head h2, .cth-pictures-head h2, .campus-feature-body h3, .cth-fest-copy h2, .ih-front b) { font: 600 clamp(2.4rem, 4.1vw, 3.25rem)/1.2 var(--display); text-transform: uppercase; }
+.campus-main :is(.campus-section-title h2, .campus-feature-band h2, .tiles-head h2, .cth-pictures-head h2, .campus-feature-body h3, .cth-fest-copy h2, .ih-card h3) { font: 600 clamp(2.4rem, 4.1vw, 3.25rem)/1.2 var(--display); text-transform: uppercase; }
 
 /* Headings inside a section, as the title of an open menu */
 .campus-main :is(.info-lead h2, .bodies-detail-copy h2, .rules-text h2, .campus-support h2, .bodies-group-head h2, .campus-lightbox-copy h2) { font: 600 clamp(1.8rem, 2.9vw, 2.25rem)/1.2 var(--display); text-transform: uppercase; }
 
 /* Small headings, as "Connect with us" */
-.campus-main :is(.position-title, .senator-group h3, .rules-text h3, .ih-back h3, .campus-empty h3) { font: 600 calc(1.25rem + 3px)/1.2 var(--display); text-transform: uppercase; }
+.campus-main :is(.position-title, .senator-group h3, .rules-text h3, .campus-empty h3) { font: 600 calc(1.25rem + 3px)/1.2 var(--display); text-transform: uppercase; }
 
 /* Names on picture cards, as the council cards */
-.campus-main :is(.cb-title, .card-name, .tile-name, .gslide-label b, .gslider-caption b, .cth-caption, .campus-photo-caption b, .ih-pools b) { font: 600 clamp(1.45rem, 2vw, 1.8rem)/1.05 var(--display); text-transform: uppercase; }
+.campus-main :is(.cb-title, .card-name, .tile-name, .gslide-label b, .gslider-caption b, .cth-caption, .campus-photo-caption b) { font: 600 clamp(1.45rem, 2vw, 1.8rem)/1.05 var(--display); text-transform: uppercase; }
 .campus-main :is(.card-name, .tile-name)[data-long], .campus-main .card-title .card-name { font-size: 1.3rem; }
 
 /* Card and list titles, and people's names, as the initiative cards */
@@ -43,7 +43,7 @@
 .campus-main :is(.senator-group h3 small, .rules-text h2 small) { font-weight: 400; line-height: 1.5; }
 
 /* Links that lead on, tabs and filters, as the menu bar */
-.campus-main :is(.campus-tabs a, .campus-filters button, .campus-action, .campus-step-body a, .campus-result-count button, .bodies-cells em, .svc-rows em, .svc-contents a, .cb-item em, .cth-pictures-head a, .tile-go, .card-links a, .ih-face em, .ih-back a, .ih-back button, .campus-empty button, .campus-lightbox button, .campus-lightbox-controls a) { font-family: var(--sans); font-size: 1rem; font-weight: 600; font-style: normal; }
+.campus-main :is(.campus-tabs a, .campus-filters button, .campus-action, .campus-step-body a, .campus-result-count button, .bodies-cells em, .svc-rows em, .svc-contents a, .cb-item em, .cth-pictures-head a, .tile-go, .card-links a, .campus-empty button, .campus-lightbox button, .campus-lightbox-controls a) { font-family: var(--sans); font-size: 1rem; font-weight: 600; font-style: normal; }
 .campus-main .campus-result-count button { font-size: inherit; }
 
 /* Buttons, as "Watch More Videos" */

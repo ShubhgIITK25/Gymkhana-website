@@ -1,141 +1,121 @@
-/* The Fests & Flagships page (components/fests-page.tsx): festival passes on a string of lights, then each festival on its own
-   ground. The bar of links and the bands come from the Senate page (senate.css); the fonts and colours from the home page. */
+/* The Fests & Flagships page (components/fests-page.tsx): festival passes on fabric straps, then a card for each
+   festival. The bands come from the Senate page (senate.css); the fonts and colours from the home page. */
 .fests {
+  --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 .6 0 0 0 0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E");
   --forest: var(--evergreen);
   --ink: var(--softblack);
   --muted: var(--slate);
   --line: #dcd8c4;
-  --settle: cubic-bezier(.16, 1, .3, 1);
   font: 400 1rem/1.65 var(--sans);
 }
 .fests h2 { margin-bottom: .5rem; color: var(--evergreen); font: 600 clamp(2.4rem, 4.1vw, 3.25rem)/1.2 var(--display); letter-spacing: normal; text-wrap: balance; }
-.fests :is(.fest-heads, .fest-photo-note, .fest-actions) a:not(.campus-button) { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; }
-.fests :is(.fest-heads, .fest-photo-note, .fest-actions) a:not(.campus-button):hover { text-decoration-thickness: 2px; }
-.fests > section[id] { scroll-margin-top: 3rem; }
+.fests #interhall { padding-top: 2.25rem; }
+.fests section[id] { scroll-margin-top: 0; }
 .fests .campus-button { margin-top: 0; }
 
-/* The way in: an evening, a string of lights, three passes */
-.fest-hero { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); padding: 0 var(--inset) 3.5rem; background: radial-gradient(120% 90% at 72% 0, #04724e, var(--evergreen) 45%, var(--green-950)); color: #fff; overflow: hidden; }
-.fest-hero-copy { position: relative; z-index: 1; order: 1; padding-top: 1.5rem; }
-.fests .fest-hero h1 { margin-bottom: .75rem; color: #fff; font-size: clamp(3.25rem, 7vw, 5.5rem); line-height: .95; text-wrap: balance; }
-.fest-hero p { max-width: 30rem; font-size: 1.125rem; }
-.fests :is(.fest-hero, #antaragni, #udghosh) .campus-button { background: var(--gold); color: var(--green-950); }
-.fests :is(.fest-hero, #antaragni, #udghosh) .campus-button:hover { background: #fff; }
-.fests :is(.fest-hero, #antaragni, #udghosh) :focus-visible { outline-color: var(--gold); }
-.fest-rail { --pass: min(26.5vw, 9rem); position: relative; width: calc(var(--pass) * 3.3); margin-inline: auto; }
-.fest-lights > span { position: absolute; top: .75rem; left: calc((var(--swag) + .5) * 100% / 3); width: calc(100% / 3); height: 2.75rem; }
-.fest-lights svg { display: block; width: 100%; height: 100%; overflow: visible; fill: none; stroke: var(--green-950); stroke-width: 2; }
-.fest-lights path { vector-effect: non-scaling-stroke; }
-.fest-lights i { position: absolute; width: .625rem; height: .8rem; margin: .1rem 0 0 -.3125rem; border-radius: 45% 45% 50% 50%; background: #ffeeb0; box-shadow: 0 .1rem .9rem .15rem rgb(255 214 110 / 75%); }
-.fests .fest-passes { position: relative; display: grid; grid-template-columns: repeat(3, 1fr); justify-items: center; padding-top: .75rem; }
-.fest-pass { position: relative; display: block; width: var(--pass); font-size: calc(var(--pass) / 15); transform-origin: 50% 0; touch-action: pan-y; user-select: none; }
+/* The way in: three passes on fabric straps.
+   Everything is measured in --u, so the passes keep their proportions at every width. */
+/* It sits above the next section, so its shadow falls on it. */
+.fests .fest-hero { container-type: inline-size; position: relative; z-index: 1; box-shadow: 0 .5rem 1.75rem rgb(0 36 26 / 32%), 0 2px 6px rgb(0 36 26 / 20%); background: linear-gradient(125deg, #087056, #032d25 73%); color: #faf7ed; overflow: hidden; }
+/* A fine weave over the green */
+.fest-hero::before { content: ""; position: absolute; inset: 0; z-index: -1; background: repeating-radial-gradient(ellipse at 7% 13%, rgb(255 255 255 / 13%) 0, transparent .65px 2.7px) 0 0 / 4px 5px; mix-blend-mode: soft-light; opacity: .15; pointer-events: none; }
+.fest-lights { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.fest-stage { --u: min(2cqw, .95rem); position: relative; display: grid; justify-items: center; padding: 2.25rem var(--inset) 2.5rem; }
+.fest-hero-copy { z-index: 1; width: 100%; }
+.fests .fest-hero h1 { margin-bottom: .75rem; color: inherit; font-size: clamp(2.5rem, 10cqw, 5.25rem); line-height: .95; text-wrap: balance; }
+.fest-hero p { max-width: 31rem; color: #e0eadf; font-size: 1.125rem; text-wrap: balance; }
+
+/* On phones the straps hang from a rail under the words. */
+.fests .fest-passes { position: relative; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: start; gap: calc(var(--u) * 1.45); width: calc(var(--u) * 44); margin-top: 1.75rem; }
+.fest-passes::before { content: ""; position: absolute; top: 0; left: -50cqw; right: -50cqw; height: 1px; background: rgb(255 255 255 / 25%); }
+.fest-passes > li { --rise: 3.5; --lean: -3deg; --strap: #348b82; min-width: 0; }
+.fest-passes > li:nth-child(2) { --rise: 5; --lean: 2deg; --strap: #d5ae64; }
+.fest-passes > li:nth-child(3) { --rise: 3; --lean: 3.5deg; --strap: #c96542; }
+.fest-pass { position: relative; display: block; padding-top: calc(var(--u) * var(--rise)); transform-origin: 50% 0; touch-action: pan-y; user-select: none; }
 .fests .fest-pass:hover { text-decoration: none; }
 .fests .fest-pass:focus-visible { outline: none; }
-.fest-pass:focus-visible .fest-badge { outline: 3px solid var(--gold); outline-offset: 3px; }
-.fest-strap { display: block; width: 1.3em; height: var(--drop, 5.5rem); margin-inline: auto; background: linear-gradient(90deg, rgb(0 0 0 / 22%), transparent 40% 60%, rgb(0 0 0 / 22%)), var(--strap); }
-.fest-pass[data-fest="techkriti"] { --strap: var(--teal); }
-.fest-pass[data-fest="udghosh"] { --strap: var(--gold-400); --drop: 7.5rem; }
-.fest-pass[data-fest="antaragni"] { --strap: #fc5412; --drop: 4.75rem; }
-.fest-badge { position: relative; display: grid; justify-items: center; padding: 2em .8em 1.1em; border-radius: .9em; background: #fff; box-shadow: 0 1.2em 2.4em -.6em rgb(0 0 0 / 55%); color: var(--slate); line-height: 1.3; text-align: center; }
-/* The slot the strap goes through */
-.fest-badge::before { content: ""; position: absolute; top: .65em; left: 50%; width: 3em; height: .65em; margin-left: -1.5em; border-radius: 1em; background: var(--green-950); box-shadow: inset 0 .15em .2em rgb(0 0 0 / 50%); }
-.fest-badge-photo { position: relative; width: 100%; aspect-ratio: 1; border-radius: .5em; background: var(--sand); overflow: hidden; }
-.fest-badge-photo img { object-fit: cover; }
-.fest-badge-logo { position: relative; display: grid; place-items: center; width: 4.2em; height: 4.2em; margin-top: -2.1em; border: .25em solid #fff; border-radius: 50%; overflow: hidden; }
-.fest-badge-logo img { width: 2.7em; height: 2.7em; object-fit: contain; }
-.fest-badge > b { margin-top: .1em; color: var(--evergreen); font: 600 2.75em/1 var(--display); text-transform: uppercase; }
-.fest-badge > span { font-size: max(1em, .75rem); }
-.fest-badge > .fest-badge-date { color: var(--evergreen); font-weight: 600; }
-.fest-sticker { position: absolute; right: -.7em; bottom: 9.8em; padding: .55em .85em; border-radius: .4em; background: #ffd23f; box-shadow: 0 .3em .7em rgb(0 0 0 / 30%); color: var(--green-950); font-size: max(1em, .75rem); font-weight: 600; line-height: 1; rotate: 7deg; }
-.fest-sticker b { font: 600 2em/.7 var(--display); }
+.fest-pass:focus-visible .fest-badge { outline: 3px solid #fff; outline-offset: 3px; }
 
-/* Each festival on its own ground */
-.fests .fest { position: relative; isolation: isolate; display: grid; gap: 2.5rem clamp(2.5rem, 6vw, 5rem); padding-block: 4.5rem; border: 0; overflow: hidden; }
-/* Techkriti: a drawing board */
-.fests #techkriti { background-color: #fff; background-image: linear-gradient(rgb(0 147 116 / 20%) 1px, transparent 1px), linear-gradient(90deg, rgb(0 147 116 / 20%) 1px, transparent 1px), linear-gradient(rgb(0 147 116 / 9%) 1px, transparent 1px), linear-gradient(90deg, rgb(0 147 116 / 9%) 1px, transparent 1px); background-size: 7.5rem 7.5rem, 7.5rem 7.5rem, 1.5rem 1.5rem, 1.5rem 1.5rem; }
-/* Udghosh: a mown pitch */
-.fests #udghosh { background: var(--green) repeating-linear-gradient(90deg, transparent 0 6.25rem, rgb(0 47 34 / 22%) 6.25rem 12.5rem); }
-.fest-pitch { position: absolute; inset: 0; z-index: -1; width: 100%; height: 100%; fill: none; stroke: rgb(255 255 255 / 20%); stroke-width: 4; }
-/* Antaragni: a dark stage and two spotlights */
-.fests #antaragni { background: radial-gradient(60% 45% at 50% 108%, rgb(252 172 18 / 26%), transparent), conic-gradient(from 148deg at 12% -12%, transparent 0 3deg, rgb(252 233 147 / 20%) 9deg 15deg, transparent 24deg), conic-gradient(from 186deg at 88% -12%, transparent 0 3deg, rgb(252 84 18 / 22%) 10deg 17deg, transparent 26deg), #00241a; }
-.fests :is(#udghosh, #antaragni) { color: #fff; }
-.fests :is(#udghosh, #antaragni) h2 { color: #fff; }
+/* The strap: woven cloth with two rows of stitching, and the metal clip that holds the pass */
+.fest-strap { position: absolute; top: 0; left: 50%; z-index: 2; width: calc(var(--u) * 1.55); height: calc(var(--u) * (var(--rise) + .95)); margin-left: calc(var(--u) * -.775); }
+.fest-strap i { position: absolute; }
+.fest-strap i:first-child { inset: 0 0 calc(var(--u) * 1.05); background: repeating-linear-gradient(0deg, transparent 0 calc(var(--u) * .14), rgb(255 255 255 / 8%) calc(var(--u) * .15), rgb(19 46 36 / 10%) calc(var(--u) * .2)), linear-gradient(90deg, rgb(0 0 0 / 16%), transparent 22% 78%, rgb(0 0 0 / 20%)), var(--strap); box-shadow: calc(var(--u) * .15) calc(var(--u) * .07) calc(var(--u) * .3) rgb(0 0 0 / 20%); }
+.fest-strap i:first-child::before { content: ""; position: absolute; inset: 0 11%; border: dashed rgb(255 255 255 / 34%); border-width: 0 1px; }
+.fest-strap i:last-child { bottom: calc(var(--u) * .1); left: 50%; width: calc(var(--u) * .83); height: calc(var(--u) * 1.04); margin-left: calc(var(--u) * -.415); border: calc(var(--u) * .13) solid #c9c9ae; border-radius: calc(var(--u) * .16) calc(var(--u) * .16) calc(var(--u) * .38) calc(var(--u) * .38); background: rgb(70 86 75 / 40%); box-shadow: 0 1px 1px rgb(0 0 0 / 40%); }
+.fest-strap i:last-child::after { content: ""; position: absolute; top: 12%; right: -14%; width: 40%; height: 70%; border-radius: calc(var(--u) * .12); background: #dedbca; rotate: 18deg; }
 
-.fests .fest h2 { display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem; font-size: clamp(3.25rem, 6.5vw, 5rem); line-height: 1; text-transform: uppercase; }
+.fest-badge { position: relative; display: grid; justify-items: center; padding: calc(var(--u) * .7) calc(var(--u) * .7) calc(var(--u) * 1.3); border-radius: calc(var(--u) * .52); background: #f8f4ea; box-shadow: calc(var(--u) * .35) calc(var(--u) * .7) calc(var(--u) * 1.6) rgb(0 10 7 / 44%), 0 calc(var(--u) * .14) calc(var(--u) * .28) rgb(0 10 7 / 44%); text-align: center; transform: rotate(var(--lean)); transform-origin: 50% 0; }
+.fest-badge > .fest-slot { width: calc(var(--u) * 2.65); height: calc(var(--u) * .47); margin-bottom: calc(var(--u) * .74); border-radius: 2rem; background: #143f32; box-shadow: inset 0 1px 3px #07251b; }
+.fest-badge-photo { position: relative; width: 100%; aspect-ratio: 8 / 7; border-radius: calc(var(--u) * .24); background: #273c33; overflow: hidden; }
+.fest-badge-photo img { object-fit: cover; filter: saturate(.88) contrast(1.07) brightness(.96); }
+.fest-badge-logo { position: relative; display: grid; place-items: center; width: calc(var(--u) * 4.2); height: calc(var(--u) * 4.2); margin: calc(var(--u) * -1.72) 0 calc(var(--u) * .5); border: calc(var(--u) * .17) solid #f8f4ea; border-radius: 50%; box-shadow: 0 2px 6px rgb(18 56 45 / 13%); overflow: hidden; }
+.fest-badge-logo img { width: 100%; height: 100%; object-fit: cover; }
+/* The T sits low in its picture: this moves it to the middle of the circle. */
+.fest-pass[data-fest="techkriti"] .fest-badge-logo { background: #060814; }
+.fest-pass[data-fest="techkriti"] .fest-badge-logo img { translate: -1% -7%; }
+/* The Udghosh logo fills its picture, so it is drawn a little smaller to stay inside the circle. */
+.fest-pass[data-fest="udghosh"] .fest-badge-logo { background: #000; }
+.fest-pass[data-fest="udghosh"] .fest-badge-logo img { width: 86%; height: 86%; }
+.fest-badge > b { color: var(--evergreen); font: 600 calc(var(--u) * 2.1)/1 var(--display); text-transform: uppercase; }
+
+/* The festivals */
+/* The buttons: an outline in the festival's accent that fills in */
+.fests .fest .fest-links a { border: 1px solid var(--accent); border-radius: 0; background: transparent; color: var(--accent); transition: background-color .2s ease, color .2s ease; }
+.fests .fest .fest-links a:is(:hover, :focus-visible) { background: var(--accent); color: #000; }
+.fests .fest .campus-button { padding: .65rem 1.75rem; font-size: 1rem; font-weight: 700; letter-spacing: 0; }
+.fests .fest :focus-visible { outline-color: var(--gold); }
+.fests .fest { padding-block: 1.25rem; border: 0; color: #fff; }
+/* Squared paper under all three, in one piece so its lines meet */
+.fest-board { padding-block: 1.5rem; border-bottom: 1px solid var(--line); background-color: #fff; background-image: linear-gradient(rgb(0 147 116 / 20%) 1px, transparent 1px), linear-gradient(90deg, rgb(0 147 116 / 20%) 1px, transparent 1px), linear-gradient(rgb(0 147 116 / 9%) 1px, transparent 1px), linear-gradient(90deg, rgb(0 147 116 / 9%) 1px, transparent 1px); background-size: 7.5rem 7.5rem, 7.5rem 7.5rem, 1.5rem 1.5rem, 1.5rem 1.5rem; }
+
+/* The card: the photo on one side, and frosted black glass on the other */
+.fest-card { display: grid; border: 1px solid rgb(0 0 0 / 80%); box-shadow: 0 1.25rem 2.75rem -.75rem rgb(0 0 0 / 50%); overflow: hidden; }
+.fests .fest-photo { position: relative; aspect-ratio: 16 / 10; margin: 0; background: #101614; overflow: hidden; }
+.fest-photo img { object-fit: cover; }
+.fest-copy { position: relative; isolation: isolate; display: grid; align-content: center; justify-items: start; min-width: 0; padding: 1.75rem 1.25rem 2rem; }
+/* The frosted glass: soft glows in the festival's colours under a black tint. --tint sets how dark it is. */
+.fest-copy::before { content: ""; position: absolute; inset: 0; z-index: -2; --tint: rgb(0 0 0 / 70%); background: linear-gradient(var(--tint) 0 0), radial-gradient(48% 60% at 30% 18%, var(--glow-1), transparent), radial-gradient(42% 65% at 98% 38%, var(--glow-2), transparent), radial-gradient(60% 48% at 62% 92%, var(--glow-3), transparent), radial-gradient(38% 50% at 0 88%, var(--glow-4), transparent), var(--glass); box-shadow: inset 0 0 0 1px rgb(255 255 255 / 10%); }
+/* The grain of the frosting, which also keeps the glows from showing bands */
+.fest-copy::after { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--grain); opacity: .09; pointer-events: none; }
+#techkriti { --accent: #7cd3f2; --glass: #10142c; --glow-1: #3f46c8; --glow-2: #1fa3c4; --glow-3: #8a35c9; --glow-4: #1c4f9c; }
+#udghosh { --accent: #7fdcb8; --glass: #14281f; --glow-1: #1f5fc4; --glow-2: #2a93ad; --glow-3: #5d8a2c; --glow-4: #14766a; }
+#antaragni { --accent: #ffb454; --glass: #1f0f0c; --glow-1: #b8321f; --glow-2: #e0891c; --glow-3: #8f1f45; --glow-4: #c25a14; }
+
+.fests .fest h2 { display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem; color: #fff; font-size: clamp(2.75rem, 5.2vw, 4rem); line-height: 1; text-transform: uppercase; }
 .fest-logo { display: grid; flex: none; place-items: center; width: 1em; height: 1em; border-radius: .16em; box-shadow: 0 4px 12px -3px rgb(0 0 0 / 35%); overflow: hidden; }
-.fest-logo img { width: .72em; height: .72em; object-fit: contain; }
-.fest-about { max-width: 56ch; font-size: 1.0625rem; text-wrap: pretty; }
+.fest-logo img { width: 100%; height: 100%; object-fit: cover; }
+.fest-label { margin-bottom: .75rem; color: var(--gold); font: 600 1.25rem/1.2 var(--display); letter-spacing: .04em; text-transform: uppercase; }
+.fest-about { max-width: 56ch; font-size: clamp(1.0625rem, 1.4vw, 1.1875rem); line-height: 1.7; text-wrap: pretty; }
+.fest-links { display: flex; flex-wrap: wrap; align-items: stretch; gap: .75rem; margin-top: 1.75rem; }
+.fests .fest-instagram { display: grid; place-items: center; width: 2.75rem; padding: 0; }
+.fests .fest .fest-instagram svg { width: 2rem; height: 2rem; margin: 0; }
 
-/* A ticket, torn along the dots */
-.fest-ticket {
-  --notch: .7rem; --stub: 8.75rem;
-  display: grid; grid-template-columns: minmax(0, 1fr) var(--stub); max-width: 32rem; margin-top: 1.75rem; color: var(--green-950); filter: drop-shadow(0 6px 10px rgb(0 47 34 / 26%));
-}
-.fest-ticket > p { display: grid; align-content: center; min-height: 6.75rem; padding: 1rem 1.25rem; background: var(--gold); line-height: 1.35; }
-.fest-when { -webkit-mask: radial-gradient(circle var(--notch) at 100% 0, transparent 98%, #000) top / 100% 51% no-repeat, radial-gradient(circle var(--notch) at 100% 100%, transparent 98%, #000) bottom / 100% 51% no-repeat; mask: radial-gradient(circle var(--notch) at 100% 0, transparent 98%, #000) top / 100% 51% no-repeat, radial-gradient(circle var(--notch) at 100% 100%, transparent 98%, #000) bottom / 100% 51% no-repeat; border-radius: 6px 0 0 6px; }
-.fest-when b { font: 600 clamp(1.6rem, 2.4vw, 2rem)/1.1 var(--display); text-wrap: balance; }
-.fest-stub { -webkit-mask: radial-gradient(circle var(--notch) at 0 0, transparent 98%, #000) top / 100% 51% no-repeat, radial-gradient(circle var(--notch) at 0 100%, transparent 98%, #000) bottom / 100% 51% no-repeat; mask: radial-gradient(circle var(--notch) at 0 0, transparent 98%, #000) top / 100% 51% no-repeat, radial-gradient(circle var(--notch) at 0 100%, transparent 98%, #000) bottom / 100% 51% no-repeat; border-radius: 0 6px 6px 0; border-left: 2px dashed rgb(0 47 34 / 45%); text-align: center; }
-.fest-stub b { font: 600 3.25rem/.95 var(--display); }
-
-/* The line-up, set like a festival poster */
-.fest-lineup { display: grid; gap: .5rem; max-width: 38rem; margin-top: 2rem; font-family: var(--display); font-weight: 600; text-transform: uppercase; }
-/* The triangles sit before each name, so the one that starts a row is cut off by the edge. */
-.fests .fest-lineup ul { display: flex; flex-wrap: wrap; gap: 0 .85em; line-height: 1.12; overflow: hidden; }
-.fest-lineup [data-size="0"] { color: var(--evergreen); font-size: clamp(2.25rem, 4.4vw, 3.25rem); }
-.fest-lineup [data-size="1"] { color: var(--green); font-size: clamp(1.5rem, 2.6vw, 1.9rem); }
-.fest-lineup [data-size="2"] { font-size: 1.25rem; line-height: 1.35; }
-.fest-lineup li { position: relative; }
-/* A small triangle between names, cut from the same paper as the animals */
-.fest-lineup li::before { content: ""; position: absolute; top: calc(.56em - .11em); left: -.53em; width: .22em; height: .22em; background: #fc5412; clip-path: polygon(0 0, 100% 50%, 0 100%); }
-:is(#udghosh, #antaragni) .fest-lineup [data-size="0"] { color: #fff; }
-:is(#udghosh, #antaragni) .fest-lineup [data-size="1"] { color: var(--gold); }
-:is(#udghosh, #antaragni) .fest-lineup [data-size="2"] { color: #d4e8de; }
-:is(#udghosh, #antaragni) .fest-lineup li::before { background: #ffd23f; }
-.fest-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.5rem; margin-top: 2rem; }
-.fest-actions a:not(.campus-button) { padding-block: .35rem; font-weight: 600; }
-.fest-heads { margin-top: 1.25rem; color: var(--muted); font-size: .9375rem; }
-:is(#udghosh, #antaragni) :is(.fest-heads, .fest-photo-note) { color: #d4e8de; }
-
-/* The pile of prints */
-.fest-photos { align-self: center; min-width: 0; }
-.fest-pile { position: relative; display: block; width: min(100% - 2.5rem, 33rem); margin: 1rem auto 0; aspect-ratio: 1 / .86; cursor: pointer; }
-.fests .fest-pile:focus-visible { outline: 3px solid var(--teal); outline-offset: 1.25rem; border-radius: 4px; }
-.fests :is(#udghosh, #antaragni) .fest-pile:focus-visible { outline-color: var(--gold); }
-.fest-print { position: absolute; inset: 0; display: flex; flex-direction: column; padding: .75rem .75rem 0; background: #faf4e8; box-shadow: 0 1px 2px rgb(43 35 21 / 25%), 3px 10px 22px -6px rgb(0 0 0 / 38%); rotate: var(--tilt); translate: calc(var(--depth) * .3rem) calc(var(--depth) * .25rem); }
-.fest-print-photo { position: relative; flex: 1; background: var(--sand); overflow: hidden; }
-.fest-print-photo img { object-fit: cover; }
-.fest-print-caption { padding: .7rem 0 .8rem; color: #4a4438; font: 400 1.5rem/1.2 var(--display); text-align: center; }
-.fest-photo-note { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .15rem 1.5rem; width: min(100% - 2.5rem, 33rem); margin: 2.5rem auto 0; color: var(--muted); font-size: .875rem; }
-
-.fest-intro { font-size: 1.125rem; }
 
 /* Interhall */
 .fests .ih { margin-block: 2rem 0; }
 /* The bands clear the space round lists; the cards and banners keep theirs. */
 .fests .ih-events { margin-bottom: 3.5rem; }
-.fests .ih-pools { margin-bottom: 0; padding-top: .55rem; }
+.fests .ih-flags { margin-bottom: 0; }
 
-@media (max-width: 480px) {
-  .fest-ticket { --stub: 6.75rem; }
-  .fest-ticket > p { padding-inline: 1rem; }
-}
 @media (min-width: 900px) {
-  .fest-hero { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(1.5rem, 4vw, 4rem); padding-bottom: 4rem; }
-  .fest-hero-copy { order: 0; align-self: center; padding-top: 5rem; }
-  .fest-rail { --pass: min(17vw, 13.25rem); justify-self: end; margin-inline: 0; }
-  .fests .fest { grid-template-columns: repeat(2, minmax(0, 1fr)); padding-block: 5.5rem; }
-  .fests #udghosh .fest-photos { order: 1; }
-}
-@media (prefers-reduced-motion: no-preference) {
-  .fest-lights i { animation: fest-light .5s calc(var(--order) * 26ms) both steps(3, jump-none); }
-  @keyframes fest-light { from { background: #3c5a45; box-shadow: none; } }
-  .fest-print { transition: rotate .5s var(--settle), translate .5s var(--settle); }
-  .fest-pile:hover [data-top] { rotate: calc(var(--tilt) * .4); }
-  /* The top print is pulled out and slipped under the pile. */
-  .fest-print[data-tossed] { animation: fest-toss .62s cubic-bezier(.4, 0, .2, 1); }
-  @keyframes fest-toss {
-    from { z-index: 20; translate: 0; rotate: var(--tilt); }
-    48% { z-index: 20; translate: 62% -5%; rotate: 13deg; }
-    49% { z-index: 0; }
-  }
+  /* --out: where the window has room, the words and the passes reach equally far past the edges of the text below. */
+  .fest-stage { --u: min(1cqw, .95rem); --out: clamp(0rem, (100cqw - 75rem) / 5.7, 3.5rem); grid-template-columns: minmax(0, 1fr) auto; column-gap: calc(var(--u) * 3); min-height: calc(var(--u) * 30.5); padding-block: 0; }
+  .fest-hero-copy { align-self: center; justify-self: start; translate: 0 -37px; padding-top: calc(var(--u) * 3); margin-left: calc(-1 * var(--out)); }
+  .fests .fest-hero h1 { margin-bottom: calc(var(--u) * 1.2); font-size: calc(var(--u) * 5.55); white-space: nowrap; }
+  /* As wide as the heading above it */
+  .fest-hero p { width: calc(var(--u) * 38.5); max-width: none; text-wrap: pretty; font-size: max(1rem, var(--u) * 1.3); }
+  .fests .fest-passes { margin: 0 calc(-1 * var(--out)) 0 0; }
+  .fest-passes::before { content: none; }
+  /* The straps come down from the top of the page, behind the header, and swing from there. */
+  .fest-pass { --above: 6rem; transform-origin: 50% calc(var(--above) * -1); }
+  .fest-strap { top: calc(var(--above, 0rem) * -1); height: calc(var(--u) * (var(--rise) + .95) + var(--above, 0rem)); }
+  .fest-passes > li { --rise: 4.86; }
+  .fest-passes > li:nth-child(2) { --rise: 7.16; }
+  .fest-passes > li:nth-child(3) { --rise: 4.16; }
+  .fest-board { padding-block: 2.5rem; }
+  .fests .fest { padding-block: 2rem; }
+  .fest-card { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .fests .fest-photo { aspect-ratio: auto; min-height: 28rem; }
+  .fest-copy { padding: clamp(2rem, 3.5vw, 3.25rem); }
+  .fests #udghosh .fest-photo { order: 1; }
 }
