@@ -1,0 +1,59 @@
+/* Key Works & Initiatives: the home page's "Recent Initiatives" cards (styles in original.css) in white on the cream of the Senate page's committees section, with dots, in one grid. */
+/* With no photo banner, the cream section runs from the header down to the footer. */
+.campus-main .campus-body:has(> .in-band) { padding-block: 0; }
+.campus-main .in-band { margin: 0 calc(-1 * var(--edge)); }
+.in-band .section { padding-inline: var(--edge); background: var(--in-cream) radial-gradient(rgb(110 104 84 / 26%) 1px, transparent 1px) 0 0 / 20px 20px; } /* the same dots as the chart on the About page */
+.campus-main .in-band :is(h1, h2) { margin: 0; color: var(--in-navy); }
+.campus-main .in-band .section__heading { padding-top: 0; }
+.campus-main .in-band .section__heading::before { content: none; }
+/* Full width and three across. */
+.in-grid { display: grid; gap: 2rem; margin: 0; padding: 0; list-style: none; }
+@media (min-width: 560px) { .in-grid { gap: clamp(1.5rem, 2.7vw, 2.5rem); grid-template-columns: repeat(2, minmax(0, 1fr)); } .in-band { --in-spread: min(.75rem, var(--edge) - .75rem); } }
+@media (min-width: 768px) { .in-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } .in-band { --in-spread: min(2.25rem, var(--edge) - .75rem); } }
+/* The wider gaps reach into the page's side margins, so the cards do not get narrower. */
+.in-band .initiatives__inner { width: auto; margin-inline: calc(-1 * var(--in-spread, 0rem)); padding-top: clamp(2rem, calc(2.5vw + .5rem), 2.5rem); }
+.in-band .initiatives__header { margin-bottom: 2.125rem; }
+/* The same visible gap above and below the title; the two fonts sit differently in their lines, hence the extra pixel. */
+.in-band .initiatives__content { gap: .1875rem; padding-top: .875rem; }
+.in-band .initiatives__content .initiatives__owner { margin-bottom: 1px; font-size: 1.0625rem; line-height: 1.5rem; }
+/* A touch heavier than regular. The site loads Open Sans only in 400, 600 and 700. */
+.in-band .initiatives__content .initiatives__summary { -webkit-text-stroke: .25px currentColor; }
+
+/* The popup: a list of points, links, then further pictures shown whole. The President's Office page has it too, in the home page's green. */
+.original .initiatives__description ul { display: grid; gap: .4rem; margin: 0; padding-left: 1.2rem; list-style: disc; }
+.original .initiatives__description :is(p, ul) { margin-block: 0; }
+.in-links { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; }
+.in-links a { display: inline-flex; align-items: center; gap: .4rem; color: var(--in-navy, #fff); font-weight: 600; text-decoration: underline 2px var(--in-accent, #c6ea2d); text-underline-offset: .3em; }
+.in-links svg { inline-size: 1em; block-size: 1em; }
+.in-more { display: grid; gap: 1.25rem; margin-top: .5rem; }
+.in-more figure { margin: 0; }
+.original .initiatives__dialog .in-more img { width: 100%; height: auto; aspect-ratio: auto; border-radius: .35rem; }
+
+/* next/image sets a height, which would override the shape set in the styles. */
+.in-band .initiatives__photo { height: auto; aspect-ratio: 3 / 2; }
+/* Very slightly rounded corners; the card clips its picture to them. */
+.in-band .initiatives__card { border-radius: 4px; }
+.original .initiatives__dialog img { height: auto; }
+/* A wider popup than the home page's. Its photo is kept lower, to leave room for the text, and small posters are not stretched. */
+:is(.in-band, #office-initiatives) .initiatives__dialog { width: min(50rem, calc(100% - 2rem)); }
+:is(.in-band, #office-initiatives) .initiatives__dialog-content > img { max-height: 46dvh; }
+:is(.in-band, #office-initiatives) .in-more figure { width: 100%; max-width: 36rem; margin-inline: auto; }
+
+/* White cards and popup with navy text and the green of the home page's links on white. */
+.in-band { --in-cream: #faf8f2; --in-navy: #14233f; --in-accent: #006747; --in-text: #43506a; }
+.in-band .initiatives__card { border-color: #dce3dc; background: #fff; box-shadow: 0 2px 8px rgb(20 35 63 / 9%); }
+.in-band .initiatives__image { background: #d3dbe8; }
+.in-band .initiatives__card .initiatives__owner, .in-band .initiatives__details .initiatives__owner { color: var(--in-accent); }
+.in-band .initiatives__content .initiatives__summary, .in-band .initiatives__description { color: var(--in-text); }
+.in-band .initiatives__dialog { border-color: #d3dbe8; background: #fff; color: var(--in-navy); }
+.in-band .initiatives__progress { background: rgb(20 35 63 / 12%); }
+.in-band .initiatives__progress span { background: var(--in-accent); }
+.in-band .initiatives__fade { background: linear-gradient(to top, rgb(255 255 255 / 85%), rgb(255 255 255 / 35%), transparent); }
+.campus-page .in-band :is(button, a, .initiatives__scroll):focus-visible { outline-color: var(--in-navy); }
+@media (hover: hover) {
+  .in-band .initiatives__card:hover { border-color: var(--in-navy); background: #fff; box-shadow: 0 18px 32px -16px rgb(20 35 63 / 35%); }
+  .in-band .initiatives__card:hover .initiatives__title { color: var(--in-navy); }
+}
+
+/* The popup's list has a small heading. */
+.original .initiatives__description h3 { margin: .25rem 0 -.25rem; color: var(--in-navy, #fff); font: 600 1rem/1.4 var(--sans); }

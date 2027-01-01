@@ -7,11 +7,11 @@ public/content/
   home/          the president's message (content.json)
   councils/      the four councils shown on cards
   bodies/        councils (full), cells, and every club, society, hobby group, team and wing
-  governance/    DoSA and DOAA officials, constitution links (office holders are in the data/ folder, see data/README.md)
+  governance/    DoSA and DOAA officials (office holders are in the data/ folder, see data/README.md)
   support/       emergency and support phone numbers and emails
   hall-of-fame/  awards, Inter-IIT results and the General Championship
   events/ fests/ initiatives/ guide/ gallery/   Campus Life pages
-  services/      one file for each Campus services page, plus index.json for the list
+  halls/         wardens and hall offices (wardens.json) and Hall Executive Committees (hec.json), for the CoSHA page
   images/
     people/      photos of people (see below)
     gallery/     festival and campus photographs
@@ -20,14 +20,14 @@ public/content/
     brand/       the IIT Kanpur seal used in the navbar
 ```
 
-The full text of the constitution, statutes, ordinances and Senate Manual is in `governance/documents/`, converted from the PDFs in `public/documents/`. Replacing a PDF does not update its page text; the matching JSON has to be converted again.
+The constitution and its manuals are linked from the Senate page: `documents` in `governance/senate.json`.
 
 ## Change a name, number or email
 Open the JSON file, find the entry, edit the text, save. Examples:
 - The home page: its four figures are counted from the other files, its events come from `events/content.json` and its initiatives from `initiatives/content.json` (the first four of each). Its other words and pictures are in `components/original-home.tsx`, which is an exact copy of the design file. While `presidentNote` in `home/content.json` has text, the president's message is marked as sample text; empty it when the real message goes in.
 - The events calendar on `/events`: `events/calendar.json`. Copy an entry, give it a new `id`, and set `title`, `group`, `start` and `end` (as 2027-01-09). `_help` at the top explains the optional fields (`time`, `when`, `note`, `type`, `club`). The page’s title and introduction are in `events/content.json`. The layout follows usf.edu/calendar: month, week, day and card views, with a page for each event at `/events#<id>`. Events of more than two weeks are listed once under the calendar instead of running through every day. A wrong date, group or repeated `id` stops the build and says which entry it is in. Leave out personal entries, classes and internal meetings.
 - The interhall events (shown on `/fests`): `events/interhall.json`. Anveshan and Riwayat have no picture until their `image` is filled in.
-- The Hall of Fame (`/hall-of-fame`): `hall-of-fame/content.json`. An empty field shows as “To be added”; fill it in and the page updates. `_help` at the top says what each part is. The Tech Meet places, Takneek standings and club achievements come from `councils/snt.json`.
+- The Hall of Fame (`/hall-of-fame`): `hall-of-fame/content.json`. An empty field is left out of the page; fill it in and it appears. `_help` at the top says what each part is. Each meet’s `session` (academic year, such as 2025–26) decides the year it is listed under, and its `photo` goes in `images/hall-of-fame/`. The Tech Meet places, Takneek standings and club achievements come from `councils/snt.json`.
 - A council's colour: `tone` in `bodies/content.json` and `councils/content.json`. It is a thin accent on dark green, so keep it light.
 - **A new President, General Secretary, convener, cell head, coordinator or nominee:** the `data/2026-27/` folder at the top of the project. `data/README.md` says which file holds whom. Change `name` and the other fields, and keep each `id`. Past years are in `data/archive.json`.
 - A senator: `data/2026-27/senate.json` → `senators`. Each has a `batch` that matches a batch `id` in `batches`; the Senate page groups and filters by it, and by the batch’s `programmes`. To add a senator, copy an entry, give it a new unique `id` and set `name` and `batch`. To add a batch, add it to `batches` (its `filter` is the year tab it appears under).
@@ -36,25 +36,17 @@ Open the JSON file, find the entry, edit the text, save. Examples:
 - The About page (`/about`): `governance/about.json` holds its text, facts, the Institute links and the principles; each has a `source` naming the article or page it comes from. The structure chart is `images/about/gymkhana-diagram.svg`: when you replace it, update `chart` in the same file, which phones show instead and which places the links (`box` is left, top, width and height in the drawing). The Dean and Associate Deans come from `governance/content.json`.
 - A DoSA phone number: `governance/content.json` → `administration.people`.
 - An emergency number: `support/content.json` → `emergency` or `support`.
-- A club: `bodies/content.json` → `clubs`. Set `"placement": "listed"` once the council confirms it. What it does, where it meets and who to ask are in `bodies/club-details.json`.
+- A club: `bodies/content.json` → `clubs`. Set `"placement": "listed"` once the council confirms it. Clubs have no pages of their own: they are cards on `/clubs` and on their council’s page.
 
-## No links to iitk.ac.in
-One exception: the nominee rows on the Senate page open the published lists directly (`nominees` → `href` in `governance/senate.json`). “Nominees to Standing Councils” and “Nominees to Standing Committees” in the same rows both open one full list, `public/documents/senate/2026-27_Council_and_Committee_Nominees.html`; edit the names there.
+## Links to iitk.ac.in
+For institute services (library, webmail, Pingala, Health Centre, counselling, complaints and so on), link straight to IIT Kanpur’s own page. Do not copy it into a page here: extra subpages add clutter and go out of date.
 
-The site does not link to IIT Kanpur’s website. When readers need something from there, put it on a page here (usually a Campus services page) and link to that. `source` fields may hold an iitk.ac.in address: they record where the facts came from and are not shown as links.
+- `href` and `more` fields can hold a full address, which opens the other site, or a page here such as `/cosha#halls`. Check that an address opens before adding it.
+- Phone numbers and emails for emergencies and complaints stay on this site, in `support/content.json`. The ones on the Grievances page are under `grievances` in the same file.
+- Some links are dated PDFs and need replacing when the institute publishes a new one: the anti-ragging committee (July), the Ombudsperson panel and the medical insurance FAQ.
+- “Nominees to Standing Councils” and “Nominees to Standing Committees” on the Senate page both open one full list, `public/documents/senate/2026-27_Council_and_Committee_Nominees.html`; edit the names there.
 
 Keep the quotes, commas and brackets exactly as they are. If the site shows an error after an edit, you have most likely lost a comma or a quote.
-
-## Update a Campus services page
-Each page at `/services/<name>` is one file, `services/<name>.json`. These pages hold information copied from IIT Kanpur's websites, so that readers do not have to leave this site.
-
-- Change the text, numbers or tables in that file, then set `checked` to today's date. The date is shown at the foot of the page.
-- A section can have any of: `text`, `image`, `facts`, `table`, `list`, `steps`, `files`, `faqs`, `contacts`, `links` and `note`. They always appear in that order.
-- Emails and numbers such as 0512-259-7777 become links by themselves. To link to a page here, write `[label](/services/library)`.
-- To add a page, create the file, add it to `pages` in `lib/services.ts`, and list it under a group in `services/index.json`.
-- Forms to download are in `public/documents/forms/`.
-
-Dates to recheck: the academic calendar and holidays (every December), insurance dates (January and July), new-student dates (June and December), and the anti-ragging committee (July). Timings for doctors change every few weeks.
 
 Leave out personal mobile numbers and home addresses, even where an institute PDF shows them.
 
@@ -91,10 +83,10 @@ Each photo in `gallery/content.json` can also have:
 
 ## Logos and websites for clubs, teams, societies and cells
 
-- **Logo:** save a picture named after the group's slug as `images/logos/<slug>.png` (`.svg`, `.jpg` and `.webp` also work), for example `images/logos/pclub.png`. It appears by itself on the group's card and page. Square pictures of at least 256 px look best.
+- **Logo:** save a picture named after the group's slug as `images/logos/<slug>.png` (`.svg`, `.jpg` and `.webp` also work), for example `images/logos/pclub.png`. It appears by itself on the group's card. Square pictures of at least 256 px look best.
 - **Website or GitHub link:** add or edit the group's line in `bodies/identity.json`, using the same slug. Only add an address you have opened and checked.
 - Slugs are in `bodies/content.json` (the `slug` of each club, and of each cell).
-- The photo on a cell’s card (`/cells`) is its `photo` in `bodies/content.json`, with `photoAlt` describing it. They are campus photographs until the cells send their own; use pictures at least 1000 px wide. Its logo, and those of the wings, are `images/about/logos/<Instagram handle>_logo.jpg`, with the handle taken from `instagram` in `bodies/identity.json`.
+- The photo on a cell’s card (`/cells`) is its `photo` in `bodies/content.json`, with `photoAlt` describing it. They are campus photographs until the cells send their own; use pictures at least 1000 px wide. Its logo, and those of the wings, are `images/about/logos/<Instagram handle>_logo.jpg`, with the handle taken from `instagram` in `bodies/identity.json`. That folder holds the Instagram logo of every Gymkhana account. The logo on a Clubs and teams card (`/hall-of-fame`) is its `logo` under `achievements` in `councils/snt.json`, a path inside `images`.
 - Logos belong to the groups that made them.
 
 - Hall Executive Committees: `halls/hec.json` → update the term and each hall’s list of names, roles, institute email addresses and phone numbers (`phone`, ten digits as `"98765 43210"`). This repository is public, so add only numbers the hall’s committee has given out for contact. In a spreadsheet keep numbers as text: `+91-…` can be worked out as a sum and come out 91 too low. The sheet it comes from is linked in the file, and a copy is in `data/cosha-archive/source/IITK_CoSHA_HEC_Members_2026-27.csv`; the 2025–26 lists for Halls 9 and 13 are beside it. The hall keys match the IDs in `services/council-of-wardens.json`. A hall that still shows last year’s committee is named with that year in `earlierTerms`; take it out when its new list goes in. Each hall’s one photograph is in `halls/photos.json` and its website in `halls/websites.json`. Add a photograph under `public/content/images/halls/` and describe it in `alt`. Landscape images around 1300 × 950 pixels work well. Images are cropped to fill; use `focus` (for example `"50% 65%"`) to keep the subject visible, then check desktop and mobile.

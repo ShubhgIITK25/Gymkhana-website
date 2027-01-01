@@ -1,5 +1,4 @@
 /* eslint-disable @next/next/no-img-element -- these sections are the home page's own, which use plain images */
-import Link from "next/link";
 import { CouncilScripts, OpenAll } from "@/components/snt-scripts";
 import { OriginalFooter } from "@/components/site-footer";
 import { OriginalHeader } from "@/components/site-header";
@@ -23,9 +22,8 @@ function GroupRow({ group, open }: { group: Group; open: boolean }) {
         <img src={file(group.photo)} alt={group.alt} width={900} height={600} loading="lazy" />
         <p>{group.about}</p>
         {group.since && group.since.length > 4 && <p className="sa-group__note">Established {group.since}.</p>}
-        {(group.links || group.page) && <ul className="link-list link-list--inline chevrons-list chevrons-list_teal" role="list">
-          {group.page && <li><Link href={group.page}>More about the club</Link></li>}
-          {group.links?.map(link => <li key={link.label}><External link={link}><span className="u-hidden">, {group.name}</span></External></li>)}
+        {group.links && <ul className="link-list link-list--inline chevrons-list chevrons-list_teal" role="list">
+          {group.links.map(link => <li key={link.label}><External link={link}><span className="u-hidden">, {group.name}</span></External></li>)}
         </ul>}
       </div>
       <div className="sa-group__people">

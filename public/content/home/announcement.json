@@ -1,7 +1,0 @@
-{
-  "items": [
-    { "text": "Sample: Club registrations open next week.", "linkLabel": "Explore clubs", "href": "/clubs" },
-    { "text": "Sample: Student Senate meeting this Friday.", "linkLabel": "Visit the Senate", "href": "/senate" },
-    { "text": "Sample: Campus sports sign-ups are open.", "linkLabel": "See sports", "href": "/gns" }
-  ]
-}

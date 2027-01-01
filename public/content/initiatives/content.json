@@ -1,12 +1,894 @@
 {
-  "title": "Small contributions. Shared impact.",
-  "description": "Meet the student-led and institute-supported programmes connecting campus with the wider community.",
-  "verifiedOn": "2026-12-21",
-  "notice": "Programmes run by students and by the institute.",
+  "title": "Key works and initiatives",
+  "description": "Programmes students can join or use, and the work the councils have done.",
+  "verifiedOn": "2027-01-01",
   "items": [
-    { "id": "prayas", "title": "Prayas", "category": "Education", "status": "Student-led", "description": "Prayas volunteers offer free education and learning support to children in and around IIT Kanpur. The initiative is part of the Presidential Council of the Students’ Gymkhana.", "href": "/cells#prayas", "linkLabel": "Explore Prayas", "source": "https://www.iitk.ac.in/dora/prayas", "sourceLabel": "IITK DoRA" },
-    { "id": "shiksha-sopan", "title": "Shiksha Sopan", "category": "Education", "status": "Community NGO", "description": "An education initiative associated with IIT Kanpur that combines learning, values and self-reliance. Its work includes science education and hands-on learning for children from underserved communities.", "href": "/services/shiksha-sopan", "linkLabel": "Learn about Shiksha Sopan", "source": "https://iitk.ac.in/dora/new_initiatives/shikshaSopan.php", "sourceLabel": "IITK DoRA" },
-    { "id": "nss", "title": "National Service Scheme", "category": "Community", "status": "Institute programme", "description": "NSS volunteers take part in community service, science outreach and awareness drives on campus and in nearby villages.", "href": "/services/nss", "linkLabel": "See what NSS does", "source": "https://www.iitk.ac.in/nss/events.html", "sourceLabel": "NSS IIT Kanpur" },
-    { "id": "wellbeing", "title": "Student wellbeing", "category": "Wellbeing", "status": "Institute service", "description": "The Center for Mental Health and Wellbeing offers free, confidential counselling. See how to book, and when a counsellor visits your hall.", "href": "/services/wellbeing", "linkLabel": "Find student support", "source": "https://iitk.ac.in/cmhw/", "sourceLabel": "IITK CMHW" }
+    {
+      "id": "summer-projects",
+      "title": "SnT Summer Projects",
+      "owner": "Science & Technology Council",
+      "summary": "Hands-on summer mentorship in which 600+ students completed 50+ projects with SnT clubs, societies, and hobby groups in 2025.",
+      "image": {
+        "src": "/content/images/snt/photos/exhibition.webp",
+        "alt": "Students at a Summer Projects exhibition",
+        "width": 1000,
+        "height": 667
+      },
+      "details": [
+        "Offered across all clubs, societies, and hobby groups primarily for first-year students, the 8-to-10-week programme blends campus and remote build phases. Flagship tracks draw strong demand, with close to 800 applicants for the Programming Club’s Summer Camp and 350+ for Brain and Cognitive Science projects in 2025.",
+        "The 2026 cycle was planned from 15 May to 15 July, with the first month on campus and at most one officially ratified project per student."
+      ],
+      "links": [
+        {
+          "label": "See past projects",
+          "href": "https://sntiitk.co.in/summer-projects/"
+        }
+      ]
+    },
+    {
+      "id": "beyond-borders",
+      "title": "Opportunities Beyond Borders",
+      "owner": "Academics & Career Council (PG)",
+      "summary": "A 14-talk series (May 2025 to April 2026) guiding students through international admissions, research positions, and global fellowships.",
+      "image": {
+        "src": "/content/images/initiatives/opportunities-beyond-borders.webp",
+        "alt": "Students filling a lecture hall for a talk",
+        "width": 780,
+        "height": 394
+      },
+      "details": [
+        "Recorded sessions cover admissions, internships, research placements, and pathways to institutions such as Cambridge and MIT, alongside fellowships including Humboldt, Sakura, Swiss Government Excellence, Marie Skłodowska-Curie, Raman-Charpak, and Fulbright-Nehru.",
+        "The March–April 2026 Marie Curie Fellowship Series offered focused sessions on strategy, proposal writing, and building competitive applications."
+      ],
+      "links": [
+        {
+          "label": "Watch the talks",
+          "href": "https://pganciitk.vercel.app/international/events"
+        }
+      ]
+    },
+    {
+      "id": "suit-drive",
+      "title": "Suit Drive",
+      "owner": "President’s Office",
+      "summary": "On-campus fittings for affordable, customised formal wear ahead of internships, placements, and formal institute occasions.",
+      "image": {
+        "src": "/content/images/gallery/campus-sandstone.webp",
+        "alt": "Sandstone walls of a campus building",
+        "width": 1210,
+        "height": 1600
+      },
+      "details": [
+        "Partner vendors visit campus to take measurements for tailored suits, with announced packages offering discounts of up to 50% and complimentary accessories."
+      ],
+      "pointsTitle": "Recent editions",
+      "points": [
+        "31 August to 4 September 2024",
+        "4 to 6 July 2025: L&N Formals",
+        "6 to 8 September 2025: Maviinci",
+        "26 and 27 September 2025: Placement edition with L&N Formals",
+        "1 to 6 July 2026: Maviinci",
+        "4 to 7 September 2026: Maviinci, Phase II (order collection on 18 October)"
+      ]
+    },
+    {
+      "id": "passport-drive",
+      "title": "Passport Drive",
+      "owner": "President’s Office",
+      "summary": "Campus support for passport appointments, documentation, and coordinated travel to the passport office.",
+      "image": {
+        "src": "/content/images/gallery/campus-library-tricolour.webp",
+        "alt": "The library lit in the colours of the national flag",
+        "width": 1200,
+        "height": 1600
+      },
+      "details": [
+        "In 2025, the Regional Passport Office, Lucknow, stationed a mobile passport van near the OAT food court from 27 October to 7 November (extended to 10 and 11 November with 100 additional slots), alongside help with bona fide certificates and address verification.",
+        "On 10 October 2026, a drive under the “Passport First, Opportunities Next” campaign took students to Passport Seva Kendra, Kanpur, with the Students’ Gymkhana coordinating buses, appointment scheduling, and bona fide certificates."
+      ],
+      "more": [
+        {
+          "src": "/content/images/initiatives/passport-drive-p58.webp",
+          "alt": "Steps to apply for a passport and book an appointment",
+          "width": 480,
+          "height": 606,
+          "source": "Institute mail poster"
+        }
+      ],
+      "links": [
+        {
+          "label": "Passport Seva portal",
+          "href": "https://www.passportindia.gov.in/psp"
+        }
+      ]
+    },
+    {
+      "id": "anjaneya",
+      "title": "Anjaneya Metro Feeder Service",
+      "owner": "President’s Office",
+      "summary": "Electric carts connecting residential halls and academic zones with the IIT Kanpur Metro Station.",
+      "image": {
+        "src": "/content/images/gallery/campus-tree-road.webp",
+        "alt": "A tree-lined road on campus",
+        "width": 1439,
+        "height": 960
+      },
+      "details": [
+        "Launched on 11 September 2026 by Anjaneya PriEdge Private Limited with UP Metro Rail. As announced at launch, carts run daily from 6:00 AM to 10:00 PM at ₹15 within campus and ₹20 to or from the metro station, payable via cash or UPI (service contact: 8115511600)."
+      ],
+      "pointsTitle": "Routes",
+      "points": [
+        "Blue route: Metro Station, IIT Gate, Kargil Chowk, Halls 1, 2, 12, and 14",
+        "Green route: Type II and III apartments, Hall 6, Health Centre, New Shopping Complex, Halls 11, 10, 8, 7, 5, 3, and 4",
+        "Red route: Type II crossing, Lane 32, Main Shopping Centre, Faculty Building Annexe, Kargil Chowk, Hall 2, and MT Section"
+      ]
+    },
+    {
+      "id": "cycle-auction",
+      "title": "Annual Cycle Auction",
+      "owner": "President’s Office & CoSHA",
+      "summary": "Abandoned and unused bicycles are collected, verified for ownership, and auctioned at affordable prices.",
+      "image": {
+        "src": "/content/images/gallery/campus-hall-3-gate.webp",
+        "alt": "The gate of Hall 3",
+        "width": 950,
+        "height": 950
+      },
+      "details": [
+        "Cycles are gathered from academic area gates and hall premises, giving owners a window to reclaim theirs with proof of ownership before the sale. Unclaimed bicycles are auctioned in the parking lot behind Hall 1, with bidding slots reserved for students."
+      ],
+      "pointsTitle": "Recent editions",
+      "points": [
+        "2024: 27 October and 8 November",
+        "2025: 9 and 10 November",
+        "2026: 10 September (Phase I) and 4 October (Phase II)"
+      ]
+    },
+    {
+      "id": "eatery-feedback",
+      "title": "QR Feedback Posters at Food Outlets",
+      "owner": "President’s Office",
+      "summary": "Scan a QR code at campus food outlets to share direct feedback on food quality, hygiene, pricing, and service.",
+      "image": {
+        "src": "/content/images/gallery/campus-open-air-theatre.webp",
+        "alt": "The Open Air Theatre on campus",
+        "width": 1440,
+        "height": 810
+      },
+      "details": [
+        "Posters placed across campus eateries give residents a quick channel to flag issues with student representatives. To complement ongoing feedback, the Gymkhana’s nominee to the campus eateries committee also ran a student survey in September 2026 covering food quality, prices, hygiene, variety, and service."
+      ]
+    },
+    {
+      "id": "prayas",
+      "title": "Prayas",
+      "owner": "Community Welfare Cell",
+      "summary": "A volunteer-run initiative providing free education and learning support to children in and around IIT Kanpur.",
+      "image": {
+        "src": "/content/images/initiatives/prayas-w47.webp",
+        "alt": "Prayas volunteers and children in a music session",
+        "width": 394,
+        "height": 215,
+        "source": "https://iitk.ac.in/dora/new_assets/imag/initiatives/prayas/prayas_yearRound.png"
+      },
+      "details": [
+        "Started by final-year B.Tech students in 2000 under the mission “Education for All”, Prayas operates year-round, across semesters, the summer term, and winter breaks, with support from alumni, donors, and well-wishers, teaching roughly 120 children at a time (as reported in 2023).",
+        "Alongside regular classes and English support, volunteers collaborate with campus clubs (Dance, Music, Chess, Finance, and Astronomy) and organise awareness sessions on gender equality, menstrual health, and sexual health, as well as Annual Day, festival celebrations, an annual picnic, and book donation drives."
+      ],
+      "more": [
+        {
+          "src": "/content/images/initiatives/prayas-w46.webp",
+          "alt": "Children celebrating Holi with Prayas",
+          "width": 394,
+          "height": 215,
+          "source": "https://iitk.ac.in/dora/new_assets/imag/initiatives/prayas/prayas_holiCele.png"
+        },
+        {
+          "src": "/content/images/initiatives/prayas-w48.webp",
+          "alt": "An outdoor activity on the sports field",
+          "width": 394,
+          "height": 215,
+          "source": "https://iitk.ac.in/dora/new_assets/imag/initiatives/prayas/prayas_other.png"
+        }
+      ],
+      "links": [
+        {
+          "label": "Explore Prayas",
+          "href": "/cells#prayas"
+        },
+        {
+          "label": "Prayas at IITK",
+          "href": "https://iitk.ac.in/dora/prayas"
+        }
+      ]
+    },
+    {
+      "id": "shiksha-sopan",
+      "title": "Shiksha Sopan",
+      "owner": "Community NGO",
+      "summary": "Free education, hands-on science learning, and scholarships for children from underserved communities.",
+      "image": {
+        "src": "/content/images/initiatives/shiksha-sopan-w57.webp",
+        "alt": "Students watching a demonstration in the science laboratory",
+        "width": 605,
+        "height": 400,
+        "source": "https://iitk.ac.in/dora/new_assets/imag/initiatives/shiksha_sopan/ShikshaSopan_scienceLab_3.png"
+      },
+      "details": [
+        "Associated with IIT Kanpur, Shiksha Sopan combines academics with values and self-reliance through an evening learning centre, laboratory science demonstrations, cultural programmes, and volunteer-led activities at Sopan Ashram."
+      ],
+      "more": [
+        {
+          "src": "/content/images/initiatives/shiksha-sopan-w52.webp",
+          "alt": "Children working on a hands-on activity",
+          "width": 605,
+          "height": 400,
+          "source": "https://iitk.ac.in/dora/new_assets/imag/initiatives/shiksha_sopan/ShikshaSopan_4.jpg"
+        },
+        {
+          "src": "/content/images/initiatives/shiksha-sopan-w49.webp",
+          "alt": "Students and volunteers at Sopan Ashram",
+          "width": 605,
+          "height": 400,
+          "source": "https://iitk.ac.in/dora/new_assets/imag/initiatives/shiksha_sopan/ShikshaSopan_1.jpg"
+        }
+      ],
+      "links": [
+        {
+          "label": "About Shiksha Sopan",
+          "href": "https://iitk.ac.in/dora/new_initiatives/shikshaSopan.php"
+        }
+      ]
+    },
+    {
+      "id": "nss",
+      "title": "National Service Scheme",
+      "owner": "Institute Programme",
+      "summary": "Student-led community service, science outreach, and awareness drives on campus and in nearby villages.",
+      "image": {
+        "src": "/content/images/initiatives/nss-w67.webp",
+        "alt": "NSS volunteers with school children",
+        "width": 1280,
+        "height": 960,
+        "source": "https://www.iitk.ac.in/nss/assets/index/about.jfif"
+      },
+      "details": [
+        "NSS volunteers engage with local schools through outreach sessions and educational exhibitions, while regularly leading cleanliness drives and waste segregation campaigns across campus."
+      ],
+      "more": [
+        {
+          "src": "/content/images/initiatives/nss-w65.webp",
+          "alt": "School students at an outreach activity",
+          "width": 1400,
+          "height": 629,
+          "source": "https://www.iitk.ac.in/nss/assets/index/slider/slide3.jpeg"
+        },
+        {
+          "src": "/content/images/initiatives/nss-w63.webp",
+          "alt": "NSS volunteers at an exhibition",
+          "width": 1400,
+          "height": 801,
+          "source": "https://www.iitk.ac.in/nss/assets/index/slider/slide1.jpeg"
+        }
+      ],
+      "links": [
+        {
+          "label": "See what NSS does",
+          "href": "https://www.iitk.ac.in/nss/"
+        }
+      ]
+    },
+    {
+      "id": "wellbeing",
+      "title": "Student Wellbeing",
+      "owner": "Center for Mental Health and Wellbeing",
+      "summary": "Free, confidential counselling and psychiatric support available both on campus and online.",
+      "image": {
+        "src": "/content/images/initiatives/wellbeing-cmhw-w68.webp",
+        "alt": "The team of the Center for Mental Health and Wellbeing",
+        "width": 1280,
+        "height": 853,
+        "source": "https://www.iitk.ac.in/counsel/assets/img/events/1.jpg"
+      },
+      "details": [
+        "In-person counselling is available at House 503 from Monday to Friday, complemented by psychiatric consultations at the Health Centre, round-the-clock online support, and the MindCheck app."
+      ],
+      "more": [
+        {
+          "src": "/content/images/initiatives/wellbeing-cmhw-p36.webp",
+          "alt": "Contacts and services of the Center for Mental Health and Wellbeing",
+          "width": 988,
+          "height": 1394,
+          "source": "Institute mail poster"
+        },
+        {
+          "src": "/content/images/initiatives/wellbeing-cmhw-p37.webp",
+          "alt": "The MindCheck app",
+          "width": 990,
+          "height": 1400,
+          "source": "Institute mail poster"
+        }
+      ],
+      "links": [
+        {
+          "label": "Find student support",
+          "href": "https://www.iitk.ac.in/counsel/"
+        }
+      ]
+    },
+    {
+      "id": "not-alone",
+      "title": "You Are NOT ALONE",
+      "owner": "Academics & Career Council (PG)",
+      "summary": "An anonymous, department-wise channel for postgraduate students to raise academic concerns safely.",
+      "image": {
+        "src": "/content/images/gallery/campus-lecture-garden.webp",
+        "alt": "The garden beside the lecture complex",
+        "width": 1439,
+        "height": 960
+      },
+      "details": [
+        "Launched in January 2026 and operated by the council’s Academics Wing, the form lets PG students share concerns around coursework, thesis progress, and supervision so they can be taken up constructively with the institute."
+      ],
+      "links": [
+        {
+          "label": "Open the form",
+          "href": "https://forms.gle/nWzdDt6JDNT1nM5c6"
+        }
+      ]
+    },
+    {
+      "id": "waste-awareness",
+      "title": "Waste Awareness Campaign",
+      "owner": "Kotak School of Sustainability",
+      "summary": "Door-to-door residential visits promoting wet and dry waste segregation in campus homes.",
+      "image": {
+        "src": "/content/images/gallery/campus-evening-sky.webp",
+        "alt": "Evening sky over the campus",
+        "width": 1440,
+        "height": 1440
+      },
+      "details": [
+        "Jointly run by the Kotak School of Sustainability and the IWD sanitation team across campus residential areas, the campaign pairs household outreach with follow-up visits to build lasting segregation habits."
+      ],
+      "links": [
+        {
+          "label": "Kotak School of Sustainability",
+          "href": "https://iitk.ac.in/kss/"
+        }
+      ]
+    },
+    {
+      "id": "agrim",
+      "title": "AGRIM Grant",
+      "owner": "Academics & Career Council (PG)",
+      "summary": "A one-time, merit-based grant of up to ₹1 lakh supporting postgraduate research and international exposure.",
+      "image": {
+        "src": "/content/images/gallery/campus-library-corner.webp",
+        "alt": "A corner of the P. K. Kelkar Library",
+        "width": 1200,
+        "height": 1600
+      },
+      "details": [
+        "Provided over and above the standard conference travel grant, AGRIM covers conferences, schools, research visits, exchanges, and internships, having supported ₹3.5 lakh in international academic travel so far.",
+        "PhD scholars applying within five years of registration who have completed coursework, the comprehensive examination, and the state-of-the-art seminar with at least 80 out of 100 marks are eligible. PMRF scholars are not eligible."
+      ],
+      "links": [
+        {
+          "label": "See the forms",
+          "href": "https://iitk.ac.in/doaa/agrim-forms"
+        },
+        {
+          "label": "Read the guidelines",
+          "href": "https://www.iitk.ac.in/doaa/data/AGRIM_Guidelines.pdf"
+        }
+      ]
+    },
+    {
+      "id": "fellowship-fridays",
+      "title": "Fellowship Fridays",
+      "owner": "Academics & Career Council (PG)",
+      "summary": "A weekly spotlight breaking down one fellowship or scholarship: eligibility, funding coverage, and how to apply.",
+      "image": {
+        "src": "/content/images/gallery/campus-kelkar-library.webp",
+        "alt": "The P. K. Kelkar Library",
+        "width": 1600,
+        "height": 900
+      },
+      "details": [
+        "Built to demystify international funding options, the series profiled 20 fellowships and scholarships during 2025–26, including the President’s PhD Scholarship and the Türkiye Scholarship, and continues through 2026–27."
+      ],
+      "more": [
+        {
+          "src": "/content/images/initiatives/fellowship-fridays-w30.webp",
+          "alt": "Fellowship Fridays on the President’s PhD Scholarship",
+          "width": 500,
+          "height": 625,
+          "source": "https://res.cloudinary.com/mfgemnh3/image/upload/f_auto,q_auto,w_500/v1794075810/anc-pg/posters/unkypqfvr2hrkuzqfqlh.png"
+        },
+        {
+          "src": "/content/images/initiatives/fellowship-fridays-w31.webp",
+          "alt": "Fellowship Fridays on the Türkiye Scholarship",
+          "width": 500,
+          "height": 625,
+          "source": "https://res.cloudinary.com/mfgemnh3/image/upload/f_auto,q_auto,w_500/v1794076196/anc-pg/posters/kknlj3j1hlmxmroiowah.png"
+        }
+      ],
+      "links": [
+        {
+          "label": "Browse fellowships",
+          "href": "https://pganciitk.vercel.app/international/fellowship-friday"
+        }
+      ]
+    },
+    {
+      "id": "cohort-circles",
+      "title": "Research Cohort Circles",
+      "owner": "Academics & Career Council (PG)",
+      "summary": "Small, student-led peer groups where researchers discuss papers, share progress, and troubleshoot challenges together.",
+      "image": {
+        "src": "/content/images/gallery/symposium-posters.webp",
+        "alt": "Students discussing research posters",
+        "width": 768,
+        "height": 512
+      },
+      "details": [
+        "Twelve informal circles organised around shared research themes and methodologies meet roughly once a month, giving students a peer space to review literature and work through research roadblocks."
+      ],
+      "more": [
+        {
+          "src": "/content/images/initiatives/research-cohort-circles-p20.webp",
+          "alt": "What Research Cohort Circles do",
+          "width": 990,
+          "height": 1400,
+          "source": "Institute mail poster"
+        },
+        {
+          "src": "/content/images/initiatives/research-cohort-circles-p19.webp",
+          "alt": "The twelve circles",
+          "width": 990,
+          "height": 1400,
+          "source": "Institute mail poster"
+        }
+      ],
+      "links": [
+        {
+          "label": "See how circles work",
+          "href": "https://pganciitk.vercel.app/research/cohort"
+        }
+      ]
+    },
+    {
+      "id": "research-symposium",
+      "title": "Institute Research Symposium",
+      "owner": "Academics & Career Council (PG)",
+      "summary": "IIT Kanpur’s flagship student-led research gathering, uniting 450+ participants for talks, panels, presentations, and a 24-hour hackathon.",
+      "image": {
+        "src": "/content/images/gallery/symposium-2025.webp",
+        "alt": "A full hall of participants under the Institute Research Symposium 2025 banner",
+        "width": 968,
+        "height": 597
+      },
+      "details": [
+        "The fourth edition (IRS 2025) ran from 7 to 9 November 2025 at Technopark, featuring 6 plenary talks on AI, intellectual property, and carbon circularity, 3 panel discussions on research culture and industry-academia engagement, presentations across ten tracks, and a 24-hour hackathon built around five faculty problem statements alongside research reels and contests.",
+        "The fifth edition, IRS 2026–27 (themed “Celebrating Institute’s Research”), is tentatively scheduled for 15 to 17 January 2027, with keynotes, workshops, oral and poster presentations, hackathons, and best-presentation awards across ten interdisciplinary tracks."
+      ],
+      "more": [
+        {
+          "src": "/content/images/initiatives/research-symposium-w7.webp",
+          "alt": "Participants at the poster presentations",
+          "width": 770,
+          "height": 513,
+          "source": "https://institute-research-symposium.vercel.app/img/irs25/irs25-poster-atrium-770.webp"
+        },
+        {
+          "src": "/content/images/initiatives/research-symposium-w10.webp",
+          "alt": "A panel discussion on research culture",
+          "width": 785,
+          "height": 523,
+          "source": "https://institute-research-symposium.vercel.app/img/irs25/irs25-panel-culture-785.webp"
+        },
+        {
+          "src": "/content/images/initiatives/research-symposium-w14.webp",
+          "alt": "Students receiving prizes at IRS 2025",
+          "width": 691,
+          "height": 567,
+          "source": "https://institute-research-symposium.vercel.app/img/irs25/irs25-winners-691.webp"
+        }
+      ],
+      "links": [
+        {
+          "label": "Symposium website",
+          "href": "https://institute-research-symposium.vercel.app/"
+        },
+        {
+          "label": "IITK report on IRS 2025",
+          "href": "https://iitk.ac.in/irs-symposium-2025"
+        }
+      ]
+    },
+    {
+      "id": "scisnap",
+      "title": "SciSnap@IITK",
+      "owner": "Academics & Career Council (PG)",
+      "summary": "Short, accessible videos in which IIT Kanpur researchers explain their work for a wider audience.",
+      "image": {
+        "src": "/content/images/gallery/campus-cse.webp",
+        "alt": "The Computer Science building",
+        "width": 1440,
+        "height": 1440
+      },
+      "details": [
+        "Featuring 14 researchers to date, the series pairs brief interviews with glimpses of lab life and the stories behind published papers."
+      ],
+      "links": [
+        {
+          "label": "Explore SciSnap",
+          "href": "https://pganciitk.vercel.app/research/scisnap"
+        }
+      ]
+    },
+    {
+      "id": "param",
+      "title": "PARAM Sanganak Saralam",
+      "owner": "Academics & Career Council (PG)",
+      "summary": "A beginner-friendly guide to getting started on IIT Kanpur’s supercomputer.",
+      "image": {
+        "src": "/content/images/gallery/campus-red-building.webp",
+        "alt": "A red brick academic building",
+        "width": 1280,
+        "height": 1600
+      },
+      "details": [
+        "Launched in January 2026 for students new to high-performance computing, the resource covers Linux fundamentals, writing SLURM job scripts, and debugging workflows on PARAM Sanganak."
+      ],
+      "links": [
+        {
+          "label": "Open the guide",
+          "href": "https://param-sanganak-saralam.vercel.app/"
+        }
+      ]
+    },
+    {
+      "id": "research-skills",
+      "title": "Research Skills Workshop",
+      "owner": "Academics & Career Council (PG)",
+      "summary": "A two-day workshop training 250+ students in research planning, scientific writing, and academic ethics.",
+      "image": {
+        "src": "/content/images/gallery/campus-lecture-complex.webp",
+        "alt": "The Lecture Hall Complex",
+        "width": 1332,
+        "height": 959
+      },
+      "details": [
+        "Led by Prof. N. Sundararajan with the Dean of Academic Affairs on 20 and 21 June 2025 in LH-16, the sessions covered research planning, literature reviews, scientific writing, engaging with reviewers, and research ethics."
+      ],
+      "more": [
+        {
+          "src": "/content/images/initiatives/research-skills-workshop-p46.webp",
+          "alt": "Poster for the research skills workshop",
+          "width": 990,
+          "height": 1400,
+          "source": "Institute mail poster"
+        }
+      ]
+    },
+    {
+      "id": "interview-insights",
+      "title": "Interview Insights",
+      "owner": "Academics & Career Council (PG)",
+      "summary": "Peer-led placement preparation sessions where 20 placed PG students share how they prepared.",
+      "image": {
+        "src": "/content/images/gallery/campus-stairwell.webp",
+        "alt": "A stairwell in an academic building",
+        "width": 1210,
+        "height": 1600
+      },
+      "details": [
+        "Part of the postgraduate placement preparation series, sessions cover resumes, test preparation, domain-specific interview questions (including computer science and materials roles), and lessons from placed students, with further sessions held on 25 October 2026."
+      ],
+      "more": [
+        {
+          "src": "/content/images/initiatives/interview-insights-p52.webp",
+          "alt": "An Interview Insights session in October 2026",
+          "width": 990,
+          "height": 1400,
+          "source": "Institute mail poster"
+        },
+        {
+          "src": "/content/images/initiatives/interview-insights-p55.webp",
+          "alt": "An Interview Insights session on computer science and materials roles",
+          "width": 990,
+          "height": 1400,
+          "source": "Institute mail poster"
+        }
+      ]
+    },
+    {
+      "id": "research-room",
+      "title": "Research Room",
+      "owner": "Academics & Career Council (PG)",
+      "summary": "Online talks exploring emerging research areas, doctoral journeys, and research-driven careers.",
+      "image": {
+        "src": "/content/images/gallery/campus-library-bridge-wide.webp",
+        "alt": "The library bridge seen from the lawns",
+        "width": 1600,
+        "height": 1077
+      },
+      "details": [
+        "Past sessions have covered explainable AI, PhD pathways, careers in economics, and science policy."
+      ],
+      "more": [
+        {
+          "src": "/content/images/initiatives/research-room-p68.webp",
+          "alt": "Poster for a talk on explainable AI",
+          "width": 990,
+          "height": 1400,
+          "source": "Institute mail poster"
+        }
+      ]
+    },
+    {
+      "id": "lab-to-nation",
+      "title": "From Lab to Nation",
+      "owner": "Academics & Career Council (PG)",
+      "summary": "Talks by senior scientists on translating academic research into national missions.",
+      "image": {
+        "src": "/content/images/gallery/campus-hindi-sign.webp",
+        "alt": "A Hindi sign on campus",
+        "width": 1440,
+        "height": 959
+      },
+      "details": [
+        "Running from late 2025 to February 2026, the series featured speakers from the Bhabha Atomic Research Centre and a former director at ISRO discussing India’s space capabilities and science for Bharat."
+      ],
+      "more": [
+        {
+          "src": "/content/images/initiatives/from-lab-to-nation-p71.webp",
+          "alt": "Talk on building India’s space capabilities",
+          "width": 990,
+          "height": 1400,
+          "source": "Institute mail poster"
+        },
+        {
+          "src": "/content/images/initiatives/from-lab-to-nation-p69.webp",
+          "alt": "Talk on science for Bharat",
+          "width": 990,
+          "height": 1400,
+          "source": "Institute mail poster"
+        }
+      ]
+    },
+    {
+      "id": "trips",
+      "title": "TRIPS 2025",
+      "owner": "AnC (PG) with Chemical Engineering",
+      "summary": "The Technology, Research, Innovation and Policy Summit, held on campus from 21 to 24 August 2025.",
+      "image": {
+        "src": "/content/images/initiatives/trips-2025-p63.webp",
+        "alt": "Banner of the TRIPS 2025 summit",
+        "width": 1400,
+        "height": 933,
+        "source": "Institute mail poster"
+      },
+      "details": [
+        "Co-organised with the Department of Chemical Engineering, the four-day summit brought together speakers across research, innovation, and policy, with AnC (PG) supporting logistics, volunteer coordination, and outreach."
+      ],
+      "more": [
+        {
+          "src": "/content/images/initiatives/trips-2025-p65.webp",
+          "alt": "Speakers on the third day of TRIPS 2025",
+          "width": 1400,
+          "height": 788,
+          "source": "Institute mail poster"
+        }
+      ]
+    },
+    {
+      "id": "international-voices",
+      "title": "International Voices at IIT Kanpur",
+      "owner": "Academics & Career Council (PG)",
+      "summary": "A video podcast featuring five international research scholars on their experience at IIT Kanpur.",
+      "image": {
+        "src": "/content/images/initiatives/international-voices-p73.webp",
+        "alt": "Beyond Borders: International Voices at IIT Kanpur",
+        "width": 1280,
+        "height": 720,
+        "source": "Institute mail poster"
+      },
+      "details": [
+        "Released on 1 March 2026 under the “Beyond Borders” banner, the episode brings together five international scholars to share why they chose IIT Kanpur, what the research culture feels like, and how they settled into life in a new country."
+      ],
+      "links": [
+        {
+          "label": "Watch the podcast",
+          "href": "https://youtu.be/zU5UNzS-mwI"
+        }
+      ]
+    },
+    {
+      "id": "oosc",
+      "title": "Opportunity Open Source Conference",
+      "owner": "Science & Technology Council",
+      "summary": "Talks, workshops, and a hackathon celebrating open-source software, hosted by IIT Kanpur in 2025.",
+      "image": {
+        "src": "/content/images/gallery/campus-library-corner.webp",
+        "alt": "A corner of the P. K. Kelkar Library",
+        "width": 1200,
+        "height": 1600
+      },
+      "details": [
+        "The 2025 edition brought 51 invited speakers from across countries and participants from over 50 institutes to IIT Kanpur, alongside a networking dinner for speakers and attendees. The 2026 edition was held at IIIT Allahabad."
+      ],
+      "more": [
+        {
+          "src": "/content/images/initiatives/open-source-conference-w34.webp",
+          "alt": "Poster for the 2025 conference at IIT Kanpur",
+          "width": 700,
+          "height": 666,
+          "source": "https://iitk.ac.in/data/media/press_release/Open-Source-Conference-2025.jpg"
+        },
+        {
+          "src": "/content/images/initiatives/open-source-conference-p30.webp",
+          "alt": "Conference merchandise",
+          "width": 1084,
+          "height": 1085,
+          "source": "Institute mail poster"
+        }
+      ],
+      "links": [
+        {
+          "label": "About the 2025 edition",
+          "href": "https://iitk.ac.in/new/pre-event-oosc-2025"
+        }
+      ]
+    },
+    {
+      "id": "campus-apps",
+      "title": "Campus Apps and Coding Camps",
+      "owner": "Programming Club",
+      "summary": "Campus utilities such as Student Search and Puppy Love alongside flagship coding camps for new programmers.",
+      "image": {
+        "src": "/content/images/gallery/campus-fire-stairs.webp",
+        "alt": "Stairs on the side of a campus building",
+        "width": 1200,
+        "height": 1600
+      },
+      "details": [
+        "The club builds and maintains student tools including Mail Client, Puppy Love (the Valentine’s week matching app, scheduled for 8 to 14 February 2027), and Student Search, which returned in January 2026 with consent-based sign-in and profile hide/delete controls.",
+        "For learners, the club runs the Linux Install Fest, Winter of Code, and its Spring and Summer Camps, which drew close to 800 applicants in 2025."
+      ],
+      "links": [
+        {
+          "label": "Visit the Programming Club",
+          "href": "https://pclub.in/"
+        },
+        {
+          "label": "Open Student Search",
+          "href": "https://search.pclub.in/"
+        }
+      ]
+    },
+    {
+      "id": "winter-projects",
+      "title": "Winter Projects and Takneek",
+      "owner": "Science & Technology Council",
+      "summary": "December technical camps by SnT clubs alongside Takneek, the annual inter-pool technical championship.",
+      "image": {
+        "src": "/content/images/gallery/techkriti-aeromodelling.jpg",
+        "alt": "Students with model aircraft",
+        "width": 1920,
+        "height": 1280
+      },
+      "details": [
+        "Each December, clubs and societies, including Aeromodelling, Electronics, Astronomy, AUV-IITK, DesCon, and SciMathSoc, run winter camps and guided projects.",
+        "Takneek (held 24 August to 6 September in 2026) forms the technical leg of the General Championship, with five pools (Aryans, Nawabs, Kshatriyas, Peshwas, and Shauryas) competing on beginner-friendly problem statements set by campus clubs."
+      ],
+      "more": [
+        {
+          "src": "/content/images/initiatives/winter-camps-takneek-p75.webp",
+          "alt": "Winter projects of the Electrical Engineering Association",
+          "width": 1024,
+          "height": 1280,
+          "source": "Institute mail poster"
+        },
+        {
+          "src": "/content/images/initiatives/winter-camps-takneek-p76.webp",
+          "alt": "AME winter projects",
+          "width": 1080,
+          "height": 1350,
+          "source": "Institute mail poster"
+        }
+      ]
+    },
+    {
+      "id": "leagues",
+      "title": "Institute Leagues",
+      "owner": "Games & Sports Council",
+      "summary": "Open-to-all campus leagues in volleyball, phatta cricket, racquet sports, and football held through the year.",
+      "image": {
+        "src": "/content/images/gallery/sports-volleyball.webp",
+        "alt": "A volleyball match",
+        "width": 1599,
+        "height": 1200
+      },
+      "details": [
+        "Open without participation restrictions so players of all experience levels can compete, the year-round calendar features the Institute Volleyball League, Institute Football League, Racquethlon / Institute Racquet Premier League, and the Institute Phatta League (scheduled for 28 February, 6–7 March, and 13–14 March 2027)."
+      ],
+      "more": [
+        {
+          "src": "/content/images/initiatives/sports-leagues-camp-p45.webp",
+          "alt": "Institute Football League",
+          "width": 1080,
+          "height": 1350,
+          "source": "Institute mail poster"
+        },
+        {
+          "src": "/content/images/initiatives/sports-leagues-camp-p42.webp",
+          "alt": "Racquethlon",
+          "width": 1080,
+          "height": 1350,
+          "source": "Institute mail poster"
+        },
+        {
+          "src": "/content/images/initiatives/sports-leagues-camp-p38.webp",
+          "alt": "Institute Phatta League",
+          "width": 1080,
+          "height": 1080,
+          "source": "Institute mail poster"
+        }
+      ],
+      "links": [
+        {
+          "label": "Visit the Sports Council",
+          "href": "/gns"
+        }
+      ]
+    },
+    {
+      "id": "summer-camp",
+      "title": "Sports Summer Camp",
+      "owner": "Games & Sports Council",
+      "summary": "A 35-to-40-day summer training camp to sharpen institute teams and scout emerging players.",
+      "image": {
+        "src": "/content/images/gallery/sports-football.webp",
+        "alt": "Footballers on the ground",
+        "width": 1599,
+        "height": 1200
+      },
+      "details": [
+        "Organised during the three-month summer break with a focus on finding and refining new talent, the camp runs two to three daily practice sessions alongside multi-sport trials that prepare squads for the Inter IIT Sports Meet."
+      ],
+      "links": [
+        {
+          "label": "Visit the Sports Council",
+          "href": "/gns"
+        }
+      ]
+    },
+    {
+      "id": "inferno",
+      "title": "Inferno and Freshers’ Inferno",
+      "owner": "Games & Sports Council",
+      "summary": "Inter-pool sports championships across fields, courts, and aquatics counting toward the General Championship.",
+      "image": {
+        "src": "/content/images/gallery/sports-basketball.webp",
+        "alt": "A basketball game",
+        "width": 1599,
+        "height": 1200
+      },
+      "details": [
+        "Freshers’ Inferno gives each incoming batch its opening General Championship contest for the pools and often serves as a pathway into institute teams. The main Inferno championship (27 March to 4 April 2027), alongside Women’s Inferno, spans field, court, and aquatic disciplines."
+      ],
+      "more": [
+        {
+          "src": "/content/images/initiatives/inferno-p77.webp",
+          "alt": "Poster for Freshers’ Inferno 2025",
+          "width": 1080,
+          "height": 1080,
+          "source": "Institute mail poster"
+        }
+      ]
+    }
   ]
 }

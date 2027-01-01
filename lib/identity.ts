@@ -21,8 +21,6 @@ export function identityFor(slug: string): GroupIdentity {
   return { logo, website, github, instagram, email };
 }
 
-export const prettyUrl = (url: string) => url.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "");
-
 /** Logo paths for every group that has one, keyed by slug. */
 export function allLogos(slugs: readonly string[]): Record<string, string> {
   const out: Record<string, string> = {};

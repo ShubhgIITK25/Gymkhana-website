@@ -81,7 +81,7 @@ export function OriginalFooter() {
 <li><Link href="/cosha">CoSHA</Link></li>
 <li><Link href="/office-bearers">Leadership &amp; Archive</Link></li>
 <li><Link href="/administration">Administration &amp; Faculty Advisors</Link></li>
-<li><Link href="/constitution">Constitution &amp; Statutes</Link></li>
+<li><Link href="/senate#documents">Constitution &amp; Manuals</Link></li>
 </ul>
 </nav>
 <nav aria-label="Quick Links">
@@ -99,12 +99,12 @@ export function OriginalFooter() {
 <h3 className="gymkhana-footer__title">IITK Portals &amp; Emergency</h3>
 <ul className="gymkhana-footer__links" role="list">
 <li><Link href="/contact#emergency">Emergency Helplines</Link></li>
-<li><Link href="/services/iit-kanpur">IIT Kanpur Main{" "}<span className="gymkhana-footer__link-tail">Site<svg className="gymkhana-footer__external" viewBox="0 0 16 16" aria-hidden="true"><path id="gymkhana-footer-external-arrow" d="M4 12 12 4M5 4h7v7" fill="none" stroke="currentColor" strokeWidth="1.65" strokeLinecap="round" strokeLinejoin="round" /></svg></span></Link></li>
-<li><Link href="/services/webmail">IITK{" "}<span className="gymkhana-footer__link-tail">Webmail<svg className="gymkhana-footer__external" viewBox="0 0 16 16" aria-hidden="true"><use href="#gymkhana-footer-external-arrow" /></svg></span></Link></li>
-<li><Link href="/services/pingala"><span className="gymkhana-footer__link-tail">Pingala<svg className="gymkhana-footer__external" viewBox="0 0 16 16" aria-hidden="true"><use href="#gymkhana-footer-external-arrow" /></svg></span></Link></li>
-<li><Link href="/services/student-affairs">Office of{" "}<span className="gymkhana-footer__link-tail">DoSA<svg className="gymkhana-footer__external" viewBox="0 0 16 16" aria-hidden="true"><use href="#gymkhana-footer-external-arrow" /></svg></span></Link></li>
-<li><Link href="/services/library">P.K. Kelkar{" "}<span className="gymkhana-footer__link-tail">Library<svg className="gymkhana-footer__external" viewBox="0 0 16 16" aria-hidden="true"><use href="#gymkhana-footer-external-arrow" /></svg></span></Link></li>
-<li><Link href="/services/wellbeing">Counselling Service{" "}<span className="gymkhana-footer__link-tail">(CMHW)<svg className="gymkhana-footer__external" viewBox="0 0 16 16" aria-hidden="true"><use href="#gymkhana-footer-external-arrow" /></svg></span></Link></li>
+<li><a href="https://www.iitk.ac.in/" rel="noopener noreferrer">IIT Kanpur Main{" "}<span className="gymkhana-footer__link-tail">Site<svg className="gymkhana-footer__external" viewBox="0 0 16 16" aria-hidden="true"><path id="gymkhana-footer-external-arrow" d="M4 12 12 4M5 4h7v7" fill="none" stroke="currentColor" strokeWidth="1.65" strokeLinecap="round" strokeLinejoin="round" /></svg></span></a></li>
+<li><a href="https://webmail.iitk.ac.in/" rel="noopener noreferrer">IITK{" "}<span className="gymkhana-footer__link-tail">Webmail<svg className="gymkhana-footer__external" viewBox="0 0 16 16" aria-hidden="true"><use href="#gymkhana-footer-external-arrow" /></svg></span></a></li>
+<li><a href="https://pingala.iitk.ac.in/" rel="noopener noreferrer"><span className="gymkhana-footer__link-tail">Pingala<svg className="gymkhana-footer__external" viewBox="0 0 16 16" aria-hidden="true"><use href="#gymkhana-footer-external-arrow" /></svg></span></a></li>
+<li><a href="https://www.iitk.ac.in/dosa/" rel="noopener noreferrer">Office of{" "}<span className="gymkhana-footer__link-tail">DoSA<svg className="gymkhana-footer__external" viewBox="0 0 16 16" aria-hidden="true"><use href="#gymkhana-footer-external-arrow" /></svg></span></a></li>
+<li><a href="https://pkklib.iitk.ac.in/" rel="noopener noreferrer">P.K. Kelkar{" "}<span className="gymkhana-footer__link-tail">Library<svg className="gymkhana-footer__external" viewBox="0 0 16 16" aria-hidden="true"><use href="#gymkhana-footer-external-arrow" /></svg></span></a></li>
+<li><a href="https://iitk.ac.in/cmhw/" rel="noopener noreferrer">Counselling Service{" "}<span className="gymkhana-footer__link-tail">(CMHW)<svg className="gymkhana-footer__external" viewBox="0 0 16 16" aria-hidden="true"><use href="#gymkhana-footer-external-arrow" /></svg></span></a></li>
 </ul>
 </nav>
 </div>

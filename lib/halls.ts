@@ -1,4 +1,4 @@
-import wardens from "@/content/services/council-of-wardens.json";
+import wardens from "@/content/halls/wardens.json";
 import hec from "@/content/halls/hec.json";
 
 type Member = { name: string; role: string; email?: string; phone?: string };

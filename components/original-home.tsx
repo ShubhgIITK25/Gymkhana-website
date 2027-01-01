@@ -34,7 +34,7 @@ export function OriginalHome() {
 </div>
 <div className="section__cta">
 <ul className="link-list link-list--inline chevrons-list chevrons-list_teal" role="list">
-<li><Link href="/constitution">Read the Constitution</Link></li>
+<li><Link href="/senate#documents">Read the Constitution</Link></li>
 </ul>
 </div>
 </div>
@@ -195,7 +195,7 @@ export function OriginalHome() {
 <div className="initiatives__inner">
 <div className="initiatives__header">
 <h2 className="section__heading" id="initiatives-title">Recent Initiatives</h2>
-<Link className="initiatives__all" href="/initiatives">All Initiatives{" "}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" /></svg></Link>
+<Link className="initiatives__all" href="/initiatives">Key Works &amp; Initiatives{" "}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" /></svg></Link>
 </div>
 <div className="initiatives__strip">
 <ul className="initiatives__grid" id="initiatives-cards">

@@ -1,15 +1,15 @@
 {
- "_help": "People of the Academics & Career Council this year. \"generalSecretaries\" and \"instituteSecretaries\" also appear on the Leadership page. \"groups\" holds the coordinators, leaders or captains of each club, society or team, under its slug from public/content/bodies/content.json; they appear on that group’s page. Fill in \"name\" when the post is decided; until then the Leadership page shows a placeholder card. \"image\" is only ever the path of a file, such as /content/images/people/full-name.jpg; never paste the picture itself (base64). Or save the photo as public/content/images/people/<id>.jpg and leave it empty. Use institute emails. Never add phone or roll numbers.",
+ "_help": "People of the Academics & Career Council this year. \"generalSecretaries\" and \"instituteSecretaries\" also appear on the Leadership page. \"groups\" holds the coordinators, leaders or captains of each club, society or team, under its slug from public/content/bodies/content.json; they appear on that group’s page. Fill in \"name\" when the post is decided; until then the Leadership page shows a placeholder card. \"image\" is only ever the path of a file, such as /content/images/people/full-name.jpg; never paste the picture itself (base64). Or save the photo as public/content/images/people/<id>.jpg and leave it empty. \"leadership\" on a person holds a name or photo shown on the Leadership page only; move it into \"name\" and \"image\" to show it on the council’s page too. Use institute emails. Never add phone or roll numbers.",
  "term": "2026-27",
  "generalSecretaries": [
   { "id": "gs-ug-anc", "name": "Adwaaiit Pande", "post": "General Secretary (UG)", "unit": "Academics & Career Council", "council": "anc", "image": "/content/images/people/adwaaiit-pande.jpg", "email": "", "linkedin": "", "github": "", "instagram": "" },
-  { "id": "gs-pg-anc", "name": "Animesh Kumar Soni", "post": "General Secretary (PG)", "unit": "Academics & Career Council", "council": "anc", "image": "", "email": "animeshks22@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" }
+  { "id": "gs-pg-anc", "name": "Animesh Kumar Soni", "post": "General Secretary (PG)", "unit": "Academics & Career Council", "council": "anc", "leadership": { "image": "/content/images/people/animesh-kumar-soni.webp" }, "image": "", "email": "animeshks22@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" }
  ],
  "instituteSecretaries": [
   { "name": "Akshat Dhote", "post": "Institute Secretary (UG), International Relations & Research", "image": "/content/images/people/akshat-dhote.jpg", "email": "", "linkedin": "", "github": "", "instagram": "" },
-  { "name": "Saket Kumar Gupta", "post": "Institute Secretary (PG), Academics & Research", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" },
+  { "name": "Saket Kumar Gupta", "post": "Institute Secretary (PG), Academics & Research", "leadership": { "image": "/content/images/people/saket-kumar-gupta.webp" }, "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" },
   { "name": "Aryamann Srivastava", "post": "Institute Secretary (UG), Career Development & UG Academics", "image": "/content/images/people/aryamann-srivastava.jpg", "email": "", "linkedin": "", "github": "", "instagram": "" },
-  { "name": "", "post": "Institute Secretary (PG), Career Development & International Relations", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" }
+  { "name": "", "post": "Institute Secretary (PG), Career Development & International Relations", "leadership": { "name": "Shyam Raj", "image": "/content/images/people/shyam-raj.webp" }, "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" }
  ],
  "coordinators": [],
  "groups": {

@@ -1,10 +1,11 @@
 {
-  "_help": "The calendar on the Events page. To add an event, copy an entry, give it a new id, and set title, group (one of the ids in \"groups\"), start and end as 2027-01-09. Optional: \"club\" (an SnT group's id in councils/snt.json) names the organiser and links to it; \"when\" replaces the dates in words when only a rough time is known, such as \"First week of January 2027\"; \"time\" (24-hour, such as 15:00; on an event of several days it means that time each day); \"note\" (one or two sentences). Each group has its own \"color\" in the calendar, from Google Calendar's set; its text is white, so pick a dark enough one. \"opens\" is the month shown before the visitor's own date is known. Sources: the Gymkhana's shared calendar (PDF, December 2026), then the SnT Council's 2026-27 events document for events the PDF does not have. Personal entries, classes, internal meetings and birthdays in the PDF were left out: do not add them.",
+  "_help": "The calendar on the Events page. To add an event, copy an entry, give it a new id, and set title, group (one of the ids in \"groups\"), start and end as 2027-01-09. Optional: \"club\" (an SnT group's id in councils/snt.json) names the organiser and links to it; \"when\" replaces the dates in words when only a rough time is known, such as \"First week of January 2027\"; \"time\" (24-hour, such as 15:00; on an event of several days it means that time each day); \"note\" (one or two sentences). Each group has its own \"color\" in the calendar, from Google Calendar's set; its text is white, so pick a dark enough one. \"opens\" is the month shown before the visitor's own date is known. Sources: the Gymkhana's shared calendar (PDF, December 2026), then the SnT Council's 2026-27 events document for events the PDF does not have, and the PG Academics & Career Council's 2026-27 document for the Institute Research Symposium. Personal entries, classes, internal meetings and birthdays in the PDF were left out: do not add them.",
   "opens": "2026-12",
   "groups": [
     {"id": "snt", "label": "Science & Technology", "name": "Science & Technology Council", "href": "/snt", "color": "#039be5"},
     {"id": "mnc", "label": "Media & Culture", "name": "Media & Cultural Council", "href": "/mnc", "color": "#8e24aa"},
     {"id": "gns", "label": "Games & Sports", "name": "Games & Sports Council", "href": "/gns", "color": "#0b8043"},
+    {"id": "anc", "label": "Academics & Career", "name": "Academics & Career Council", "href": "/anc", "color": "#d50000"},
     {"id": "ecell", "label": "E-Cell", "name": "Entrepreneurship Cell", "href": "/cells#ecell", "color": "#ef6c00"},
     {"id": "outreach", "label": "Outreach", "name": "Outreach Cell", "href": "/cells#outreach", "color": "#d81b60"},
     {"id": "ppoc", "label": "PPOC", "name": "Public Policy and Opinion Cell", "href": "/cells#ppo", "color": "#795548"},
@@ -83,6 +84,7 @@
     {"id": "robothon", "title": "Robothon", "group": "snt", "start": "2027-01-03", "end": "2027-03-31"},
     {"id": "freshers-ctf", "title": "Freshers’ CTF", "group": "snt", "club": "programming", "start": "2027-01-08", "end": "2027-01-14", "when": "Second week of January 2027", "note": "Online."},
     {"id": "fml", "title": "FML", "group": "snt", "club": "programming", "start": "2027-01-09", "end": "2027-01-09"},
+    {"id": "research-symposium", "title": "Institute Research Symposium", "group": "anc", "start": "2027-01-15", "end": "2027-01-17"},
     {"id": "quantile-spark", "title": "Quantile Spark", "group": "snt", "club": "programming", "start": "2027-01-17", "end": "2027-01-17", "note": "Online."},
     {"id": "model-mania", "title": "Model Mania", "group": "snt", "club": "descon", "start": "2027-01-18", "end": "2027-01-18", "note": "Online."},
     {"id": "auctiver-round-1", "title": "Auctiver: Round 1", "group": "snt", "club": "scimathsoc", "start": "2027-01-20", "end": "2027-01-21"},

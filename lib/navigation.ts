@@ -7,18 +7,17 @@ export type NavGroup = { label: string; links: readonly NavLink[] };
 export const navigation: readonly NavGroup[] = [
   { label: "Governance", links: [
     ["Students’ Senate", "/senate"], ["CoSHA", "/cosha"], ["President’s Office", "/presidents-office"],
-    ["Leadership", "/office-bearers"], ["Administration", "/administration"], ["Elections", "https://www.eciitk.com/"], ["Rulebooks", "/constitution"],
+    ["Leadership", "/office-bearers"], ["Administration", "/administration"], ["Elections", "https://www.eciitk.com/"], ["Constitution & Manuals", "/senate#documents"],
   ] },
   { label: "Councils & Clubs", links: [
     ["Councils", "/councils"], ["Cells", "/cells"], ["Clubs Directory", "/clubs"],
   ] },
   { label: "Campus Life", links: [
-    ["Events", "/events"], ["Fests & Flagships", "/fests"], ["Initiatives", "/initiatives"],
+    ["Events", "/events"], ["Fests & Flagships", "/fests"], ["Key Works & Initiatives", "/initiatives"],
     ["Hall of Fame", "/hall-of-fame"], ["Student Guide", "/guide"], ["Gallery", "/gallery"],
   ] },
   { label: "Support & Contact", links: [
     ["Grievances & Feedback", "/grievances"], ["Contact & Helplines", "/contact"],
-    ["Campus Services", "/services"], ["Counselling & Wellbeing", "/services/wellbeing"],
   ] },
 ];
 

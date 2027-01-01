@@ -208,7 +208,6 @@
      "href": "https://www.facebook.com/share/RDuuyfCdWNGK1tPU/?mibextid=qi2Omg"
     }
    ],
-   "page": "/snt/clubs/aeromodelling-club",
    "club": "aeromodelling-club"
   },
   {
@@ -234,7 +233,6 @@
      "href": "https://www.facebook.com/AstroClubIITK/"
     }
    ],
-   "page": "/snt/clubs/astronomy-club",
    "club": "astronomy-club"
   },
   {
@@ -285,7 +283,6 @@
      "href": "https://www.facebook.com/electronicsclubiitk/?ref=embed_page"
     }
    ],
-   "page": "/snt/clubs/electronics-club",
    "club": "electronics-club"
   },
   {
@@ -402,7 +399,6 @@
      "href": "https://www.facebook.com/roboclubiitkanpur/"
     }
    ],
-   "page": "/snt/clubs/robotics-club",
    "club": "robotics-club"
   },
   {
@@ -707,7 +703,7 @@
   },
   {
    "edition": "11.0",
-   "year": "2022",
+   "year": "2023",
    "place": "3rd"
   },
   {
@@ -747,63 +743,78 @@
  "achievements": [
   {
    "who": "Team Aerial Robotics",
-   "text": "ICUAS 2025 global winner; top-10 globally at IMAV 2019; ₹2.5 lakh award at Robofest 5.0 (2025); top 6 globally in round 1 of ICUAS '26."
+   "logo": "about/logos/ar.iitk_logo.jpg",
+   "text": "Won ICUAS 2025 at the global level and placed in the top six worldwide in the first round of ICUAS 2026. The team also received a ₹2.5 lakh award at Robofest 5.0 in 2025 and finished in the global top 10 at IMAV 2019."
   },
   {
    "who": "Team ERA",
-   "text": "First Indian team to qualify for RoboCup MSL (2024 Ambition Challenge, 2025 Main Challenge, 2026 Seoul); DJI RoboMaster AI Challenge 2022 podium; 3rd at DJI RoboMaster 2019."
+   "logo": "about/logos/era.iitk_logo.jpg",
+   "text": "Became the first Indian team to qualify for the RoboCup Middle Size League (MSL), with entries in the 2024 Ambition Challenge, the 2025 Main Challenge and the 2026 event in Seoul. The team also earned a podium finish at the DJI RoboMaster AI Challenge 2022 and placed third at DJI RoboMaster 2019."
   },
   {
    "who": "IITK RaSET",
-   "text": "World Rank 2 at Teknofest Rocketry 2025 CDR (₹2 lakh prize); rocket Prometheus crossed Mach 1."
+   "logo": "about/logos/iitk.raset_logo.jpg",
+   "text": "Ranked second in the world in the Critical Design Review (CDR) at Teknofest Rocketry 2025, winning a prize of ₹2 lakh. The team’s rocket, Prometheus, crossed Mach 1."
   },
   {
    "who": "Team IITK Motorsports",
-   "text": "1st overall, Formula Bharat 2023 (Class I EV); 5th in EV category at SUPRA SAE 2025 with 1st in the Cost Event."
+   "logo": "about/logos/iitkms_logo.jpg",
+   "text": "Placed first overall at Formula Bharat 2023 in the Class I EV category. At SUPRA SAE 2025, the team finished fifth in the EV category and first in the Cost Event."
   },
   {
    "who": "Team AUV-IITK",
-   "text": "Runners-up at NIOT-SAVe (2016, 2017, 2019); qualified for SAUVC 2025 (Singapore) among 400 participants; only Indian team to publish at the IEEE OES AUV Symposium 2018."
+   "logo": "about/logos/auviitk_logo.jpg",
+   "text": "Finished as runners-up at NIOT-SAVe in 2016, 2017 and 2019, and qualified for SAUVC 2025 in Singapore from among 400 participants. It was also the only Indian team to publish at the IEEE OES AUV Symposium 2018."
   },
   {
    "who": "Team Humanoid",
-   "text": "Only Indian team to qualify for FIRA HuroCup 2024; 8th at FIRA HuroCup 2019."
+   "logo": "about/logos/humanoid_iitk_logo.jpg",
+   "text": "Was the only Indian team to qualify for the FIRA HuroCup 2024, and placed eighth at the FIRA HuroCup 2019."
   },
   {
    "who": "Programming Club",
-   "text": "niteCTF India Rank 1 (World Rank 8); CSAW CTF Finals India Rank 4; CredTech Hackathon Rank 1."
+   "logo": "about/logos/pclubiitk_logo.jpg",
+   "text": "Ranked first in India and eighth in the world at niteCTF, and fourth in India at the CSAW CTF Finals. The club also took first place at the CredTech Hackathon."
   },
   {
    "who": "Electronics Club",
-   "text": "Top team in Asia, CSAW AI Hardware 2025; 8th globally at SP Grand Challenge Cup 2026."
+   "logo": "about/logos/electronicsclub.iitk_logo.jpg",
+   "text": "Finished as the top team in Asia at CSAW AI Hardware 2025 and placed eighth in the world at the SP Grand Challenge Cup 2026."
   },
   {
    "who": "Game Development Club",
-   "text": "1st place and ₹50,000 at Rendezvous 2025 (IIT Delhi Dev Club x Krafton)."
+   "logo": "snt/logos/game-development.webp",
+   "text": "Won first place and a prize of ₹50,000 at Rendezvous 2025, in the event held by IIT Delhi’s Dev Club and Krafton."
   },
   {
    "who": "Finance and Analytics Club",
-   "text": "Only undergraduate team invited to the NIBC 2024 finals in Canada."
+   "logo": "about/logos/fac.iitk_logo.jpg",
+   "text": "Was the only undergraduate team invited to the finals of NIBC 2024 in Canada."
   },
   {
    "who": "IITK Consulting Group",
-   "text": "Facilitated WHO suggestions affecting 1.77 billion people; raised over $1 million for startups."
+   "logo": "about/logos/iitkconsult_logo.jpg",
+   "text": "Facilitated World Health Organization (WHO) suggestions affecting 1.77 billion people, and raised over $1 million for startups."
   },
   {
    "who": "Speedcubing",
-   "text": "Guinness World Record at Techkriti '13 (1,884 people solving a 3x3x3 in one hour); organised India's first WCA competition (Indian Open)."
+   "logo": "about/logos/speedcubingiitk_logo.jpg",
+   "text": "Set a Guinness World Record at Techkriti 2013, where 1,884 people solved a 3x3x3 cube in one hour. The club also organised the Indian Open, India’s first WCA competition."
   },
   {
    "who": "Astronomy Club",
-   "text": "Largest student-made planetarium in Asia (Asia Book of Records)."
+   "logo": "about/logos/astroclub.iitk_logo.jpg",
+   "text": "Built the largest student-made planetarium in Asia, as recognised by the Asia Book of Records."
   },
   {
    "who": "Aeromodelling Club",
-   "text": "1st at Boeing's National Aeromodelling Competition (North Zone, Techkriti '24)."
+   "logo": "about/logos/aero_club_iitk_logo.jpg",
+   "text": "Won first place in the North Zone of Boeing’s National Aeromodelling Competition, held at Techkriti 2024."
   },
   {
    "who": "Robotics Club",
-   "text": "Final stage of IRC 2026; GUJCOST Robofest finalist with ₹50,000 prize."
+   "logo": "about/logos/roboticsclub_iitk_logo.jpg",
+   "text": "Reached the final stage of IRC 2026. The club was also a finalist at GUJCOST Robofest, where it won a prize of ₹50,000."
   }
  ],
  "upcoming": [

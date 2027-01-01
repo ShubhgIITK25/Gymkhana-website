@@ -8,7 +8,7 @@
    "image": "/content/images/gallery/campus-library-bridge-wide.webp",
    "focus": "50% 60%",
    "alt": "A footbridge in front of the red-brick P. K. Kelkar Library, mirrored in the pool below",
-   "href": "/services/library"
+   "href": "https://pkklib.iitk.ac.in/"
   },
   {
    "id": "halls",
@@ -16,7 +16,7 @@
    "image": "/content/images/gallery/campus-hall-11.webp",
    "focus": "50% 50%",
    "alt": "The entrance of Hall of Residence XI behind a lawn and beds of pink and purple flowers",
-   "href": "/services/campus-facilities"
+   "href": "https://iitk.ac.in/student-campus-life"
   },
   {
    "id": "sports",
@@ -32,7 +32,7 @@
    "image": "/content/images/gallery/campus-auditorium.webp",
    "focus": "50% 60%",
    "alt": "Students seated among rows of wooden seats in a tiered lecture hall",
-   "href": "/services/academic-affairs"
+   "href": "https://www.iitk.ac.in/doaa/"
   },
   {
    "id": "terraces",
@@ -56,7 +56,7 @@
    "image": "/content/images/gallery/campus-hall-13.webp",
    "focus": "62% 60%",
    "alt": "Hall 13 with its windows lit across a dark lawn under a blue evening sky",
-   "href": "/services/council-of-wardens"
+   "href": "/cosha#halls"
   },
   {
    "id": "sign",
@@ -64,7 +64,7 @@
    "image": "/content/images/gallery/campus-hindi-sign.webp",
    "focus": "50% 50%",
    "alt": "A triangular red sign with the name IIT Kanpur in raised Hindi letters",
-   "href": "/services/iit-kanpur"
+   "href": "https://www.iitk.ac.in/"
   },
   {
    "id": "road",

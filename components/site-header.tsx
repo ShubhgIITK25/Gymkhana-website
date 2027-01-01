@@ -64,7 +64,7 @@ export function OriginalHeader() {
 <ul role="list">
 <li><Link href="/events">Events</Link></li>
 <li><Link href="/fests">Fests &amp; Flagships</Link></li>
-<li><Link href="/initiatives">Initiatives</Link></li>
+<li><Link href="/initiatives">Key Works &amp; Initiatives</Link></li>
 <li><Link href="/hall-of-fame">Hall of Fame</Link></li>
 <li><Link href="/guide">Student Guide</Link></li>
 <li><Link href="/gallery">Gallery</Link></li>
@@ -154,7 +154,7 @@ export function OriginalHeader() {
 <ul role="list">
 <li><Link href="/events">Events</Link></li>
 <li><Link href="/fests">Fests &amp; Flagships</Link></li>
-<li><Link href="/initiatives">Initiatives</Link></li>
+<li><Link href="/initiatives">Key Works &amp; Initiatives</Link></li>
 <li><Link href="/hall-of-fame">Hall of Fame</Link></li>
 <li><Link href="/guide">Student Guide</Link></li>
 <li><Link href="/gallery">Gallery</Link></li>

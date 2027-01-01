@@ -14,6 +14,4 @@ export const clubs = data.clubs;
 
 export const councilBySlug = (slug: string) => councils.find(council => council.slug === slug);
 export const clubsOf = (council: string) => clubs.filter(club => club.council === council);
-export const clubFor = (council: string, slug: string) => clubs.find(club => club.council === council && club.slug === slug);
-export const clubPath = (club: Club) => `/${club.council}/clubs/${club.slug}`;
 export const verifiedOn = new Date(data.verifiedOn).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });

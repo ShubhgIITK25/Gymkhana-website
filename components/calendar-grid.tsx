@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState, type CSSProperties, type MouseEvent } from "react";
 import { ChevronDownIcon } from "@/components/icons";
-import { addDays, addMonths, barsFor, dayNumber, dayTitle, datesOf, isTimed, monthNames, timeTitle, weekdayOf, weekdays, weekOf, type Bar, type CalendarEvent } from "@/lib/calendar-dates";
+import { addDays, addMonths, barsFor, dayNumber, dayTitle, datesOf, isTimed, timeTitle, weekdayOf, weekdays, weekOf, type Bar, type CalendarEvent } from "@/lib/calendar-dates";
 
 /** What every view of the calendar gets. `openId` is the event whose popup is open. */
 export type ViewProps = {
@@ -24,8 +24,6 @@ export function EventBar({ bar: { event, from, span, lane }, row, before, after,
 const lanesOf = (bars: Bar[]) => bars.reduce((most, bar) => Math.max(most, bar.lane + 1), 1);
 /** How many events of a day have no room in the first `shown` rows. */
 const hiddenOn = (bars: Bar[], index: number, shown: number) => bars.filter(bar => bar.lane >= shown && bar.from <= index && bar.from + bar.span > index).length;
-/** A day's number; the first of a month also names the month. */
-const dayLabel = (day: string) => dayNumber(day) === 1 ? `${monthNames[Number(day.slice(5, 7)) - 1].slice(0, 3)} 1` : dayNumber(day);
 
 /** A month, Sunday to Saturday, in as many weeks as it needs. The first week carries the names of the days. A week has room for four rows: when it needs more, the last one says how many. */
 export function MonthGrid({ cursor, events, now, openId, onDay, onEvent, onMore }: ViewProps & { cursor: string }) {
@@ -38,7 +36,7 @@ export function MonthGrid({ cursor, events, now, openId, onDay, onEvent, onMore 
         {weekdays.map((name, column) => {
           const day = addDays(week, column);
           return <div key={name} className="cal-day" data-day={day} style={{ gridColumn: column + 1 }} data-outside={!day.startsWith(month) || undefined} data-today={day === now && day.startsWith(month) || undefined}>
-            <button type="button" tabIndex={-1} aria-label={`Show ${dayTitle(day)}${day === now ? ", today" : ""}`} onClick={() => onDay(day)}>{index === 0 && <small>{name.slice(0, 3)}</small>}<span>{dayLabel(day)}</span></button>
+            <button type="button" tabIndex={-1} aria-label={`Show ${dayTitle(day)}${day === now ? ", today" : ""}`} onClick={() => onDay(day)}>{index === 0 && <small>{name.slice(0, 3)}</small>}<span>{dayNumber(day)}</span></button>
           </div>;
         })}
         {bars.filter(bar => bar.lane < shown).map(bar => <EventBar key={bar.event.id} bar={bar} row={2} before={index === 0 && !bar.starts} after={index === weeks.length - 1 && !bar.ends} openId={openId} onEvent={onEvent} />)}

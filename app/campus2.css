@@ -29,19 +29,12 @@
 .campus-photo-caption small { color: #cfc493; }
 .campus-more-grid a, .campus-more-grid a > svg:first-child { border-radius: .4rem; }
 
-.campus-checklist summary, .campus-card-chip { font-family: var(--display); font-weight: 600; font-size: 1.5rem; }
+.campus-card-chip { font-family: var(--display); font-weight: 600; font-size: 1.5rem; }
 .campus-card-chip { font-size: 1.25rem; }
 
 /* Bodies */
 .campus-main .campus-body :is(a svg) { margin-left: .3em; }
 
-.bodies-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin: 0; padding: 0; list-style: none; }
-.bodies-card { display: flex; flex-direction: column; gap: .6rem; block-size: 100%; padding: 1.25rem 1.4rem 1.4rem; border: 1px solid var(--c-line); border-top: .35rem solid var(--tone, var(--c-accent)); border-radius: var(--radius); background: var(--c-surface); transition: transform 230ms cubic-bezier(.23, 1, .32, 1), box-shadow 230ms; }
-.bodies-card:hover { transform: translateY(-3px); box-shadow: var(--c-shadow); text-decoration: none; }
-.bodies-card b { color: var(--c-text); }
-.bodies-card-meta { display: flex; justify-content: space-between; gap: .75rem; color: var(--c-muted); }
-.bodies-card-text { color: var(--c-muted); }
-.bodies-card small { margin-top: auto; color: var(--c-muted); }
 .bodies-note, .bodies-empty-note, .bodies-source { color: var(--c-muted); }
 .bodies-note { margin-top: 1.5rem; }
 .bodies-note svg { display: none; }
@@ -54,28 +47,21 @@
 .bodies-cells span { color: var(--c-muted); max-inline-size: 52ch; }
 .bodies-cells em { margin-top: auto; font-style: normal; color: var(--c-accent); }
 .bodies-detail { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: clamp(2rem, 6vw, 7rem); align-items: start; }
-.bodies-facts { display: grid; gap: 1.25rem; margin: 0; }
-.bodies-facts dt { color: var(--c-muted); }
-.bodies-facts dd { margin: .15rem 0 0; overflow-wrap: anywhere; }
-.bodies-facts a, .bodies-detail-copy a:not(.campus-button), .bodies-empty-note a { text-decoration: underline; text-underline-offset: .2em; }
+.bodies-detail-copy a:not(.campus-button), .bodies-empty-note a { text-decoration: underline; text-underline-offset: .2em; }
 .bodies-detail-copy { display: grid; gap: 1rem; }
 .bodies-detail-copy .campus-button { margin-top: 0; }
-.bodies-activities { display: grid; gap: .4rem; margin: 0; padding-inline-start: 1.25rem; list-style: disc; }
 .campus-list.bodies-directory { margin-top: 1.5rem; }
 
-@media (max-width: 1000px) { .bodies-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 900px) {
   .bodies-detail, .bodies-cells { grid-template-columns: minmax(0, 1fr); }
 }
-@media (max-width: 600px) { .bodies-grid { grid-template-columns: minmax(0, 1fr); } }
-@media (prefers-reduced-motion: reduce) { .bodies-panels li, .bodies-card, .bodies-cells a { transition: none !important; } }
+@media (prefers-reduced-motion: reduce) { .bodies-panels li, .bodies-cells a { transition: none !important; } }
 
 /* Governance and support pages */
 .info-people { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin: 0; padding: 0; list-style: none; }
 .info-people li { padding: 1.1rem 1.3rem; border: 1px solid var(--c-line); border-radius: var(--radius); background: var(--c-surface); display: grid; gap: .2rem; }
 .info-people b, .info-name { color: var(--c-text); margin: 0; }
 .info-people span { color: var(--c-muted); }
-.info-quote { margin: 0; text-wrap: balance; }
 .info-president { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 8fr); gap: clamp(2rem, 5vw, 6rem); align-items: center; margin-bottom: 2.5rem; }
 .info-president img { inline-size: 100%; max-inline-size: 20rem; block-size: auto; border-radius: .25rem; }
 .info-president blockquote { margin: 1rem 0; display: grid; gap: .75rem; }
@@ -136,7 +122,6 @@ nav.campus-tabs { position: relative; }
 .bodies-group-head a { color: #fff; }
 .bodies-group-head a:hover { text-decoration: underline; }
 .bodies-group-head :focus-visible { outline-color: #fff; }
-.bodies-group .bodies-grid { gap: .75rem; }
 .campus-main section.bodies-group { padding: 0; }
 
 /* Gallery slider: one photo in front, the neighbours tucked behind on each side */
@@ -188,17 +173,6 @@ nav.campus-tabs { position: relative; }
 .person-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); justify-content: stretch; }
 @media (max-width: 1100px) { .person-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 700px) { .person-grid { grid-template-columns: minmax(0, 1fr); } }
-
-/* Group logos on cards and pages */
-.group-logo { display: inline-grid; place-items: center; flex: none; padding: .3rem; border: 1px solid var(--c-line); border-radius: .6rem; background: #fff; }
-.group-logo[data-size="sm"] { inline-size: 3rem; block-size: 3rem; }
-.group-logo[data-size="lg"] { inline-size: 8rem; block-size: 8rem; padding: .6rem; border-radius: .9rem; }
-.group-logo img { inline-size: 100%; block-size: 100%; object-fit: contain; }
-.bodies-card-top { display: flex; align-items: center; justify-content: space-between; gap: .75rem; }
-.bodies-card-top .bodies-card-meta { flex: 1; align-self: flex-start; }
-.bodies-card-top:not(:has(.group-logo)) { display: block; }
-.bodies-logo-row { grid-column: 1 / -1; margin-bottom: .4rem; }
-.bodies-cells .group-logo { margin-bottom: .25rem; align-self: flex-start; }
 
 /* Festival logos (22 Dec 2026) */
 .campus-fest-logo { position: absolute; z-index: 2; inset-block-start: 1rem; inset-inline-start: 1rem; display: grid; place-items: center; inline-size: 5.5rem; block-size: 5.5rem; padding: .7rem; border: 1px solid #ffffff59; border-radius: var(--radius, 6px); box-shadow: 0 .4rem 1rem #002f224d; }
@@ -274,7 +248,7 @@ nav.campus-tabs { position: relative; }
 /* The capitals sit about .9rem below the top of their line, so the padding is smaller to look equal */
 #administration .bodies-more { margin-top: 2.5rem; padding-top: 1.625rem; border-top: 1px solid #d5d9de; }
 #administration .campus-eyebrow:empty { display: none; }
-.campus-main .campus-body:has(> #administration, > h1 + .cell-cards) { padding-top: 1.625rem; }
+.campus-main .campus-body:has(> #administration, > h1 + .cell-cards, > h1 + #resources) { padding-top: 1.625rem; }
 /* Independent cells: one wide card each, the photo on the left, then the right */
 .cell-cards { display: grid; gap: clamp(1.25rem, 2.5vw, 2rem); margin: 0; padding: 0; list-style: none; }
 .cell-card { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: clamp(1.25rem, 3vw, 2.5rem); background: #f1f3f4; scroll-margin-top: 7rem; }
@@ -335,10 +309,10 @@ nav.campus-tabs { position: relative; }
 .campus-main :is(h2, h3) { color: var(--evergreen); }
 .campus-section-title p { max-width: 65ch; }
 :is(.campus-cta-band, .campus-support) { --hatch-ink: var(--apple); }
-.campus-main :is(.campus-cta-band, .campus-support, .svc-alert, .bodies-group-head) h2 { color: #fff; }
+.campus-main :is(.campus-cta-band, .campus-support, .bodies-group-head) h2 { color: #fff; }
 
 /* Links that lead on */
-.campus-main :is(.bodies-cells em, .campus-action, .svc-rows em) { text-decoration: underline 2px var(--teal); text-underline-offset: .25em; }
+.campus-main :is(.bodies-cells em, .campus-action) { text-decoration: underline 2px var(--teal); text-underline-offset: .25em; }
 
 /* President's Office: the intro is the CoSHA page's, across the full width and in line with the sections below */
 .campus-main .campus-body:has(> #office-overview) { --close: clamp(2.375rem, 4.4vw, 4.25rem); padding-block: 0 var(--close); }
@@ -359,3 +333,5 @@ nav.campus-tabs { position: relative; }
 /* In line with the sections above and below */
 #office-initiatives .section { padding-inline: var(--edge); }
 #office-initiatives .initiatives__inner { width: 100%; }
+
+.bodies-source a { text-decoration: underline; text-underline-offset: .2em; }

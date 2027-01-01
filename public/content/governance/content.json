@@ -23,42 +23,6 @@
     "text": "The Students’ Senate is the main legislative and advisory body of the Students’ Gymkhana. It is made up of the executives, the office holders of the Senate and the senators elected from each programme and batch.",
     "source": "https://www.iitk.ac.in/gymkhana/senate.html"
   },
-  "constitution": {
-    "preamble": "We, the Students of Indian Institute of Technology, Kanpur resolve to constitute a self governing democratic organization called Student’s Gymkhana and do hereby adopt this Constitution.",
-    "source": "https://www.iitk.ac.in/gymkhana/constitution.html",
-    "documents": [
-      {
-        "title": "Constitution of the Students’ Gymkhana",
-        "text": "The constitution itself.",
-        "href": "/constitution/full-text"
-      },
-      {
-        "title": "Appendix I: Rules and Procedures of the Students’ Senate",
-        "text": "How the Senate works.",
-        "href": "/constitution/appendix-1"
-      },
-      {
-        "title": "Appendix II: Financial affairs of the Gymkhana",
-        "text": "Rules and procedures for the Gymkhana’s money.",
-        "href": "/constitution/appendix-2"
-      },
-      {
-        "title": "Statutes of the Institute",
-        "text": "The Institute’s statutes and their schedules.",
-        "href": "/constitution/statutes"
-      },
-      {
-        "title": "Ordinances",
-        "text": "Ordinances on academics, students and halls.",
-        "href": "/constitution/ordinances"
-      },
-      {
-        "title": "Senate Manual (Institute Senate)",
-        "text": "Bye-laws and ordinances. This is the Institute’s academic Senate, not the Students’ Senate.",
-        "href": "/constitution/senate-manual"
-      }
-    ]
-  },
   "administration": {
     "facultyAdvisors": [
       {
@@ -193,38 +157,32 @@
       {
         "title": "Ombudsperson and appeals",
         "text": "Who is on each panel, and how to appeal a suspension.",
-        "href": "/services/ombudsperson",
+        "href": "https://www.iitk.ac.in/dosa/data/Students-Ombudsperson.pdf",
         "label": "Read more"
       },
       {
         "title": "Council of Wardens",
         "text": "Wardens and hall offices, hall by hall.",
-        "href": "/services/council-of-wardens",
+        "href": "/cosha#halls",
         "label": "Find your warden"
       },
       {
         "title": "Anti-ragging",
         "text": "How to report ragging, and the committee for 2026–27.",
-        "href": "/services/anti-ragging",
+        "href": "https://www.iitk.ac.in/dosa/data/anti-ragging2026-14-07-26.pdf",
         "label": "Read more"
       },
       {
         "title": "Student medical insurance",
         "text": "What is covered, and how to claim.",
-        "href": "/services/medical-insurance",
+        "href": "https://www.iitk.ac.in/dosa/data/Student_Medical_Insurance_FAQ-05-08-24.pdf",
         "label": "Read more"
       },
       {
         "title": "Desks, certificates and office orders",
         "text": "Fees, refunds, rooms, day scholar rules and recent orders.",
-        "href": "/services/student-affairs",
+        "href": "https://www.iitk.ac.in/dosa/",
         "label": "Find the right desk"
-      },
-      {
-        "title": "Gymkhana and festival forms",
-        "text": "Event approval, bookings and payments.",
-        "href": "/services/gymkhana-forms",
-        "label": "Get the forms"
       }
     ],
     "queries": [

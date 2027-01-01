@@ -12,7 +12,7 @@ const line = (holder: Holder) => holder.unit ? `${holder.post}, ${holder.unit}` 
 
 /** A council's General Secretary, then the Institute Secretaries. Academics & Career has a row for UG and one for PG. */
 const council = (slug: string) => {
-  const people = [...generalSecretaries(slug), ...instituteSecretaries(slug)];
+  const people = [...generalSecretaries(slug), ...instituteSecretaries(slug)].map(holder => ({ ...holder, ...holder.leadership }));
   const rows = slug === "anc"
     ? (["UG", "PG"] as const).map(level => ({
         label: level === "UG" ? "Undergraduate" : "Postgraduate",

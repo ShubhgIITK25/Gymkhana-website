@@ -1,5 +1,5 @@
 {
-  "_help": "The Hall of Fame page (/hall-of-fame). Leave a field as \"\" when it is not known: the page then shows \"To be added\". awards: \"recent\" is the list of student awards, newest first; a medal's \"missing\" says which years have no names yet. interIit.tech: one entry for each Tech Meet; IIT Kanpur's overall place comes from interIit in councils/snt.json. interIit.sports and interIit.cultural: add an entry to \"meets\" for each meet; \"results\" names a sport or event and the men's and women's (or overall) result. championship: one entry for each year; \"standings\" lists the pools from first to last. Takneek's standings come from takneek.standings in councils/snt.json. Clubs' and teams' wins come from achievements in councils/snt.json. Sources: IIT Kanpur's DoAA and Physical Education pages, and the SnT Council's 2026-27 document.",
+  "_help": "The Hall of Fame page (/hall-of-fame). Leave a field as \"\" when it is not known: the page then leaves it out. A meet without a \"place\" shows its name and results without a position. A competition without standings lists the pools with _ for a rank. awards: \"recent\" is the list of student awards, newest first, kept on file but not shown on the page; a medal's \"missing\" says which years have no names yet. interIit.tech: one entry for each Tech Meet; IIT Kanpur's overall place comes from interIit in councils/snt.json, or from \"place\" here for a meet that is not listed there. interIit.sports and interIit.cultural: add an entry to \"meets\" for each meet, filled in like a Tech Meet, with its own \"place\"; a sports meet's \"edition\" is written like 58th and goes ahead of its name, and \"by\" says whose medal it is (Men, Women or a student's name). A meet's \"session\" is the academic year it is listed under; without one it is not shown. \"photo\", \"alt\", \"focus\" and \"source\" (the page the result comes from, or a list of pages) are optional. \"date\", \"host\", \"points\", \"note\", \"photo\" and \"source\" are kept on file and not shown. championship: one entry for each year; \"standings\" lists the pools from first to last. Takneek's standings come from takneek.standings in councils/snt.json. Clubs' and teams' wins come from achievements in councils/snt.json. Sources: IIT Kanpur's DoAA and Physical Education pages, and the SnT Council's 2026-27 document.",
   "awards": {
     "recent": {
       "checked": "25 December 2026",
@@ -13,14 +13,26 @@
         {"name": "Suraj Kumar", "programme": "PhD, Cognitive Science", "award": "Best Paper Presentation", "where": "National symposium on psychology, University of Delhi", "date": "Oct 2026"},
         {"name": "Chaitanya Sagar", "programme": "MDes, Design", "award": "Best Poster", "where": "India HCI 2026, IIT Hyderabad", "date": "Oct 2026"},
         {"name": "Shubhi Mishra", "programme": "PhD, Chemistry", "award": "Best Oral Presentation", "where": "Conference on Sustainable Environment and Energy, NIT Allahabad", "date": "Oct 2026"},
-        {"name": "Rakesh Maurya", "programme": "PhD, Materials Science", "award": "Best Poster Presentation", "where": "Materials Science and Engineering Congress, Darmstadt, Germany", "date": "Oct 2026"},
+        {
+          "name": "Rakesh Maurya",
+          "programme": "PhD, Materials Science",
+          "award": "Best Poster Presentation",
+          "where": "Materials Science and Engineering Congress, Darmstadt, Germany",
+          "date": "Oct 2026"
+        },
         {"name": "Ayusie Goyal", "programme": "PhD, Chemistry", "award": "Best Poster", "where": "ACS ES&T Workshop India, IIT Kanpur", "date": "Oct 2026"},
         {"name": "Praveen Kavuru", "programme": "PhD, Chemical Engineering", "award": "Best Poster", "where": "Conference on Interfacial Phenomena in Droplets, IISc Bangalore", "date": "Oct 2026"},
         {"name": "Anindya Ganguly and Venkatesh Kumar", "programme": "PhD, Computer Science", "award": "Qualcomm Innovation Fellowship 2026", "where": "For secure system design", "date": "Oct 2026"},
         {"name": "Manajit Mandal", "programme": "FARE fellow, Chemistry", "award": "Best Poster", "where": "Chirality@TheNanoscale 2026, Lipari, Italy", "date": "Sep 2026"},
         {"name": "J. Manojkumar", "programme": "PhD, Chemistry", "award": "Emerging Researcher Award", "where": "RSC India Sustainability Forum, Pune", "date": "Sep 2026"},
         {"name": "Shahid Majeed Dar", "programme": "PhD, Economics", "award": "Best Paper Award 2025", "where": "Journal: Economic Analysis and Policy", "date": "Aug 2026"},
-        {"name": "Bhavi Chaturvedi", "programme": "MTech, Materials Science", "award": "Pratibha-Eaton’s Excellence Award 2026", "where": "For a plan to turn waste heat into power", "date": "Aug 2026"},
+        {
+          "name": "Bhavi Chaturvedi",
+          "programme": "MTech, Materials Science",
+          "award": "Pratibha-Eaton’s Excellence Award 2026",
+          "where": "For a plan to turn waste heat into power",
+          "date": "Aug 2026"
+        },
         {"name": "Richa Verma", "programme": "PhD, Economics", "award": "Best Paper", "where": "ICEPAD 2026, BITS Pilani, Goa", "date": "Jul 2026"},
         {
           "name": "Kuldeep Chaudhary, Chirayush Mohanty, Abhinav Kumar Karn and Dilip Parmar",
@@ -36,8 +48,16 @@
     },
     "presidentsGoldMedal": {
       "source": "https://www.iitk.ac.in/doaa/awards-medals",
-      "missing": "2020 to 2026",
+      "missing": "",
+      "note": "2020 to 2026 were given and verified by the Gymkhana.",
       "list": [
+        ["Sagar K V", 2026],
+        ["Talin Gupta", 2025],
+        ["Kunwar Preet Singh", 2024],
+        ["Farzan Adil Byramji", 2023],
+        ["Shashwat Gupta", 2022],
+        ["Abhyuday Pandey", 2021],
+        ["Raghav Garg", 2020],
         ["Someshwar Jain", 2019],
         ["Saksham Sharma", 2018],
         ["Sansit Patnaik", 2017],
@@ -131,38 +151,21 @@
         ["Suman Banerjee", "Computer Science", 1996],
         ["Manish Kumar Govil", "Mechanical Engineering", 1995]
       ]
-    },
-    "blues": {
-      "source": "https://iitk.ac.in/pes/institute-blues-awardees",
-      "note": "The institute’s list gives names and years only. It does not say which sport or what the award is for.",
-      "missing": "2022 to 2026",
-      "list": [
-        ["Ashish Milindd Ganvir", 2013],
-        ["Brijesh Kumar Yadav", 2013],
-        ["Veer Singh Meena", 2014],
-        ["Namita Bhatia", 2014],
-        ["Mohit Gupta", 2014],
-        ["Parth Ranjan", 2014],
-        ["Aaditya Ranade", 2015],
-        ["Maitrey Verma", 2016],
-        ["Mutyala Devi", 2016],
-        ["Mendraguthi Surya Prakash", 2017],
-        ["Anisha Thomas", 2017],
-        ["Sagar Batra", 2018],
-        ["Arshil Abbas Naqvi", 2019],
-        ["N Ajay Chandra", 2020],
-        ["Soumarup Bhattacharyya", 2021]
-      ]
     }
   },
   "interIit": {
     "tech": [
       {
         "edition": "15.0",
+        "session": "2026–27",
+        "date": "December 2026",
+        "photo": "/content/images/hall-of-fame/inter-iit-tech-15.webp",
+        "alt": "IIT Kanpur’s contingent for Inter IIT Tech Meet 15.0",
+        "source": "https://iitk.ac.in/inter-iit-tech-meet-15",
         "year": "2026",
         "host": "IIT Guwahati",
         "points": "3150.26",
-        "note": "First of 23 IITs, ahead of IIT Roorkee and IIT Indore.",
+        "note": "",
         "medals": [
           {"medal": "Gold", "event": "IMC Trading", "by": ""},
           {"medal": "Gold", "event": "Rime", "by": ""},
@@ -174,6 +177,12 @@
       },
       {
         "edition": "14.0",
+        "session": "2025–26",
+        "date": "December 2025",
+        "points": "2951.93",
+        "photo": "/content/images/hall-of-fame/inter-iit-tech-14.webp",
+        "alt": "IIT Kanpur’s contingent with the trophy on stage at IIT Patna",
+        "source": "https://iitk.ac.in/inter-iit-tech-meet-2025",
         "year": "2025",
         "host": "IIT Patna",
         "medals": [
@@ -188,7 +197,10 @@
       },
       {
         "edition": "13.0",
+        "session": "2024–25",
         "year": "2024",
+        "date": "December 2024",
+        "host": "IIT Bombay",
         "medals": [
           {"medal": "Silver", "event": "Zelta (High Prep)", "by": "Finance and Analytics Club"},
           {"medal": "Bronze", "event": "Low Prep", "by": "Robotics Club"},
@@ -196,68 +208,395 @@
           {"medal": "Bronze", "event": "", "by": "Game Development Club"}
         ]
       },
-      {"edition": "12.0", "year": "", "medals": [{"medal": "Gold", "event": "", "by": "Team Humanoid"}]},
+      {"edition": "12.0", "session": "2023–24", "year": "2023", "date": "December 2023", "host": "IIT Madras", "medals": [{"medal": "Gold", "event": "", "by": "Team Humanoid"}]},
       {
         "edition": "11.0",
-        "year": "2022",
+        "session": "2022–23",
+        "year": "2023",
+        "date": "Early 2023",
+        "host": "IIT Kanpur",
+        "source": "https://voxiitk.com/decrypting-inter-iit-tech-meet-11-0/",
         "medals": [
           {"medal": "Gold", "event": "JLR", "by": "Robotics Club"},
           {"medal": "Gold", "event": "GradCapital (High Prep)", "by": "Finance and Analytics Club"},
           {"medal": "Gold", "event": "", "by": "Team Humanoid"},
           {"medal": "Gold", "event": "", "by": "IITK Consulting Group"},
           {"medal": "Bronze", "event": "QuantInsti (Low Prep)", "by": "Finance and Analytics Club"},
-          {"medal": "Bronze", "event": "Pluto swarm drone challenge", "by": "Team Aerial Robotics"}
+          {"medal": "Bronze", "event": "Pluto swarm drone challenge", "by": "Team Aerial Robotics"},
+          {"medal": "Bronze", "event": "ISRO Chandrayaan Moon Mapping", "by": "Astronomy Club"}
         ]
       },
-      {"edition": "10.0", "year": "", "medals": [{"medal": "Silver", "event": "DRDO UAV-guided UGV Navigation", "by": "Team Aerial Robotics"}]},
-      {"edition": "9.0", "year": "", "medals": [{"medal": "Bronze", "event": "DRDO UAV Exploration", "by": "Team Aerial Robotics"}]},
+      {
+        "edition": "10.0",
+        "session": "2021–22",
+        "year": "2022",
+        "host": "IIT Kharagpur (online)",
+        "source": "https://wiki-1hu.pages.dev/club/competitions/inter%20iit",
+        "medals": [
+          {"medal": "Silver", "event": "DRDO UAV-guided UGV Navigation", "by": "Team Aerial Robotics"},
+          {"medal": "3rd", "event": "ISRO Identification of Solar Bursts", "by": "Astronomy Club"}
+        ]
+      },
+      {
+        "edition": "9.0",
+        "session": "2020–21",
+        "year": "2021",
+        "date": "March 2021",
+        "host": "IIT Guwahati (online)",
+        "note": "Overall champions with three gold, three silver and three bronze medals from 11 events.",
+        "source": "https://www.iitk.ac.in/inter-iit-tech-meet",
+        "medals": [
+          {"medal": "Gold", "event": "Bosch Traffic Sign Recognition", "by": ""},
+          {"medal": "Gold", "event": "Saptang Labs Network Security Hackathon", "by": ""},
+          {"medal": "Silver", "event": "ISRO Visualisation Tool for AstroSat Observations", "by": "Astronomy Club"},
+          {"medal": "Silver", "event": "RuTAG-NE Agrobot Challenge", "by": ""},
+          {"medal": "Bronze", "event": "Bosch Electric Vehicle Simulation", "by": ""},
+          {"medal": "Bronze", "event": "DRDO UAV Exploration", "by": "Team Aerial Robotics"}
+        ]
+      },
       {
         "edition": "8.0",
+        "session": "2019–20",
         "year": "2019",
+        "date": "December 2019",
+        "host": "IIT Roorkee",
         "medals": [
-          {"medal": "Gold", "event": "Sole gold, 400 out of 400, with a DRDO special mention", "by": "Team Aerial Robotics"},
+          {"medal": "Gold", "event": "", "by": "Team Aerial Robotics"},
           {"medal": "Gold", "event": "DRISHTEE", "by": "Electronics Club"},
-          {"medal": "Gold", "event": "", "by": "IITK Consulting Group"},
-          {"medal": "Silver", "event": "BARC", "by": "Electronics Club"},
-          {"medal": "Bronze", "event": "BETiC", "by": "Electronics Club"}
+          {"medal": "Gold", "event": "", "by": "IITK Consulting Group"}
         ]
       },
       {
         "edition": "7.0",
+        "session": "2018–19",
         "year": "2018",
+        "host": "IIT Bombay",
+        "date": "December 2018",
+        "source": "https://gymkhana.iitkgp.ac.in/results/interiit",
         "medals": [
           {"medal": "Gold", "event": "DRDO", "by": "Electronics Club"},
           {"medal": "Silver", "event": "Drona Aviation PlutoX hackathon", "by": "Team Aerial Robotics"},
+          {"medal": "Silver", "event": "TCTD Challenge", "by": ""},
+          {"medal": "Silver", "event": "Star Cluster Identifier", "by": ""},
+          {"medal": "Silver", "event": "Eye in the Sky", "by": ""},
+          {"medal": "Silver", "event": "BARC TV Audience Measurement", "by": "Electronics Club"},
+          {"medal": "Bronze", "event": "BETiC Innovation", "by": "Electronics Club"},
           {"medal": "2nd runner-up", "event": "Warehouse event", "by": "Aeromodelling Club"}
         ]
       },
-      {"edition": "", "year": "2017", "medals": [{"medal": "Winner", "event": "Aircraft design", "by": "Aeromodelling Club"}]}
+      {
+        "edition": "5.0",
+        "session": "2016–17",
+        "year": "2017",
+        "host": "IIT Kanpur",
+        "place": "1st",
+        "source": ["https://iitk.ac.in/dora/newsletters/2017/vol2_Issue2/inter-iit-tech.html", "https://gymkhana.iitkgp.ac.in/results/interiit"],
+        "note": "Winners of the General Championship as the host institute.",
+        "medals": [
+          {"medal": "Gold", "event": "Eyes on the Sky (glider design)", "by": ""},
+          {"medal": "Gold", "event": "UAV Design Challenge", "by": ""},
+          {"medal": "Gold", "event": "Dashboard", "by": ""},
+          {"medal": "Silver", "event": "UAV Design Challenge", "by": ""},
+          {"medal": "Silver", "event": "Case Study", "by": ""},
+          {"medal": "Silver", "event": "Product Exhibition", "by": ""},
+          {"medal": "Bronze", "event": "Indoor Localisation", "by": ""}
+        ]
+      }
     ],
     "sports": {
       "meets": [
-        {"name": "Latest meet", "results": []},
         {
-          "name": "2019",
-          "results": [
-            {"event": "Athletics", "men": "", "women": ""},
-            {"event": "Aquatics", "men": "", "women": ""},
-            {"event": "Badminton", "men": "", "women": "Silver"},
-            {"event": "Basketball", "men": "", "women": ""},
-            {"event": "Cricket", "men": "", "women": ""},
-            {"event": "Football", "men": "", "women": ""},
-            {"event": "Hockey", "men": "", "women": ""},
-            {"event": "Lawn Tennis", "men": "", "women": ""},
-            {"event": "Squash", "men": "", "women": ""},
-            {"event": "Table Tennis", "men": "", "women": ""},
-            {"event": "Volleyball", "men": "", "women": ""},
-            {"event": "Weightlifting", "men": "", "women": ""}
-          ],
-          "source": "https://iitk.ac.in/badminton"
+          "edition": "58th", "year": "2025",
+          "session": "2025–26",
+          "host": "IITs Hyderabad, Madras and Tirupati",
+          "place": "5th",
+          "note": "The men’s contingent placed third. IIT Kanpur sent 185 students to the 58th edition.",
+          "source": "https://iitk.ac.in/inter-iit-students-and-staff-sports-meets-2025",
+          "medals": [
+            {"medal": "Gold", "event": "Hockey", "by": "Men"},
+            {"medal": "Gold", "event": "Long jump", "by": "Karishma Singh"},
+            {"medal": "Gold", "event": "Weightlifting, 79 kg", "by": "Dhruv Shetty"},
+            {"medal": "Silver", "event": "Lawn tennis", "by": "Men"},
+            {"medal": "Silver", "event": "Squash", "by": "Women"},
+            {"medal": "Silver", "event": "100 m hurdles", "by": "Karishma Singh"},
+            {"medal": "Silver", "event": "110 m hurdles", "by": "Anukalp Rai"},
+            {"medal": "Silver", "event": "Weightlifting, 65 kg", "by": "Sabavath Venkatesh"},
+            {"medal": "Bronze", "event": "Basketball", "by": "Men"},
+            {"medal": "Bronze", "event": "Table tennis", "by": "Men"},
+            {"medal": "Bronze", "event": "Table tennis", "by": "Women"},
+            {"medal": "Bronze", "event": "Water polo", "by": ""},
+            {"medal": "Bronze", "event": "100 m hurdles", "by": "Sameira R. Nair"}
+          ]
+        },
+        {
+          "edition": "57th", "year": "2024",
+          "session": "2024–25",
+          "date": "December 2024",
+          "host": "IITs Kanpur and Indore",
+          "note": "Second in the men’s general championship at the 57th edition.",
+          "source": "https://iitk.ac.in/concludes-57th-inter-iit-students-sports-meet",
+          "medals": [
+            {"medal": "1st", "event": "Lawn tennis", "by": "Men"},
+            {"medal": "2nd", "event": "March-past", "by": ""},
+            {"medal": "Most Valuable Player", "event": "Lawn tennis, men", "by": "Aradhya Goel"},
+            {"medal": "Most Valuable Player", "event": "Table tennis, men", "by": "Dhruv"}
+          ]
+        },
+        {
+          "edition": "54th", "year": "2019",
+          "session": "2019–20",
+          "date": "December 2019",
+          "host": "IITs Kharagpur and Bhubaneswar",
+          "note": "The women’s contingent placed third overall at the 54th edition.",
+          "source": ["https://iitk.ac.in/badminton", "https://gymkhana.iitkgp.ac.in/results/interiit"],
+          "medals": [
+            {"medal": "Gold", "event": "Table tennis", "by": "Women"},
+            {"medal": "Silver", "event": "Badminton", "by": "Women"},
+            {"medal": "Silver", "event": "Cricket", "by": "Men"},
+            {"medal": "Silver", "event": "Squash", "by": "Men"},
+            {"medal": "Silver", "event": "Water polo", "by": "Men"},
+            {"medal": "Bronze", "event": "Aquatics", "by": "Women"},
+            {"medal": "Bronze", "event": "Athletics", "by": "Women"}
+          ]
+        },
+        {
+          "edition": "53rd", "year": "2018",
+          "session": "2018–19",
+          "date": "December 2018",
+          "host": "IIT Guwahati",
+          "note": "Only some of the results are on record so far.",
+          "source": "https://gymkhana.iitkgp.ac.in/results/interiit",
+          "medals": [{"medal": "Silver", "event": "Basketball", "by": "Men"}, {"medal": "Silver", "event": "Cricket", "by": "Men"}]
+        },
+        {
+          "edition": "52nd", "year": "2017",
+          "session": "2017–18",
+          "date": "December 2017",
+          "host": "IIT Madras",
+          "place": "3rd",
+          "note": "The men’s contingent placed second at the 52nd edition.",
+          "source": ["https://indiaeducationdiary.in/52nd-edition-inter-iit-sports-meet-concluded-iit-madras/", "https://gymkhana.iitkgp.ac.in/results/interiit"],
+          "medals": [
+            {"medal": "Gold", "event": "Water polo", "by": "Men"},
+            {"medal": "Gold", "event": "Weightlifting", "by": "Men"},
+            {"medal": "Silver", "event": "Athletics", "by": "Men"},
+            {"medal": "Silver", "event": "Lawn tennis", "by": "Men"},
+            {"medal": "Bronze", "event": "Aquatics", "by": "Men"},
+            {"medal": "Bronze", "event": "Basketball", "by": "Men"},
+            {"medal": "Bronze", "event": "Basketball", "by": "Women"},
+            {"medal": "Bronze", "event": "Cricket", "by": "Men"},
+            {"medal": "Bronze", "event": "Volleyball", "by": "Women"}
+          ]
+        },
+        {
+          "edition": "51st", "year": "2016",
+          "session": "2016–17",
+          "date": "December 2016",
+          "host": "IIT Kanpur",
+          "place": "1st",
+          "note": "Third championship in a row, won at home with 122 points at the 51st edition.",
+          "source": ["https://www.pagalguy.com/articles/iit-kanpur-wins-inter-iit-sports-championship-third-time-in-a-row-1637", "https://gymkhana.iitkgp.ac.in/results/interiit"],
+          "medals": [
+            {"medal": "Gold", "event": "Badminton", "by": "Men"},
+            {"medal": "Gold", "event": "Cricket", "by": "Men"},
+            {"medal": "Gold", "event": "Football", "by": "Men"},
+            {"medal": "Gold", "event": "Lawn tennis", "by": "Men"},
+            {"medal": "Gold", "event": "Squash", "by": "Men"},
+            {"medal": "Gold", "event": "Volleyball", "by": "Men"},
+            {"medal": "Gold", "event": "Weightlifting", "by": "Men"},
+            {"medal": "Silver", "event": "Athletics", "by": "Men"},
+            {"medal": "Silver", "event": "Badminton", "by": "Women"},
+            {"medal": "Silver", "event": "Hockey", "by": "Men"},
+            {"medal": "Bronze", "event": "Basketball", "by": "Women"},
+            {"medal": "Bronze", "event": "Lawn tennis", "by": "Women"},
+            {"medal": "Bronze", "event": "Volleyball", "by": "Women"}
+          ]
+        },
+        {
+          "edition": "50th", "year": "2014",
+          "session": "2014–15",
+          "date": "December 2014",
+          "host": "IIT Bombay",
+          "place": "1st",
+          "note": "Won the men’s general championship by half a point over IIT Roorkee at the 50th edition.",
+          "source": ["https://insightiitb.org/inter-iit-2014-a-summary/","https://voxiitk.com/inter-iit-2014-an-encore/"],
+          "medals": [
+            { "medal": "1st", "event": "Athletics", "by": "Men" },
+            { "medal": "Gold", "event": "Badminton", "by": "Men" },
+            { "medal": "Gold", "event": "Lawn tennis", "by": "Men" },
+            { "medal": "Gold", "event": "High jump", "by": "Devi Mutyala" },
+            { "medal": "Gold", "event": "Shot put", "by": "Shubham Yadav" },
+            { "medal": "Gold", "event": "Discus throw", "by": "Shubham Yadav" },
+            { "medal": "Gold", "event": "Javelin throw", "by": "Shivam Kumar" },
+            { "medal": "Gold", "event": "5000 m", "by": "Rai Singh Meena" },
+            { "medal": "Gold", "event": "110 m hurdles", "by": "Surya Prakash" },
+            { "medal": "Gold", "event": "400 m hurdles", "by": "Akshat Verma" },
+            { "medal": "Gold", "event": "Pole vault", "by": "" },
+            { "medal": "Gold", "event": "Weightlifting, 69 kg", "by": "Ritesh Giri" },
+            { "medal": "Silver", "event": "800 m", "by": "Rai Singh Meena" },
+            { "medal": "Silver", "event": "1500 m", "by": "Rai Singh Meena" },
+            { "medal": "Silver", "event": "110 m hurdles", "by": "Akshat Verma" },
+            { "medal": "Silver", "event": "Weightlifting, open category", "by": "Robinson Guria" },
+            { "medal": "2nd", "event": "400 m", "by": "Vikrant Singh" }
+          ]
+        },
+        {
+          "edition": "49th", "year": "2013",
+          "session": "2013–14",
+          "date": "December 2013",
+          "host": "IIT Guwahati",
+          "place": "1st",
+          "note": "IIT Kanpur’s first championship, at the 49th edition. The men’s contingent won its general championship.",
+          "source": ["https://en.wikipedia.org/wiki/Inter_IIT_Sports_Meet","https://voxiitk.com/49th-inter-iit-sports-meet-iit-guwahati-the-great-kanpuriya-gc-campaign/"],
+          "medals": [
+            { "medal": "Gold", "event": "Cricket", "by": "" },
+            { "medal": "Gold", "event": "Volleyball", "by": "Women" },
+            { "medal": "Gold", "event": "Long jump", "by": "Devi Mutyala" },
+            { "medal": "Gold", "event": "High jump", "by": "Surya Prakash" },
+            { "medal": "Gold", "event": "1500 m", "by": "Rai Singh Meena" },
+            { "medal": "Silver", "event": "4 × 400 m relay", "by": "" },
+            { "medal": "Bronze", "event": "1500 m", "by": "Deepak Bansal" },
+            { "medal": "3rd", "event": "Lawn tennis", "by": "Men" },
+            { "medal": "3rd", "event": "Table tennis", "by": "Women" }
+          ]
+        },
+        {
+          "edition": "41st", "year": "2005",
+          "session": "2005–06",
+          "date": "December 2005",
+          "host": "IIT Roorkee",
+          "note": "The women’s contingent placed second with 22 points at the 41st edition.",
+          "source": "https://www.iitk.ac.in/sports/interiit.html",
+          "medals": [
+            {"medal": "Gold", "event": "Badminton", "by": "Women"},
+            {"medal": "Gold", "event": "Shot put", "by": "Sandeep Yedlapalli"},
+            {"medal": "Gold", "event": "400 m", "by": "Jyoti Mishra"},
+            {"medal": "Silver", "event": "Water polo", "by": ""},
+            {"medal": "Bronze", "event": "Volleyball", "by": ""},
+            {"medal": "Bronze", "event": "Athletics", "by": "Women"},
+            {"medal": "Bronze", "event": "4 × 100 m relay", "by": "Women"},
+            {"medal": "Bronze", "event": "5000 m", "by": "Rajeev Kapoor"},
+            {"medal": "Bronze", "event": "Weightlifting, 69–77 kg", "by": "Avinash Rawat"},
+            {"medal": "Mr Inter IIT 2005", "event": "", "by": "U Ganapathi"}
+          ]
         }
-      ],
-      "others": [{"text": "Gold for the girls’ team and silver for the boys’ team at Udghosh 2019.", "source": "https://iitk.ac.in/badminton"}, {"text": "Bronze at Sportech 2019.", "source": "https://iitk.ac.in/badminton"}]
+      ]
     },
-    "cultural": {"meets": []}
+    "cultural": {
+      "meets": [
+        {
+          "edition": "8.0",
+          "session": "2025–26",
+          "date": "December 2025",
+          "host": "IIT Kanpur",
+          "place": "1st",
+          "note": "",
+          "photo": "/content/images/hall-of-fame/inter-iit-cultural-8.webp",
+          "alt": "IIT Kanpur’s cultural contingent in the open air theatre",
+          "source": "https://iitk.ac.in/inter-iit-cultural-meet-2026",
+          "medals": [
+            {"medal": "Gold", "event": "Speaking Arts Cup", "by": ""},
+            {"medal": "Gold", "event": "Theatre Arts Cup", "by": ""},
+            {"medal": "Gold", "event": "Digital Arts Cup", "by": ""},
+            {"medal": "Gold", "event": "Photography Cup", "by": ""},
+            {"medal": "Gold", "event": "Fashion Cup", "by": ""},
+            {"medal": "Gold", "event": "Culinary Arts Cup", "by": ""},
+            {"medal": "Silver", "event": "Dance Arts Cup", "by": ""},
+            {"medal": "Silver", "event": "Musical Arts Cup", "by": ""},
+            {"medal": "Bronze", "event": "Comedic Arts Cup", "by": ""},
+            {"medal": "Bronze", "event": "Fine Arts Cup", "by": ""},
+            {"medal": "Gold", "event": "Hindi Story Writing", "by": ""},
+            {"medal": "Gold", "event": "Hindi Slam Poetry", "by": ""},
+            {"medal": "Gold", "event": "Asian Parliamentary Debate (adjudicators)", "by": ""},
+            {"medal": "Gold", "event": "Group Dance", "by": ""},
+            {"medal": "Gold", "event": "Mime", "by": ""},
+            {"medal": "Gold", "event": "Pair on Stage", "by": ""},
+            {"medal": "Gold", "event": "Street Photography", "by": ""},
+            {"medal": "Gold", "event": "Photostory", "by": ""},
+            {"medal": "Gold", "event": "Themed Photography", "by": ""},
+            {"medal": "Gold", "event": "Fashion Show", "by": ""},
+            {"medal": "Gold", "event": "Online Modelling", "by": ""},
+            {"medal": "Gold", "event": "Cook Off", "by": ""},
+            {"medal": "Gold", "event": "Tag Team", "by": ""},
+            {"medal": "Gold", "event": "Mixology", "by": ""},
+            {"medal": "Silver", "event": "Design Marathon", "by": ""},
+            {"medal": "Silver", "event": "Graphic Design", "by": ""},
+            {"medal": "Silver", "event": "Costume Design", "by": ""},
+            {"medal": "Silver", "event": "Band Competition", "by": ""},
+            {"medal": "Silver", "event": "Street Play", "by": ""},
+            {"medal": "Silver", "event": "Stage Play", "by": ""},
+            {"medal": "Silver", "event": "Hindi Slam Poetry", "by": ""},
+            {"medal": "Bronze", "event": "Sports Quiz", "by": ""},
+            {"medal": "Bronze", "event": "Asian Parliamentary Debate (team)", "by": ""},
+            {"medal": "Bronze", "event": "Just Duet", "by": ""},
+            {"medal": "Bronze", "event": "51 Hour Short Film", "by": ""},
+            {"medal": "Bronze", "event": "Canvas Painting", "by": ""},
+            {"medal": "Bronze", "event": "Graphic Design", "by": ""},
+            {"medal": "Bronze", "event": "3D Animation", "by": ""},
+            {"medal": "Bronze", "event": "Online Modelling", "by": ""}
+          ]
+        },
+        {
+          "edition": "7.0",
+          "session": "2024–25",
+          "date": "December 2024",
+          "host": "IIT Patna",
+          "source": "https://gymkhana.iitkgp.ac.in/results/interiit",
+          "medals": [{"medal": "Gold", "event": "Dance Arts", "by": ""}, {"medal": "Silver", "event": "Digital Arts", "by": ""}, {"medal": "Bronze", "event": "Filmmaking", "by": ""}]
+        },
+        {
+          "edition": "6.0",
+          "session": "2023–24",
+          "date": "December 2023",
+          "host": "IIT Kharagpur",
+          "source": "https://gymkhana.iitkgp.ac.in/results/interiit",
+          "medals": [{"medal": "Silver", "event": "Musical Arts", "by": ""}, {"medal": "Silver", "event": "Speaking and Comedic Arts", "by": ""}]
+        },
+        {"edition": "5.0", "session": "2022–23", "date": "January 2023", "host": "IIT Madras", "place": "9th", "source": "https://voxiitk.com/a-review-of-the-inter-iit-cult-meet-5-0/", "medals": []},
+        {
+          "edition": "4.0",
+          "session": "2019–20",
+          "date": "2019",
+          "host": "IIT Bombay",
+          "place": "5th",
+          "source": "https://gymkhana.iitkgp.ac.in/results/interiit",
+          "medals": [
+            {"medal": "Gold", "event": "Dance", "by": ""},
+            {"medal": "Silver", "event": "Literary Arts", "by": ""},
+            {"medal": "Bronze", "event": "Dramatics", "by": ""},
+            {"medal": "Bronze", "event": "Miscellaneous", "by": ""}
+          ]
+        },
+        {
+          "edition": "2.0",
+          "session": "2017–18",
+          "date": "2017",
+          "host": "IIT Kanpur",
+          "source": "https://gymkhana.iitkgp.ac.in/results/interiit",
+          "medals": [
+            {"medal": "Gold", "event": "Cyber Hustle", "by": ""},
+            {"medal": "Gold", "event": "India Quiz", "by": ""},
+            {"medal": "Gold", "event": "Online Photography", "by": ""},
+            {"medal": "Silver", "event": "English Poetry Slam", "by": ""},
+            {"medal": "Silver", "event": "Online Short Film", "by": ""},
+            {"medal": "Bronze", "event": "Do-It", "by": ""},
+            {"medal": "Bronze", "event": "General Quiz", "by": ""},
+            {"medal": "Bronze", "event": "Group Dance", "by": ""},
+            {"medal": "Bronze", "event": "Kavyanjali", "by": ""}
+          ]
+        },
+        {
+          "edition": "1.0",
+          "session": "2016–17",
+          "date": "December 2016",
+          "host": "IIT Bombay",
+          "place": "3rd",
+          "note": "The first Inter IIT Cultural Meet, with 14 IITs taking part.",
+          "source": "https://iitk.ac.in/dora/newsletters/2017/vol2_Issue2/inter-iit-cult.html",
+          "medals": [{"medal": "1st", "event": "Street Play", "by": ""}, {"medal": "2nd", "event": "Group Dance", "by": ""}, {"medal": "3rd", "event": "Band Competition", "by": ""}]
+        }
+      ]
+    }
   },
   "championship": {
     "events": ["Takneek", "Galaxy", "Inferno"],

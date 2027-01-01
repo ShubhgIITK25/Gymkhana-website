@@ -5,22 +5,16 @@ import { BodiesShell } from "@/components/bodies-shell";
 import { CouncilBlocks } from "@/components/council-blocks";
 import { ClubsDirectory } from "@/components/clubs-directory";
 import { CampusSectionTitle } from "@/components/campus-shell";
-import { GroupLogo } from "@/components/group-logo";
-import { RichText } from "@/components/rich-text";
-import { Contacts } from "@/components/service-pages";
-import { allLogos, identitiesFor, identityFor, prettyUrl } from "@/lib/identity";
+import { allLogos, identitiesFor } from "@/lib/identity";
 import Image from "next/image";
 import { ExternalIcon } from "@/components/icons";
 import { themeFor } from "@/lib/council-themes";
 import { Avatar } from "@/components/avatar";
-import { detailsChecked, detailsFor } from "@/lib/club-details";
-import { councilCoordinators, groupPeople, instituteSecretaries, named, profiles, type Holder } from "@/lib/holders";
+import { councilCoordinators, instituteSecretaries, named, profiles, type Holder } from "@/lib/holders";
 import { leadersOfCouncil } from "@/lib/office-holders";
 import { PersonGrid } from "@/components/person-card";
-import { bodies, cells, clubFor, clubPath, clubsOf, councilBySlug, councils, typeLabels, typePlurals } from "@/lib/bodies";
+import { bodies, cells, clubsOf, councilBySlug, councils, typeLabels, typePlurals } from "@/lib/bodies";
 
-
-const Ext = ({ href, children }: { href: string; children: React.ReactNode }) => <a href={href} rel="noopener noreferrer">{children}<ExternalIcon /><span className="sr-only"> (opens another site)</span></a>;
 
 export function CouncilPage({ slug }: { slug: string }) {
   const council = councilBySlug(slug);
@@ -46,8 +40,8 @@ export function CouncilPage({ slug }: { slug: string }) {
   </BodiesShell>;
 }
 
-/** Who runs a club, cell or wing, from data/<year>/. Nothing shows until someone is listed there. */
-function Runners({ holders, title = "Who runs it" }: { holders: readonly Holder[]; title?: string }) {
+/** Who runs the council, from data/<year>/. Nothing shows until someone is listed there. */
+function Runners({ holders, title }: { holders: readonly Holder[]; title: string }) {
   return holders.length > 0 && <div className="bodies-more"><CampusSectionTitle eyebrow="" title={title} />
     <PersonGrid people={holders.map(holder => ({ id: holder.id, name: holder.name, role: holder.post, email: holder.email, image: holder.image, links: profiles(holder) }))} /></div>;
 }
@@ -84,46 +78,8 @@ function CouncilPictures({ council, photos }: { council: string; photos: Photo[]
 }
 
 
-export function ClubPage({ council: councilSlug, slug }: { council: string; slug: string }) {
-  const council = councilBySlug(councilSlug);
-  const club = clubFor(councilSlug, slug);
-  if (!council || !club) notFound();
-  const related = clubsOf(councilSlug).filter(item => item.slug !== slug).slice(0, 6);
-  const own = identityFor(club.slug);
-  const detail = detailsFor(club.slug);
-  const leaders = leadersOfCouncil(councilSlug);
-  return <BodiesShell council={council} title={club.name} description={club.description} cta={{ label: `Back to ${council.short}`, href: `/${council.slug}` }} cta2={own.website ? { label: "Club website", href: own.website, external: true } : undefined} crumbs={[{ label: "Home", href: "/" }, { label: council.short, href: `/${council.slug}` }, { label: club.name }]}>
-    <div className="bodies-detail">
-      <dl className="bodies-facts">
-        {own.logo && <div className="bodies-logo-row"><GroupLogo src={own.logo} name={club.name} size="lg" /></div>}
-        {own.website && <div><dt>Website</dt><dd><Ext href={own.website}>{prettyUrl(own.website)}</Ext></dd></div>}
-        {own.github && <div><dt>GitHub</dt><dd><Ext href={own.github}>{own.github.replace("https://github.com/", "")}</Ext></dd></div>}
-        {detail?.facts.map(([label, value]) => <div key={label}><dt>{label}</dt><dd><RichText>{value}</RichText></dd></div>)}
-        <div><dt>Type</dt><dd>{typeLabels[club.type]}</dd></div>
-        <div><dt>Council</dt><dd><Link href={`/${council.slug}`}>{council.name}</Link></dd></div>
-        <div><dt>Council placement</dt><dd>{club.placement === "listed" ? "Listed on an institute page" : "Inferred, not confirmed"}</dd></div>
-      </dl>
-      <div className="bodies-detail-copy">
-        {detail && <>
-          <h2>About</h2>
-          {detail.about.map(text => <p key={text}>{text}</p>)}
-          {detail.activities.length > 0 && <><h2>What it does</h2><ul className="bodies-activities">{detail.activities.map(item => <li key={item}>{item}</li>)}</ul></>}
-        </>}
-        <h2>How to get involved</h2>
-        <p>{detail && detail.contacts.length > 0 ? "Get in touch below, or ask" : "Ask"} the <Link href={`/${council.slug}`}>{council.name}</Link> about joining.{leaders.length > 0 && <> Speak to {leaders.map(person => `${person.name} (${person.title})`).join(" or ")}.</>}</p>
-        {detail && detail.contacts.length > 0 && <Contacts items={detail.contacts} />}
-        {club.href && <p><a className="campus-button" href={club.href} rel="noopener noreferrer">Council website<ExternalIcon /><span className="sr-only"> (opens another site)</span></a></p>}
-        {detail && <p className="bodies-source">Taken from IIT Kanpur’s own pages, checked on {detailsChecked}. Timings and people change, so ask before you go.</p>}
-        {"note" in club && club.note && <p className="bodies-source">{club.note}</p>}
-      </div>
-    </div>
-    <Runners holders={groupPeople(councilSlug, slug)} />
-    {related.length > 0 && <div className="bodies-more"><CampusSectionTitle eyebrow="" title={`More in ${council.short}`} /><ul className="bodies-grid">{related.map(item => <li key={item.id} style={{ "--tone": council.tone } as React.CSSProperties}><Link className="bodies-card" href={clubPath(item)}><span className="bodies-card-top"><GroupLogo src={identityFor(item.slug).logo} name={item.name} /><span className="bodies-card-meta"><span>{typeLabels[item.type]}</span></span></span><b>{item.name}</b></Link></li>)}</ul></div>}
-  </BodiesShell>;
-}
-
 export function ClubsIndex() {
-  return <BodiesShell title="Clubs, hobby groups, societies & teams" description="Every club, society, team and wing across the four councils. Pick one for its page." current="/clubs" image="/content/images/gallery/campus-sac-dusk.webp" imageAlt="The lit sign and tower of the Students’ Activity Centre at dusk" stats={[{ value: bodies.clubs.length, label: "Groups listed" }, ...Object.keys(typeLabels).map(key => ({ value: bodies.clubs.filter(c => c.type === key).length, label: typePlurals[key] }))]}>
+  return <BodiesShell title="Clubs, hobby groups, societies & teams" description="Every club, society, team and wing across the four councils." current="/clubs" image="/content/images/gallery/campus-sac-dusk.webp" imageAlt="The lit sign and tower of the Students’ Activity Centre at dusk" stats={[{ value: bodies.clubs.length, label: "Groups listed" }, ...Object.keys(typeLabels).map(key => ({ value: bodies.clubs.filter(c => c.type === key).length, label: typePlurals[key] }))]}>
     <Suspense fallback={null}><ClubsDirectory logos={allLogos(bodies.clubs.map(c => c.slug))} /></Suspense>
   </BodiesShell>;
 }

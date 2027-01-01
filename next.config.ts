@@ -1,5 +1,4 @@
 import type { NextConfig } from "next";
-import bodies from "./public/content/bodies/content.json";
 
 // GitHub Pages build: GITHUB_PAGES=true builds plain static files that live under /<repository-name>.
 const pages = process.env.GITHUB_PAGES === "true";
@@ -23,11 +22,6 @@ const nextConfig: NextConfig = {
             ...["snt", "anc", "mnc", "gns"].map((council) => ({
               source: `/councils/${council}`,
               destination: `/${council}`,
-              statusCode: 302,
-            })),
-            ...bodies.clubs.map((club) => ({
-              source: `/clubs/${club.slug}`,
-              destination: `/${club.council}/clubs/${club.slug}`,
               statusCode: 302,
             })),
           ];

@@ -1,6 +1,6 @@
 {
   "title": "A little more life in every frame.",
-  "description": "Photographs of campus and its festivals. Pictures from Wikimedia Commons and the institute’s pages name their source; open one to see it.",
+  "description": "Photographs of campus, its festivals, sports and student events.",
   "verifiedOn": "2026-12-25",
   "items": [
     {
@@ -104,6 +104,16 @@
       "source": ""
     },
     {
+      "id": "sports-basketball",
+      "title": "Jump shot",
+      "category": "Sports",
+      "image": "/content/images/gallery/sports-basketball.webp",
+      "alt": "Students playing basketball on an indoor wooden court with a green wall behind",
+      "caption": "A basketball game on the indoor court.",
+      "credit": "",
+      "source": "Games & Sports Council brochure, 2026–27"
+    },
+    {
       "id": "techkriti-robogames",
       "title": "Built by hand",
       "category": "Festivals",
@@ -126,6 +136,16 @@
       "caption": "The front lawn of Hall of Residence XI.",
       "credit": "",
       "source": ""
+    },
+    {
+      "id": "sports-tennis",
+      "title": "Serving at night",
+      "category": "Sports",
+      "image": "/content/images/gallery/sports-tennis.webp",
+      "alt": "A tennis player in mid-air while serving on a floodlit court",
+      "caption": "A serve under the lights on the tennis courts.",
+      "credit": "",
+      "source": "Games & Sports Council brochure, 2026–27"
     },
     {
       "id": "antaragni-stage",
@@ -152,6 +172,16 @@
       "source": ""
     },
     {
+      "id": "symposium-2025",
+      "title": "Institute Research Symposium",
+      "category": "Academics",
+      "image": "/content/images/gallery/symposium-2025.webp",
+      "alt": "A full hall of participants posing under an Institute Research Symposium 2025 banner",
+      "caption": "Participants at the Institute Research Symposium, November 2025.",
+      "credit": "",
+      "source": "PG AnC document, 2026–27"
+    },
+    {
       "id": "campus-hall-2",
       "title": "Peacocks of Hall 2",
       "category": "Campus",
@@ -174,6 +204,16 @@
       "source": "",
       "album": "https://commons.wikimedia.org/wiki/Category:IIT_Kanpur",
       "albumLabel": "More campus photographs"
+    },
+    {
+      "id": "sports-volleyball",
+      "title": "At the net",
+      "category": "Sports",
+      "image": "/content/images/gallery/sports-volleyball.webp",
+      "alt": "Volleyball players jumping at the net on a sand court at dusk",
+      "caption": "Volleyball on the outdoor court in the evening.",
+      "credit": "",
+      "source": "Games & Sports Council brochure, 2026–27"
     },
     {
       "id": "techkriti-robotics",
@@ -200,6 +240,16 @@
       "source": ""
     },
     {
+      "id": "sports-badminton",
+      "title": "Badminton rally",
+      "category": "Sports",
+      "image": "/content/images/gallery/sports-badminton.webp",
+      "alt": "A badminton player seen from behind, facing an opponent across the net",
+      "caption": "A rally on the indoor badminton court.",
+      "credit": "",
+      "source": "Games & Sports Council brochure, 2026–27"
+    },
+    {
       "id": "campus-sac-dusk",
       "title": "Students’ Activity Centre",
       "category": "Campus",
@@ -220,6 +270,17 @@
       "source": "https://commons.wikimedia.org/wiki/File:Walter_Lewin_Techkriti.JPG",
       "album": "https://techkriti.org/",
       "albumLabel": "Explore Techkriti"
+    },
+    {
+      "id": "sports-inter-iit-contingent",
+      "title": "The Inter IIT contingent",
+      "category": "Sports",
+      "image": "/content/images/gallery/sports-inter-iit-contingent.webp",
+      "focus": "50% 58%",
+      "alt": "Rows of students in matching blue tracksuits seated on white steps in front of trees",
+      "caption": "IIT Kanpur’s Inter IIT sports contingent, in blue.",
+      "credit": "",
+      "source": "Games & Sports Council brochure, 2026–27"
     },
     {
       "id": "campus-library-corner",
@@ -246,6 +307,16 @@
       "albumLabel": "Explore Antaragni"
     },
     {
+      "id": "symposium-posters",
+      "title": "Posters and questions",
+      "category": "Academics",
+      "image": "/content/images/gallery/symposium-posters.webp",
+      "alt": "Students gathered around research posters in a bright atrium, seen from above",
+      "caption": "Research posters at the Institute Research Symposium, 2025.",
+      "credit": "",
+      "source": "PG AnC document, 2026–27"
+    },
+    {
       "id": "campus-auditorium",
       "title": "Lecture Hall",
       "category": "Campus",
@@ -268,6 +339,16 @@
       "caption": "Floodlights over the swimming pool.",
       "credit": "",
       "source": ""
+    },
+    {
+      "id": "sports-weightlifting",
+      "title": "Lifting",
+      "category": "Sports",
+      "image": "/content/images/gallery/sports-weightlifting.webp",
+      "alt": "A student lifting a loaded barbell in a gym",
+      "caption": "A lift in the weight room.",
+      "credit": "",
+      "source": "Games & Sports Council brochure, 2026–27"
     },
     {
       "id": "campus-cse",
@@ -293,6 +374,16 @@
       "albumLabel": "Explore Techkriti"
     },
     {
+      "id": "sports-hockey",
+      "title": "Hockey at night",
+      "category": "Sports",
+      "image": "/content/images/gallery/sports-hockey.webp",
+      "alt": "Hockey players chasing the ball on a floodlit grass ground",
+      "caption": "A hockey game under the floodlights.",
+      "credit": "",
+      "source": "Games & Sports Council brochure, 2026–27"
+    },
+    {
       "id": "campus-red-building",
       "title": "Passing by",
       "category": "Campus",
@@ -314,6 +405,16 @@
       "caption": "The gate of Hall of Residence III.",
       "credit": "",
       "source": ""
+    },
+    {
+      "id": "orientation-2026",
+      "title": "Academic Orientation",
+      "category": "Academics",
+      "image": "/content/images/gallery/orientation-2026.webp",
+      "alt": "Students seated in rows of red chairs in a sloping auditorium",
+      "caption": "New postgraduate students at Academic Orientation 2026.",
+      "credit": "",
+      "source": "PG AnC document, 2026–27"
     },
     {
       "id": "techkriti-junkyard-wars",
@@ -340,6 +441,16 @@
       "source": ""
     },
     {
+      "id": "sports-chess",
+      "title": "Before the first move",
+      "category": "Sports",
+      "image": "/content/images/gallery/sports-chess.webp",
+      "alt": "Two students shaking hands over a chessboard with a chess clock beside it",
+      "caption": "A handshake across the chessboard.",
+      "credit": "",
+      "source": "Games & Sports Council brochure, 2026–27"
+    },
+    {
       "id": "campus-lecture-hall",
       "title": "A full house",
       "category": "Campus",
@@ -360,8 +471,18 @@
       "caption": "A view of campus sports and recreation from IIT Kanpur’s official guide.",
       "source": "https://iitk.ac.in/student-campus-life",
       "credit": "IIT Kanpur · Campus life",
-      "album": "/services/campus-facilities",
+      "album": "https://iitk.ac.in/student-campus-life",
       "albumLabel": "See campus facilities"
+    },
+    {
+      "id": "sports-football",
+      "title": "Football under lights",
+      "category": "Sports",
+      "image": "/content/images/gallery/sports-football.webp",
+      "alt": "Football players in coloured bibs around the ball on a grass ground at night",
+      "caption": "An evening football game.",
+      "credit": "",
+      "source": "Games & Sports Council brochure, 2026–27"
     },
     {
       "id": "campus-fire-stairs",
@@ -386,6 +507,16 @@
       "source": ""
     },
     {
+      "id": "orientation-2026-lamp",
+      "title": "Lighting the lamp",
+      "category": "Academics",
+      "image": "/content/images/gallery/orientation-2026-lamp.webp",
+      "alt": "Four people lighting a tall brass lamp on a stage",
+      "caption": "Lighting the lamp at Academic Orientation 2026.",
+      "credit": "",
+      "source": "PG AnC document, 2026–27"
+    },
+    {
       "id": "campus-from-above",
       "title": "Campus from above",
       "category": "Campus",
@@ -406,6 +537,16 @@
       "caption": "A corner building in red stone and glass, seen from below.",
       "credit": "",
       "source": ""
+    },
+    {
+      "id": "sports-table-tennis",
+      "title": "Full stretch",
+      "category": "Sports",
+      "image": "/content/images/gallery/sports-table-tennis.webp",
+      "alt": "A table tennis player stretching to return the ball across a blue table",
+      "caption": "A table tennis match.",
+      "credit": "",
+      "source": "Games & Sports Council brochure, 2026–27"
     },
     {
       "id": "campus-lecture-garden",

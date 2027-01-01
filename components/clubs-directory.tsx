@@ -5,8 +5,8 @@ import Link from "next/link";
 import { useId, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import { ClubDeck } from "@/components/club-deck";
-import { ArrowIcon, SearchIcon } from "@/components/icons";
-import { clubs, councils, typeLabels, typePlurals, clubPath } from "@/lib/bodies";
+import { SearchIcon } from "@/components/icons";
+import { clubs, councils, typeLabels, typePlurals } from "@/lib/bodies";
 import { directoryFor, monogram } from "@/lib/council-directories";
 import type { GroupIdentity } from "@/lib/identity";
 
@@ -56,16 +56,15 @@ export function ClubsDirectory({ lockCouncil, logos = {}, identities = {} }: { l
       return <section key={owner.slug} className="bodies-group tile-section" style={{ "--tone": owner.tone } as React.CSSProperties} aria-labelledby={`group-${owner.slug}`}>
         {!lockCouncil && <div className="tiles-head"><h2 id={`group-${owner.slug}`}><Link href={`/${owner.slug}`}>{owner.name}</Link></h2><p><b>{group.length}</b> {group.length === 1 ? "group" : "groups"}</p></div>}
         <ul className="tile-grid">{group.map(club => <li key={club.id} className="tile-item" style={{ "--tone": owner.tone } as React.CSSProperties}>
-          <Link href={clubPath(club)} className="tile" data-note={club.placement === "inferred" || undefined}>
+          <div className="tile">
             <span className="tile-plate" aria-hidden="true" />
             <span className="tile-top">{typeLabels[club.type]}</span>
             <span className="tile-emblem"><ClubEmblem logo={logos[club.slug]} monogram={monogram(club)} size="lg" dial /></span>
             <b className="tile-name" data-long={club.name.length > 26 || undefined}>{club.name}</b>
             <span className="tile-text">{club.description}</span>
             <span className="tile-cue" aria-hidden="true">More</span>
-            <span className="tile-go"><span>Open club page</span><ArrowIcon /></span>
             {club.placement === "inferred" && <small className="tile-note">Council placement inferred</small>}
-          </Link>
+          </div>
         </li>)}</ul>
       </section>;
     })}

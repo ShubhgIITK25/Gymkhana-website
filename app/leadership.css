@@ -45,7 +45,7 @@
 
 
 /* The President and the Chairperson: the same card, a little wider, the pair centred */
-.ld-apex { display: grid; grid-template-columns: repeat(2, minmax(0, 21.5rem)); justify-content: center; gap: 1rem; margin-top: 1.75rem; }
+.ld-apex { display: grid; grid-template-columns: repeat(2, minmax(0, 20.25rem)); justify-content: center; gap: 1rem; margin-top: 1.75rem; }
 .ld #president-title { text-align: center; }
 .ld .ld-apex .avatar[data-shape="square"] { aspect-ratio: 10 / 11; }
 /* Room for a two-line post, as in the council rows, so the icons sit at the same distance */
@@ -67,6 +67,8 @@
   .ld-apex { gap: 4rem; }
   .ld-row--two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .ld-groups { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  /* Wider gaps make the cards, and so the whole 4:5 photos, a little smaller without cropping them */
+  .ld :is(.ld-row, .ld-groups) { column-gap: 2.75rem; }
 }
 
 /* Archive: a year to pick, a search, and a framed table */

@@ -5,7 +5,7 @@ import { groupPeople, named, toMember } from "@/lib/holders";
 /** The Science and Technology Council page (/snt). Its words are in public/content/councils/snt.json, its people in data/<year>/snt.json. */
 export type SiteLink = { label: string; href: string };
 export type Member = { name: string; post: string; note?: string; email?: string; photo?: string; links?: SiteLink[]; /** Nobody holds the post yet: the card is a placeholder. */ open?: boolean };
-export type Group = { id: string; name: string; type: string; since?: string; about: string; photo: string; alt: string; logo: string; links?: SiteLink[]; page?: string; people: Member[] };
+export type Group = { id: string; name: string; type: string; since?: string; about: string; photo: string; alt: string; logo: string; links?: SiteLink[]; people: Member[] };
 export type Upcoming = { name: string; by: string; month: string; day?: string; when?: string };
 
 type Words = Omit<typeof data, "past" | "groups" | "upcoming"> & { past: { term: string; people: Member[] }[]; groups: (Omit<Group, "people"> & { club: string })[]; upcoming: Upcoming[] };

@@ -4,16 +4,13 @@ import { OriginalFooter } from "@/components/site-footer";
 import { OriginalHeader } from "@/components/site-header";
 import { CouncilScripts } from "@/components/snt-scripts";
 import support from "@/content/support/content.json";
-import { serviceContact } from "@/lib/services";
 
 const { urgent, help, everyday, unresolved, feedback } = support.grievances;
 const emergencyNumber = (name: string) => support.emergency.find(item => item.name === name)!.numbers[0];
-const president = serviceContact(feedback.page, feedback.name);
-const email = president.emails![0];
+const email = feedback.emails[0];
 
-/** An office with its phone and email, taken from its service page. */
-function Contact({ page, name }: { page: string; name: string }) {
-  const { phones = [], emails = [] } = serviceContact(page, name);
+/** An office with its phone and email. */
+function Contact({ name, phones = [], emails = [] }: { name: string; phones?: string[]; emails?: string[] }) {
   return <li><span className="gr-contact__name">{name}</span>
     {phones.map(phone => <a key={phone} className="gr-contact__phone" href={telHref(phone)}>{phone}</a>)}
     {emails[0] && <a className="gr-contact__email" href={`mailto:${emails[0]}`}>{emails[0]}</a>}
@@ -65,7 +62,7 @@ export function GrievancesPage() {
               <div className="initiatives__content">
                 <h3 className="initiatives__title">{item.title}</h3>
                 <p>{item.text}</p>
-                <Link href={item.href}>{item.label}</Link>
+                {item.href.startsWith("/") ? <Link href={item.href}>{item.label}</Link> : <a href={item.href} rel="noopener noreferrer">{item.label}<span className="u-hidden"> (opens another site)</span></a>}
               </div>
             </li>)}</ul>
           </div>
@@ -89,7 +86,7 @@ export function GrievancesPage() {
               <div className="section__description"><p>Have a suggestion for the Gymkhana, its councils or its clubs? Write to the President.</p><p>For anything confidential, use the <a href="#help">contacts above</a> instead.</p></div>
             </div>
             <div className="grid-col-span-6-sm gr-write">
-              <h3 className="sa-subheading">{president.name}</h3>
+              <h3 className="sa-subheading">{feedback.name}</h3>
               <p><a href={`mailto:${email}`}>{email}</a></p>
               <a className="button" href={`mailto:${email}?subject=${encodeURIComponent("Feedback for the Gymkhana")}`}>Write to the President</a>
             </div>

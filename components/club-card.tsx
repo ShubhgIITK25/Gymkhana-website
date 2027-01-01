@@ -1,8 +1,7 @@
-import Link from "next/link";
 import type { Ref } from "react";
 import { ClubEmblem } from "@/components/club-emblem";
-import { ArrowIcon, ExternalIcon, FlipIcon } from "@/components/icons";
-import { clubPath, typeLabels, type Club } from "@/lib/bodies";
+import { ExternalIcon, FlipIcon } from "@/components/icons";
+import { typeLabels, type Club } from "@/lib/bodies";
 import { directoryFor, monogram } from "@/lib/council-directories";
 import type { GroupIdentity } from "@/lib/identity";
 
@@ -41,7 +40,6 @@ export function ClubCard({ club, serial, identity, active, flipped, frontRef, ba
       {club.placement === "inferred" && <small>Council placement inferred</small>}
       <ul className="card-links">
         {links.map(([label, href]) => <li key={label}><a href={href} rel="noopener noreferrer" draggable={false}>{label}<ExternalIcon /><span className="sr-only"> (opens another site)</span></a></li>)}
-        <li><Link className="card-main-link" href={clubPath(club)} draggable={false}>Open club page<ArrowIcon /></Link></li>
       </ul>
       {/* Stretched over the whole back, under the links, so a click anywhere turns the card over. */}
       <button ref={backRef} type="button" className="card-return">Flip back <FlipIcon /></button>
