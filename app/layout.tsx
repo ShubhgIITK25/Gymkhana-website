@@ -19,6 +19,7 @@ import "./fests.css";
 import "./snt-about.css";
 import "./about.css";
 import "./grievances.css";
+import "./guide.css";
 import "./initiatives.css";
 import "./leadership.css";
 import "./hall-of-fame.css";

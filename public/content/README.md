@@ -43,7 +43,9 @@ For institute services (library, webmail, Pingala, Health Centre, counselling, c
 
 - `href` and `more` fields can hold a full address, which opens the other site, or a page here such as `/cosha#halls`. Check that an address opens before adding it.
 - Phone numbers and emails for emergencies and complaints stay on this site, in `support/content.json`. The ones on the Grievances page are under `grievances` in the same file.
-- Some links are dated PDFs and need replacing when the institute publishes a new one: the anti-ragging committee (July), the Ombudsperson panel and the medical insurance FAQ.
+- Some links are dated PDFs and need replacing when the institute publishes a new one: the anti-ragging committee (July), the Ombudsperson panel (appointed in September 2025 for three years), the holiday list (every January), the medical insurance FAQ and cover dates, the fees FAQ and loan fee structure (every July) and the anti-ragging rules (every July).
+- The Student Guide (`guide/content.json`) lists its items under their `category`. An item can have several links: give it a `links` list of `label` and `href`, which replaces its single `href` link. `description` is optional: use it only for what the links do not already say. `"popup": true` keeps the text and links in a popup, and `facts` adds short labelled lines there, such as the e-cart routes. Put a PDF in `public/documents/guide/` and link it as `/documents/guide/<name>.pdf`.
+- Student Guide: change the Benevolence Fund card’s dates after 10 January 2027. Grievances: take out a form under `feedback.forms` when its owners close it.
 - “Nominees to Standing Councils” and “Nominees to Standing Committees” on the Senate page both open one full list, `public/documents/senate/2026-27_Council_and_Committee_Nominees.html`; edit the names there.
 
 Keep the quotes, commas and brackets exactly as they are. If the site shows an error after an edit, you have most likely lost a comma or a quote.

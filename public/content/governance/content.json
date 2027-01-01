@@ -155,9 +155,15 @@
     "ombudsman": "The DoSA page lists a Students’ Ombudsman panel: Prof. Sanjeev Sanghi (IIT Delhi) as Chairperson, Dr. Richa Verma (Govt. Leather Institute Kanpur) as Member, and the Liaison Officer of the Cell for SC/ST/OBC/PWD as Secretary.",
     "docs": [
       {
-        "title": "Ombudsperson and appeals",
-        "text": "Who is on each panel, and how to appeal a suspension.",
-        "href": "https://www.iitk.ac.in/dosa/data/Students-Ombudsperson.pdf",
+        "title": "Students’ Ombudsperson",
+        "text": "Who is in the group, and what it can do.",
+        "href": "https://web.iitk.ac.in/intra-main/data/directorateoff_orders/Office-Order-No-119-30-09-25.pdf",
+        "label": "Read more"
+      },
+      {
+        "title": "Suspension appeals",
+        "text": "How to appeal a suspension on non-academic grounds.",
+        "href": "https://www.iitk.ac.in/dosa/data/Appeals-committe.pdf",
         "label": "Read more"
       },
       {

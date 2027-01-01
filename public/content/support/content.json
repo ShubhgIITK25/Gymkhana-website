@@ -128,7 +128,7 @@
   {
    "name": "Internal Complaints Committee and Gender Cell",
    "text": "For sexual harassment. What you tell them is kept confidential.",
-   "href": "https://www.iitk.ac.in/wc/internal-complaints-committee/",
+   "href": "https://www.iitk.ac.in/gc/#/icc",
    "label": "Get help or complain"
   }
  ],
@@ -137,6 +137,7 @@
    { "label": "Security", "name": "Security control room" },
    { "label": "Health Centre", "name": "Health Centre emergency (indoor)" }
   ],
+  "confidential": "dosa_confidential@iitk.ac.in",
   "help": [
    {
     "title": "Sexual harassment",
@@ -145,7 +146,7 @@
      { "name": "Internal Complaints Committee", "phones": ["0512-259-6960"], "emails": ["icc@iitk.ac.in"] },
      { "name": "Gender Cell", "phones": ["0512-259-2206"], "emails": ["pbagade@iitk.ac.in"] }
     ],
-    "href": "https://www.iitk.ac.in/wc/internal-complaints-committee/",
+    "href": "https://www.iitk.ac.in/gc/#/icc",
     "label": "Get help or complain"
    },
    {
@@ -156,7 +157,8 @@
      { "name": "Dean of Student Affairs", "phones": ["0512-679-7203"], "emails": ["dosa@iitk.ac.in"] }
     ],
     "href": "https://www.iitk.ac.in/dosa/data/anti-ragging2026-14-07-26.pdf",
-    "label": "See the anti-ragging committee (PDF)"
+    "label": "See the anti-ragging committee (PDF)",
+    "more": { "label": "Read the 2026 anti-ragging rules (PDF)", "href": "https://www.iitk.ac.in/dosa/data/Ragging-advisory-2026.pdf" }
    },
    {
     "title": "Caste discrimination",
@@ -171,7 +173,9 @@
     "title": "Counselling and wellbeing",
     "text": "Free and confidential for every student. You do not need to be in a crisis to go.",
     "contacts": [
-     { "name": "CMHW office", "phones": ["0512-679-7784"], "emails": ["counselor@iitk.ac.in"] }
+     { "name": "CMHW office", "phones": ["0512-679-7784"], "emails": ["counselor@iitk.ac.in"] },
+     { "name": "YourDOST, 24 hours", "phones": ["080-4681-0938"] },
+     { "name": "Tele-MANAS national helpline, 24 hours", "phones": ["14416"] }
     ],
     "href": "https://iitk.ac.in/cmhw/",
     "label": "Get support"
@@ -185,16 +189,40 @@
     "label": "Find your warden"
    },
    {
+    "title": "Repairs and maintenance",
+    "text": "Report electrical, water, AC or network faults on Pingala or in the Campus Care app.",
+    "href": "https://iitk.ac.in/doip/campus-care-app",
+    "label": "Get the app"
+   },
+   {
     "title": "Fees and refunds",
-    "text": "Call or write to the Dean of Student Affairs (DoSA) desk for your topic.",
-    "href": "https://www.iitk.ac.in/dosa/",
+    "text": "An online payment can take two working days to show. If it still does not, or you paid too much, see who to write to.",
+    "href": "https://www.iitk.ac.in/dosa/data/FAQ_FOR_FEES_AND_DUES_ISSUES-18-07-25.pdf",
+    "label": "Read the fees FAQ (PDF)"
+   },
+   {
+    "title": "Scholarships, mess charges, accommodation",
+    "text": "Each topic has its own desk in the Student Affairs office (DoSA), with a phone number and email.",
+    "href": "https://www.iitk.ac.in/dosa/contact-us",
     "label": "Find the right desk"
    },
    {
+    "title": "Insurance claims",
+    "text": "If a claim is stuck, go to the insurance desk at the Health Centre: Tuesday and Friday, 3 to 5 PM.",
+    "href": "https://www.iitk.ac.in/dosa/data/Student_Medical_Insurance_FAQ-03-11-25.pdf",
+    "label": "See who to call (PDF)"
+   },
+   {
     "title": "Academics",
-    "text": "Ask your department office first. If that does not settle it, write to Academic Affairs.",
+    "text": "Ask your department’s DUGC (UG) or DPGC (PG) first. If that does not settle it, write to Academic Affairs.",
     "href": "https://www.iitk.ac.in/doaa/",
     "label": "See who to write to"
+   },
+   {
+    "title": "Course feedback",
+    "text": "Rate your courses and instructors in the Student Feedback System, in the weeks it opens each semester.",
+    "href": "https://oars.iitk.ac.in/oasfsiitk/",
+    "label": "Open the feedback system"
    },
    {
     "title": "PG academic concerns",
@@ -205,10 +233,16 @@
   ],
   "unresolved": [
    {
-    "title": "Ombudsperson and appeals",
-    "text": "For a complaint that has not been settled, or a suspension you want looked at again.",
-    "href": "https://www.iitk.ac.in/dosa/data/Students-Ombudsperson.pdf",
-    "label": "See who is on the panel (PDF)"
+    "title": "Students’ Ombudsperson",
+    "text": "For a dispute with an instructor, staff member or office that has not been settled. The group can mediate, and reports to the Director.",
+    "href": "https://web.iitk.ac.in/intra-main/data/directorateoff_orders/Office-Order-No-119-30-09-25.pdf",
+    "label": "See who is in the group (PDF)"
+   },
+   {
+    "title": "Suspension appeals",
+    "text": "To have a suspension on non-academic grounds looked at again, write to the Chairman of the Senate.",
+    "href": "https://www.iitk.ac.in/dosa/data/Appeals-committe.pdf",
+    "label": "How to appeal (PDF)"
    },
    {
     "title": "Government grievance portal",
@@ -217,6 +251,13 @@
     "label": "Open the portal"
    }
   ],
-  "feedback": { "name": "President, Students’ Gymkhana", "emails": ["presidentsg@iitk.ac.in"] }
+  "feedback": {
+   "name": "President, Students’ Gymkhana",
+   "emails": ["presidentsg@iitk.ac.in"],
+   "forms": [
+    { "label": "Campus issues and suggestions", "text": "Read by the Students’ Senate. Your name is optional.", "href": "https://forms.gle/GzsJM9YbdNPxCuUP9" },
+    { "label": "Health Centre concerns", "text": "Asks for your name and roll number.", "href": "https://forms.gle/fW5QbdPbMDjb4xKq9" }
+   ]
+  }
  }
 }

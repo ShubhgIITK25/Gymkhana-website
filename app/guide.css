@@ -1,0 +1,42 @@
+/* The Student Guide (components/guide-list.tsx): groups with a heading each, and a list of resources under it. Fonts are in type.css. */
+.gd-jump { display: flex; flex-wrap: wrap; gap: .5rem clamp(1.1rem, 2.4vw, 2.1rem); padding-bottom: .75rem; border-bottom: 1px solid var(--c-line); }
+.gd-jump a { color: var(--c-muted); }
+.gd-jump a:hover { color: var(--c-accent); text-decoration: underline 2px; text-underline-offset: .35em; }
+
+.gd-group { padding-top: clamp(1.75rem, 3vw, 2.5rem); scroll-margin-top: 0; }
+.gd-group h2 { margin: 0 0 .5rem; color: var(--c-accent); }
+.gd-list, .gd-links { margin: 0; padding: 0; list-style: none; }
+.gd-list { border-top: 2px solid var(--c-accent); }
+.gd-row { display: grid; gap: .6rem clamp(2rem, 5vw, 4.5rem); padding: .8rem 0; border-bottom: 1px solid var(--c-line); }
+.gd-row h3 { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 .75rem; margin: 0; color: var(--c-text); }
+.gd-row small { color: var(--c-muted); }
+.gd-row p { margin: .15rem 0 0; color: var(--c-muted); }
+.gd-links { display: flex; flex-wrap: wrap; align-content: flex-start; gap: .4rem 1.75rem; }
+.gd-links a, .gd-open { display: inline-flex; align-items: center; gap: .35rem; padding: 0; border: 0; background: none; color: var(--c-accent); text-align: start; text-decoration: underline 2px var(--teal); text-underline-offset: .25em; cursor: pointer; }
+.gd-links svg { flex: none; inline-size: 1em; block-size: 1em; }
+.gd-links a:hover, .gd-open:hover { text-decoration-thickness: 3px; }
+
+/* The whole row opens the popup. */
+.gd-row--popup { position: relative; }
+.gd-open { justify-self: start; }
+.gd-open::after { content: ""; position: absolute; inset: 0; }
+.gd-row--popup:hover h3 { color: var(--c-accent); }
+
+@media (min-width: 900px) {
+  .gd-row { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); }
+  .gd-links, .gd-open { padding-top: .2rem; }
+}
+
+.gd-popup { width: min(38rem, calc(100% - 2rem)); max-height: calc(100dvh - 2rem); margin: auto; padding: 0; overflow: auto; overscroll-behavior: contain; border: 1px solid var(--c-line); border-radius: 4px; background: #fff; color: var(--c-text); }
+.gd-popup::backdrop { background: rgb(0 30 20 / 60%); }
+body:has(.gd-popup[open]) { overflow: hidden; }
+.gd-popup__content { position: relative; display: grid; gap: 1rem; padding: clamp(1.5rem, 4vw, 2.25rem); }
+.gd-popup h2 { margin: 0; padding-right: 2.5rem; color: var(--c-accent); }
+.gd-popup p { margin: 0; }
+.gd-popup .gd-popup__status { margin-top: -.75rem; color: var(--c-muted); font-weight: 600; }
+.gd-popup__close { position: absolute; inset: 1.1rem 1.1rem auto auto; display: grid; place-items: center; inline-size: 2.5rem; block-size: 2.5rem; padding: 0; border: 0; background: none; color: var(--c-text); cursor: pointer; }
+.gd-popup__close:hover { color: var(--c-accent); }
+.gd-popup dl { display: grid; margin: 0; border-top: 1px solid var(--c-line); }
+.gd-popup dl div { display: grid; grid-template-columns: 5.5rem minmax(0, 1fr); gap: 1rem; padding: .7rem 0; border-bottom: 1px solid var(--c-line); }
+.gd-popup dt { font-weight: 600; }
+.gd-popup dd { margin: 0; }

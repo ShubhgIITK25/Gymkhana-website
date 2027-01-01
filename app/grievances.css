@@ -46,6 +46,10 @@
 .gr-write p { margin: 0; font-size: 1.125rem; overflow-wrap: anywhere; }
 .gr .gr-write .button, .gr .gr-write .button:visited { margin-top: 1.5rem; border-color: var(--color-primary-gold); background: var(--color-primary-gold); color: var(--color-secondary-evergreen); }
 .gr .gr-write .button:hover { border-color: #fff; background: #fff; }
+.gr-write .gr-forms__title { margin-top: 2rem; }
+.gr-forms { display: grid; gap: .75rem; margin: 0; padding: 0; list-style: none; }
+.gr-forms a { font-weight: 600; }
+.gr-forms span:not(.u-hidden) { display: block; }
 
 @media (min-width: 560px) {
   .gr .gr-urgent .stat-group { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -55,4 +59,4 @@
   .gr-topics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .gr-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
-@media (min-width: 1100px) { .gr-cards { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (min-width: 1100px) { #unresolved .gr-topics { grid-template-columns: repeat(3, minmax(0, 1fr)); } .gr-cards { grid-template-columns: repeat(4, minmax(0, 1fr)); } }

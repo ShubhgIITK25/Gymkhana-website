@@ -45,7 +45,7 @@
 .in-band .initiatives__image { background: #d3dbe8; }
 .in-band .initiatives__card .initiatives__owner, .in-band .initiatives__details .initiatives__owner { color: var(--in-accent); }
 .in-band .initiatives__content .initiatives__summary, .in-band .initiatives__description { color: var(--in-text); }
-.in-band .initiatives__dialog { border-color: #d3dbe8; background: #fff; color: var(--in-navy); }
+.in-band .initiatives__dialog { border: 2px solid #5a6068; background: #fff padding-box; color: var(--in-navy); }
 .in-band .initiatives__progress { background: rgb(20 35 63 / 12%); }
 .in-band .initiatives__progress span { background: var(--in-accent); }
 .in-band .initiatives__fade { background: linear-gradient(to top, rgb(255 255 255 / 85%), rgb(255 255 255 / 35%), transparent); }
