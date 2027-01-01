@@ -8,8 +8,6 @@ export type GuideItem = {
   id: string; title: string; category: string; href: string; linkLabel: string;
   /** Shown in the popup. */
   description?: string;
-  /** A short note under the popup's title: who it is for, or when it is open. */
-  status?: string;
   /** Several links in place of the single one. */
   links?: { label: string; href: string }[];
   /** Short labelled lines under the description, such as bus routes. */
@@ -42,7 +40,6 @@ function PopupRow({ item }: { item: GuideItem }) {
       <div className="gd-popup__content">
         <button type="button" className="gd-popup__close" aria-label="Close" onClick={close}><CloseIcon /></button>
         <h3 id={`guide-${item.id}`}>{item.title}</h3>
-        {item.status && <p className="gd-popup__status">{item.status}</p>}
         {item.description && <p>{item.description}</p>}
         {item.facts && <dl>{item.facts.map(fact => <div key={fact.label}><dt>{fact.label}</dt><dd>{fact.text}</dd></div>)}</dl>}
         <ul className="gd-links">{links.map(link => <li key={link.href}><GuideLink href={link.href}>{link.label}</GuideLink></li>)}</ul>

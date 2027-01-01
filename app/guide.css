@@ -34,7 +34,6 @@ body:has(.gd-popup[open]) { overflow: hidden; }
 .gd-popup__content { position: relative; display: grid; gap: 1rem; padding: clamp(1.5rem, 4vw, 2.25rem); }
 .gd-popup h3 { margin: 0; padding-right: 2.5rem; color: var(--c-accent); }
 .gd-popup p { margin: 0; }
-.gd-popup .gd-popup__status { margin-top: -.75rem; color: var(--c-muted); font-weight: 600; }
 .gd-popup__close { position: absolute; inset: 1.1rem 1.1rem auto auto; display: grid; place-items: center; inline-size: 2.5rem; block-size: 2.5rem; padding: 0; border: 0; background: none; color: var(--c-text); cursor: pointer; }
 .gd-popup__close:hover { color: var(--c-accent); }
 .gd-popup dl { display: grid; margin: 0; border-top: 1px solid var(--c-line); }
