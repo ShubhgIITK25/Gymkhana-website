@@ -3,15 +3,15 @@
   "verifiedOn": "2027-01-02",
   "items": [
     { "id": "arrival", "title": "Arrival & orientation", "category": "Getting started", "href": "https://iitk.ac.in/counsel/cmhw/pages/info-new-students.php", "linkLabel": "Plan your arrival", "source": "https://iitk.ac.in/counsel/cmhw/pages/info-new-students.php", "sourceLabel": "IITK CMHW" },
-    { "id": "pg-orientation", "title": "PG orientation & Academic Booklet", "category": "Getting started", "status": "New PG students", "href": "https://pganciitk.vercel.app/academic#orientation", "linkLabel": "See what it covers", "source": "https://pganciitk.vercel.app/academic", "sourceLabel": "AnC PG" },
-    { "id": "academics", "title": "Dates & exams", "category": "Academics", "href": "https://www.iitk.ac.in/doaa/academic-calendar", "linkLabel": "Academic calendar", "source": "https://www.iitk.ac.in/doaa/academic-calendar", "sourceLabel": "IITK DoAA",
+    { "id": "pg-orientation", "title": "PG orientation & Academic Booklet", "category": "Getting started", "href": "https://pganciitk.vercel.app/academic#orientation", "linkLabel": "See what it covers", "source": "https://pganciitk.vercel.app/academic", "sourceLabel": "AnC PG" },
+    { "id": "academics", "title": "Dates & exams", "category": "Academics", "description": "Registration, exam and holiday dates, and the right desk for leave, grades, theses and certificates.", "href": "https://www.iitk.ac.in/doaa/academic-calendar", "linkLabel": "Academic calendar", "source": "https://www.iitk.ac.in/doaa/academic-calendar", "sourceLabel": "IITK DoAA",
       "links": [
         { "label": "Academic calendar", "href": "https://www.iitk.ac.in/doaa/academic-calendar" },
         { "label": "Holidays in 2027 (PDF)", "href": "https://www.iitk.ac.in/doaa/data/Holidays-2027.pdf" },
         { "label": "Exam schedule", "href": "https://www.iitk.ac.in/doaa/exam-schedule" },
         { "label": "Academic Affairs desks", "href": "https://www.iitk.ac.in/doaa/" }
       ] },
-    { "id": "manuals", "title": "Manuals & course templates", "category": "Academics", "description": "Check Hello IITK’s answers against the manuals.", "href": "https://www.iitk.ac.in/doaa/data/UG_Manual.pdf", "linkLabel": "UG manual (PDF)", "source": "https://www.iitk.ac.in/doaa/data/UG_Manual.pdf", "sourceLabel": "IITK DoAA",
+    { "id": "manuals", "title": "Manuals & course templates", "category": "Academics", "description": "The rules for your programme and the courses to take each semester. Hello IITK answers questions about the manuals; check its answers against them.", "href": "https://www.iitk.ac.in/doaa/data/UG_Manual.pdf", "linkLabel": "UG manual (PDF)", "source": "https://www.iitk.ac.in/doaa/data/UG_Manual.pdf", "sourceLabel": "IITK DoAA",
       "links": [
         { "label": "UG manual (PDF)", "href": "https://www.iitk.ac.in/doaa/data/UG_Manual.pdf" },
         { "label": "PG manual (PDF)", "href": "https://www.iitk.ac.in/doaa/data/PG-Manual.pdf" },
@@ -23,19 +23,20 @@
         { "label": "MOOC and NPTEL credit rules (PDF)", "href": "https://www.iitk.ac.in/doaa/data/Revised_Notice_Only_Guidelines_MOOC_NPTEL_UG_Only.pdf" },
         { "label": "Credits for external activities (PDF)", "href": "https://drive.google.com/file/d/1MZENjZccyDfGx83keguJrQfIZ4zLBlbv/view" }
       ] },
-    { "id": "dugc-dpgc", "title": "DUGC & DPGC", "category": "Academics", "description": "Your department’s committee is the first stop for academic requests.", "href": "https://www.iitk.ac.in/doaa/data/dugc_std_dept.pdf", "linkLabel": "DUGC student nominees (PDF)", "source": "https://www.iitk.ac.in/doaa/data/dugc_std_dept.pdf", "sourceLabel": "IITK DoAA",
+    { "id": "dugc-dpgc", "title": "DUGC & DPGC", "category": "Academics", "description": "Your department’s undergraduate or postgraduate committee is the first stop for academic requests. Students sit on each one.", "href": "https://www.iitk.ac.in/doaa/data/dugc_std_dept.pdf", "linkLabel": "DUGC student nominees (PDF)", "source": "https://www.iitk.ac.in/doaa/data/dugc_std_dept.pdf", "sourceLabel": "IITK DoAA",
       "links": [
         { "label": "DUGC student nominees (PDF)", "href": "https://www.iitk.ac.in/doaa/data/dugc_std_dept.pdf" },
         { "label": "DPGC student nominees (PDF)", "href": "https://www.iitk.ac.in/doaa/data/dpgc_std_dept.pdf" }
       ] },
-    { "id": "network", "title": "Wi-Fi, email & VPN", "category": "Digital access", "href": "https://iitk.ac.in/cc/images/Network/Wifi_with_single_signon.pdf", "linkLabel": "Set up single sign-on Wi-Fi (PDF)", "source": "https://iitk.ac.in/cc/images/Network/Wifi_with_single_signon.pdf", "sourceLabel": "IITK Computer Centre",
+    { "id": "network", "title": "Wi-Fi, email & VPN", "category": "Digital access", "description": "Set a password for single sign-on Wi-Fi, use a LAN port with or without the proxy, and reach campus sites from home.", "href": "https://iitk.ac.in/cc/images/Network/Wifi_with_single_signon.pdf", "linkLabel": "Set up single sign-on Wi-Fi (PDF)", "source": "https://iitk.ac.in/cc/images/Network/Wifi_with_single_signon.pdf", "sourceLabel": "IITK Computer Centre",
       "links": [
         { "label": "Set up single sign-on Wi-Fi (PDF)", "href": "https://iitk.ac.in/cc/images/Network/Wifi_with_single_signon.pdf" },
         { "label": "LAN without proxy", "href": "https://www.iitk.ac.in/cc/services/network/direct-no-proxy-internet" },
+        { "label": "Proxy servers for web access", "href": "https://iitk.ac.in/ccn/services/web/web-access" },
         { "label": "VPN set-up", "href": "https://www.iitk.ac.in/cc/how-to-use-ssl-vpn" },
         { "label": "Email and other help", "href": "https://www.iitk.ac.in/cc/" }
       ] },
-    { "id": "software", "title": "Free software", "category": "Digital access", "status": "Free with IITK login", "description": "Some of it can be installed only from the campus network.", "href": "https://www.iitk.ac.in/cc/softwares", "linkLabel": "Software list", "source": "https://www.iitk.ac.in/cc/softwares", "sourceLabel": "IITK Computer Centre",
+    { "id": "software", "title": "Free software", "category": "Digital access", "description": "Licensed software for students, for study and research. Some of it can be installed only from the campus network.", "href": "https://www.iitk.ac.in/cc/softwares", "linkLabel": "Software list", "source": "https://www.iitk.ac.in/cc/softwares", "sourceLabel": "IITK Computer Centre",
       "links": [
         { "label": "Software list", "href": "https://www.iitk.ac.in/cc/softwares" },
         { "label": "Overleaf premium", "href": "https://www.overleaf.com/edu/iitk" },
@@ -44,56 +45,57 @@
         { "label": "MATLAB", "href": "https://www.iitk.ac.in/cc/information/matlab-campus-wide-license-at-iit-kanpur" },
         { "label": "Full list with student offers", "href": "https://docs.google.com/spreadsheets/d/1HHlmofbGR6NgtwuPMURvS8u5RLzErKOTmeEl7rvLl-0/edit" }
       ] },
-    { "id": "apps", "title": "IITK apps", "category": "Digital access", "href": "https://play.google.com/store/apps/details?id=com.shrawank.IITKCred", "linkLabel": "Digital ID for Android", "source": "https://play.google.com/store/apps/details?id=com.shrawank.IITKCred", "sourceLabel": "IIT Kanpur",
+    { "id": "apps", "title": "IITK apps", "category": "Digital access", "description": "Carry your digital ID and read your institute email on your phone.", "href": "https://play.google.com/store/apps/details?id=com.shrawank.IITKCred", "linkLabel": "Digital ID for Android", "source": "https://play.google.com/store/apps/details?id=com.shrawank.IITKCred", "sourceLabel": "IIT Kanpur",
       "links": [
         { "label": "Digital ID for Android", "href": "https://play.google.com/store/apps/details?id=com.shrawank.IITKCred" },
         { "label": "Digital ID for iPhone", "href": "https://apps.apple.com/us/app/iitkapp/id6739206675" },
         { "label": "Webmail for Android", "href": "https://play.google.com/store/apps/details?id=in.ac.iitk.webmail" }
       ] },
-    { "id": "library", "title": "P. K. Kelkar Library", "category": "Academics", "href": "https://pkklib.iitk.ac.in/", "linkLabel": "Use the library", "source": "https://pkklib.iitk.ac.in/", "sourceLabel": "P. K. Kelkar Library",
+    { "id": "library", "title": "P. K. Kelkar Library", "category": "Academics", "description": "Opening hours, how many books you can borrow, renewals and reading journals off campus.", "href": "https://pkklib.iitk.ac.in/", "linkLabel": "Use the library", "source": "https://pkklib.iitk.ac.in/", "sourceLabel": "P. K. Kelkar Library",
       "links": [
         { "label": "Use the library", "href": "https://pkklib.iitk.ac.in/" },
         { "label": "One Nation One Subscription journals", "href": "https://www.onos.gov.in/" }
       ] },
-    { "id": "param", "title": "GPU & supercomputer", "category": "Digital access", "status": "Guide’s approval needed", "description": "PARAM Sanganak is the institute’s supercomputer. A small charge applies.", "href": "https://iitk.ac.in/hpc/accounts", "linkLabel": "Apply for an HPC account", "source": "https://iitk.ac.in/hpc/accounts", "sourceLabel": "IITK HPC",
+    { "id": "param", "title": "GPU & supercomputer", "category": "Digital access", "description": "Apply online with your guide’s approval; a small charge applies. PARAM Sanganak is the institute’s supercomputer, and the student guide covers Linux basics and your first job.", "href": "https://iitk.ac.in/hpc/accounts", "linkLabel": "Apply for an HPC account", "source": "https://iitk.ac.in/hpc/accounts", "sourceLabel": "IITK HPC",
       "links": [
         { "label": "Apply for an HPC account", "href": "https://iitk.ac.in/hpc/accounts" },
         { "label": "PARAM Sanganak charges and manuals", "href": "https://iitk.ac.in/hpc/paramsanganak" },
         { "label": "Student guide: Sanganak Saralam", "href": "https://param-sanganak-saralam.vercel.app/" }
       ] },
-    { "id": "research", "title": "SURGE", "category": "Academics", "href": "https://docs.google.com/document/d/11CnUA158nx9jbdzMTu15NmUQkRbAqkRUg8B3af4x00g/edit", "linkLabel": "SURGE questions and answers", "source": "https://docs.google.com/document/d/11CnUA158nx9jbdzMTu15NmUQkRbAqkRUg8B3af4x00g/edit", "sourceLabel": "AnC UG",
+    { "id": "research", "title": "SURGE", "category": "Academics", "description": "Common questions about the SURGE summer research programme, answered by mentors.", "href": "https://docs.google.com/document/d/11CnUA158nx9jbdzMTu15NmUQkRbAqkRUg8B3af4x00g/edit", "linkLabel": "SURGE questions and answers", "source": "https://docs.google.com/document/d/11CnUA158nx9jbdzMTu15NmUQkRbAqkRUg8B3af4x00g/edit", "sourceLabel": "AnC UG",
       "links": [
         { "label": "SURGE questions and answers", "href": "https://docs.google.com/document/d/11CnUA158nx9jbdzMTu15NmUQkRbAqkRUg8B3af4x00g/edit" },
         { "label": "SURGE mentors’ answers", "href": "https://docs.google.com/spreadsheets/d/1BIXAxHzxN4K-3rZ04vPMFgMU1mbgvfoSRt6Isbra1Aw/edit" }
       ] },
-    { "id": "thesis", "title": "Thesis & FARE fellowship", "category": "Academics", "status": "PG students", "description": "The FARE fellowship is for PhD students who submit on time.", "href": "https://www.iitk.ac.in/doaa/tpc/", "linkLabel": "Thesis Processing Cell", "source": "https://www.iitk.ac.in/doaa/tpc/", "sourceLabel": "IITK DoAA",
+    { "id": "thesis", "title": "Thesis & FARE fellowship", "category": "Academics", "status": "PG students", "description": "How a thesis is checked before you submit it, the LaTeX template, and the FARE fellowship for PhD students who submit on time.", "href": "https://www.iitk.ac.in/doaa/tpc/", "linkLabel": "Thesis Processing Cell", "source": "https://www.iitk.ac.in/doaa/tpc/", "sourceLabel": "IITK DoAA",
       "links": [
         { "label": "Thesis Processing Cell", "href": "https://www.iitk.ac.in/doaa/tpc/" },
         { "label": "LaTeX thesis template", "href": "https://www.overleaf.com/latex/templates/iit-kanpur-thesis-template/ynjmqzrmmdwt" },
         { "label": "FARE rules, February 2026 (PDF)", "href": "https://www.iitk.ac.in/doaa/data/Office-order-FARE-fellowship.pdf" }
       ] },
-    { "id": "placements", "title": "Students’ Placement Office", "category": "Careers", "href": "https://spo.iitk.ac.in/students", "linkLabel": "Procedure and roadmaps", "source": "https://spo.iitk.ac.in/students", "sourceLabel": "IITK SPO",
+    { "id": "placements", "title": "Students’ Placement Office", "category": "Careers", "description": "How placements and internships work, roadmaps for preparing, and what seniors learnt from their interviews.", "href": "https://spo.iitk.ac.in/students", "linkLabel": "Procedure and roadmaps", "source": "https://spo.iitk.ac.in/students", "sourceLabel": "IITK SPO",
       "links": [
         { "label": "Procedure and roadmaps", "href": "https://spo.iitk.ac.in/students" },
         { "label": "Placement insights", "href": "https://spo.iitk.ac.in/insights" },
         { "label": "Internship experiences", "href": "https://spo.iitk.ac.in/internship-experience" },
         { "label": "Placement training videos", "href": "https://www.youtube.com/playlist?list=PL8_ALs6__lmyrvp0eklUGlmxptuhR4cWb" }
       ] },
-    { "id": "pg-careers", "title": "PG career resources", "category": "Careers", "status": "PG students", "href": "https://pganciitk.vercel.app/career", "linkLabel": "Browse the resources", "source": "https://pganciitk.vercel.app/career", "sourceLabel": "AnC PG" },
-    { "id": "career-sessions", "title": "Career session recordings", "category": "Careers", "href": "https://drive.google.com/drive/folders/1OHWzge6fuqBXkCJBhQRZGySzl8de9oe8", "linkLabel": "Placement training, 2025", "source": "https://drive.google.com/drive/folders/1OHWzge6fuqBXkCJBhQRZGySzl8de9oe8", "sourceLabel": "Academics and Career Council",
+    { "id": "pg-careers", "title": "PG career resources", "category": "Careers", "href": "https://pganciitk.vercel.app/career", "linkLabel": "Browse the resources", "source": "https://pganciitk.vercel.app/career", "sourceLabel": "AnC PG" },
+    { "id": "aim", "title": "Alumni mentorship (AIM)", "category": "Careers", "description": "The Alumni-Inspired Mentorship programme pairs you with an IIT Kanpur alumni mentor for 3 months, 6 months or a year. They can guide you on internships, placements, careers, research, higher studies and startups.", "href": "https://survey.zohopublic.in/zs/CTDNgp", "linkLabel": "Share your interest (form)", "source": "https://survey.zohopublic.in/zs/CTDNgp", "sourceLabel": "AIM programme",
+      "links": [
+        { "label": "Share your interest (form)", "href": "https://survey.zohopublic.in/zs/CTDNgp" },
+        { "label": "AIM newsletter", "href": "https://drive.google.com/drive/folders/1I_hY45UuGRAc6ZfvE-jsik1x3HqSAcZY" }
+      ] },
+    { "id": "career-sessions", "title": "Career session recordings", "category": "Careers", "description": "Slides and recordings from past sessions.", "href": "https://drive.google.com/drive/folders/1OHWzge6fuqBXkCJBhQRZGySzl8de9oe8", "linkLabel": "Placement training, 2025", "source": "https://drive.google.com/drive/folders/1OHWzge6fuqBXkCJBhQRZGySzl8de9oe8", "sourceLabel": "Academics and Career Council",
       "links": [
         { "label": "Placement training, 2025", "href": "https://drive.google.com/drive/folders/1OHWzge6fuqBXkCJBhQRZGySzl8de9oe8" },
         { "label": "Internship training, 2025", "href": "https://drive.google.com/drive/folders/1zJBCoNXUq-21GLSjNtL3WYQohwTK-M6W" },
         { "label": "Intro to CFA", "href": "https://drive.google.com/drive/folders/13gtsScY7eO_QVTtZeWBX4TsNbPhabQXp" },
-        { "label": "Ace the CAT", "href": "https://drive.google.com/drive/folders/1jlWPezvOg_g0aP-aoPqw4oHMgsuhLNkc" },
-        { "label": "Alumni mentorship (AIM)", "href": "https://drive.google.com/drive/folders/1I_hY45UuGRAc6ZfvE-jsik1x3HqSAcZY" }
+        { "label": "Ace the CAT", "href": "https://drive.google.com/drive/folders/1jlWPezvOg_g0aP-aoPqw4oHMgsuhLNkc" }
       ] },
-    { "id": "map", "title": "Campus maps", "category": "Campus living", "href": "https://iitk.ac.in/campus-maps", "linkLabel": "Open the maps", "source": "https://iitk.ac.in/campus-maps", "sourceLabel": "IIT Kanpur",
-      "links": [
-        { "label": "Open the maps", "href": "https://iitk.ac.in/campus-maps" }
-      ] },
+    { "id": "map", "title": "Campus maps", "category": "Campus living", "href": "https://iitk.ac.in/campus-maps", "linkLabel": "Open the maps", "source": "https://iitk.ac.in/campus-maps", "sourceLabel": "IIT Kanpur" },
     { "id": "hall-life", "title": "Halls, dining & daily life", "category": "Campus living", "href": "https://iitk.ac.in/student-campus-life", "linkLabel": "See campus facilities", "source": "https://iitk.ac.in/student-campus-life", "sourceLabel": "IIT Kanpur" },
-    { "id": "e-cart", "title": "E-cart to the metro", "category": "Campus living", "popup": true, "status": "6 AM to 10 PM, daily", "description": "₹15 for a trip within campus, ₹20 to the metro station, by cash or UPI. Keep your ID card or digital ID ready at the gate. Every route starts at IIT Metro Station and returns the same way.", "href": "tel:8115511600", "linkLabel": "Call the service: 81155 11600", "source": "tel:8115511600", "sourceLabel": "Students’ Gymkhana notice",
+    { "id": "e-cart", "title": "E-cart to the metro", "category": "Campus living", "description": "Runs daily from 6 AM to 10 PM. ₹15 for a trip within campus, ₹20 to the metro station, by cash or UPI. Keep your ID card or digital ID ready at the gate. Every route starts at IIT Metro Station and returns the same way.", "href": "tel:8115511600", "linkLabel": "Call the service: 81155 11600", "source": "tel:8115511600", "sourceLabel": "Students’ Gymkhana notice",
       "facts": [
         { "label": "Blue", "text": "Kargil Chowk, Halls 1, 2, 12 and 14" },
         { "label": "Green", "text": "Type-2 and Type-III Apartments, Hall 6, Health Centre, New Shopping Complex, Halls 11, 10, 8, 7, 5, 3 and 4" },
@@ -102,7 +104,7 @@
       "links": [
         { "label": "Call the service: 81155 11600", "href": "tel:8115511600" }
       ] },
-    { "id": "laundromat", "title": "Laundromat", "category": "Campus living", "popup": true, "status": "9 AM to 5 PM", "description": "14 industrial washing machines and dryers, 15 kg each, behind Hall 13. Pay by UPI when you get there.", "href": "https://maps.app.goo.gl/rWGrxrnwRMdPD9M99", "linkLabel": "Find it on the map", "source": "https://maps.app.goo.gl/rWGrxrnwRMdPD9M99", "sourceLabel": "Dean of Student Affairs notice",
+    { "id": "laundromat", "title": "Laundromat", "category": "Campus living", "description": "Open from 9 AM to 5 PM. 14 industrial washing machines and dryers, 15 kg each, behind Hall 13. Pay by UPI when you get there.", "href": "https://maps.app.goo.gl/rWGrxrnwRMdPD9M99", "linkLabel": "Find it on the map", "source": "https://maps.app.goo.gl/rWGrxrnwRMdPD9M99", "sourceLabel": "Dean of Student Affairs notice",
       "links": [
         { "label": "Find it on the map", "href": "https://maps.app.goo.gl/rWGrxrnwRMdPD9M99" }
       ] },
@@ -120,7 +122,7 @@
         { "label": "Income affidavit for a waiver (PDF)", "href": "https://www.iitk.ac.in/dosa/data/Income-Affidavit-for-Availing-Tuition-Fee-waiver-15-02-23.pdf" },
         { "label": "Fee structure for a loan, 2026-27 (PDF)", "href": "https://www.iitk.ac.in/dosa/data/Cumulative-Fee-Structure-for-Loan-for-Academic-Session-2026-2027-07-07-26.pdf" }
       ] },
-    { "id": "benevolence-fund", "title": "Students’ Benevolence Fund", "category": "Support", "popup": true, "status": "Apply 1–10 January 2027", "description": "₹3,000 a month, for nine months of the year, for UG and MSc students in financial hardship who have no other scholarship.", "href": "https://iitk.ac.in/cmhw/pages/sbf", "linkLabel": "Who can apply, and how", "source": "https://iitk.ac.in/cmhw/pages/sbf", "sourceLabel": "IITK CMHW",
+    { "id": "benevolence-fund", "title": "Students’ Benevolence Fund", "category": "Support", "status": "Apply 1–10 January 2027", "description": "₹3,000 a month, for nine months of the year, for UG and MSc students in financial hardship who have no other scholarship.", "href": "https://iitk.ac.in/cmhw/pages/sbf", "linkLabel": "Who can apply, and how", "source": "https://iitk.ac.in/cmhw/pages/sbf", "sourceLabel": "IITK CMHW",
       "links": [
         { "label": "Who can apply, and how", "href": "https://iitk.ac.in/cmhw/pages/sbf" }
       ] },
@@ -128,10 +130,9 @@
       "links": [
         { "label": "Scholarship Handbook, 2025 (PDF)", "href": "/documents/guide/scholarship-handbook-2025.pdf" },
         { "label": "Scholarships and awards", "href": "https://www.iitk.ac.in/sspc/" },
-        { "label": "Merit-cum-Means rules", "href": "https://www.iitk.ac.in/sspc/sspc-mcm-scholarship" },
         { "label": "National Scholarship Portal", "href": "https://scholarships.gov.in/" }
       ] },
-    { "id": "bank-account", "title": "Bank account for scholarships", "category": "Support", "popup": true, "description": "Scholarship money is paid into the account on your OA portal. It must be active and in your own name, not a parent’s or guardian’s.", "href": "https://oa.iitk.ac.in", "linkLabel": "Add your account on the OA portal", "source": "https://oa.iitk.ac.in", "sourceLabel": "SSPC notice",
+    { "id": "bank-account", "title": "Bank account for scholarships", "category": "Support", "description": "Scholarship money is paid into the account on your OA portal. It must be active and in your own name, not a parent’s or guardian’s.", "href": "https://oa.iitk.ac.in", "linkLabel": "Add your account on the OA portal", "source": "https://oa.iitk.ac.in", "sourceLabel": "SSPC notice",
       "facts": [
         { "label": "First time", "text": "Add your details on the OA portal between the 2nd and 26th of the month. Log in with your CC username and email password." },
         { "label": "Change", "text": "You can’t change them on the portal. Email or visit the Student Cell, Accounts Section, on the ground floor of the Annexe Building." },
@@ -142,25 +143,25 @@
         { "label": "Add your account on the OA portal", "href": "https://oa.iitk.ac.in" },
         { "label": "Email acct_schol@iitk.ac.in", "href": "mailto:acct_schol@iitk.ac.in" }
       ] },
-    { "id": "certificates", "title": "Certificates & transcripts", "category": "Academics", "description": "For a passport or visa address proof, use the Student Affairs form.", "href": "https://www.iitk.ac.in/doaa/transcripts-and-certificates", "linkLabel": "Certificates and transcripts", "source": "https://www.iitk.ac.in/doaa/transcripts-and-certificates", "sourceLabel": "IITK DoAA",
+    { "id": "certificates", "title": "Certificates & transcripts", "category": "Academics", "description": "Academic Affairs issues bonafide certificates, transcripts and grade sheets. For a passport or visa address proof, use the Student Affairs form.", "href": "https://www.iitk.ac.in/doaa/transcripts-and-certificates", "linkLabel": "Certificates and transcripts", "source": "https://www.iitk.ac.in/doaa/transcripts-and-certificates", "sourceLabel": "IITK DoAA",
       "links": [
         { "label": "Certificates and transcripts", "href": "https://www.iitk.ac.in/doaa/transcripts-and-certificates" },
         { "label": "Address proof form (PDF)", "href": "https://www.iitk.ac.in/dosa/Application-form-for-Bonafide-Certificate.pdf" }
       ] },
-    { "id": "health", "title": "Health Centre", "category": "Support", "status": "Open 24 hours", "href": "https://iitk.ac.in/hc/", "linkLabel": "See timings and numbers", "source": "https://iitk.ac.in/hc/", "sourceLabel": "IITK Health Centre" },
+    { "id": "health", "title": "Health Centre", "category": "Support", "href": "https://iitk.ac.in/hc/", "linkLabel": "See timings and numbers", "source": "https://iitk.ac.in/hc/", "sourceLabel": "IITK Health Centre" },
     { "id": "insurance", "title": "Medical insurance & TPA", "category": "Support", "status": "All students", "description": "Your insurance card, cashless treatment and claims. For planned treatment, get a Health Centre referral first. Claim within 30 days of discharge.", "href": "https://www.iitk.ac.in/dosa/data/Student_Medical_Insurance_FAQ-03-11-25.pdf", "linkLabel": "How it works (PDF)", "source": "https://www.iitk.ac.in/dosa/data/Student_Medical_Insurance_FAQ-03-11-25.pdf", "sourceLabel": "IITK DoSA",
       "links": [
         { "label": "How it works (PDF)", "href": "https://www.iitk.ac.in/dosa/data/Student_Medical_Insurance_FAQ-03-11-25.pdf" },
         { "label": "Insurance card (Medi Assist)", "href": "https://portal.mediassist.in/home.aspx" },
         { "label": "Cover dates for new students (PDF)", "href": "https://www.iitk.ac.in/dosa/data/OO-96-26-11-26.pdf" }
       ] },
-    { "id": "counselling", "title": "Mental health & wellbeing", "category": "Support", "status": "Free", "description": "Free, confidential counselling on campus. YourDOST offers it online, 24 hours a day: sign up with your IITK email.", "href": "https://iitk.ac.in/cmhw/", "linkLabel": "Find support", "source": "https://iitk.ac.in/cmhw/", "sourceLabel": "IITK CMHW",
+    { "id": "counselling", "title": "Mental health & wellbeing", "category": "Support", "description": "Free, confidential counselling on campus. YourDOST offers it online, 24 hours a day: sign up with your IITK email.", "href": "https://iitk.ac.in/cmhw/", "linkLabel": "Find support", "source": "https://iitk.ac.in/cmhw/", "sourceLabel": "IITK CMHW",
       "links": [
         { "label": "Find support", "href": "https://iitk.ac.in/cmhw/" },
         { "label": "YourDOST and helplines", "href": "https://iitk.ac.in/cmhw/pages/external-counselling" },
         { "label": "Counsellors and hall wellness mentors", "href": "https://iitk.ac.in/cmhw/pages/team" }
       ] },
-    { "id": "accessibility", "title": "Disability & accessibility support", "category": "Support", "popup": true, "status": "On request", "description": "Extra exam time, scribes, lab assistants, preferential seating and aids such as screen readers, for students with a disability or learning difficulty.", "href": "https://www.iitk.ac.in/pwd/faq", "linkLabel": "How to register", "source": "https://www.iitk.ac.in/pwd/faq", "sourceLabel": "Office for Inclusion",
+    { "id": "accessibility", "title": "Disability & accessibility support", "category": "Support", "description": "Extra exam time, scribes, lab assistants, preferential seating and aids such as screen readers, for students with a disability or learning difficulty.", "href": "https://www.iitk.ac.in/pwd/faq", "linkLabel": "How to register", "source": "https://www.iitk.ac.in/pwd/faq", "sourceLabel": "Office for Inclusion",
       "links": [
         { "label": "How to register", "href": "https://www.iitk.ac.in/pwd/faq" },
         { "label": "Contact the office", "href": "https://www.iitk.ac.in/pwd/contact-us" }

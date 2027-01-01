@@ -3,7 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useCallback, useEffect, useRef, useState, type CSSProperties } from "react";
-import { ArrowIcon, ExternalIcon } from "@/components/icons";
+import { FooterArrow } from "@/components/icons";
 import content from "@/content/initiatives/content.json";
 
 type Photo = { src: string; alt: string; width: number; height: number };
@@ -81,8 +81,8 @@ function Details({ card, onClose }: { card: Card; onClose: () => void }) {
             {card.points && <ul>{card.points.map(point => <li key={point}>{point}</li>)}</ul>}
           </div>
           {card.links && <div className="in-links">{card.links.map(link => /^https?:/.test(link.href)
-            ? <a key={link.href} href={link.href} target="_blank" rel="noopener noreferrer">{link.label}<ExternalIcon /></a>
-            : <Link key={link.href} href={link.href}>{link.label}<ArrowIcon /></Link>)}</div>}
+            ? <a key={link.href} href={link.href} target="_blank" rel="noopener noreferrer">{link.label}<FooterArrow /></a>
+            : <Link key={link.href} href={link.href}>{link.label}<FooterArrow /></Link>)}</div>}
           {card.more && <div className="in-more">{card.more.map(photo => <figure key={photo.src}>
             <Image src={photo.src} alt={photo.alt} width={photo.width} height={photo.height} sizes="36rem" />
           </figure>)}</div>}

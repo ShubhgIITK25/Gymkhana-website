@@ -8,7 +8,7 @@
 .campus-main :is(.campus-section-title h2, .campus-feature-band h2, .tiles-head h2, .cth-pictures-head h2, .campus-feature-body h3, .cth-fest-copy h2, .ih-card h3) { font: 600 clamp(2.4rem, 4.1vw, 3.25rem)/1.2 var(--display); text-transform: uppercase; }
 
 /* Headings inside a section, as the title of an open menu */
-.campus-main :is(.info-lead h2, .bodies-detail-copy h2, .campus-support h2, .bodies-group-head h2, .campus-lightbox-copy h2, .gd-group h2) { font: 600 clamp(1.8rem, 2.9vw, 2.25rem)/1.2 var(--display); text-transform: uppercase; }
+.campus-main :is(.info-lead h2, .bodies-detail-copy h2, .campus-support h2, .bodies-group-head h2, .campus-lightbox-copy h2, .gd-popup h3) { font: 600 clamp(1.8rem, 2.9vw, 2.25rem)/1.2 var(--display); text-transform: uppercase; }
 
 /* Small headings, as "Connect with us" */
 .campus-main :is(.position-title, .senator-group h3, .campus-empty h3) { font: 600 calc(1.25rem + 3px)/1.2 var(--display); text-transform: uppercase; }
@@ -18,13 +18,17 @@
 .campus-main :is(.card-name, .tile-name)[data-long], .campus-main .card-title .card-name { font-size: 1.3rem; }
 
 /* Card and list titles, and people's names, as the initiative cards */
-.campus-main :is(.campus-card h3, .campus-event h3, .campus-tip-grid h3, .campus-more-grid b, .bodies-cells b, .info-people b, .info-name, .info-contacts b, .info-numbers a, .person-card h3, .senate-link, .search-results b, .gd-row h3) { font: 600 1.25rem/1.5 var(--sans); }
+.campus-main :is(.campus-card h3, .campus-event h3, .campus-tip-grid h3, .campus-more-grid b, .bodies-cells b, .info-people b, .info-name, .info-contacts b, .info-numbers a, .person-card h3, .senate-link, .search-results b) { font: 600 1.25rem/1.5 var(--sans); }
 
 /* Small titles, as the names in the events list */
 .campus-main :is(.campus-support-links b, .campus-note span, .campus-meta b, .cth-fest-date, .deck-controls b, .bodies-group-head span) { font-weight: 600; font-size: 1rem; }
 
 /* Labels, as "President's Office" on the initiative cards */
 .campus-main :is(.campus-eyebrow, .campus-category, .campus-photo-caption small, .search-results small, .tile-top, .card-row, .cth-fest-copy > p:first-child, .ih-field) { font: 600 1rem/1.5 var(--display); letter-spacing: var(--letter-spacing-wider); text-transform: uppercase; }
+
+/* The Student Guide's rows, as the Senate page's nominee lists */
+.campus-main .gd-group h2 { font: 600 1.625rem/1.3 var(--display); letter-spacing: .03em; text-transform: uppercase; }
+.campus-main .gd-list > li > :is(a, button) { font: 400 17px/1.5 var(--sans); }
 
 /* Figures, as the count strip */
 .campus-main :is(.campus-stats dd, .tiles-head p b, .gslider-count b, .campus-index) { font: 700 clamp(1.9rem, 2.8vw, 2.6rem)/1.05 var(--display); }
@@ -37,12 +41,12 @@
 /* Text */
 .campus-main { font: 400 1rem/1.65 var(--sans); }
 .campus-main :is(.campus-hero-copy > p, .campus-section-title p, .campus-feature-body > p, .cth-fest-copy > p:not(:first-child), .info-role) { font-size: 1.125rem; }
-.campus-main :is(.campus-meta, .campus-result-count, .campus-search label, .campus-select label, .campus-note small, .campus-source, .campus-stats dt, .campus-lightbox-top, .campus-lightbox-copy > a, .bodies-note, .bodies-source, .info-contacts small, .person-card-note, .senator-group h3 small, .gslide-label small, .gslider-caption span, .gslider-count, .deck-tip, .card-tags li, .card-return, .tile-cue, .tile-note, .gd-row small, .doc-note, .doc-pre) { font-family: var(--sans); font-size: var(--font-size-sm); letter-spacing: 0; text-transform: none; }
+.campus-main :is(.campus-meta, .campus-result-count, .campus-search label, .campus-select label, .campus-note small, .campus-source, .campus-stats dt, .campus-lightbox-top, .campus-lightbox-copy > a, .bodies-note, .bodies-source, .info-contacts small, .person-card-note, .senator-group h3 small, .gslide-label small, .gslider-caption span, .gslider-count, .deck-tip, .card-tags li, .card-return, .tile-cue, .tile-note, .doc-note, .doc-pre) { font-family: var(--sans); font-size: var(--font-size-sm); letter-spacing: 0; text-transform: none; }
 .campus-main :is(.campus-search label, .campus-select label) { font-weight: 600; }
 .campus-main .senator-group h3 small { font-weight: 400; line-height: 1.5; }
 
 /* Links that lead on, tabs and filters, as the menu bar */
-.campus-main :is(.campus-tabs a, .campus-filters button, .campus-action, .campus-result-count button, .bodies-cells em, .cb-item em, .cth-pictures-head a, .card-links a, .campus-empty button, .campus-lightbox button, .campus-lightbox-controls a, .gd-jump a, .gd-links a, .gd-open) { font-family: var(--sans); font-size: 1rem; font-weight: 600; font-style: normal; }
+.campus-main :is(.campus-tabs a, .campus-filters button, .campus-action, .campus-result-count button, .bodies-cells em, .cb-item em, .cth-pictures-head a, .card-links a, .campus-empty button, .campus-lightbox button, .campus-lightbox-controls a, .gd-jump a, .gd-links a) { font-family: var(--sans); font-size: 1rem; font-weight: 600; font-style: normal; }
 .campus-main .campus-result-count button { font-size: inherit; }
 
 /* Buttons, as "Watch More Videos" */
