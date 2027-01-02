@@ -36,7 +36,7 @@
 .gr-emergency a svg { flex: none; inline-size: 1.5rem; block-size: 1.5rem; color: #a64b2a; }
 .gr-emergency a svg:last-child { inline-size: 1.15rem; block-size: 1.15rem; margin-inline-start: auto; color: var(--gr-icon); }
 .gr-emergency small { display: block; color: var(--gr-muted); font-size: 1rem; font-weight: 400; line-height: 1.4; }
-.gr-emergency b { display: block; font: 700 1.625rem/1.2 var(--font-family-secondary); white-space: nowrap; }
+.gr-emergency b { display: block; font: 600 1.625rem/1.2 var(--font-family-secondary); white-space: nowrap; }
 
 /* A group of panels */
 .gr-section { margin-top: 2.75rem; }
