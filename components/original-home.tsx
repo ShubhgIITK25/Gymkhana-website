@@ -3,12 +3,14 @@ import Link from "next/link";
 import { InitiativeStrip } from "@/components/initiatives-page";
 import { LinkSpan } from "@/components/original-link-span";
 import presidentOffice from "@/content/governance/presidents-office.json";
+import { presidentsOffice } from "@/data";
 import { UpcomingEvents } from "@/components/upcoming-events";
 import { calendar } from "@/lib/calendar";
 import { asset } from "@/lib/original-assets";
 
 /** The reference homepage copy, using the repository's routes and local image assets. Recent Initiatives shows the President's Office page's cards, and Events the Events page's calendar. */
 export function OriginalHome() {
+  const { president } = presidentsOffice;
   return <div id="content" className="page" role="main">
 <div id="hero" className="hero">
 <div id="hero-content" className="hero__content container px-4">
@@ -250,7 +252,7 @@ export function OriginalHome() {
 </svg>
 <div className="president__portrait">
 <div className="president__portrait-frame">
-<img src={asset("president-portrait.jpg")} alt="Illustrative portrait for the president’s message" loading="lazy" width={400} height={500} />
+<img src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}${president.image}`} alt={`${president.name}, President of the Students’ Gymkhana`} loading="lazy" width={640} height={800} />
 <svg viewBox="0 0 400 480" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustrative portrait" {...{ hidden: true }}>
 <defs>
 <linearGradient id="president-portrait-gradient" x2="1" y2="1">
@@ -271,11 +273,8 @@ export function OriginalHome() {
 <div className="president__copy">
 <span className="president__badge">FOR STUDENTS &amp; ALUMNI</span>
 <blockquote className="president__quote">“The Gymkhana works best when every student knows where decisions are made and how to bring a new idea to the floor of the Senate.”</blockquote>
-<svg className="president__signature" width={168} height={38} viewBox="0 0 168 38" fill="none" aria-hidden="true">
-<path id="president-signature" d="M4 31C9 19 14 7 18 6C21 5 20 15 14 19C10 21 15 24 21 27C26 29 31 23 35 19C38 16 40 24 44 24C48 24 52 14 55 12C57 11 55 24 59 24C63 24 67 18 71 19C75 20 75 25 80 24C86 23 93 12 97 9C99 7 95 25 99 25C103 25 108 17 113 18C117 19 118 24 123 23C129 22 136 16 144 17C151 18 158 16 164 14" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" />
-</svg>
 <div className="president__attribution">
-<p className="president__name">Rohan Kulkarni</p>
+<p className="president__name">{president.name}</p>
 <p className="president__role">President, Students&#x27; Gymkhana (2026–27)</p>
 </div>
 </div>
@@ -301,8 +300,7 @@ export function OriginalHome() {
 <p>To our alumni across the world: the traditions of our halls, festivals, and clubs endure because of the foundation you laid. Our doors at New SAC are always open whenever you return to Kanpur—we look forward to welcoming you back to share your journeys, mentor student initiatives, and keep the spirit of the Gymkhana alive for the batches to come.</p>
 <div className="president__signoff">
 <p><em>Warm regards,</em></p>
-<svg width={156} height={34} viewBox="0 0 168 38" fill="none" aria-hidden="true"><use href="#president-signature" /></svg>
-<p className="president__name">Rohan Kulkarni</p>
+<p className="president__name">{president.name}</p>
 <p className="president__role">President, Students&#x27; Gymkhana (2026–27)</p>
 </div>
 </div>

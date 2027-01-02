@@ -3458,8 +3458,7 @@ body:has(.life-iitk__preview[open]) { overflow: hidden; }
 	font-weight: 400;
 	line-height: 1.38;
 }
-:where(.original) .president__signature { margin-block: 1.5rem 1rem; color: rgb(217 201 158 / 90%); }
-:where(.original) .president__attribution { padding-top: 1rem; border-top: 1px solid rgb(255 255 255 / 15%); }
+:where(.original) .president__attribution { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid rgb(255 255 255 / 15%); }
 :where(.original) .president__name { font-weight: 600; }
 :where(.original) .president p { margin-bottom: 0; }
 :where(.original) .president__role { margin-top: 0.125rem; color: rgb(255 255 255 / 75%); font-size: var(--font-size-sm); }
@@ -3544,7 +3543,7 @@ body:has(.president__letter[open]) { overflow: hidden; }
 }
 :where(.original) .president__salutation { color: #0a0a0a; }
 :where(.original) .president__signoff { margin-top: 0.25rem; padding-top: 1.5rem; border-top: 1px solid var(--president-border); font-size: 1.1875rem; }
-:where(.original) .president__signoff svg { margin-block: 0.75rem; color: var(--president-forest-dark); }
+:where(.original) .president__signoff .president__name { margin-top: 0.75rem; }
 :where(.original) .president__signoff :is(.president__name, .president__role) {
 	font-family: "Inter", var(--font-family-primary);
 	line-height: var(--line-height-normal);
