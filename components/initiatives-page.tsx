@@ -6,7 +6,7 @@ import { useCallback, useEffect, useRef, useState, type CSSProperties } from "re
 import { FooterArrow } from "@/components/icons";
 import content from "@/content/initiatives/content.json";
 
-type Photo = { src: string; alt: string; width: number; height: number };
+type Photo = { src: string; alt: string; width: number; height: number; credit?: string; creditHref?: string };
 type Card = { id: string; title: string; owner: string; summary: string; image: Photo; details?: string[]; pointsTitle?: string; points?: string[]; more?: Photo[]; links?: { label: string; href: string }[] };
 
 const items: Card[] = content.items;
@@ -79,6 +79,7 @@ function Details({ card, onClose }: { card: Card; onClose: () => void }) {
             {card.details?.map(text => <p key={text}>{text}</p>)}
             {card.pointsTitle && <h3>{card.pointsTitle}</h3>}
             {card.points && <ul>{card.points.map(point => <li key={point}>{point}</li>)}</ul>}
+            {card.image.credit && <p className="in-credit">Photo: <a href={card.image.creditHref} target="_blank" rel="noopener noreferrer">{card.image.credit}</a></p>}
           </div>
           {card.links && <div className="in-links">{card.links.map(link => /^https?:/.test(link.href)
             ? <a key={link.href} href={link.href} target="_blank" rel="noopener noreferrer">{link.label}<FooterArrow /></a>

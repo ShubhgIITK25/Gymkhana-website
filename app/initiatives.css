@@ -26,6 +26,8 @@
 .in-links a { display: inline-flex; align-items: center; gap: .4rem; color: var(--in-navy, #fff); font-weight: 600; text-decoration: underline 2px var(--in-accent, #c6ea2d); text-underline-offset: .3em; }
 .in-links svg { flex: none; inline-size: .8125rem; block-size: .8125rem; opacity: .55; }
 .in-links a:hover svg { opacity: .85; }
+.original .in-credit { font-size: .875rem; }
+.in-credit a { color: inherit; text-decoration: underline; text-underline-offset: .2em; }
 .in-more { display: grid; gap: 1.25rem; margin-top: .5rem; }
 .in-more figure { margin: 0; }
 .original .initiatives__dialog .in-more img { width: 100%; height: auto; aspect-ratio: auto; border-radius: .35rem; }

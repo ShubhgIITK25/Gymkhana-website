@@ -53,10 +53,12 @@
       "owner": "President’s Office",
       "summary": "On-campus fittings for affordable, customised formal wear ahead of internships, placements, and formal institute occasions.",
       "image": {
-        "src": "/content/images/gallery/campus-sandstone.webp",
-        "alt": "Sandstone walls of a campus building",
-        "width": 1210,
-        "height": 1600
+        "src": "/content/images/initiatives/suit-drive-stall.webp",
+        "alt": "Students at the Maviinci suit stall at IIT Kanpur",
+        "width": 806,
+        "height": 524,
+        "credit": "Maviinci",
+        "creditHref": "https://www.maviinci.in/campus-suit-stalls"
       },
       "details": [
         "Partner vendors visit campus to take measurements for tailored suits, with announced packages offering discounts of up to 50% and complimentary accessories."
@@ -77,10 +79,12 @@
       "owner": "President’s Office",
       "summary": "Campus support for passport appointments, documentation, and coordinated travel to the passport office.",
       "image": {
-        "src": "/content/images/gallery/campus-library-tricolour.webp",
-        "alt": "The library lit in the colours of the national flag",
-        "width": 1200,
-        "height": 1600
+        "src": "/content/images/initiatives/passport-drive-van.webp",
+        "alt": "The team in front of the mobile passport van on campus",
+        "width": 597,
+        "height": 398,
+        "credit": "IIT Kanpur",
+        "creditHref": "https://iitk.ac.in/on-campus-passport-drive"
       },
       "details": [
         "In 2025, the Regional Passport Office, Lucknow, stationed a mobile passport van near the OAT food court from 27 October to 7 November (extended to 10 and 11 November with 100 additional slots), alongside help with bona fide certificates and address verification.",
@@ -108,10 +112,12 @@
       "owner": "President’s Office",
       "summary": "Electric carts connecting residential halls and academic zones with the IIT Kanpur Metro Station.",
       "image": {
-        "src": "/content/images/gallery/campus-tree-road.webp",
-        "alt": "A tree-lined road on campus",
-        "width": 1439,
-        "height": 960
+        "src": "/content/images/initiatives/anjaneya-metro-station.webp",
+        "alt": "The IIT Kanpur Metro Station at night",
+        "width": 852,
+        "height": 568,
+        "credit": "Santosh4118, CC BY-SA 4.0, cropped",
+        "creditHref": "https://commons.wikimedia.org/wiki/File:IIT_Kanpur_metro_station.jpg"
       },
       "details": [
         "Launched on 11 September 2026 by Anjaneya PriEdge Private Limited with UP Metro Rail. As announced at launch, carts run daily from 6:00 AM to 10:00 PM at ₹15 within campus and ₹20 to or from the metro station, payable via cash or UPI (service contact: 8115511600)."
@@ -129,10 +135,12 @@
       "owner": "President’s Office & CoSHA",
       "summary": "Abandoned and unused bicycles are collected, verified for ownership, and auctioned at affordable prices.",
       "image": {
-        "src": "/content/images/gallery/campus-hall-3-gate.webp",
-        "alt": "The gate of Hall 3",
-        "width": 950,
-        "height": 950
+        "src": "/content/images/initiatives/cycle-auction-cycling.webp",
+        "alt": "Students cycling on campus",
+        "width": 630,
+        "height": 420,
+        "credit": "IIT Kanpur",
+        "creditHref": "https://www.iitk.ac.in/visitors"
       },
       "details": [
         "Cycles are gathered from academic area gates and hall premises, giving owners a window to reclaim theirs with proof of ownership before the sale. Unclaimed bicycles are auctioned in the parking lot behind Hall 1, with bidding slots reserved for students."
@@ -150,10 +158,12 @@
       "owner": "President’s Office",
       "summary": "Scan a QR code at campus food outlets to share direct feedback on food quality, hygiene, pricing, and service.",
       "image": {
-        "src": "/content/images/gallery/campus-open-air-theatre.webp",
-        "alt": "The Open Air Theatre on campus",
-        "width": 1440,
-        "height": 810
+        "src": "/content/images/initiatives/eatery-feedback-food-court.webp",
+        "alt": "Students at a campus food court",
+        "width": 560,
+        "height": 373,
+        "credit": "IIT Kanpur",
+        "creditHref": "https://iitk.ac.in/new/eating-places"
       },
       "details": [
         "Posters placed across campus eateries give residents a quick channel to flag issues with student representatives. To complement ongoing feedback, the Gymkhana’s nominee to the campus eateries committee also ran a student survey in September 2026 covering food quality, prices, hygiene, variety, and service."
@@ -322,10 +332,12 @@
       "owner": "Academics & Career Council (PG)",
       "summary": "An anonymous, department-wise channel for postgraduate students to raise academic concerns safely.",
       "image": {
-        "src": "/content/images/gallery/campus-lecture-garden.webp",
-        "alt": "The garden beside the lecture complex",
-        "width": 1439,
-        "height": 960
+        "src": "/content/images/initiatives/not-alone-pg-students.webp",
+        "alt": "Postgraduate students at the PG Academic Orientation 2026",
+        "width": 480,
+        "height": 320,
+        "credit": "Academics & Career Council (PG), IIT Kanpur",
+        "creditHref": "https://www.linkedin.com/company/academics-and-career-council-pg-iitk/"
       },
       "details": [
         "Launched in January 2026 and operated by the council’s Academics Wing, the form lets PG students share concerns around coursework, thesis progress, and supervision so they can be taken up constructively with the institute."
@@ -343,10 +355,12 @@
       "owner": "Kotak School of Sustainability",
       "summary": "Door-to-door residential visits promoting wet and dry waste segregation in campus homes.",
       "image": {
-        "src": "/content/images/gallery/campus-evening-sky.webp",
-        "alt": "Evening sky over the campus",
-        "width": 1440,
-        "height": 1440
+        "src": "/content/images/initiatives/waste-awareness-door-to-door.webp",
+        "alt": "Student volunteers talking to a resident at their door about waste segregation, 2023",
+        "width": 1500,
+        "height": 1000,
+        "credit": "NSS, IIT Kanpur",
+        "creditHref": "https://www.iitk.ac.in/nss/events/waste_2023.html"
       },
       "details": [
         "Jointly run by the Kotak School of Sustainability and the IWD sanitation team across campus residential areas, the campaign pairs household outreach with follow-up visits to build lasting segregation habits."
@@ -364,10 +378,12 @@
       "owner": "Academics & Career Council (PG)",
       "summary": "A one-time, merit-based grant of up to ₹1 lakh supporting postgraduate research and international exposure.",
       "image": {
-        "src": "/content/images/gallery/campus-library-corner.webp",
-        "alt": "A corner of the P. K. Kelkar Library",
-        "width": 1200,
-        "height": 1600
+        "src": "/content/images/initiatives/agrim-video.webp",
+        "alt": "Council members explaining the AGRIM grant in a video",
+        "width": 1080,
+        "height": 720,
+        "credit": "Academics & Career Council (PG), IIT Kanpur",
+        "creditHref": "https://www.youtube.com/watch?v=je8FgecDoZc"
       },
       "details": [
         "Provided over and above the standard conference travel grant, AGRIM covers conferences, schools, research visits, exchanges, and internships, having supported ₹3.5 lakh in international academic travel so far.",
@@ -390,10 +406,12 @@
       "owner": "Academics & Career Council (PG)",
       "summary": "A weekly spotlight breaking down one fellowship or scholarship: eligibility, funding coverage, and how to apply.",
       "image": {
-        "src": "/content/images/gallery/campus-kelkar-library.webp",
-        "alt": "The P. K. Kelkar Library",
-        "width": 1600,
-        "height": 900
+        "src": "/content/images/initiatives/fellowship-fridays-poster.webp",
+        "alt": "Fellowship Fridays poster on the President’s PhD Scholarship, United Kingdom",
+        "width": 1080,
+        "height": 719,
+        "credit": "Academics & Career Council (PG), IIT Kanpur",
+        "creditHref": "https://pganciitk.vercel.app/international/fellowship-friday"
       },
       "details": [
         "Built to demystify international funding options, the series profiled 20 fellowships and scholarships during 2025–26, including the President’s PhD Scholarship and the Türkiye Scholarship, and continues through 2026–27."
@@ -513,10 +531,12 @@
       "owner": "Academics & Career Council (PG)",
       "summary": "Short, accessible videos in which IIT Kanpur researchers explain their work for a wider audience.",
       "image": {
-        "src": "/content/images/gallery/campus-cse.webp",
-        "alt": "The Computer Science building",
-        "width": 1440,
-        "height": 1440
+        "src": "/content/images/initiatives/scisnap-lab.webp",
+        "alt": "A researcher at work in a laboratory",
+        "width": 395,
+        "height": 263,
+        "credit": "IIT Kanpur",
+        "creditHref": "https://iitk.ac.in/research"
       },
       "details": [
         "Featuring 14 researchers to date, the series pairs brief interviews with glimpses of lab life and the stories behind published papers."
@@ -534,10 +554,12 @@
       "owner": "Academics & Career Council (PG)",
       "summary": "A beginner-friendly guide to getting started on IIT Kanpur’s supercomputer.",
       "image": {
-        "src": "/content/images/gallery/campus-red-building.webp",
-        "alt": "A red brick academic building",
-        "width": 1280,
-        "height": 1600
+        "src": "/content/images/initiatives/param-sanganak-facility.webp",
+        "alt": "The PARAM Sanganak supercomputer being installed at IIT Kanpur",
+        "width": 466,
+        "height": 311,
+        "credit": "IIT Kanpur",
+        "creditHref": "https://iitk.ac.in/param-sanganak"
       },
       "details": [
         "Launched in January 2026 for students new to high-performance computing, the resource covers Linux fundamentals, writing SLURM job scripts, and debugging workflows on PARAM Sanganak."
@@ -555,10 +577,12 @@
       "owner": "Academics & Career Council (PG)",
       "summary": "A two-day workshop training 250+ students in research planning, scientific writing, and academic ethics.",
       "image": {
-        "src": "/content/images/gallery/campus-lecture-complex.webp",
-        "alt": "The Lecture Hall Complex",
-        "width": 1332,
-        "height": 959
+        "src": "/content/images/initiatives/research-skills-workshop-2025.webp",
+        "alt": "Participants of the June 2025 research skills workshop",
+        "width": 750,
+        "height": 500,
+        "credit": "IIT Kanpur",
+        "creditHref": "https://iitk.ac.in/media-coverage-workshop-to-boost-research-skills-of-pg-scholars"
       },
       "details": [
         "Led by Prof. N. Sundararajan with the Dean of Academic Affairs on 20 and 21 June 2025 in LH-16, the sessions covered research planning, literature reviews, scientific writing, engaging with reviewers, and research ethics."
@@ -579,10 +603,10 @@
       "owner": "Academics & Career Council (PG)",
       "summary": "Peer-led placement preparation sessions where 20 placed PG students share how they prepared.",
       "image": {
-        "src": "/content/images/gallery/campus-stairwell.webp",
-        "alt": "A stairwell in an academic building",
-        "width": 1210,
-        "height": 1600
+        "src": "/content/images/initiatives/interview-insights-poster.webp",
+        "alt": "Interview Insights poster with two placed students",
+        "width": 990,
+        "height": 660
       },
       "details": [
         "Part of the postgraduate placement preparation series, sessions cover resumes, test preparation, domain-specific interview questions (including computer science and materials roles), and lessons from placed students, with further sessions held on 25 October 2026."
@@ -610,10 +634,10 @@
       "owner": "Academics & Career Council (PG)",
       "summary": "Online talks exploring emerging research areas, doctoral journeys, and research-driven careers.",
       "image": {
-        "src": "/content/images/gallery/campus-library-bridge-wide.webp",
-        "alt": "The library bridge seen from the lawns",
-        "width": 1600,
-        "height": 1077
+        "src": "/content/images/initiatives/research-room-poster.webp",
+        "alt": "Research Room talk poster on responsible and explainable AI",
+        "width": 990,
+        "height": 660
       },
       "details": [
         "Past sessions have covered explainable AI, PhD pathways, careers in economics, and science policy."
@@ -634,10 +658,10 @@
       "owner": "Academics & Career Council (PG)",
       "summary": "Talks by senior scientists on translating academic research into national missions.",
       "image": {
-        "src": "/content/images/gallery/campus-hindi-sign.webp",
-        "alt": "A Hindi sign on campus",
-        "width": 1440,
-        "height": 959
+        "src": "/content/images/initiatives/from-lab-to-nation-poster.webp",
+        "alt": "Poster for the talk “Building India’s Space Capabilities” by Dr. Venkitakrishnan PV",
+        "width": 990,
+        "height": 660
       },
       "details": [
         "Running from late 2025 to February 2026, the series featured speakers from the Bhabha Atomic Research Centre and a former director at ISRO discussing India’s space capabilities and science for Bharat."
@@ -690,11 +714,12 @@
       "owner": "Academics & Career Council (PG)",
       "summary": "A video podcast featuring five international research scholars on their experience at IIT Kanpur.",
       "image": {
-        "src": "/content/images/initiatives/international-voices-p73.webp",
-        "alt": "Beyond Borders: International Voices at IIT Kanpur",
-        "width": 1280,
-        "height": 720,
-        "source": "Institute mail poster"
+        "src": "/content/images/initiatives/international-voices-podcast.webp",
+        "alt": "An international scholar speaking in the podcast",
+        "width": 1032,
+        "height": 688,
+        "credit": "Academics & Career Council (PG), IIT Kanpur",
+        "creditHref": "https://youtu.be/zU5UNzS-mwI"
       },
       "details": [
         "Released on 1 March 2026 under the “Beyond Borders” banner, the episode brings together five international scholars to share why they chose IIT Kanpur, what the research culture feels like, and how they settled into life in a new country."
@@ -704,6 +729,15 @@
           "label": "Watch the podcast",
           "href": "https://youtu.be/zU5UNzS-mwI"
         }
+      ],
+      "more": [
+        {
+          "src": "/content/images/initiatives/international-voices-p73.webp",
+          "alt": "Beyond Borders: International Voices at IIT Kanpur",
+          "width": 1280,
+          "height": 720,
+          "source": "Institute mail poster"
+        }
       ]
     },
     {
@@ -712,10 +746,12 @@
       "owner": "Science & Technology Council",
       "summary": "Talks, workshops, and a hackathon celebrating open-source software, hosted by IIT Kanpur in 2025.",
       "image": {
-        "src": "/content/images/gallery/campus-library-corner.webp",
-        "alt": "A corner of the P. K. Kelkar Library",
-        "width": 1200,
-        "height": 1600
+        "src": "/content/images/initiatives/open-source-conference-2025.webp",
+        "alt": "Participants of the Opportunity Open Source Conference 2025 in a lecture hall",
+        "width": 1500,
+        "height": 1000,
+        "credit": "FOSSEE, IIT Bombay, CC BY-SA 4.0",
+        "creditHref": "https://esim.fossee.in/node/191"
       },
       "details": [
         "The 2025 edition brought 51 invited speakers from across countries and participants from over 50 institutes to IIT Kanpur, alongside a networking dinner for speakers and attendees. The 2026 edition was held at IIIT Allahabad."
@@ -749,10 +785,12 @@
       "owner": "Programming Club",
       "summary": "Campus utilities such as Student Search and Puppy Love alongside flagship coding camps for new programmers.",
       "image": {
-        "src": "/content/images/gallery/campus-fire-stairs.webp",
-        "alt": "Stairs on the side of a campus building",
-        "width": 1200,
-        "height": 1600
+        "src": "/content/images/initiatives/programming-club-session.webp",
+        "alt": "A full lecture hall at the Programming Club’s PClub 101 session",
+        "width": 800,
+        "height": 533,
+        "credit": "Programming Club, IIT Kanpur",
+        "creditHref": "https://www.linkedin.com/company/pclubiitk/"
       },
       "details": [
         "The club builds and maintains student tools including Mail Client, Puppy Love (the Valentine’s week matching app, scheduled for 8 to 14 February 2027), and Student Search, which returned in January 2026 with consent-based sign-in and profile hide/delete controls.",
@@ -872,10 +910,10 @@
       "owner": "Games & Sports Council",
       "summary": "Inter-pool sports championships across fields, courts, and aquatics counting toward the General Championship.",
       "image": {
-        "src": "/content/images/gallery/sports-basketball.webp",
-        "alt": "A basketball game",
-        "width": 1599,
-        "height": 1200
+        "src": "/content/images/interhall/inferno-basketball.webp",
+        "alt": "A basketball match at Inferno",
+        "width": 450,
+        "height": 300
       },
       "details": [
         "Freshers’ Inferno gives each incoming batch its opening General Championship contest for the pools and often serves as a pathway into institute teams. The main Inferno championship (27 March to 4 April 2027), alongside Women’s Inferno, spans field, court, and aquatic disciplines."
