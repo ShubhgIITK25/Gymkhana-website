@@ -36,7 +36,7 @@ export function InitiativeGrid() {
   </section></div>;
 }
 
-/** The President's Office page's strip: the same cards and popups, chosen by id. */
+/** The strip on the home page and the President's Office page: the same cards and popups, chosen by id. */
 export function InitiativeStrip({ ids }: { ids: readonly string[] }) {
   const [card, setCard] = useState<Card | null>(null);
   return <>

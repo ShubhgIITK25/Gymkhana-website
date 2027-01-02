@@ -98,7 +98,7 @@ export function OriginalFooter() {
 <nav aria-label="IITK Portals &amp; Emergency">
 <h3 className="gymkhana-footer__title">IITK Portals &amp; Emergency</h3>
 <ul className="gymkhana-footer__links" role="list">
-<li><Link href="/contact#emergency">Emergency Helplines</Link></li>
+<li><Link href="/grievances#emergency">Emergency Helplines</Link></li>
 <li><a href="https://www.iitk.ac.in/" rel="noopener noreferrer">IIT Kanpur Main{" "}<span className="gymkhana-footer__link-tail">Site<svg className="gymkhana-footer__external" viewBox="0 0 16 16" aria-hidden="true"><path id="gymkhana-footer-external-arrow" d="M4 12 12 4M5 4h7v7" fill="none" stroke="currentColor" strokeWidth="1.65" strokeLinecap="round" strokeLinejoin="round" /></svg></span></a></li>
 <li><a href="https://webmail.iitk.ac.in/" rel="noopener noreferrer">IITK{" "}<span className="gymkhana-footer__link-tail">Webmail<svg className="gymkhana-footer__external" viewBox="0 0 16 16" aria-hidden="true"><use href="#gymkhana-footer-external-arrow" /></svg></span></a></li>
 <li><a href="https://pingala.iitk.ac.in/" rel="noopener noreferrer"><span className="gymkhana-footer__link-tail">Pingala<svg className="gymkhana-footer__external" viewBox="0 0 16 16" aria-hidden="true"><use href="#gymkhana-footer-external-arrow" /></svg></span></a></li>

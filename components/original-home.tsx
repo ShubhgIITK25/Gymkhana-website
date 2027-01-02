@@ -1,9 +1,13 @@
 /* eslint-disable @next/next/no-img-element -- the markup is kept exactly as it is in usf_homepage.html */
 import Link from "next/link";
+import { InitiativeStrip } from "@/components/initiatives-page";
 import { LinkSpan } from "@/components/original-link-span";
+import presidentOffice from "@/content/governance/presidents-office.json";
+import { UpcomingEvents } from "@/components/upcoming-events";
+import { calendar } from "@/lib/calendar";
 import { asset } from "@/lib/original-assets";
 
-/** The reference homepage copy, using the repository's routes and local image assets. */
+/** The reference homepage copy, using the repository's routes and local image assets. Recent Initiatives shows the President's Office page's cards, and Events the Events page's calendar. */
 export function OriginalHome() {
   return <div id="content" className="page" role="main">
 <div id="hero" className="hero">
@@ -140,9 +144,9 @@ export function OriginalHome() {
 </section>
 <section className="section section--white section--image section--image-contain-bl section--sac-tower" aria-labelledby="events-title">
 <svg width={0} height={0} aria-hidden="true" className="events-panel__icons">
-<symbol id="events-icon-location" viewBox="0 0 24 24">
-<path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z" />
-<circle cx="12" cy="10" r="2.5" />
+<symbol id="events-icon-people" viewBox="0 0 24 24">
+<circle cx="9" cy="9" r="3.2" />
+<path d="M3 19c.5-3.2 2.9-5 6-5s5.5 1.8 6 5M16 6.2a3.2 3.2 0 0 1 0 5.6M18 14.4c1.6.7 2.7 2.2 3 4.6" />
 </symbol>
 <symbol id="events-icon-clock" viewBox="0 0 24 24">
 <circle cx="12" cy="12" r="9" />
@@ -155,38 +159,9 @@ export function OriginalHome() {
 <div className="events-panel__header">
 <h2 className="section__heading" id="events-title">Events</h2>
 </div>
-<ul className="events-panel__list">
-<li className="events-panel__event">
-<span className="events-panel__date"><span className="events-panel__month">Dec</span>{" "}<span className="events-panel__day">21</span></span>
-<div>
-<h3 className="events-panel__name">Antaragni Winter Unplugged Night</h3>
-<p className="events-panel__meta"><span><svg aria-hidden="true"><use href="#events-icon-location" /></svg>Open Air Theatre (OAT)</span><span><svg aria-hidden="true"><use href="#events-icon-clock" /></svg>6:30 PM onwards</span></p>
-</div>
-</li>
-<li className="events-panel__event">
-<span className="events-panel__date"><span className="events-panel__month">Jan</span>{" "}<span className="events-panel__day">06</span></span>
-<div>
-<h3 className="events-panel__name">Inter-IIT Tech Meet Showcase &amp; Demo Day</h3>
-<p className="events-panel__meta"><span><svg aria-hidden="true"><use href="#events-icon-location" /></svg>Lecture Hall Complex (LHC)</span><span><svg aria-hidden="true"><use href="#events-icon-clock" /></svg>10:00 AM – 5:30 PM</span></p>
-</div>
-</li>
-<li className="events-panel__event">
-<span className="events-panel__date"><span className="events-panel__month">Jan</span>{" "}<span className="events-panel__day">12</span></span>
-<div>
-<h3 className="events-panel__name">General Championship Athletics Trials</h3>
-<p className="events-panel__meta"><span><svg aria-hidden="true"><use href="#events-icon-location" /></svg>Main Sports Stadium</span><span><svg aria-hidden="true"><use href="#events-icon-clock" /></svg>4:00 PM – 7:30 PM</span></p>
-</div>
-</li>
-<li className="events-panel__event">
-<span className="events-panel__date"><span className="events-panel__month">Jan</span>{" "}<span className="events-panel__day">18</span></span>
-<div>
-<h3 className="events-panel__name">Undergraduate Research &amp; Internship Conclave</h3>
-<p className="events-panel__meta"><span><svg aria-hidden="true"><use href="#events-icon-location" /></svg>Outreach Auditorium</span><span><svg aria-hidden="true"><use href="#events-icon-clock" /></svg>9:30 AM – 4:30 PM</span></p>
-</div>
-</li>
-</ul>
+<UpcomingEvents events={calendar.events.filter(event => event.end >= calendar.opens)} opens={calendar.opens} />
 <div className="events-panel__footer">
-<LinkSpan href="/events">More Events</LinkSpan>{" "}<span role="link" aria-disabled="true">Gymkhana Calendar</span>{" "}<span role="link" aria-disabled="true">Submit an Event</span>
+<LinkSpan href="/events#cards">More Events</LinkSpan>{" "}<LinkSpan href="/events#calendar">Gymkhana Calendar</LinkSpan>
 </div>
 </div>
 </div>
@@ -198,68 +173,12 @@ export function OriginalHome() {
 <Link className="initiatives__all" href="/initiatives">Key Works &amp; Initiatives{" "}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" /></svg></Link>
 </div>
 <div className="initiatives__strip">
-<ul className="initiatives__grid" id="initiatives-cards">
-<li className="initiatives__card">
-<div className="initiatives__image"><img className="initiatives__photo" src={asset("tower.jpg")} alt="The SAC Tower lit against a dark sky" loading="lazy" /></div>
-<div className="initiatives__content">
-<span className="initiatives__owner">President&#x27;s Office</span>
-<h3 className="initiatives__title" id="initiative-shuttle">Campus E-Rickshaw &amp; Cycle-Sharing Rollout</h3>
-<p className="initiatives__summary">Expanding electric shuttle routes and introducing shared cycles for quick last-mile trips across campus, with proposed stops near residence halls, the Lecture Hall Complex, and the New Core Labs.</p>
-</div>
-<button className="initiatives__open" type="button" aria-haspopup="dialog" aria-labelledby="initiative-shuttle"></button>
-<template dangerouslySetInnerHTML={{ __html: "<p>The President's Office is rolling out an expanded fleet of electric shuttles along high-traffic academic and residential corridors, reducing wait times between halls, the Lecture Hall Complex, and the New Core Labs.</p><p>Alongside the shuttle upgrade, a campus-wide cycle-sharing pilot will introduce docking stations near major hostels and academic blocks with simple student ID checkouts and routine maintenance managed by the Gymkhana.</p>" }} />
-</li>
-<li className="initiatives__card">
-<div className="initiatives__image"><img className="initiatives__photo" src={asset("ANCUG.jpg")} alt="Students working around a table" loading="lazy" /></div>
-<div className="initiatives__content">
-<span className="initiatives__owner">Students&#x27; Senate</span>
-<h3 className="initiatives__title" id="initiative-senate">Open Senate Minutes &amp; Gymkhana Portal</h3>
-<p className="initiatives__summary">Centralising Senate resolutions, council budgets, and hall updates in one searchable public archive where students can find approved meeting minutes and track what happens after a motion passes.</p>
-</div>
-<button className="initiatives__open" type="button" aria-haspopup="dialog" aria-labelledby="initiative-senate"></button>
-<template dangerouslySetInnerHTML={{ __html: "<p>Every Students' Senate meeting generates resolutions, budget allocations, and policy updates that affect campus life. Historically, these documents have been scattered across mailing lists and drives.</p><p>The new Open Portal consolidates approved minutes, council expenditure summaries, and status trackers for passed motions so any student can search and follow decisions transparently.</p>" }} />
-</li>
-<li className="initiatives__card">
-<div className="initiatives__image"><img className="initiatives__photo" src={asset("Home.webp")} alt="Trees and landscaped grounds at IIT Kanpur" loading="lazy" /></div>
-<div className="initiatives__content">
-<span className="initiatives__owner">Sustainability Cell</span>
-<h3 className="initiatives__title" id="initiative-audit">Campus Water &amp; Waste Sorting Audit</h3>
-<p className="initiatives__summary">Pairing regular drinking water checks across residence halls with better waste sorting. The plan includes hall-level water reports, colour-coded bins, and checks on how waste is collected.</p>
-</div>
-<button className="initiatives__open" type="button" aria-haspopup="dialog" aria-labelledby="initiative-audit"></button>
-<template dangerouslySetInnerHTML={{ __html: "<p>In coordination with hall representatives and campus maintenance teams, the Sustainability Cell is conducting quarterly drinking water quality tests across all hostel water coolers and publishing hall-wise reports.</p><p>The initiative also replaces damaged bins with colour-coded segregation units in hostel wings and messes, supported by waste-collection audits to ensure sorted streams stay separated downstream.</p>" }} />
-</li>
-<li className="initiatives__card">
-<div className="initiatives__image"><img className="initiatives__photo" src={asset("ANCPG.jpg")} alt="People working together in a campus lab" loading="lazy" /></div>
-<div className="initiatives__content">
-<span className="initiatives__owner">Academics &amp; Career Council</span>
-<h3 className="initiatives__title" id="initiative-mentoring">Peer Mentoring &amp; Study Circles</h3>
-<p className="initiatives__summary">Weekly study circles pair first-year students with senior mentors. The groups would meet before midterms to work through practice problems, share study routines, and find tutoring and library resources.</p>
-</div>
-<button className="initiatives__open" type="button" aria-haspopup="dialog" aria-labelledby="initiative-mentoring"></button>
-<template dangerouslySetInnerHTML={{ __html: "<p>The programme would pair first-year students with senior mentors for weekly study sessions and practical advice on settling into campus life.</p><p>Small groups would meet before midterms to work through practice problems, share study routines, and help students find tutoring and library resources.</p>" }} />
-</li>
-</ul>
+<InitiativeStrip ids={presidentOffice.initiatives} />
 <div className="initiatives__controls">
 <button className="initiatives__control" type="button" data-initiative-step="-1" aria-controls="initiatives-cards" aria-label="Scroll initiatives left" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6" fill="none" stroke="currentColor" strokeWidth="2" /></svg></button>
 <button className="initiatives__control" type="button" data-initiative-step="1" aria-controls="initiatives-cards" aria-label="Scroll initiatives right"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" strokeWidth="2" /></svg></button>
 </div>
 </div>
-<dialog className="initiatives__dialog" aria-labelledby="initiative-details-title">
-<div className="initiatives__progress" aria-hidden="true"><span></span></div>
-<button className="initiatives__close" type="button" aria-label="Close initiative details" data-autofocus=""><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" strokeWidth="2" /></svg></button>
-<div className="initiatives__scroll" tabIndex={0} role="region" aria-label="Initiative details">
-<div className="initiatives__dialog-content">
-<img alt="" />
-<div className="initiatives__details">
-<span className="initiatives__owner"></span>
-<h2 className="initiatives__title" id="initiative-details-title"></h2>
-<div className="initiatives__description"></div>
-</div>
-</div>
-</div>
-<div className="initiatives__fade" aria-hidden="true"></div>
-</dialog>
 </div>
 </section>
 <section className="section section--white section--image section--image-cover-cc life-iitk" aria-labelledby="life-iitk-title">

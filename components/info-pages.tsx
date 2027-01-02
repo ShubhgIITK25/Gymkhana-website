@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { OfficerProfile } from "@/components/officer-profile";
 import { PortraitGrid } from "@/components/person-card";
 import { Bold } from "@/components/rich-text";
@@ -11,25 +10,11 @@ import { SenatorList } from "@/components/senator-list";
 import { About, Committees, ExternalArrow, GoverningDocuments, Sessions, SenateOfficers } from "@/components/senate-sections";
 import { BodiesShell } from "@/components/bodies-shell";
 import { CampusSectionTitle } from "@/components/campus-shell";
-import { ExternalIcon } from "@/components/icons";
 import gov from "@/content/governance/content.json";
-import sup from "@/content/support/content.json";
 import presidentOffice from "@/content/governance/presidents-office.json";
 import { presidentsMembers } from "@/lib/holders";
 import { batches, senators } from "@/lib/office-holders";
 
-const tel = (value: string) => `tel:${value.replace(/[^\d+]/g, "")}`;
-const isExternal = (href: string) => /^https?:/.test(href);
-
-function Ext({ href, children }: { href: string; children: React.ReactNode }) {
-  return <a href={href} rel="noopener noreferrer">{children}<ExternalIcon /><span className="sr-only"> (opens another site)</span></a>;
-}
-function Smart({ href, children }: { href: string; children: React.ReactNode }) {
-  return isExternal(href) ? <Ext href={href}>{children}</Ext> : <Link href={href}>{children}</Link>;
-}
-function LinkCards({ items }: { items: readonly { title: string; text: string; href: string; label?: string }[] }) {
-  return <ul className="bodies-cells">{items.map(item => <li key={item.title}><Smart href={item.href}><b>{item.title}</b><span>{item.text}</span>{item.label && <em>{item.label}</em>}</Smart></li>)}</ul>;
-}
 export function SenatePage() {
   return <BodiesShell title="Students’ Senate" description="" hideBanner>
     <div className="senate-bands">
@@ -91,36 +76,9 @@ export function AdministrationPage() {
     <CampusSectionTitle eyebrow="" title="Office of Student Affairs" />
     <PortraitGrid people={a.people} />
     <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Office of Academic Affairs" /><PortraitGrid people={a.doaa.people} /></div>
-    <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Faculty advisors & festival chairmen" /><PortraitGrid people={a.facultyAdvisors} /></div>
+    <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Faculty advisors & festival chairpersons" /><PortraitGrid people={a.facultyAdvisors} /></div>
     <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Academic Senate committee chairpersons" /><PortraitGrid people={a.academicSenate.people} /></div>
     </div>
-  </BodiesShell>;
-}
-
-function ContactList({ items }: { items: readonly { name: string; detail: string; numbers: readonly string[]; email?: string; note?: string; more: string }[] }) {
-  return <ul className="info-contacts">{items.map(item => <li key={item.name}><b>{item.name}</b>{item.detail && <span>{item.detail}</span>}
-    <span className="info-numbers">{item.numbers.map(number => <a key={number} href={tel(number)}>{number}</a>)}</span>
-    {item.email && <a href={`mailto:${item.email}`}>{item.email}</a>}
-    <small><Smart href={item.more}>More details<span className="sr-only"> about {item.name}</span></Smart></small></li>)}</ul>;
-}
-
-export function ContactPage() {
-  return <BodiesShell title="Contacts and helplines" description="In an emergency, call the Health Centre or the security control room first." crumbs={[{ label: "Home", href: "/" }, { label: "Support" }, { label: "Contact" }]} cta={{ label: "Emergency numbers", href: "#emergency" }}>
-    <CampusSectionTitle id="emergency" eyebrow="" title="Emergency" /><ContactList items={sup.emergency} />
-    <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Support and offices" /><ContactList items={sup.support} /></div>
-    <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Student councils" />
-      <ul className="info-contacts">{sup.councils.map(item => <li key={item.name}><b>{item.name}</b><span>{item.detail}</span>
-        {item.email && <a href={`mailto:${item.email}`}>{item.email}</a>}
-        {item.links.map(link => <Ext key={link.label} href={link.href}>{link.label}<span className="sr-only">, {item.name}</span></Ext>)}</li>)}</ul></div>
-    <div className="bodies-more"><CampusSectionTitle eyebrow="" title="Committees" />
-      <ul className="info-contacts">{sup.pending.map(item => <li key={item.name}><b>{item.name}</b><span>{item.text}</span><Smart href={item.href}>{item.label}</Smart></li>)}</ul></div>
-    <div className="bodies-more"><CampusSectionTitle id="start-here" eyebrow="" title="Start here" />
-      <LinkCards items={[
-        { href: "/grievances", title: "Raise a concern", text: "Send feedback or a grievance to the Gymkhana." },
-        { href: "/guide", title: "Settle in", text: "What to sort out in your first weeks." },
-        { href: "/events", title: "See what’s on", text: "Festivals and recurring activities, with their sources." },
-        { href: "#emergency", title: "Find a person", text: "Contacts and helplines for students." },
-      ]} /></div>
   </BodiesShell>;
 }
 

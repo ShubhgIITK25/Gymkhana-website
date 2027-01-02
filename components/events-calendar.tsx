@@ -8,12 +8,10 @@ import { DayPicker, Dropdown, EventCards, Subscribe } from "@/components/calenda
 import { DayPopup, EventPopup, spotAt, spotOf, type Spot } from "@/components/calendar-popups";
 import { CampusMedia } from "@/components/campus-media";
 import { CardsIcon, ChevronLeftIcon, ChevronRightIcon, DatesIcon, GridIcon, SearchIcon } from "@/components/icons";
-import { addDays, addMonths, dayTitle, googleDay, isLong, monthsTitle, monthTitle, rangeTitle, weekdayOf, weekOf, type CalendarEvent, type CalendarGroup } from "@/lib/calendar-dates";
+import { addDays, addMonths, comingUp, dayTitle, googleDay, longLast, monthsTitle, monthTitle, rangeTitle, today, weekdayOf, weekOf, type CalendarEvent, type CalendarGroup } from "@/lib/calendar-dates";
 import { ripple } from "@/lib/ripple";
 import { whileMounted } from "@/lib/while-mounted";
 
-/** Today in Kanpur, as 2027-01-09. Unknown while the page is being built, so the built page never holds a stale "today". */
-const today = () => new Date().toLocaleDateString("en-CA", { timeZone: "Asia/Kolkata" });
 const never = () => () => {};
 const page = 10;
 /** The calendar's views, each with the key that opens it. */
@@ -22,7 +20,7 @@ type Span = (typeof spans)[number][0];
 
 /**
  * The Gymkhana's calendar: its banner with the search box, and the panel below it. The page follows usf.edu/calendar, the calendar itself Google Calendar.
- * An address such as /events#takneek opens that event's popup in its month. Phones get the cards below the calendar as well.
+ * An address such as /events#takneek opens that event's popup in its month, /events#cards opens the cards and /events#calendar the calendar. Phones get the cards below the calendar as well.
  */
 export function EventsCalendar({ title, description, photo, events, groups, opens }: {
   title: string; description: string; photo: { src: string; focus?: string }; events: CalendarEvent[]; groups: CalendarGroup[]; opens: string;
@@ -42,6 +40,9 @@ export function EventsCalendar({ title, description, photo, events, groups, open
   // A link to one event shows its month and opens its popup there. The address then loses the event again, so the same link works twice.
   useEffect(() => whileMounted(signal => {
     const follow = () => {
+      if (location.hash === "#cards") return flushSync(() => setView("cards"));
+      // The page keeps its last view between visits, so the calendar is asked for too.
+      if (location.hash === "#calendar") return flushSync(() => { setQuery(""); setDate(null); setView("grid"); });
       const event = events.find(item => `#${item.id}` === location.hash), day = today();
       if (!event) return;
       history.replaceState(history.state, "", location.pathname + location.search);
@@ -75,9 +76,8 @@ export function EventsCalendar({ title, description, photo, events, groups, open
     && (!needle || `${event.title} ${event.by} ${groupOf(event).name} ${event.note ?? ""}`.toLowerCase().includes(needle)));
 
   // The cards start from today, or show one picked day, with long-running events after the rest. A search also looks through past events.
-  const datedFirst = (list: CalendarEvent[], under = (event: CalendarEvent) => isLong(event)) => [...list.filter(event => !under(event)), ...list.filter(event => under(event))];
-  const past = matches.filter(event => event.end < ref).reverse(), coming = datedFirst(matches.filter(event => event.end >= ref), event => isLong(event) && event.start < ref);
-  const cards = date ? datedFirst(matches.filter(event => event.start <= date && event.end >= date)) : needle ? [...coming, ...past] : coming.length ? coming : past;
+  const past = matches.filter(event => event.end < ref).reverse(), coming = comingUp(matches, ref);
+  const cards = date ? longLast(matches.filter(event => event.start <= date && event.end >= date)) : needle ? [...coming, ...past] : coming.length ? coming : past;
   const onlyPast = !date && coming.length === 0 && past.length > 0;
 
   const heading = [needle && `Results for “${query.trim()}”`, date && `${weekdayOf(date)}, ${dayTitle(date)}`, group && groups.find(item => item.id === group)!.label].filter(Boolean).join(" · ") || "All Events";
@@ -110,7 +110,7 @@ export function EventsCalendar({ title, description, photo, events, groups, open
   const categories = <Dropdown look="cal-lists" name="Categories" label={<DatesIcon />}>{() => <ul>{groups.map(item => <li key={item.id}><label style={colored(item)}><input type="checkbox" checked={!hidden.includes(item.id)} onChange={() => { setHidden(hidden.includes(item.id) ? hidden.filter(id => id !== item.id) : [...hidden, item.id]); setLimit(page); }} />{item.label}</label></li>)}</ul>}</Dropdown>;
 
   // On a phone the calendar's names are cut short, so the cards of the days it shows follow below it.
-  const inView = datedFirst(matches.filter(event => event.start <= last && event.end >= first));
+  const inView = longLast(matches.filter(event => event.start <= last && event.end >= first));
   const listOf = (cards: CalendarEvent[]) => <>
     {onlyPast && cards.length > 0 && <p className="cal-note">Nothing is coming up here. These have passed.</p>}
     {cards.length === 0 && <p className="cal-note" role="status">No events found. Try another date, category or search.</p>}

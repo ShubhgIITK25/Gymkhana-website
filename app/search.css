@@ -1,10 +1,60 @@
-/* Search results (components/site-search.tsx) */
-.search-page { max-width: 56rem; }
-.site-search-form { display: flex; min-height: 56px; border-bottom: 2px solid var(--green); background: var(--mist); }
-.site-search-form input { flex: 1; min-width: 0; padding: 1rem 1.5rem; border: 0; border-radius: 0; background: transparent; color: var(--softblack); }
-.site-search-form input::placeholder { color: #5f6363; opacity: 1; }
-.campus-main .site-search-form button { flex: 0 0 56px; display: grid; place-items: center; background: var(--green); color: #fff; }
-.campus-main .site-search-form svg { width: 1.6rem; height: 1.6rem; }
+/* The search page (components/site-search.tsx): a plain directory on white.
+   Navy as on Key Works & Initiatives, a peach highlight, and grey; only the page title is green */
+.campus-main .campus-body:has(> .sp) { padding-top: clamp(1.75rem, 3.4vw, 2.75rem); }
+.sp { --sp-navy: #14233f; --sp-line: #e1e3e8; max-inline-size: 58rem; margin-inline: auto; }
+.sp :is(h1, h2, p, ul) { margin: 0; }
+.sp h1 { color: var(--evergreen); }
+
+/* The box, and a line across the page under it */
+.sp-form { display: flex; align-items: center; margin-top: 1.5rem; padding-inline: .5rem .9rem; border-radius: 7px; background: #eee; }
+.campus-main .sp-form button { flex: none; display: grid; place-items: center; padding: 0; border: 0; cursor: pointer; }
+.sp-form [type="submit"] { inline-size: 2.75rem; block-size: 2.75rem; background: none; color: #7f848c; }
+.sp-form [type="submit"]:hover { color: var(--sp-navy); }
+.sp-form [type="submit"] svg { inline-size: 1.5rem; block-size: 1.5rem; stroke-width: 2.6; }
+.sp-form input { flex: 1; min-inline-size: 0; padding: 1.1rem .5rem; border: 0; background: none; color: var(--softblack); }
+.campus-main .sp-form input:focus-visible { outline: 0; }
+.sp-form input::placeholder { color: #5f646c; opacity: 1; }
+.sp-form input::-webkit-search-cancel-button { display: none; }
+.campus-main .sp-form .sp-clear { inline-size: 2rem; block-size: 2rem; border-radius: 50%; background: #6b7078; color: #fff; }
+.campus-main .sp-form .sp-clear:hover { background: var(--softblack); }
+.sp-clear svg { inline-size: 1rem; block-size: 1rem; stroke-width: 3.5; }
+/* Nothing typed, nothing to clear */
+.campus-main .sp-form input:placeholder-shown ~ .sp-clear { visibility: hidden; }
+.sp-results { margin-top: 1.6rem; padding-top: 1.5rem; border-top: 1px solid var(--sp-line); border-image: linear-gradient(var(--sp-line) 0 0) 1 0 0 / 1px 0 0 / 0 100vw; scroll-margin-top: 1rem; }
+
+/* What was searched, and the order */
+.sp-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem 1.5rem; margin-bottom: .5rem; }
+.sp-bar h2 { color: var(--sp-navy); overflow-wrap: anywhere; }
+.sp-bar label { display: flex; align-items: center; gap: .6rem; }
+.sp-bar select { padding: .4rem .6rem; border: 1px solid #ced2da; border-radius: 5px; background: #fff; color: var(--sp-navy); }
+.campus-main .sp-bar select:focus-visible { outline: 0; border-color: var(--outline); }
+
+/* One result to a row: its name and a line about it */
+.sp-list { padding: 0; list-style: none; }
+.sp-results > p { margin-bottom: .5rem; }
+.sp-list li { border-bottom: 1px solid var(--sp-line); }
+.sp-list li:last-child { border-bottom: 0; }
+.campus-main .sp-list a { display: grid; grid-template-columns: minmax(0, 1fr) .9rem; gap: .1rem 1rem; padding: .85rem 0; text-decoration: none; }
+.sp-list b { color: var(--sp-navy); }
+.sp-list a:is(:hover, :focus-visible) b { text-decoration: underline; text-decoration-color: var(--softblack); text-decoration-thickness: 2px; text-underline-offset: .25em; }
+.sp-list mark { border-radius: 2px; background: #fbdcca; color: inherit; }
+.sp-list span { --lines: 1; grid-area: 2 / 1; max-block-size: calc(var(--lines) * 1.65em); overflow: hidden; line-height: 1.65; }
+.campus-main .campus-body .sp-list svg { grid-area: 1 / 2 / span 2; align-self: center; inline-size: .9rem; block-size: .9rem; margin: 0; color: #6b7078; }
+
+/* Pages of results */
+.sp-pages { display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem; margin-top: 1.5rem; }
+.campus-main .sp-pages button { display: grid; place-items: center; min-inline-size: 2.4rem; block-size: 2.4rem; padding: 0 .4rem; border: 1px solid #ced2da; border-radius: 5px; background: #fff; color: var(--sp-navy); }
+.campus-main .sp-pages button:hover:not(:disabled) { border-color: var(--sp-navy); text-decoration: none; }
+.campus-main .sp-pages button[aria-current] { border-color: var(--sp-navy); background: var(--sp-navy); color: #fff; }
+.sp-pages button:disabled { opacity: .45; cursor: default; }
+.sp-pages svg { inline-size: 1.1rem; block-size: 1.1rem; }
+
+@media (max-width: 639px) {
+  /* The line about it can take two lines */
+  .sp-list span { --lines: 2; }
+}
+
+/* Pages to start from when an address leads nowhere (app/not-found.tsx) */
 .search-count { margin-block: 1.5rem .75rem; color: var(--slate); }
 .search-results { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--c-line); }
 .search-results a { position: relative; display: grid; gap: .2rem; padding: 1.1rem 2.5rem 1.1rem 0; border-bottom: 1px solid var(--c-line); }
@@ -12,5 +62,3 @@
 .search-results a:hover::after { transform: translateX(.25rem); }
 .search-results a:hover b { text-decoration: underline; text-underline-offset: .2em; }
 .search-results b { color: var(--evergreen); }
-.search-results small { color: var(--slate); }
-.search-results span { color: var(--slate); }

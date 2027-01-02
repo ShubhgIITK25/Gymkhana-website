@@ -1,263 +1,163 @@
 {
- "verifiedOn": "2026-12-25",
+ "verifiedOn": "2027-01-02",
  "emergency": [
-  {
-   "name": "Health Centre emergency (indoor)",
-   "detail": "Available 24 hours a day.",
-   "numbers": [
-    "0512-259-7222"
-   ],
-   "source": "https://iitk.ac.in/cmhw/pages/emergency",
-   "more": "https://iitk.ac.in/hc/"
-  },
-  {
-   "name": "Security control room",
-   "detail": "The institute is under security cover 24 hours a day.",
-   "numbers": [
-    "0512-259-7999",
-    "0512-259-7994"
-   ],
-   "note": "One institute page lists the control room as 0512-679-7999. If the first number fails, try the other.",
-   "source": "https://www.iitk.ac.in/emergency-services",
-   "more": "https://iitk.ac.in/security/contact-us"
-  },
-  {
-   "name": "Fire station",
-   "detail": "",
-   "numbers": [
-    "0512-221-8999"
-   ],
-   "source": "https://iitk.ac.in/cmhw/pages/emergency",
-   "more": "https://iitk.ac.in/security/contact-us"
-  },
-  {
-   "name": "Police chowki, IITK",
-   "detail": "",
-   "numbers": [
-    "0512-259-7309"
-   ],
-   "source": "https://iitk.ac.in/cmhw/pages/emergency",
-   "more": "https://iitk.ac.in/security/contact-us"
-  }
+  { "name": "Security control room", "label": "Campus Security", "icon": "security", "number": "0512-259-7999", "note": "One institute page lists the control room as 0512-679-7999. If the first number fails, try the other.", "source": "https://www.iitk.ac.in/emergency-services" },
+  { "name": "Health Centre emergency (indoor)", "label": "Health Centre", "icon": "health", "number": "0512-259-7222", "source": "https://iitk.ac.in/cmhw/pages/emergency" },
+  { "name": "Ambulance, through Health Centre reception", "label": "Ambulance", "icon": "ambulance", "number": "0512-259-7777", "source": "https://iitk.ac.in/hc/ambulance-protocol" },
+  { "name": "Fire station", "label": "Fire Station", "icon": "fire", "number": "0512-221-8999", "source": "https://iitk.ac.in/cmhw/pages/emergency" },
+  { "name": "Police chowki, IITK", "label": "Police Chowki", "icon": "police", "number": "0512-259-7309", "source": "https://iitk.ac.in/cmhw/pages/emergency" },
+  { "name": "Tele-MANAS national helpline", "label": "Mental Health", "icon": "wellbeing", "number": "14416", "source": "https://iitk.ac.in/cmhw/pages/external-counselling" },
+  { "name": "National anti-ragging helpline", "label": "Anti-Ragging", "icon": "ragging", "number": "1800-180-5522", "source": "https://www.antiragging.in/" },
+  { "name": "National emergency number", "label": "National Emergency", "icon": "national", "number": "112", "source": "https://112.gov.in/" }
  ],
- "support": [
+ "safety": [
   {
-   "name": "Health Centre reception (outpatient)",
-   "detail": "",
-   "numbers": [
-    "0512-259-7777",
-    "0512-259-7666"
+   "icon": "security",
+   "title": "Sexual Harassment",
+   "contacts": [
+    { "name": "Internal Complaints Committee", "note": "Formal complaints", "phones": ["0512-259-6960"], "emails": ["icc@iitk.ac.in"] },
+    { "name": "Gender Cell", "note": "Advice and support", "phones": ["0512-259-2206"], "emails": ["pbagade@iitk.ac.in"] }
    ],
-   "source": "https://iitk.ac.in/cmhw/pages/emergency",
-   "more": "https://iitk.ac.in/hc/"
-  },
-  {
-   "name": "Center for Mental Health and Wellbeing (CMHW)",
-   "detail": "Monday to Friday, 10:00 AM to 9:00 PM. In an emergency, go to the Health Centre: an on-call counsellor is made available there.",
-   "numbers": [
-    "+91-512-679-7784"
-   ],
-   "email": "counselor@iitk.ac.in",
-   "note": "One institute page lists the address as counsel@iitk.ac.in. UG and PG queries: ug_cmhw@iitk.ac.in and pg_cmhw@iitk.ac.in.",
-   "source": "https://iitk.ac.in/cmhw/",
-   "more": "https://iitk.ac.in/cmhw/"
-  },
-  {
-   "name": "Dean of Student Affairs office",
-   "detail": "For student-affairs matters.",
-   "numbers": [
-    "0512-679-7203"
-   ],
-   "email": "dosa@iitk.ac.in",
-   "note": "Another institute page gives 0512-259-6312.",
-   "source": "https://www.iitk.ac.in/dosa/",
-   "more": "https://www.iitk.ac.in/dosa/"
-  },
-  {
-   "name": "Liaison Cell for SC/ST/OBC/PWD/EWS",
-   "detail": "Takes complaints of caste discrimination.",
-   "numbers": [
-    "0512-259-6223"
-   ],
-   "email": "liaison_cell@iitk.ac.in",
-   "source": "https://www.iitk.ac.in/complains-of-caste-discrimination",
-   "more": "https://www.iitk.ac.in/complains-of-caste-discrimination"
-  },
-  {
-   "name": "Security officer",
-   "detail": "",
-   "numbers": [
-    "0512-259-7444"
-   ],
-   "source": "https://iitk.ac.in/security/contact-us",
-   "more": "https://iitk.ac.in/security/contact-us"
-  },
-  {
-   "name": "Institute enquiries",
-   "detail": "",
-   "numbers": [
-    "0512-259-0151"
-   ],
-   "source": "https://www.iitk.ac.in/",
-   "more": "https://www.iitk.ac.in/"
-  }
- ],
- "councils": [
-  {
-   "name": "Academics & Career Council (PG)",
-   "detail": "Academic, research and career support for postgraduate students.",
-   "email": "pg_anc@iitk.ac.in",
-   "links": [{ "label": "Instagram", "href": "https://www.instagram.com/pganc_iitk/" }]
-  },
-  {
-   "name": "Games & Sports Council",
-   "detail": "Sports teams, clubs and events on campus.",
    "links": [
-    { "label": "Instagram", "href": "https://www.instagram.com/iitksports/" },
-    { "label": "Facebook", "href": "https://www.facebook.com/iitksports" }
+    { "label": "Reporting procedures", "href": "https://www.iitk.ac.in/gc/#/icc" }
    ]
-  }
- ],
- "pending": [
-  {
-   "name": "Anti-ragging Committee",
-   "text": "Report ragging to the committee, your warden or the national helpline, 1800-180-5522.",
-   "href": "https://www.iitk.ac.in/dosa/data/anti-ragging2026-14-07-26.pdf",
-   "label": "See the committee (PDF)"
   },
   {
-   "name": "Internal Complaints Committee and Gender Cell",
-   "text": "For sexual harassment. What you tell them is kept confidential.",
-   "href": "https://www.iitk.ac.in/gc/#/icc",
-   "label": "Get help or complain"
-  }
- ],
- "grievances": {
-  "urgent": [
-   { "label": "Security", "name": "Security control room" },
-   { "label": "Health Centre", "name": "Health Centre emergency (indoor)" }
-  ],
-  "confidential": "dosa_confidential@iitk.ac.in",
-  "help": [
-   {
-    "title": "Sexual harassment",
-    "text": "The Gender Cell can advise you. The Internal Complaints Committee takes formal complaints. Both keep what you say confidential.",
-    "contacts": [
-     { "name": "Internal Complaints Committee", "phones": ["0512-259-6960"], "emails": ["icc@iitk.ac.in"] },
-     { "name": "Gender Cell", "phones": ["0512-259-2206"], "emails": ["pbagade@iitk.ac.in"] }
-    ],
-    "href": "https://www.iitk.ac.in/gc/#/icc",
-    "label": "Get help or complain"
-   },
-   {
-    "title": "Ragging",
-    "text": "Anyone can report it, and your name is kept confidential. The national helpline is free and open 24 hours a day.",
-    "contacts": [
-     { "name": "National helpline", "phones": ["1800-180-5522"], "emails": ["helpline@antiragging.in"] },
-     { "name": "Dean of Student Affairs", "phones": ["0512-679-7203"], "emails": ["dosa@iitk.ac.in"] }
-    ],
-    "href": "https://www.iitk.ac.in/dosa/data/anti-ragging2026-14-07-26.pdf",
-    "label": "See the anti-ragging committee (PDF)",
-    "more": { "label": "Read the 2026 anti-ragging rules (PDF)", "href": "https://www.iitk.ac.in/dosa/data/Ragging-advisory-2026.pdf" }
-   },
-   {
-    "title": "Caste discrimination",
-    "text": "Complain to the Liaison Officer in person, by phone or by email.",
-    "contacts": [
-     { "name": "Amar Pal, Liaison Officer", "phones": ["0512-259-6223"], "emails": ["liaison_cell@iitk.ac.in"] }
-    ],
-    "href": "https://www.iitk.ac.in/complains-of-caste-discrimination",
-    "label": "How to complain"
-   },
-   {
-    "title": "Counselling and wellbeing",
-    "text": "Free and confidential for every student. You do not need to be in a crisis to go.",
-    "contacts": [
-     { "name": "CMHW office", "phones": ["0512-679-7784"], "emails": ["counselor@iitk.ac.in"] },
-     { "name": "YourDOST, 24 hours", "phones": ["080-4681-0938"] },
-     { "name": "Tele-MANAS national helpline, 24 hours", "phones": ["14416"] }
-    ],
-    "href": "https://iitk.ac.in/cmhw/",
-    "label": "Get support"
-   }
-  ],
-  "everyday": [
-   {
-    "title": "Hall or mess",
-    "text": "Start with your hall office, then write to a warden.",
-    "href": "/cosha#halls",
-    "label": "Find your warden"
-   },
-   {
-    "title": "Repairs and maintenance",
-    "text": "Report electrical, water, AC or network faults on Pingala or in the Campus Care app.",
-    "href": "https://iitk.ac.in/doip/campus-care-app",
-    "label": "Get the app"
-   },
-   {
-    "title": "Fees and refunds",
-    "text": "An online payment can take two working days to show. If it still does not, or you paid too much, see who to write to.",
-    "href": "https://www.iitk.ac.in/dosa/data/FAQ_FOR_FEES_AND_DUES_ISSUES-18-07-25.pdf",
-    "label": "Read the fees FAQ (PDF)"
-   },
-   {
-    "title": "Scholarships, mess charges, accommodation",
-    "text": "Each topic has its own desk in the Student Affairs office (DoSA), with a phone number and email.",
-    "href": "https://www.iitk.ac.in/dosa/contact-us",
-    "label": "Find the right desk"
-   },
-   {
-    "title": "Insurance claims",
-    "text": "If a claim is stuck, go to the insurance desk at the Health Centre: Tuesday and Friday, 3 to 5 PM.",
-    "href": "https://www.iitk.ac.in/dosa/data/Student_Medical_Insurance_FAQ-03-11-25.pdf",
-    "label": "See who to call (PDF)"
-   },
-   {
-    "title": "Academics",
-    "text": "Ask your department’s DUGC (UG) or DPGC (PG) first. If that does not settle it, write to Academic Affairs.",
-    "href": "https://www.iitk.ac.in/doaa/",
-    "label": "See who to write to"
-   },
-   {
-    "title": "Course feedback",
-    "text": "Rate your courses and instructors in the Student Feedback System, in the weeks it opens each semester.",
-    "href": "https://oars.iitk.ac.in/oasfsiitk/",
-    "label": "Open the feedback system"
-   },
-   {
-    "title": "PG academic concerns",
-    "text": "You Are Not Alone is the PG council’s anonymous form for thesis delays, supervisor or TA issues and course load.",
-    "href": "https://pganciitk.vercel.app/academic/initiatives#not-alone",
-    "label": "You Are Not Alone"
-   }
-  ],
-  "unresolved": [
-   {
-    "title": "Students’ Ombudsperson",
-    "text": "For a dispute with an instructor, staff member or office that has not been settled. The group can mediate, and reports to the Director.",
-    "href": "https://web.iitk.ac.in/intra-main/data/directorateoff_orders/Office-Order-No-119-30-09-25.pdf",
-    "label": "See who is in the group (PDF)"
-   },
-   {
-    "title": "Suspension appeals",
-    "text": "To have a suspension on non-academic grounds looked at again, write to the Chairman of the Senate.",
-    "href": "https://www.iitk.ac.in/dosa/data/Appeals-committe.pdf",
-    "label": "How to appeal (PDF)"
-   },
-   {
-    "title": "Government grievance portal",
-    "text": "The national portal for public grievances, run outside the institute.",
-    "href": "https://pgportal.gov.in/",
-    "label": "Open the portal"
-   }
-  ],
-  "feedback": {
-   "name": "President, Students’ Gymkhana",
-   "emails": ["presidentsg@iitk.ac.in"],
-   "forms": [
-    { "label": "Campus issues and suggestions", "text": "Read by the Students’ Senate. Your name is optional.", "href": "https://forms.gle/GzsJM9YbdNPxCuUP9" },
-    { "label": "Health Centre concerns", "text": "Asks for your name and roll number.", "href": "https://forms.gle/fW5QbdPbMDjb4xKq9" }
+   "icon": "ragging",
+   "title": "Ragging",
+   "contacts": [
+    { "name": "National helpline", "note": "Free, 24 hours", "phones": ["1800-180-5522"], "emails": ["helpline@antiragging.in"] },
+    { "name": "Institute Anti-Ragging Committee", "note": "Prof. Pratik Sen", "phones": ["0512-679-7203"], "emails": ["dosa@iitk.ac.in"] }
+   ],
+   "links": [
+    { "label": "Anti-ragging committee (PDF)", "href": "https://www.iitk.ac.in/dosa/data/anti-ragging2026-14-07-26.pdf" },
+    { "label": "2026 anti-ragging rules (PDF)", "href": "https://www.iitk.ac.in/dosa/data/Ragging-advisory-2026.pdf" }
+   ]
+  },
+  {
+   "icon": "scale",
+   "title": "Caste Discrimination",
+   "contacts": [
+    { "name": "Amar Pal, Liaison Officer", "phones": ["0512-259-6223"], "emails": ["liaison_cell@iitk.ac.in"] }
+   ],
+   "links": [
+    { "label": "Complaint information", "href": "https://www.iitk.ac.in/complains-of-caste-discrimination" }
    ]
   }
+ ],
+ "health": [
+  {
+   "icon": "health",
+   "title": "Health Centre",
+   "contacts": [
+    { "name": "Reception", "note": "Also for an ambulance if the emergency number is busy", "phones": ["0512-259-7777", "0512-259-7666", "0512-259-2222", "0512-259-2228"] },
+    { "name": "Reception, mobile", "phones": ["87654 36535"] }
+   ],
+   "links": [
+    { "label": "Health Centre website", "href": "https://iitk.ac.in/hc/" }
+   ]
+  },
+  {
+   "icon": "wellbeing",
+   "title": "CMHW",
+   "contacts": [
+    { "name": "CMHW office", "note": "Monday to Friday, 10 AM to 9 PM", "phones": ["0512-679-7784"], "emails": ["counselor@iitk.ac.in"] },
+    { "name": "Appointments", "emails": ["helpdesk_cmhw@iitk.ac.in"] },
+    { "name": "Head-Admin", "emails": ["headadmin_cmhw@iitk.ac.in"] }
+   ],
+   "links": [
+    { "label": "CMHW website", "href": "https://iitk.ac.in/cmhw/" }
+   ]
+  },
+  {
+   "icon": "chat",
+   "title": "YourDOST",
+   "contacts": [
+    { "name": "Helpline", "note": "24 hours", "phones": ["080-4681-0938"] }
+   ],
+   "links": [
+    { "label": "How to use YourDOST", "href": "https://iitk.ac.in/cmhw/pages/external-counselling" }
+   ]
+  },
+  {
+   "icon": "phone",
+   "title": "Tele-MANAS",
+   "contacts": [
+    { "name": "National helpline", "note": "24 hours", "phones": ["14416", "1800-891-4416"] }
+   ],
+   "links": [
+    { "label": "Tele-MANAS website", "href": "https://telemanas.mohfw.gov.in/" }
+   ]
+  }
+ ],
+ "ombudsperson": {
+  "title": "Students’ Ombudsperson",
+  "contact": { "name": "Prof. Sanjeev Sanghi, Chairperson", "emails": ["sanghi@iitd.ac.in"] },
+  "link": { "label": "View office order (PDF)", "href": "https://web.iitk.ac.in/intra-main/data/directorateoff_orders/Office-Order-No-119-30-09-25.pdf" }
+ },
+ "institute": [
+  {
+   "icon": "office",
+   "title": "Dean of Student Affairs",
+   "contacts": [
+    { "name": "Main office", "phones": ["0512-679-7203", "0512-259-6312"], "emails": ["dosa@iitk.ac.in"] },
+    { "name": "Confidential complaints", "emails": ["dosa_confidential@iitk.ac.in"] }
+   ],
+   "links": [
+    { "label": "Find the right desk", "href": "https://www.iitk.ac.in/dosa/contact-us" }
+   ]
+  },
+  {
+   "icon": "security",
+   "title": "Security Office",
+   "contacts": [
+    { "name": "Control room, second number", "phones": ["0512-259-7994"] },
+    { "name": "Security office", "phones": ["0512-259-7272", "0512-259-7254"], "emails": ["security_cell@iitk.ac.in"] },
+    { "name": "Security officer", "phones": ["0512-259-7444"] }
+   ],
+   "links": [
+    { "label": "Security contacts", "href": "https://iitk.ac.in/security/contact-us" }
+   ]
+  },
+  {
+   "icon": "fire",
+   "title": "Fire",
+   "contacts": [
+    { "name": "Fire office", "phones": ["0512-221-9477"] },
+    { "name": "Campus fire service", "phones": ["0512-259-6777"] }
+   ],
+   "links": [
+    { "label": "Emergency services", "href": "https://www.iitk.ac.in/emergency-services" }
+   ]
+  },
+  {
+   "icon": "info",
+   "title": "Institute Enquiries",
+   "contacts": [
+    { "name": "Enquiry desk", "phones": ["0512-259-0151"] },
+    { "name": "Telephone unit", "phones": ["0512-259-7200", "0512-259-7210"] }
+   ],
+   "links": [
+    { "label": "Institute website", "href": "https://www.iitk.ac.in/" }
+   ]
+  }
+ ],
+ "gymkhana": {
+  "address": "New SAC, IIT Kanpur, Kalyanpur, Kanpur, UP 208016",
+  "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d900!2d80.2302508!3d26.5049774!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399c3654e3a490bf%3A0xfcddc9b36fb78da3!2sNew%20SAC!5e0!3m2!1sen!2sin",
+  "desks": [
+   { "name": "New SAC desk", "phones": ["0512-679-6924"], "emails": ["sac@iitk.ac.in"] },
+   { "name": "Gymkhana desk", "phones": ["0512-679-6922"], "emails": ["events_sa@iitk.ac.in"] }
+  ],
+  "desksSource": "https://www.iitk.ac.in/dosa/contact-us",
+  "officers": [
+   { "id": "president", "email": "presidentsg@iitk.ac.in" },
+   { "id": "senate-chairperson", "email": "chair_ss@iitk.ac.in" },
+   { "id": "gs-ug-anc", "email": "ug_anc@iitk.ac.in" },
+   { "id": "gs-pg-anc", "email": "pg_anc@iitk.ac.in" },
+   { "id": "gs-gns", "email": "sportsecy@iitk.ac.in" },
+   { "id": "gs-mnc", "email": "mncsecy@iitk.ac.in" },
+   { "id": "gs-snt", "email": "sntsecy@iitk.ac.in" }
+  ]
  }
 }

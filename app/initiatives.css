@@ -19,7 +19,7 @@
 /* A touch heavier than regular. The site loads Open Sans only in 400, 600 and 700. */
 .in-band .initiatives__content .initiatives__summary { -webkit-text-stroke: .25px currentColor; }
 
-/* The popup: a list of points, links, then further pictures shown whole. The President's Office page has it too, in the home page's green. */
+/* The popup: a list of points, links, then further pictures shown whole. The home page and the President's Office page have it too, in the home page's green. */
 .original .initiatives__description ul { display: grid; gap: .4rem; margin: 0; padding-left: 1.2rem; list-style: disc; }
 .original .initiatives__description :is(p, ul) { margin-block: 0; }
 .in-links { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; }
@@ -31,6 +31,9 @@
 .original .initiatives__dialog .in-more img { width: 100%; height: auto; aspect-ratio: auto; border-radius: .35rem; }
 
 /* next/image sets a height, which would override the shape set in the styles. */
+.initiatives__strip .initiatives__photo { height: auto; }
+/* On the home page a card keeps some of the height of a two-line title, even when every title fits on one line. */
+#content .initiatives__strip .initiatives__content { min-height: calc(13.5rem - 7px); }
 .in-band .initiatives__photo { height: auto; aspect-ratio: 3 / 2; }
 /* Very slightly rounded corners; the card clips its picture to them. */
 .in-band .initiatives__card { border-radius: 4px; }

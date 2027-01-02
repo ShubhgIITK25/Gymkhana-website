@@ -1,5 +1,6 @@
 /* The calendar on /events (components/events-calendar.tsx). The page copies the look of usf.edu/calendar, the calendar itself that of Google Calendar: type, sizes and colours are all here. */
-.campus-main .cal { --cal-line: #d0d0d0; --cal-tint: #f8f8f8; --cal-grey: #606060; --cal-event: #039be5; --cal-blue: #0b57d0; --cal-ink: #1f1f1f; --cal-soft: #444746; --cal-side: max(2.5%, calc((100% - 76rem) / 2)); background: #fff; color: #000; font: 400 1rem/1.5 Helvetica, Arial, sans-serif; }
+/* A link to the calendar, /events#calendar, keeps the menu above it in view. */
+.campus-main .cal { scroll-margin-top: 10rem;  --cal-line: #d0d0d0; --cal-tint: #f8f8f8; --cal-grey: #606060; --cal-event: #039be5; --cal-blue: #0b57d0; --cal-ink: #1f1f1f; --cal-soft: #444746; --cal-side: max(2.5%, calc((100% - 76rem) / 2)); background: #fff; color: #000; font: 400 1rem/1.5 Helvetica, Arial, sans-serif; }
 .cal button:disabled { cursor: default; }
 
 /* Banner */

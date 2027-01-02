@@ -7,7 +7,10 @@ import { searchIndex } from "@/lib/search-index";
 export const metadata: Metadata = { title: "Search" };
 
 export default function Page() {
-  return <BodiesShell title="Search" description="Find a page, club, office, service or person on this site.">
-    <Suspense fallback={null}><SiteSearch entries={searchIndex} /></Suspense>
+  return <BodiesShell title="Search" description="" hideBanner>
+    <div className="sp">
+      <h1>Search</h1>
+      <Suspense fallback={null}><SiteSearch entries={searchIndex} /></Suspense>
+    </div>
   </BodiesShell>;
 }

@@ -17,13 +17,13 @@ export const navigation: readonly NavGroup[] = [
     ["Hall of Fame", "/hall-of-fame"], ["Student Guide", "/guide"], ["Gallery", "/gallery"],
   ] },
   { label: "Support & Contact", links: [
-    ["Grievances & Feedback", "/grievances"], ["Contact & Helplines", "/contact"],
+    ["Support & Contact", "/grievances"],
   ] },
 ];
 
 export const popularSearches: readonly NavLink[] = [
   ["Clubs Directory", "/clubs"], ["Student Guide", "/guide"], ["Students’ Senate", "/senate"],
-  ["Leadership", "/office-bearers"], ["Fests & Flagships", "/fests"], ["Grievances & Feedback", "/grievances"],
+  ["Leadership", "/office-bearers"], ["Fests & Flagships", "/fests"], ["Support & Contact", "/grievances"],
 ];
 
 /** Used by the earlier home page's notice strip (components/home-interactions.tsx). */

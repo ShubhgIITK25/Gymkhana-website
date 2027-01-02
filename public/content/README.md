@@ -24,7 +24,7 @@ The constitution and its manuals are linked from the Senate page: `documents` in
 
 ## Change a name, number or email
 Open the JSON file, find the entry, edit the text, save. Examples:
-- The home page: its four figures are counted from the other files, its events come from `events/content.json` and its initiatives from `initiatives/content.json` (the first four of each). Its other words and pictures are in `components/original-home.tsx`, which is an exact copy of the design file. While `presidentNote` in `home/content.json` has text, the president's message is marked as sample text; empty it when the real message goes in.
+- The home page: its four figures are counted from the other files, its events are the next four in `events/calendar.json`, and its initiatives are the ones `governance/presidents-office.json` lists, from `initiatives/content.json`. Its other words and pictures are in `components/original-home.tsx`, which is an exact copy of the design file. While `presidentNote` in `home/content.json` has text, the president's message is marked as sample text; empty it when the real message goes in.
 - The events calendar on `/events`: `events/calendar.json`. Copy an entry, give it a new `id`, and set `title`, `group`, `start` and `end` (as 2027-01-09). `_help` at the top explains the optional fields (`time`, `when`, `note`, `type`, `club`). The page’s title and introduction are in `events/content.json`. The layout follows usf.edu/calendar: month, week, day and card views, with a page for each event at `/events#<id>`. Events of more than two weeks are listed once under the calendar instead of running through every day. A wrong date, group or repeated `id` stops the build and says which entry it is in. Leave out personal entries, classes and internal meetings.
 - The interhall events (shown on `/fests`): `events/interhall.json`. Anveshan and Riwayat have no picture until their `image` is filled in.
 - The Hall of Fame (`/hall-of-fame`): `hall-of-fame/content.json`. An empty field is left out of the page; fill it in and it appears. `_help` at the top says what each part is. Each meet’s `session` (academic year, such as 2025–26) decides the year it is listed under, and its `photo` goes in `images/hall-of-fame/`. The Tech Meet places, Takneek standings and club achievements come from `councils/snt.json`.
@@ -35,17 +35,17 @@ Open the JSON file, find the entry, edit the text, save. Examples:
 - The Senate page: `governance/senate.json`. `announcements` lists coming meetings (`title`, `date` as 2026-09-01, and optionally `time`, `venue`, `file`). `records` lists agendas, minutes and resolutions (`session`, `type`, `title`, `date`, `status`, `file`). To publish a PDF, put it in `public/documents/senate/` and set `file` to `/documents/senate/<name>.pdf`. `documents` holds the links to the governing documents (`current` and `older`); `committees` holds the standing councils and committees; `nominees` holds one link for each Academic Senate and department committee (`href`, and `label` for the note beside it).
 - The About page (`/about`): `governance/about.json` holds its text, facts, the Institute links and the principles; each has a `source` naming the article or page it comes from. The structure chart is `images/about/gymkhana-diagram.svg`: when you replace it, update `chart` in the same file, which phones show instead and which places the links (`box` is left, top, width and height in the drawing). The Dean and Associate Deans come from `governance/content.json`.
 - A DoSA phone number: `governance/content.json` → `administration.people`.
-- An emergency number: `support/content.json` → `emergency` or `support`.
+- The Support & Contact page (`/grievances`): `support/content.json`. Its parts follow the page: `emergency` numbers, `safety`, `health`, the `ombudsperson`, `institute` offices, `gymkhana` (the office, its map and the office-bearers’ post emails; their names and photos come from `data/`). `/contact` only forwards to it, so old links keep working.
 - A club: `bodies/content.json` → `clubs`. Set `"placement": "listed"` once the council confirms it. Clubs have no pages of their own: they are cards on `/clubs` and on their council’s page.
 
 ## Links to iitk.ac.in
 For institute services (library, webmail, Pingala, Health Centre, counselling, complaints and so on), link straight to IIT Kanpur’s own page. Do not copy it into a page here: extra subpages add clutter and go out of date.
 
 - `href` and `more` fields can hold a full address, which opens the other site, or a page here such as `/cosha#halls`. Check that an address opens before adding it.
-- Phone numbers and emails for emergencies and complaints stay on this site, in `support/content.json`. The ones on the Grievances page are under `grievances` in the same file.
+- Phone numbers and emails for emergencies and complaints stay on this site, in `support/content.json`.
 - Some links are dated PDFs and need replacing when the institute publishes a new one: the anti-ragging committee (July), the Ombudsperson panel (appointed in September 2025 for three years), the holiday list (every January), the medical insurance FAQ and cover dates, the fees FAQ and loan fee structure (every July) and the anti-ragging rules (every July).
-- The Student Guide (`guide/content.json`) lists its items under their `category`. An item can have several links: give it a `links` list of `label` and `href`, which replaces its single `href` link. An item with one link and no `description` opens that link; the others open a popup with the text and links. `facts` adds short labelled lines to the popup, such as the e-cart routes. Put a PDF in `public/documents/guide/` and link it as `/documents/guide/<name>.pdf`.
-- Student Guide: change the Benevolence Fund card’s dates after 10 January 2027. Grievances: take out a form under `feedback.forms` when its owners close it.
+- The Student Guide (`guide/content.json`) lists its items under their `category`, in the order they stand in the file. `summary` is the line under each title, and `keywords` holds more words for the guide’s search. An item can have several links: give it a `links` list of `label` and `href`, which replaces its single `href` link. An item with one link and no `description` opens that link; the others open a popup with the text and links. `facts` adds short labelled lines to the popup, such as the e-cart routes. Put a PDF in `public/documents/guide/` and link it as `/documents/guide/<name>.pdf`.
+- Student Guide: change the Benevolence Fund card’s dates after 10 January 2027.
 - “Nominees to Standing Councils” and “Nominees to Standing Committees” on the Senate page both open one full list, `public/documents/senate/2026-27_Council_and_Committee_Nominees.html`; edit the names there.
 
 Keep the quotes, commas and brackets exactly as they are. If the site shows an error after an edit, you have most likely lost a comma or a quote.
@@ -66,7 +66,7 @@ The `id` belongs to the **role**, not the person, so a new officeholder keeps th
 | Council General Secretaries | `gs-snt`, `gs-mnc`, `gs-gns`, `gs-ug-anc`, `gs-pg-anc` |
 | DoSA | `dosa-dean`, `dosa-associate-dean-activities`, `dosa-associate-dean-halls`, `dosa-deputy-registrar-1`, `dosa-deputy-registrar-2`, `praveen-yadav`, `dosa-hmo-medical` |
 | DOAA | `doaa-dean`, `doaa-associate-dean` |
-| Faculty advisors, Academic Senate chairpersons | the `id` beside each name in `governance/content.json`, such as `ark-verma` (square photos fit best) |
+| Faculty advisors, Academic Senate chairpersons | the `id` beside each name in `governance/content.json`, such as `ketan-rajawat` (square photos fit best) |
 
 To show a person who is not listed yet, add an entry with a new `id` to the right list and drop `<id>.jpg` in `images/people/`.
 

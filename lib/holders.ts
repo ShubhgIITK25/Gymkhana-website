@@ -5,7 +5,7 @@ import type { Member } from "@/lib/snt";
 export type Holder = {
   id?: string; name: string; post: string; unit?: string; council?: string; body?: string; department?: string; programme?: string;
   image?: string; email?: string; linkedin?: string; github?: string; instagram?: string;
-  /** A name or photo that only the Leadership page shows, while the council's own page stays as it is. */
+  /** A name or photo that only the Leadership and Support & Contact pages show, while the council's own page stays as it is. */
   leadership?: { name?: string; image?: string };
 };
 type Council = { generalSecretaries: Holder[]; instituteSecretaries: Holder[]; coordinators: Holder[]; groups: Record<string, Holder[]> };

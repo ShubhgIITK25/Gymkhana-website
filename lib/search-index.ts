@@ -37,8 +37,7 @@ const pages: SearchEntry[] = [
   page("Awards and honours", "/hall-of-fame#awards", "Gold medals and the wins of clubs and teams."),
   page("Inter-IIT achievements", "/hall-of-fame#inter-iit", "How IIT Kanpur’s teams have done at the Inter-IIT meets."),
   page("General Championship", "/hall-of-fame#general-championship", "Pool standings in Takneek, Galaxy and Inferno, year by year."),
-  page("Contacts and helplines", "/contact", "Emergency numbers, support offices and committees."),
-  page("Grievances and feedback", "/grievances", "Pick the office that handles your concern."),
+  page("Support & Contact", "/grievances", "Emergency numbers and helplines, grievances and complaints, and office contacts."),
   page("About this website", "/webteam", "How these pages are kept, and the web team."),
 ];
 

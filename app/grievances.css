@@ -1,62 +1,129 @@
-/* The Grievances page (components/grievances-page.tsx): what it has besides the home page's sections (original.css) and
-   the shared small headings (snt-about.css). Same fonts, sizes and colours as the home page. */
+/* The Support & Contact page (components/support-page.tsx): a directory of bordered panels.
+   Fonts, sizes and weights as on the home page. Navy and grey as on the search page, with peach for emergencies. */
+.gr { --gr-round: 3px; --gr-navy: #14233f; --gr-icon: #43506a; --gr-line: #e1e3e8; --gr-muted: #5f646c; }
+.gr .gr-inner { padding-inline: var(--space-4); }
+@media (min-width: 1328px) { .gr .gr-inner { padding-inline: 0; } }
 
-/* Banner: the home page's photograph, short enough to leave the emergency numbers in view */
-.sa.gr .page .hero { min-height: clamp(15rem, 44vh, 27rem); padding-block: 3rem; background-image: linear-gradient(rgb(0 0 0 / 18%), rgb(0 0 0 / 56%) 36%, rgb(0 0 0 / 56%) 65%, rgb(0 0 0 / 24%)), url("../public/content/images/original/Home.webp"); background-position: center; }
+/* Top: the page's name on light grey */
+.gr-top { border-bottom: 1px solid var(--gr-line); background: #f6f6f7; }
+.gr-top .gr-inner { padding-block: 2.5rem 2.25rem; }
+.gr-top h1 { margin: .5rem 0 .6rem; color: var(--gr-navy); font: 600 clamp(2.4rem, 4.1vw, 3.25rem)/1.2 var(--font-family-secondary); text-transform: uppercase; }
 
-/* Emergency numbers, in the home page's band of figures */
-.gr-urgent { text-align: center; }
-.gr-urgent p { margin: 0; font-size: 1.125rem; }
-.gr .gr-urgent .stat-group { grid-template-columns: minmax(0, 1fr); gap: .75rem 0; max-width: 46rem; margin-block: 1rem; list-style: none; }
-.gr .gr-urgent .stat::before { display: none; }
-.gr .gr-urgent a, .gr .gr-urgent a:visited { color: #fff; }
-.gr .gr-urgent .stat a { text-decoration: none; }
-.gr .gr-urgent .stat a .stat__text { text-decoration: none; }
-.gr .gr-urgent .stat a:hover .stat__value { color: var(--color-primary-gold); }
-.gr .gr-urgent p a { text-decoration: underline 2px var(--color-accent-apple); text-underline-offset: .3rem; }
+.gr-body { background: #fff; }
+.gr-body .gr-inner { padding-block: 2rem 4rem; }
+.gr-body :is(h2, h3, h4, p, ul) { margin: 0; }
+.gr-body ul { padding: 0; list-style: none; }
+.gr-body [id] { scroll-margin-top: 1.5rem; }
 
-/* Topics: a gold rule, then the text, the contacts and the way on */
-.gr-lead { max-width: 46rem; margin: .75rem 0 0; font-size: 1.125rem; line-height: 1.65; }
-.gr-topics { display: grid; gap: 3rem clamp(2rem, 5vw, 4rem); margin: var(--space-5) 0 0; padding: 0; list-style: none; }
-.gr-topic { display: flex; flex-direction: column; align-items: flex-start; padding-top: 1.25rem; border-top: 3px solid var(--color-primary-gold-400); }
-.gr-topic .sa-subheading { margin: 0 0 .5rem; }
-.gr-topic > p { max-width: 36rem; margin: 0; line-height: 1.65; }
-.gr-contacts { align-self: stretch; margin: 1.25rem 0 0; padding: 0; list-style: none; border-top: 1px solid var(--color-accent-teal); }
-.gr-contacts li { display: grid; justify-items: start; gap: .1rem; padding: .9rem 0; border-bottom: 1px solid var(--color-accent-teal); }
-.gr-contact__name { font-weight: 600; }
-.gr .gr-contact__phone, .gr .gr-contact__phone:visited { color: var(--color-secondary-evergreen); font: 700 1.75rem/1.25 var(--font-family-secondary); text-decoration: none; }
-.gr .gr-contact__phone:hover { text-decoration: underline 2px var(--color-accent-teal); }
-.gr .gr-contact__email { padding-block: .1rem; font-weight: 400; overflow-wrap: anywhere; }
-.gr .gr-onward { margin: auto 0 0 -.6rem; padding: .5rem 0 0; }
-.gr .gr-onward a { font-weight: 600; }
-/* As on the home page, the sand covers the hairline under its slanted edge */
-.gr .section--sand { box-shadow: 0 -2px var(--color-secondary-sand); }
+/* Links: an email, a phone number, an official page */
+.gr .gr-mail, .gr .gr-tel, .gr .gr-out { color: var(--gr-navy); text-decoration: underline 2px transparent; text-underline-offset: .25rem; transition: text-decoration-color .3s; }
+.gr :is(.gr-mail, .gr-tel, .gr-out):is(:hover, :focus-visible) { background: none; color: var(--gr-navy); text-decoration-color: currentColor; }
+.gr :is(.gr-mail, .gr-tel) { display: inline-flex; align-items: center; gap: .55rem; line-height: 1.5; }
+:is(.gr-mail, .gr-tel) svg { flex: none; inline-size: 1.0625rem; block-size: 1.0625rem; color: var(--gr-icon); stroke-width: 2; }
+.gr .gr-mail { font-weight: 400; overflow-wrap: anywhere; }
+.gr .gr-tel { font-weight: 600; white-space: nowrap; }
+.gr .gr-out { display: inline-flex; align-items: center; gap: .4rem; font-weight: 600; line-height: 1.4; }
+.gr-out svg { flex: none; inline-size: .8125rem; block-size: .8125rem; }
 
-/* Everyday matters: the home page's initiative cards, where the whole card is the link */
-.gr-cards { display: grid; gap: 1.5rem; margin: var(--space-5) 0 0; padding: 0; list-style: none; }
-.gr-cards .initiatives__content p { margin: 0 0 auto; color: #c6ded3; line-height: 1.65; }
-.gr .gr-cards a, .gr .gr-cards a:visited { align-self: flex-start; margin-top: .75rem; color: #fff; font-weight: 600; text-decoration: underline 2px var(--color-accent-apple); text-underline-offset: .3rem; }
-.gr-cards a::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
-.gr-cards a:focus-visible { outline: 0; }
-.gr-cards a:focus-visible::after { outline: 2px solid var(--color-accent-apple); outline-offset: -4px; border-radius: .5rem; }
+/* Emergency contacts: a peach panel, each number a card to tap. Only the signs are red. */
+.gr-emergency { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 0 .8rem; padding: 1.35rem 1.5rem 1.5rem; border: 1px solid #e8c4b2; border-radius: var(--gr-round); background: #fff3ec; color: var(--gr-navy); }
+.gr-emergency > svg { inline-size: 2rem; block-size: 2rem; color: #a64b2a; }
+.gr-emergency h2 { color: inherit; font: 600 clamp(1.45rem, 2vw, 1.8rem)/1.15 var(--font-family-secondary); text-transform: uppercase; }
+.gr-body .gr-emergency ul { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; margin-top: 1.1rem; }
+.gr .gr-emergency a, .gr .gr-emergency a:visited { display: flex; block-size: 100%; align-items: center; gap: .8rem; padding: .8rem 1rem; border: 1px solid #eed7cb; border-radius: var(--gr-round); background: #fff; color: var(--gr-navy); text-decoration: none; transition: border-color .2s, background-color .2s; }
+.gr .gr-emergency a:hover { border-color: #a64b2a; background: #fffaf7; }
+.gr .gr-emergency a:focus-visible { outline: 3px solid #a64b2a; outline-offset: 2px; }
+.gr-emergency a svg { flex: none; inline-size: 1.5rem; block-size: 1.5rem; color: #a64b2a; }
+.gr-emergency a svg:last-child { inline-size: 1.15rem; block-size: 1.15rem; margin-inline-start: auto; color: var(--gr-icon); }
+.gr-emergency small { display: block; color: var(--gr-muted); font-size: 1rem; font-weight: 400; line-height: 1.4; }
+.gr-emergency b { display: block; font: 700 1.625rem/1.2 var(--font-family-secondary); white-space: nowrap; }
 
-/* Feedback */
-.gr .section__description p + p { margin-top: 1rem; }
-.gr-write .sa-subheading { margin-block: .5rem .5rem; }
-.gr-write p { margin: 0; font-size: 1.125rem; overflow-wrap: anywhere; }
-.gr .gr-write .button, .gr .gr-write .button:visited { margin-top: 1.5rem; border-color: var(--color-primary-gold); background: var(--color-primary-gold); color: var(--color-secondary-evergreen); }
-.gr .gr-write .button:hover { border-color: #fff; background: #fff; }
-.gr-write .gr-forms__title { margin-top: 2rem; }
-.gr-forms { display: grid; gap: .75rem; margin: 0; padding: 0; list-style: none; }
-.gr-forms a { font-weight: 600; }
-.gr-forms span:not(.u-hidden) { display: block; }
+/* A group of panels */
+.gr-section { margin-top: 2.75rem; }
+.gr-section > h2 { color: var(--gr-navy); font: 600 clamp(1.8rem, 2.9vw, 2.25rem)/1.2 var(--font-family-secondary); text-transform: uppercase; }
+.gr-section > p { margin-top: .35rem; color: var(--gr-muted); line-height: 1.5; }
+.gr-grid { display: grid; align-items: start; gap: 1rem; margin-top: 1.1rem; }
+.gr-panel { display: flex; flex-direction: column; min-inline-size: 0; padding: 1.25rem 1.25rem 1.1rem; border: 1px solid var(--gr-line); border-top: 3px solid #8b93a5; border-radius: var(--gr-round); background: #fff; }
+.gr-panel__head { display: flex; gap: .85rem; padding-bottom: 1rem; border-bottom: 1px solid var(--gr-line); }
+.gr-panel__head svg { flex: none; inline-size: 1.75rem; block-size: 1.75rem; color: var(--gr-icon); }
+.gr-panel h3, .gr-omb h2 { color: var(--gr-navy); font: 600 calc(1.25rem + 3px)/1.2 var(--font-family-secondary); text-transform: uppercase; }
+.gr-panel__head p { margin-top: .3rem; color: var(--gr-muted); line-height: 1.5; }
+/* Who it is, then a line for each number and email: beside it in a wide card, below it in a narrow one */
+.gr-contacts { flex: 1; container-type: inline-size; }
+.gr-contacts li { padding: .85rem 0; }
+.gr-contacts li + li { border-top: 1px solid var(--gr-line); }
+.gr-contacts :is(b, small) { display: block; line-height: 1.5; }
+.gr-contacts b { font-weight: 600; }
+.gr-contacts small { color: var(--gr-muted); font-size: .875rem; }
+.gr-ways { display: flex; flex-direction: column; align-items: flex-start; gap: .3rem; margin-top: .4rem; }
+@container (min-width: 30rem) {
+  .gr-contacts li { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; }
+  .gr-ways { margin-top: 0; }
+}
+.gr-panel__links { display: flex; flex-direction: column; align-items: flex-start; gap: .5rem; padding-top: .9rem; border-top: 1px solid var(--gr-line); }
 
-@media (min-width: 560px) {
-  .gr .gr-urgent .stat-group { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .gr .gr-urgent .stat + .stat::before { display: block; }
+/* The same panel as a dropdown */
+.gr-fold { display: block; padding: 0; }
+.gr-fold summary { align-items: center; padding: 1.1rem 1.25rem; border-bottom: 0; border-radius: var(--gr-round); list-style: none; cursor: pointer; }
+.gr-fold summary::-webkit-details-marker { display: none; }
+.gr-fold summary:hover { background: #f6f6f7; }
+.gr-fold summary:focus-visible { outline: 3px solid var(--gr-icon); outline-offset: 2px; }
+.gr-fold summary > svg:last-child { inline-size: 1.35rem; block-size: 1.35rem; margin-inline-start: auto; transition: rotate .3s ease; }
+.gr-fold[open] summary > svg:last-child { rotate: 180deg; }
+.gr-fold__body { margin-inline: 1.25rem; padding-bottom: 1.1rem; border-top: 1px solid var(--gr-line); }
+@media (prefers-reduced-motion: no-preference) {
+  .gr-fold { interpolate-size: allow-keywords; }
+  .gr-fold::details-content { block-size: 0; overflow: clip; transition: block-size .3s ease, content-visibility .3s allow-discrete; }
+  .gr-fold[open]::details-content { block-size: auto; }
+}
+
+/* The Ombudsperson */
+.gr-omb { display: flex; gap: .85rem; margin-top: 2.5rem; padding: 1.35rem 1.25rem; border: 1px solid #ced2da; border-radius: var(--gr-round); }
+.gr-omb > svg { flex: none; inline-size: 1.75rem; block-size: 1.75rem; color: var(--gr-icon); }
+.gr-omb p { margin-top: .35rem; line-height: 1.55; }
+.gr-omb b { margin-right: .6rem; font-weight: 600; }
+.gr-omb .gr-out { margin-top: .6rem; }
+
+/* The office with its map, beside this year's office-bearers */
+.gr-reach { display: grid; gap: 1rem; margin-top: 1.1rem; }
+.gr-map { inline-size: 100%; block-size: 18rem; border: 1px solid var(--gr-line); border-radius: var(--gr-round); }
+.gr-reach .gr-contacts { flex: none; }
+.gr-body .gr-people__title { padding-bottom: 1rem; border-bottom: 1px solid var(--gr-line); }
+.gr-people li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .1rem 1.5rem; padding: .85rem 0; }
+.gr-people li + li { border-top: 1px solid var(--gr-line); }
+.gr-people li:last-child { padding-bottom: 0; }
+.gr-people h4 { font: 600 1rem/1.45 var(--font-family-primary, inherit); }
+.gr-people p { color: var(--gr-muted); line-height: 1.45; }
+
+@media (max-width: 639px) {
+  .gr-emergency { padding: 1rem; }
+  /* The icon beside the label, the number below both */
+  .gr .gr-emergency a, .gr .gr-emergency a:visited { display: grid; grid-template-columns: auto minmax(0, 1fr); align-content: center; gap: .15rem .4rem; padding: .65rem .7rem; }
+  .gr-emergency a span { display: contents; }
+  .gr-emergency b { grid-column: 1 / -1; }
+  .gr-emergency a svg:last-child { display: none; }
+  .gr-emergency a svg { inline-size: 1.25rem; block-size: 1.25rem; }
+  .gr-emergency small { font-size: .875rem; }
+  .gr-emergency b { font-size: 1.375rem; }
+  .gr-omb > svg { display: none; }
 }
 @media (min-width: 768px) {
-  .gr-topics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .gr-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .gr-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
-@media (min-width: 1100px) { #unresolved .gr-topics { grid-template-columns: repeat(3, minmax(0, 1fr)); } .gr-cards { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (min-width: 768px) and (max-width: 1099px) {
+  .gr-grid--3 > :last-child { grid-column: 1 / -1; }
+}
+@media (min-width: 1100px) {
+  .gr-body .gr-emergency ul { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .gr-grid--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  /* Both cards are as tall as the taller one: the rows share the room, or the map takes it. */
+  .gr-reach { grid-template-columns: minmax(0, .8fr) minmax(0, 1.5fr); }
+  .gr-people { display: flex; flex: 1; flex-direction: column; }
+  .gr-people li { flex: 1 0 auto; }
+  .gr-map { flex: 1 0 18rem; }
+}
+/* The office is wide enough for its address on one line. */
+@media (min-width: 1200px) { .gr-reach { grid-template-columns: 30.5rem minmax(0, 1fr); } }
+@media (max-width: 359px) {
+  .gr-body .gr-emergency ul { grid-template-columns: minmax(0, 1fr); }
+}

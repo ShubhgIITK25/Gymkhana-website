@@ -8,6 +8,9 @@ export const weekdays = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday",
 const utc = (day: string) => new Date(`${day}T00:00:00Z`);
 const text = (date: Date) => date.toISOString().slice(0, 10);
 
+/** Today in Kanpur, as 2027-01-09. Ask for it only in the browser: a built page would hold a stale "today". */
+export const today = () => new Date().toLocaleDateString("en-CA", { timeZone: "Asia/Kolkata" });
+
 export const addDays = (day: string, count: number) => { const date = utc(day); date.setUTCDate(date.getUTCDate() + count); return text(date); };
 /** The first day of the month `count` months away. */
 export const addMonths = (day: string, count: number) => { const date = utc(`${day.slice(0, 7)}-01`); date.setUTCMonth(date.getUTCMonth() + count); return text(date); };
@@ -55,6 +58,9 @@ export const isTimed = (event: CalendarEvent) => Boolean(event.time) && event.st
 
 /** Runs for more than two weeks, such as a term-long project. The cards list these after the rest. */
 export const isLong = (event: CalendarEvent) => daysBetween(event.start, event.end) >= 14;
+export const longLast = (events: CalendarEvent[], under = isLong) => [...events.filter(event => !under(event)), ...events.filter(under)];
+/** What a day still has ahead, in the order of the cards: long events that have already started come last. */
+export const comingUp = (events: CalendarEvent[], day: string) => longLast(events.filter(event => event.end >= day), event => isLong(event) && event.start < day);
 
 /** Earlier events first; of those that start together the longer first, and those with a time last. */
 const inOrder = (a: CalendarEvent, b: CalendarEvent) => a.start.localeCompare(b.start) || Number(isTimed(a)) - Number(isTimed(b)) || b.end.localeCompare(a.end) || (a.time ?? "").localeCompare(b.time ?? "");

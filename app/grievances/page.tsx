@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
-import { GrievancesPage } from "@/components/grievances-page";
+import { SupportPage } from "@/components/support-page";
 
-export const metadata: Metadata = { title: "Grievances & Feedback" };
+export const metadata: Metadata = { title: "Support & Contact" };
 
 export default function Page() {
-  return <GrievancesPage />;
+  return <SupportPage />;
 }

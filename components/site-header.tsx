@@ -73,15 +73,7 @@ export function OriginalHeader() {
 </div>
 </li>
 <li className="mobile-drawer__nav-list-item">
-<button id="mobile-support-contact-button" type="button" className="mobile-drawer__nav-link collapsible-button js-collapsible-button-collapsed" aria-expanded="false" aria-controls="mobile-support-contact-content"><span className="mobile-drawer__link-text"><span>Support &amp; Contact</span><span className="dropdown-icon u-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" aria-hidden="true"><path fill="currentColor" d="M297.4 438.6C309.9 451.1 330.2 451.1 342.7 438.6L502.7 278.6C515.2 266.1 515.2 245.8 502.7 233.3C490.2 220.9 469.9 220.9 457.4 233.4L320 370.7L182.6 233.4C170.1 220.9 149.8 220.9 137.6 233.3C124.8 245.8 124.8 266.1 137.6 278.6L297.4 438.6Z" /></svg></span></span></button>
-<div id="mobile-support-contact-content" className="mobile-drawer__nav-menu collapsible-content js-collapsible-content-collapsed" aria-labelledby="mobile-support-contact-button" aria-hidden="true">
-<div className="container"><h3 className="header__nav-heading"><span>Support &amp; Contact</span></h3>
-<ul role="list">
-<li><Link href="/grievances">Grievances &amp; Feedback</Link></li>
-<li><Link href="/contact">Contact</Link></li>
-</ul>
-</div>
-</div>
+<Link href="/grievances" id="mobile-nav-support" className="mobile-drawer__nav-link"><span className="mobile-drawer__link-text"><span>Support &amp; Contact</span></span></Link>
 </li>
 <li className="mobile-drawer__nav-list-item mobile-drawer__nav-list-item--search">
 <button id="mobile-nav-search-button" type="button" className="mobile-drawer__nav-link search-button collapsible-button js-collapsible-button-collapsed" aria-expanded="false" aria-controls="mobile-nav-search-content">
@@ -106,7 +98,7 @@ export function OriginalHeader() {
 <li><Link href="/search?q=Students%27%20Senate">Students&apos; Senate</Link></li>
 <li><Link href="/search?q=Leadership">Leadership</Link></li>
 <li><Link href="/search?q=Fests%20%26%20Flagships">Fests &amp; Flagships</Link></li>
-<li><Link href="/search?q=Grievances%20%26%20Feedback">Grievances &amp; Feedback</Link></li>
+<li><Link href="/search?q=Support%20%26%20Contact">Support &amp; Contact</Link></li>
 </ul>
 </div>
 </div>
@@ -163,15 +155,7 @@ export function OriginalHeader() {
 </div>
 </li>
 <li className="header__nav-list-item">
-<button id="desktop-support-contact-button" type="button" className="header__nav-link collapsible-button js-collapsible-button-collapsed" aria-expanded="false" aria-controls="desktop-support-contact-content"><span className="header__nav-link-text"><span>Support &amp; Contact</span><span className="dropdown-icon u-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" aria-hidden="true"><path fill="currentColor" d="M297.4 438.6C309.9 451.1 330.2 451.1 342.7 438.6L502.7 278.6C515.2 266.1 515.2 245.8 502.7 233.3C490.2 220.9 469.9 220.9 457.4 233.4L320 370.7L182.6 233.4C170.1 220.9 149.8 220.9 137.6 233.3C124.8 245.8 124.8 266.1 137.6 278.6L297.4 438.6Z" /></svg></span></span></button>
-<div id="desktop-support-contact-content" className="header__nav-menu collapsible-content js-collapsible-content-collapsed" aria-labelledby="desktop-support-contact-button" aria-hidden="true">
-<div className="container"><h3 className="header__nav-heading"><span>Support &amp; Contact</span></h3>
-<ul role="list">
-<li><Link href="/grievances">Grievances &amp; Feedback</Link></li>
-<li><Link href="/contact">Contact</Link></li>
-</ul>
-</div>
-</div>
+<Link href="/grievances" id="desktop-nav-support" className="header__nav-link"><span className="header__nav-link-text"><span>Support &amp; Contact</span></span></Link>
 </li>
 <li className="header__nav-list-item header__nav-list-item--search">
 <button id="desktop-nav-search-button" type="button" className="header__nav-link search-button collapsible-button js-collapsible-button-collapsed" aria-expanded="false" aria-controls="desktop-nav-search-content">
@@ -197,7 +181,7 @@ export function OriginalHeader() {
 <li><Link href="/search?q=Students%27%20Senate">Students&apos; Senate</Link></li>
 <li><Link href="/search?q=Leadership">Leadership</Link></li>
 <li><Link href="/search?q=Fests%20%26%20Flagships">Fests &amp; Flagships</Link></li>
-<li><Link href="/search?q=Grievances%20%26%20Feedback">Grievances &amp; Feedback</Link></li>
+<li><Link href="/search?q=Support%20%26%20Contact">Support &amp; Contact</Link></li>
 </ul>
 </div>
 </div>
