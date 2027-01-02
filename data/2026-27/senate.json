@@ -8,17 +8,17 @@
   "also": "Mid-Term & By-Elections results, 2026-27"
  },
  "officers": [
-  { "id": "senate-chairperson", "name": "Aarnav Gupta", "post": "Chairperson", "unit": "Students’ Senate", "image": "", "email": "aarnavg23@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
-  { "id": "senate-parliamentarian", "name": "Daksh Nandan", "post": "Parliamentarian", "unit": "Students’ Senate", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" },
-  { "id": "senate-finance-convenor", "name": "Rajat", "post": "Finance Convenor", "unit": "Students’ Senate", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" },
-  { "id": "senate-chief-secretary", "name": "Paveet Singh Saluja", "post": "Chief Secretary", "unit": "Students’ Senate", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" }
+  { "id": "senate-chairperson", "name": "Aarnav Gupta", "post": "Chairperson", "unit": "Students’ Senate", "image": "/content/images/people/aarnav-gupta.webp", "email": "aarnavg23@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+  { "id": "senate-parliamentarian", "name": "Daksh Nandan", "post": "Parliamentarian", "unit": "Students’ Senate", "image": "/content/images/people/daksh-nandan.webp", "email": "", "linkedin": "", "github": "", "instagram": "" },
+  { "id": "senate-finance-convenor", "name": "Rajat", "post": "Finance Convenor", "unit": "Students’ Senate", "image": "/content/images/people/rajat.webp", "email": "", "linkedin": "", "github": "", "instagram": "" },
+  { "id": "senate-chief-secretary", "name": "Paveet Singh Saluja", "post": "Chief Secretary", "unit": "Students’ Senate", "image": "/content/images/people/paveet-singh-saluja.webp", "email": "", "linkedin": "", "github": "", "instagram": "" }
  ],
  "conveners": [
-  { "id": "cosha-convener", "name": "Avinav Alankar", "post": "Convener", "unit": "CoSHA", "body": "cosha", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" },
+  { "id": "cosha-convener", "name": "Avinav Alankar", "post": "Convener", "unit": "CoSHA", "body": "cosha", "image": "/content/images/people/avinav-alankar.webp", "email": "", "linkedin": "", "github": "", "instagram": "" },
   { "id": "cofa-convener", "name": "", "post": "Convener", "unit": "CoFA", "body": "cofa", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" },
   { "id": "ugsac-convener", "name": "", "post": "Convener", "unit": "UG-SAC", "body": "ug-sac", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" },
   { "id": "pgsac-convener", "name": "Aditi Saxena", "post": "Convener", "unit": "PG-SAC", "body": "pg-sac", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" },
-  { "id": "coca-convener", "name": "Khush Maheshwari", "post": "Convener", "unit": "CoCA", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" }
+  { "id": "coca-convener", "name": "Khush Maheshwari", "post": "Convener", "unit": "CoCA", "image": "/content/images/people/khush-maheshwari.webp", "email": "", "linkedin": "", "github": "", "instagram": "" }
  ],
  "batches": [
   {

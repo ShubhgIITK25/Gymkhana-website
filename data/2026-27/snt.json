@@ -19,7 +19,7 @@
   { "name": "Subhajit Khan", "post": "Council Coordinator, Finance", "image": "/content/images/people/subhajit-khan.webp", "email": "subhajitk24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/subhajit-khan-213163228", "github": "https://github.com/Subhasj2315", "instagram": "https://www.instagram.com/subhajit_sj_2315/" },
   { "name": "Aditi Mishra", "post": "Council Coordinator, Events and Logistics", "image": "/content/images/snt/people/aditi-mishra.webp", "email": "aditikm24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/aditikm24", "github": "https://github.com/aditikm24", "instagram": "https://www.instagram.com/aditimishra1645" },
   { "name": "Parth Dhamija", "post": "Council Coordinator, Makerspace", "image": "/content/images/snt/people/parth-dhamija.webp", "email": "parthd24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/parth-dhamija-099112313/", "github": "https://github.com/Fighter-195", "instagram": "https://www.instagram.com/parth._.dhamija" },
-  { "name": "Rushali", "post": "Council Coordinator", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" }
+  { "name": "Rushali", "post": "Council Coordinator", "image": "/content/images/people/rushali.webp", "email": "", "linkedin": "", "github": "", "instagram": "" }
  ],
  "groups": {
   "aeromodelling-club": [
@@ -116,7 +116,7 @@
   "humanoid": [
    { "name": "Krishna Sharma", "post": "Head", "image": "/content/images/snt/people/krishna-sharma.webp", "email": "krishnas24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/krishna-sharma-676767696767676767", "github": "https://github.com/KR10x", "instagram": "https://www.instagram.com/_krsna08" },
    { "name": "Yash Kumar", "post": "Head", "image": "/content/images/snt/people/yash-kumar.webp", "email": "kyash24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/yash-kumar-504649323", "github": "https://github.com/yashk1690", "instagram": "https://www.instagram.com/yashk1690" },
-   { "name": "Tarun Goyal", "post": "Head", "image": "", "email": "tarung24@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" }
+   { "name": "Tarun Goyal", "post": "Head", "image": "/content/images/snt/people/tarun-goyal.webp", "email": "tarung24@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" }
   ],
   "era": [
    { "name": "Aayush Gajeshwar", "post": "Head", "image": "/content/images/snt/people/aayush-gajeshwar.webp", "email": "aayushk24@iitk.ac.in", "linkedin": "https://www.linkedin.com/in/aayush-gajeshwar-313017331", "github": "https://github.com/ag3106", "instagram": "" },

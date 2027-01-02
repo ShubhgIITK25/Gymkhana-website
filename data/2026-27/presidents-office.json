@@ -1,11 +1,11 @@
 {
  "_help": "The President and the members of the President’s Office. Fill in \"name\" when the post is decided; until then the Leadership page shows a placeholder card. \"image\" is only ever the path of a file, such as /content/images/people/full-name.jpg; never paste the picture itself (base64). Or save the photo as public/content/images/people/<id>.jpg and leave it empty. Use institute emails. Never add phone or roll numbers.",
  "term": "2026-27",
- "president": { "id": "president", "name": "Gourav Yadav", "post": "President", "unit": "Students’ Gymkhana", "image": "", "email": "gourav23@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+ "president": { "id": "president", "name": "Gourav Yadav", "post": "President", "unit": "Students’ Gymkhana", "image": "/content/images/people/gourav-yadav.webp", "email": "gourav23@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
  "members": [
-  { "id": "po-chief-secretary", "name": "Yashvardhan Singh Chauhan", "post": "Chief Secretary", "unit": "President’s Office", "image": "", "email": "ysingh24@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
-  { "id": "po-chief-nominee", "name": "Rajeev Ranjan", "post": "Chief President’s Nominee", "unit": "President’s Office", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" },
-  { "id": "po-cmo", "name": "Kamana Gupta", "post": "Chief of Media & Outreach", "unit": "President’s Office", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" },
-  { "id": "po-incharge-sac", "name": "Dhurv Kejriwal", "post": "In-Charge, SAC", "unit": "President’s Office", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" }
+  { "id": "po-chief-secretary", "name": "Yashvardhan Singh Chauhan", "post": "Chief Secretary", "unit": "President’s Office", "image": "/content/images/people/yashvardhan-singh-chauhan.webp", "email": "ysingh24@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" },
+  { "id": "po-chief-nominee", "name": "Rajeev Ranjan", "post": "Chief President’s Nominee", "unit": "President’s Office", "image": "/content/images/people/rajeev-ranjan.webp", "email": "", "linkedin": "", "github": "", "instagram": "" },
+  { "id": "po-cmo", "name": "Kamana Gupta", "post": "Chief of Media & Outreach", "unit": "President’s Office", "image": "/content/images/people/kamana-gupta.webp", "email": "", "linkedin": "", "github": "", "instagram": "" },
+  { "id": "po-incharge-sac", "name": "Dhurv Kejriwal", "post": "In-Charge, SAC", "unit": "President’s Office", "image": "/content/images/people/dhruv-kejriwal.webp", "email": "", "linkedin": "", "github": "", "instagram": "" }
  ]
 }
