@@ -17,7 +17,7 @@
   { "id": "cosha-convener", "name": "Avinav Alankar", "post": "Convener", "unit": "CoSHA", "body": "cosha", "image": "/content/images/people/avinav-alankar.webp", "email": "", "linkedin": "", "github": "", "instagram": "" },
   { "id": "cofa-convener", "name": "", "post": "Convener", "unit": "CoFA", "body": "cofa", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" },
   { "id": "ugsac-convener", "name": "", "post": "Convener", "unit": "UG-SAC", "body": "ug-sac", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" },
-  { "id": "pgsac-convener", "name": "Aditi Saxena", "post": "Convener", "unit": "PG-SAC", "body": "pg-sac", "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" },
+  { "id": "pgsac-convener", "name": "Aditi Saxena", "post": "Convener", "unit": "PG-SAC", "body": "pg-sac", "image": "/content/images/people/aditi-saxena.webp", "email": "", "linkedin": "", "github": "", "instagram": "" },
   { "id": "coca-convener", "name": "Khush Maheshwari", "post": "Convener", "unit": "CoCA", "image": "/content/images/people/khush-maheshwari.webp", "email": "", "linkedin": "", "github": "", "instagram": "" }
  ],
  "batches": [

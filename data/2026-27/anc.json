@@ -3,11 +3,11 @@
  "term": "2026-27",
  "generalSecretaries": [
   { "id": "gs-ug-anc", "name": "Adwaaiit Pande", "post": "General Secretary (UG)", "unit": "Academics & Career Council", "council": "anc", "image": "/content/images/people/adwaaiit-pande.jpg", "email": "", "linkedin": "", "github": "", "instagram": "" },
-  { "id": "gs-pg-anc", "name": "Animesh Kumar Soni", "post": "General Secretary (PG)", "unit": "Academics & Career Council", "council": "anc", "leadership": { "image": "/content/images/people/animesh-kumar-soni.webp" }, "image": "", "email": "animeshks22@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" }
+  { "id": "gs-pg-anc", "name": "Animesh Kumar Soni", "post": "General Secretary (PG)", "unit": "Academics & Career Council", "council": "anc", "image": "/content/images/people/animesh-kumar-soni.webp", "email": "animeshks22@iitk.ac.in", "linkedin": "", "github": "", "instagram": "" }
  ],
  "instituteSecretaries": [
   { "name": "Akshat Dhote", "post": "Institute Secretary (UG), International Relations & Research", "image": "/content/images/people/akshat-dhote.jpg", "email": "", "linkedin": "", "github": "", "instagram": "" },
-  { "name": "Saket Kumar Gupta", "post": "Institute Secretary (PG), Academics & Research", "leadership": { "image": "/content/images/people/saket-kumar-gupta.webp" }, "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" },
+  { "name": "Saket Kumar Gupta", "post": "Institute Secretary (PG), Academics & Research", "image": "/content/images/people/saket-kumar-gupta.webp", "email": "", "linkedin": "", "github": "", "instagram": "" },
   { "name": "Aryamann Srivastava", "post": "Institute Secretary (UG), Career Development & UG Academics", "image": "/content/images/people/aryamann-srivastava.jpg", "email": "", "linkedin": "", "github": "", "instagram": "" },
   { "name": "", "post": "Institute Secretary (PG), Career Development & International Relations", "leadership": { "name": "Shyam Raj", "image": "/content/images/people/shyam-raj.webp" }, "image": "", "email": "", "linkedin": "", "github": "", "instagram": "" }
  ],
